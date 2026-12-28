@@ -1,0 +1,211 @@
+group,langs,a,word_a,b,word_b,meaning,con,prob,judged_right
+Arabic sphere,Kumyk+Lak+Persian,Kumyk,etim,Lak,ĭatin,orphan,1149,0.7250965156532259,True
+Arabic sphere,Kumyk+Lak+Persian,Lak,rang,Persian,ræng,paint (noun),647,0.9956772039566164,True
+Arabic sphere,Avar+Hausa+Judeo-Tat,Avar,pikru,Judeo-Tat,fikir,"idea, notion",1609,0.9594172523841604,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,kibrit,Lak,kirpit,match (noun),1133,0.997093341334286,True
+Arabic sphere,Hausa+Judeo-Tat+Kumyk,Judeo-Tat,bugo,Kumyk,baga,"dear (costly, expensive)",1426,0.9595409472662176,False
+Arabic sphere,Avar+Azerbaijani+Persian,Azerbaijani,xoruz,Persian,xorus,"cock, rooster",1511,0.9975293473666352,True
+Arabic sphere,Hausa+Judeo-Tat+Lezgian,Judeo-Tat,duze,Lezgian,duz,"right, correct",1725,0.9470899984320436,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,banan aғaҹi,Lak,bananal murx,banana tree,1795,0.9624418244613993,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,boʃgab,Judeo-Tat,kele biʃgob,dish,481,0.9951363277621784,True
+Arabic sphere,Avar+Hausa+Judeo-Tat,Avar,ʃlapa,Judeo-Tat,ʃlapa,"hat, cap",2130,0.9982604423838514,True
+Arabic sphere,Dargwa+Kumyk+Persian,Kumyk,zaman,Persian,zæmɑn,time,892,0.9986283130304576,True
+Arabic sphere,Hausa+Lezgian+Nogai,Lezgian,bambuk,Nogai,bambuk,bamboo,1927,0.9992073205346872,True
+Arabic sphere,Hausa+Judeo-Tat+Lezgian,Judeo-Tat,plot,Lezgian,plot,raft,1664,0.9984537440268112,True
+Arabic sphere,Azerbaijani+Dargwa+Hausa,Azerbaijani,garmag,Dargwa,karmak,fishhook,1074,0.9748591214139016,True
+Arabic sphere,Hausa+Judeo-Tat+Lezgian,Judeo-Tat,zenʒil,Lezgian,zunʒur,chain,1627,0.9910325189955256,True
+Arabic sphere,Hausa+Lezgian+Nogai,Lezgian,palʧux,Nogai,balʃik,mud,640,0.9870718753733728,True
+Arabic sphere,Hausa+Judeo-Tat+Kumyk,Judeo-Tat,ʧinor,Kumyk,ʧinar,beech,1950,0.9952454046811858,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Judeo-Tat,mirod,Lak,murad,"desire, want",1784,0.9884057323225632,True
+Arabic sphere,Hausa+Lezgian+Nogai,Lezgian,piʧ,Nogai,peʃ,stove,859,0.983413723464604,True
+Arabic sphere,Hausa+Judeo-Tat+Lezgian,Judeo-Tat,bazar,Lezgian,bazar,market (place),633,0.9996610924588925,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,tүfәnҝ,Lak,ttupang,"gun, cannon",3203,0.8107731395009128,True
+Arabic sphere,Avar+Azerbaijani+Persian,Azerbaijani,ʧoban,Persian,čupɑn,herdsman,263,0.9796221120010824,True
+Arabic sphere,Azerbaijani+Dargwa+Hausa,Azerbaijani,din,Dargwa,din,religion,661,0.9951035202826916,True
+Arabic sphere,Azerbaijani+Dargwa+Hausa,Azerbaijani,xalg,Dargwa,xalk,people (populace),789,0.98911704700153,True
+Arabic sphere,Avar+Azerbaijani+Persian,Azerbaijani,һesab,Persian,hesɑb,"account, reckoning",1081,0.9989371711781972,True
+Arabic sphere,Hausa+Judeo-Tat+Lezgian,Judeo-Tat,germeg,Lezgian,karmax,claw,72,0.9267763300264188,False
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,һirs,Judeo-Tat,xurʃ,anger,82,0.761726586208931,False
+Arabic sphere,Hausa+Lezgian+Persian,Lezgian,taʒublu,Persian,tæʔæǰǰob,"surprised, astonished",1572,0.989488223750398,True
+Arabic sphere,Dargwa+Hausa+Kumyk,Hausa,àdíinìi,Kumyk,din,the religion,661,0.9911968080412118,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,kөmәk,Judeo-Tat,kumeki,"help, aid",1897,0.9002059817752368,True
+Arabic sphere,Hausa+Lezgian+Nogai,Lezgian,kum,Nogai,kum,sand,671,0.985510365073746,True
+Arabic sphere,Hausa+Judeo-Tat+Lezgian,Judeo-Tat,kit,Lezgian,kit,whale,957,0.9965639377546516,True
+Arabic sphere,Azerbaijani+Dargwa+Hausa,Azerbaijani,bel,Hausa,fêl,shovel,1901,0.9784905240686054,False
+Arabic sphere,Hausa+Lezgian+Nogai,Lezgian,ʃair,Nogai,ʃaĭir,poet,1045,0.997323858431932,True
+Arabic sphere,Dargwa+Kumyk+Persian,Kumyk,pil,Persian,fil,elephant,1290,0.9960210164468966,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,xata,Lak,xatia,fault,134,0.980760340030509,True
+Arabic sphere,Hausa+Lezgian+Nogai,Lezgian,asa,Nogai,asa,"staff, walking stick",1296,0.98655453401183,True
+Arabic sphere,Avar+Azerbaijani+Persian,Azerbaijani,һәmiʃә,Persian,hæmiše,always,1676,0.8632834913567621,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Judeo-Tat,texsirkor,Lak,taxsirlu,guilty,1682,0.998183749161879,True
+Arabic sphere,Avar+Hausa+Judeo-Tat,Avar,zaral gabize,Judeo-Tat,zarali zere,"harm, injure, damage",3195,0.9751628894144818,True
+Arabic sphere,Hausa+Judeo-Tat+Kumyk,Judeo-Tat,keʃuʃ,Kumyk,keʃiʃ,priest,852,0.999480277687304,True
+Arabic sphere,Hausa+Lezgian+Nogai,Lezgian,baʃlamiʃun,Nogai,baslav,"begin, beginning",3447,0.9631491208967358,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,gurtarmag,Lak,kurtal dan,finish,1766,0.9925460608744512,True
+Arabic sphere,Dargwa+Kumyk+Persian,Dargwa,birinʒ,Persian,berenǰ,rice,926,0.9996101871836696,True
+Arabic sphere,Hausa+Judeo-Tat+Kumyk,Judeo-Tat,eegir,Kumyk,aĭgir,stallion,936,0.9893383675010584,True
+Arabic sphere,Hausa+Judeo-Tat+Lezgian,Judeo-Tat,tarakan,Lezgian,tarakan,cockroach,1575,0.9993676672410648,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,dirsәk,Judeo-Tat,dirsek,elbow,981,0.9973036958016503,True
+Arabic sphere,Azerbaijani+Dargwa+Hausa,Azerbaijani,һәrbi balta,Dargwa,davila barda,battle-ax,386,0.9821239932652872,False
+Arabic sphere,Hausa+Lezgian+Nogai,Lezgian,maʃindavaz fin,Nogai,maʃinde baruv,drive,741,0.9992168414704552,True
+Arabic sphere,Hausa+Judeo-Tat+Kumyk,Judeo-Tat,tepei,Kumyk,tëbe,"mountain, hill",2118,0.959733499532432,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Judeo-Tat,xelg,Lak,xalk,people (populace),789,0.9970114900019492,True
+Arabic sphere,Hausa+Lezgian+Nogai,Lezgian,baĭkuʃ,Nogai,obirgus,owl,735,0.8161652456245427,False
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,jubka,Judeo-Tat,ĭubke,skirt,1600,0.99950991129478,True
+Arabic sphere,Azerbaijani+Dargwa+Hausa,Dargwa,talat,Hausa,Tàláatà,Tuesday,1695,0.9963843717319764,True
+Arabic sphere,Avar+Hausa+Judeo-Tat,Avar,kit,Judeo-Tat,kit,whale,957,0.9909502947461826,True
+Arabic sphere,Hausa+Judeo-Tat+Kumyk,Judeo-Tat,ogu,Kumyk,agu,poison,655,0.9767153974959262,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,jara,Judeo-Tat,era,"wound, sore",1109,0.9006057541329231,False
+Arabic sphere,Hausa+Judeo-Tat+Kumyk,Judeo-Tat,art,Kumyk,art,end,742,0.9844918731949632,True
+Arabic sphere,Hausa+Judeo-Tat+Kumyk,Judeo-Tat,xozur,Kumyk,gazir,ready,790,0.939864441089419,True
+Arabic sphere,Azerbaijani+Dargwa+Hausa,Azerbaijani,botinka,Hausa,bóotìi,boot,585,0.9661988478845052,True
+Arabic sphere,Hausa+Judeo-Tat+Lezgian,Judeo-Tat,ʧetin,Lezgian,ʧetin,difficult,584,0.9979225006217576,True
+Arabic sphere,Avar+Hausa+Judeo-Tat,Avar,rul,Judeo-Tat,rul,rudder,108,0.9920402661550712,True
+Arabic sphere,Hausa+Nogai+Persian,Nogai,inʒir,Persian,ænǰir,fig,322,0.996424771834317,True
+Arabic sphere,Kumyk+Lak+Persian,Lak,pamma,Persian,pæmbe,cotton,1850,0.9553829163345372,True
+Arabic sphere,Azerbaijani+Dargwa+Hausa,Azerbaijani,galxan,Dargwa,kalxan,shield,1064,0.9928886878181886,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Judeo-Tat,dermu,Lak,darman,"medicine, drug",1372,0.9956550851239384,True
+Arabic sphere,Avar+Azerbaijani+Persian,Avar,xanʧ,Azerbaijani,xaʧ,cross,1367,0.9551156301179948,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,ʃalvar,Judeo-Tat,ʃovol,trousers,809,0.9760436247554948,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,Azerbaijani,mismar,Lak,mar,nail,502,0.8483868556647182,True
+Arabic sphere,Avar+Azerbaijani+Persian,Avar,darman,Azerbaijani,dәrman,"medicine, drug",1372,0.9972791132425612,True
+Russian sphere,Chechen+Komi+Kumyk,Komi,vr̃ač,Kumyk,vraʧ,physician,597,0.993164370327674,True
+Russian sphere,Lak+Mari+Nogai,Lak,plaʃ,Nogai,plaʃ,cloak,326,0.9996701483944456,True
+Russian sphere,Mari+Nogai+Tsez (Mokok dialect),Nogai,zamanga kullanmaga aluv,Tsez (Mokok dialect),zamanaler risa,hire,3213,0.7407607077660572,True
+Russian sphere,Dargwa+Komi+Nogai,Dargwa,dabri,Nogai,tuflĭa,shoe,1381,0.8150655904186738,False
+Russian sphere,Kumyk+Lezgian+Udmurt,Kumyk,korgaʃin,Lezgian,kurkuʃum,lead (noun),627,0.9985857250876528,True
+Russian sphere,Dargwa+Komi+Nogai,Dargwa,giaxisi,Nogai,ĭaxʃi,good,1035,0.8174504801791577,True
+Russian sphere,Dargwa+Erzya Mordvin+Kumyk,Dargwa,azadsi adam,Kumyk,erkin adam,freeman,384,0.970765651663228,True
+Russian sphere,Khanty+Kumyk+Lak,Kumyk,asgerʧi,Lak,askar,soldier,1941,0.9929547977766416,True
+Russian sphere,Khanty+Kumyk+Udi,Kumyk,alat,Udi,alat,tool,1361,0.995299500821094,True
+Russian sphere,Dargwa+Erzya Mordvin+Kumyk,Dargwa,ventilator,Kumyk,ventilator,fan (noun),1971,0.998813989518296,True
+Russian sphere,Dargwa+Erzya Mordvin+Kumyk,Dargwa,palto,Kumyk,palto,coat,603,0.9997378229211624,True
+Russian sphere,Lak+Mari+Nogai,Mari,sa'tuzo,Nogai,satuvʃi,merchant,1082,0.9243926518670288,True
+Russian sphere,Nogai+Selkup+Udi,Nogai,kiĭiz,Udi,kiz,felt,325,0.9938469920611376,True
+Russian sphere,Avar+Kumyk+Selkup,Avar,kartoʃka,Kumyk,kartop,potato,593,0.9756311289810712,True
+Russian sphere,Kumyk+Mari+Udi,Mari,ko'kos,Udi,kokos,coconut,970,0.9994751626420292,True
+Russian sphere,Kumyk+Lezgian+Udmurt,Kumyk,taʃ usta,Lezgian,clan ustiar,mason,877,0.8500989129454277,True
+Russian sphere,Azerbaijani+Chechen+Udmurt,Azerbaijani,ʧadir,Chechen,ʧetar,tent,1316,0.984006000241118,True
+Russian sphere,Azerbaijani+Chechen+Udmurt,Chechen,ʃlapa,Udmurt,šlʸapa,"hat, cap",2130,0.9979426885033298,True
+Russian sphere,Chechen+Komi+Kumyk,Chechen,ʃiʃa,Kumyk,ʃiʃa,glass,604,0.998247406129828,True
+Russian sphere,Komi+Nogai+Tsez (Mokok dialect),Komi,plašʸ,Tsez (Mokok dialect),plaʃ,cloak,326,0.9982634099352036,True
+Russian sphere,Azerbaijani+Selkup+Tsez (Mokok dialect),Azerbaijani,jubka,Selkup,yupka,skirt,1600,0.964994494720781,True
+Russian sphere,Avar+Kumyk+Selkup,Kumyk,armia,Selkup,ar̃miya,army,1561,0.998277183643981,True
+Russian sphere,Kumyk+Lezgian+Udmurt,Kumyk,skulptor,Udmurt,skulʸptor̃,sculptor,914,0.9988956400793714,True
+Russian sphere,Azerbaijani+Komi+Lezgian,Azerbaijani,jeznә,Lezgian,ezne,son-in-law (of a woman),2266,0.9710726227113672,True
+Russian sphere,Dargwa+Komi+Nogai,Dargwa,port,Nogai,port,"harbor, port",610,0.9987786160780268,True
+Russian sphere,Avar+Kumyk+Selkup,Avar,mugialim,Kumyk,muallim,teacher,1038,0.99684175630155,True
+Russian sphere,Komi+Nogai+Tsez (Mokok dialect),Komi,kabačko,Nogai,kabak,"pumpkin, squash",864,0.9797428585572796,True
+Russian sphere,Dargwa+Komi+Nogai,Dargwa,matiiki gaza,Nogai,matik,hoe,284,0.7571279516525591,True
+Russian sphere,Chechen+Komi+Kumyk,Chechen,bambuk,Komi,bambuk,bamboo,1927,0.9982899341314808,True
+Russian sphere,Kumyk+Lezgian+Udmurt,Kumyk,tuz tugul,Lezgian,duz tuʃir,wrong,1390,0.986958110074333,True
+Russian sphere,Azerbaijani+Komi+Lezgian,Azerbaijani,dag,Lezgian,dag,"mountain, hill",2118,0.9792636376452184,True
+Russian sphere,Khanty+Kumyk+Lak,Kumyk,tufli,Lak,ttupliv,shoe,1381,0.9984221634621928,True
+Russian sphere,Kumyk+Mari+Udi,Mari,'kalək,Udi,xalg,people (populace),789,0.8642826687313243,True
+Russian sphere,Komi+Nogai+Tsez (Mokok dialect),Nogai,banan terek,Tsez (Mokok dialect),bananas gun,banana tree,1795,0.7735103643859768,True
+Russian sphere,Nogai+Selkup+Udi,Nogai,saat,Selkup,čʸas,hour,1353,0.7419074352831571,False
+Russian sphere,Azerbaijani+Ingush+Mari,Azerbaijani,bel,Ingush,bel,spade,1176,0.9942383584397918,True
+Russian sphere,Kumyk+Mari+Udi,Mari,'suð,Udi,sud,court,1068,0.9940491026616972,True
+Russian sphere,Lak+Mari+Nogai,Lak,laʧin,Nogai,laʃin,hawk,307,0.9906404316223628,True
+Russian sphere,Kumyk+Lezgian+Udmurt,Kumyk,krakadil,Udmurt,kr̃okodʸil,"crocodile, alligator",1857,0.9995890136037656,True
+Russian sphere,Azerbaijani+Chechen+Udmurt,Azerbaijani,saat,Chechen,saxt,"clock, timepiece",1323,0.9595342722228652,True
+Russian sphere,Komi+Nogai+Tsez (Mokok dialect),Nogai,tubek,Tsez (Mokok dialect),tupi,"gun, cannon",3203,0.7856516649307823,False
+Russian sphere,Komi+Nogai+Tsez (Mokok dialect),Nogai,stol,Tsez (Mokok dialect),istiovli,table,1775,0.9447227220251514,True
+Russian sphere,Komi+Nogai+Tsez (Mokok dialect),Nogai,bakaʃaĭak,Tsez (Mokok dialect),besuros axiĭa,shell,598,0.8397350670525711,False
+Russian sphere,Chechen+Komi+Kumyk,Komi,kvadr̃at,Kumyk,kvadrat,square,850,0.9988300394707658,True
+Russian sphere,Komi+Nogai+Tsez (Mokok dialect),Komi,pöpugay,Tsez (Mokok dialect),papugaĭ,parrot,882,0.999107379590743,True
+Russian sphere,Chechen+Komi+Kumyk,Komi,kar̃aul,Kumyk,karavul,"guard, sentinel",1940,0.9969542175725932,True
+Russian sphere,Dargwa+Komi+Nogai,Dargwa,palto,Nogai,palto,coat,603,0.999352518033064,True
+Russian sphere,Komi+Nogai+Tsez (Mokok dialect),Komi,mačta,Nogai,maʧta,mast,184,0.991890879931172,True
+Russian sphere,Avar+Khanty+Nogai,Avar,darman,Nogai,darman,"medicine, drug",1372,0.9984677574310588,True
+Russian sphere,Avar+Khanty+Nogai,Avar,sud,Nogai,sud,court,1068,0.9961135028999756,True
+Russian sphere,Dargwa+Erzya Mordvin+Kumyk,Dargwa,kirgu,Kumyk,kirgiĭ,hawk,307,0.9949806132576068,True
+Russian sphere,Kumyk+Lezgian+Udmurt,Kumyk,sokur,Udmurt,sukɩr̃,blind,1653,0.9874559835857692,True
+Russian sphere,Azerbaijani+Ingush+Mari,Azerbaijani,kaғiz,Mari,ka'ɣaž,paper,648,0.886432774757846,True
+Russian sphere,Khanty+Kumyk+Udi,Khanty,laŋkup,Udi,laĭif,blanket,806,0.7224675247192971,False
+Russian sphere,Kumyk+Lezgian+Udmurt,Kumyk,pikru,Lezgian,fikir,"idea, notion",1609,0.9936548275299256,True
+Russian sphere,Dargwa+Erzya Mordvin+Kumyk,Erzya Mordvin,čur̃amo načko,Kumyk,suvaravun etmek,urinate,592,0.8624680349358325,False
+Russian sphere,Nogai+Selkup+Udi,Nogai,seker,Selkup,sɔkɨr̃,sugar,862,0.993891869072126,True
+Russian sphere,Komi+Nogai+Tsez (Mokok dialect),Komi,palʸma,Tsez (Mokok dialect),palma,palm tree,1181,0.9979110396943424,True
+Russian sphere,Kumyk+Lezgian+Udmurt,Kumyk,karavul,Lezgian,ĭaraklu karavulrin deste,"guard, sentinel",1940,0.8345804278058004,True
+Russian sphere,Mari+Nogai+Tsez (Mokok dialect),Mari,'yubka,Tsez (Mokok dialect),ĭupka,skirt,1600,0.9964604061083668,True
+Russian sphere,Dargwa+Komi+Nogai,Dargwa,duna,Nogai,duniĭa,world,965,0.9763895099897586,True
+Russian sphere,Mari+Nogai+Tsez (Mokok dialect),Nogai,ĭuzim,Tsez (Mokok dialect),kiudi,grape,920,0.8368016821169344,False
+Russian sphere,Khanty+Kumyk+Lak,Kumyk,kaz,Lak,kaz,goose,1187,0.9958343060221816,True
+Russian sphere,Nogai+Selkup+Udi,Nogai,kum,Udi,kum,sand,671,0.9803671225199788,True
+Russian sphere,Nogai+Selkup+Udi,Nogai,tuz,Udi,duz,straight,1404,0.9367210322837608,True
+Russian sphere,Azerbaijani+Komi+Lezgian,Azerbaijani,sүrtmәk,Komi,zɩr̃tnɩ,scrape,1767,0.7981587209305008,False
+Russian sphere,Chechen+Komi+Kumyk,Chechen,sud,Komi,sud,court,1068,0.994303201352416,True
+Russian sphere,Azerbaijani+Komi+Lezgian,Azerbaijani,jubka,Komi,yubka,skirt,1600,0.9977447761149288,True
+Russian sphere,Lak+Mari+Nogai,Mari,ar̃'ka,Nogai,arka,arch,876,0.9959118377456276,True
+Russian sphere,Nogai+Selkup+Udi,Nogai,kit,Udi,kit,whale,957,0.9958538660155158,True
+Spanish sphere,Cayapa+Trinitario+Yagua,Cayapa,'ha'buna,Yagua,hawũ,soap,788,0.938487125509528,True
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,Cofán,eskoera,Shipibo-Conibo,iscoira,school,673,0.9988794276970216,True
+Spanish sphere,Páez+Shipibo-Conibo+Tehuelche,Shipibo-Conibo,warãka,Tehuelche,'warnḳˀ,thousand,1843,0.716038610764057,True
+Spanish sphere,Cayapa+Trinitario+Yagua,Cayapa,'hača,Yagua,hase,ax,677,0.9603496534846324,True
+Spanish sphere,Guaraní+Tacana+Yagua,Tacana,ora,Yagua,wora,hour,1353,0.8625927155327432,True
+Spanish sphere,Aymara+Goajiro+Shipibo-Conibo,Aymara,suχta,Shipibo-Conibo,sokota,six,1703,0.9147707131339936,True
+Spanish sphere,Cofán+Tacana+Trumai,Cofán,mama,Tacana,mama,mother,1216,0.9084479608095734,False
+Spanish sphere,Chipaya+Siona+Tacana,Chipaya,amiku,Siona,amikˀu,"friend, companion",1325,0.9893991494447554,True
+Spanish sphere,Cofán+Tehuelche+Yagua,Cofán,haβon,Yagua,hawũ,soap,788,0.9115049082236728,True
+Spanish sphere,Guaraní+Movima+Siona,Guaraní,votõ,Movima,wotone,button,757,0.9355841097486608,True
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,Cofán,pari,Shipibo-Conibo,paɨri,priest,852,0.993187401820134,True
+Spanish sphere,Cayapa+Trinitario+Yagua,Trinitario,maatesi,Yagua,martisi,Tuesday,1695,0.9942694651224152,True
+Spanish sphere,Aguaruna+Cayapa+Chipaya,Aguaruna,butug,Cayapa,'bu'tun,button,757,0.9936680913090608,True
+Spanish sphere,Shipibo-Conibo+Siona+Toba,Shipibo-Conibo,čopaoma,Siona,kã pˀeowɨ,"naked, bare",590,0.8739630290278857,False
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,Cayapa,'ha'buna,Shipibo-Conibo,haβõ,soap,788,0.9929270940430592,True
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,Cayapa,'a'rina,Cofán,φariɲa,"meal, flour",1594,0.9959581085749936,True
+Spanish sphere,Movima+Shipibo-Conibo+Yaruro,Movima,waka,Yaruro,baka,cattle (bovine),1153,0.9590685438870806,True
+Spanish sphere,Movima+Shipibo-Conibo+Yaruro,Movima,lunes,Shipibo-Conibo,ronis-nɨtɨ,Monday,1697,0.8471619211901438,True
+Spanish sphere,Aymara+Itonama+Yagua,Aymara,xurnu,Yagua,hurunu,oven,1143,0.9860143395784268,True
+Spanish sphere,Cayapa+Trinitario+Yagua,Trinitario,'sawaru,Yagua,sawaru,Saturday,1700,0.9972784015131516,True
+Spanish sphere,Shipibo-Conibo+Siona+Toba,Shipibo-Conibo,aros,Siona,aroso,rice,926,0.981017008317798,True
+Spanish sphere,Páez+Shipibo-Conibo+Tehuelche,Páez,lʸi'mun,Shipibo-Conibo,rima,citrus fruit,1126,0.8374668035133681,True
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,Cofán,karena,Shipibo-Conibo,karinã,chain,1627,0.9987184112277456,True
+Spanish sphere,Shipibo-Conibo+Siona+Toba,Siona,pˀeĩte,Toba,vainte,twenty,1710,0.8295858870038856,True
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,Cayapa,'mesa,Cofán,mesa,table,1775,0.997590941917162,True
+Spanish sphere,Guaraní+Movima+Siona,Guaraní,mo-sãso,Movima,mata-ɬe,untie,352,0.7421586020729719,False
+Spanish sphere,Cayapa+Trinitario+Yagua,Cayapa,'dumin-gu-ma,Trinitario,rominko,Sunday,1699,0.8633809153958382,True
+Spanish sphere,Aguaruna+Cayapa+Chipaya,Cayapa,'miši,Chipaya,miši,cat,1208,0.9884068069608636,True
+Spanish sphere,Guaraní+Tacana+Yagua,Guaraní,savaro,Yagua,sawaru,Saturday,1700,0.9957310772792146,True
+Spanish sphere,Cayapa+Trinitario+Yagua,Trinitario,hawono,Yagua,hawũ,soap,788,0.7935092905828094,True
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,Cayapa,'dihki,Shipibo-Conibo,tɨṣ̌kã,bunch,1966,0.8419055634520756,False
+Spanish sphere,Aguaruna+Cayapa+Chipaya,Cayapa,'ka'walʸu,Chipaya,kawalʸu,horse (equine),615,0.9971413524564264,True
+Spanish sphere,Cofán+Tehuelche+Yagua,Cofán,koβiha,Yagua,kodihay,blanket,806,0.9666002167652106,False
+Spanish sphere,Guaraní+Tacana+Yagua,Tacana,poroto,Yagua,purutu,bean,832,0.9891428078654764,True
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,Cayapa,'bi'yuda šinbu,Shipibo-Conibo,βɨnomaata aĩβo,widow,1756,0.8948363460926888,False
+Spanish sphere,Movima+Shipibo-Conibo+Yaruro,Movima,limo,Shipibo-Conibo,rimõ,citrus fruit,1126,0.991344418538002,True
+Spanish sphere,Movima+Shipibo-Conibo+Yaruro,Movima,mesa,Yaruro,meča,table,1775,0.9901530855048264,True
+Spanish sphere,Aguaruna+Embera+Siona,Embera,ku'ruso,Siona,krusu,cross,1367,0.9886550473090746,True
+Spanish sphere,Aguaruna+Aymara+Yaruro,Aguaruna,butug,Aymara,wutuna,button,757,0.7816120520039394,True
+Spanish sphere,Chipaya+Siona+Tacana,Chipaya,waka,Siona,waka,cow,1007,0.9591517416661772,True
+Spanish sphere,Aymara+Itonama+Yagua,Aymara,waka,Yagua,woka,cow,1007,0.9195625661184332,True
+Spanish sphere,Mosetén+Muisca+Shipibo-Conibo,Mosetén,ku'c̷i,Shipibo-Conibo,koči,pig,1337,0.8753665748334184,True
+Spanish sphere,Chipaya+Siona+Tacana,Chipaya,waka,Tacana,waka,cow,1007,0.9683388961325068,True
+Spanish sphere,Aymara+Goajiro+Shipibo-Conibo,Aymara,kawalʸu,Shipibo-Conibo,kabayo,horse (equine),615,0.9634757543878308,True
+Spanish sphere,Aguaruna+Cayapa+Chipaya,Aguaruna,ispihu,Cayapa,'es'peru,mirror,1171,0.9031555991564229,True
+Spanish sphere,Cofán+Tehuelche+Yagua,Cofán,kori-φĩʔdi,Yagua,kuruki,silver,759,0.9212557467502116,False
+Spanish sphere,Páez+Shipibo-Conibo+Tehuelche,Páez,ora,Shipibo-Conibo,ora,hour,1353,0.9465520451948723,True
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,Cayapa,pan,Cofán,pã,bread,1368,0.9733588539867846,True
+Spanish sphere,Cayapa+Seri+Yaruro,Cayapa,'ka'misa,Seri,'kamiš,shirt,1622,0.9764582275833394,True
+Spanish sphere,Aguaruna+Embera+Siona,Aguaruna,kaču,Embera,'kaču,horn,1393,0.916764516366529,True
+Spanish sphere,Mosetén+Muisca+Shipibo-Conibo,Muisca,hycabai,Shipibo-Conibo,kabayo,horse (equine),615,0.9196870197530134,False
+Spanish sphere,Aguaruna+Cayapa+Chipaya,Cayapa,'e'leša,Chipaya,ikliša,"temple, church",911,0.984227288016172,True
+Spanish sphere,Aymara+Goajiro+Shipibo-Conibo,Aymara,ačupalʸa,Goajiro,kačapouľu,opossum,309,0.7582465677195488,False
+Spanish sphere,Aguaruna+Embera+Siona,Aguaruna,ku'či,Siona,kučiyo,knife (2),3210,0.7980709260959445,True
+Spanish sphere,Movima+Shipibo-Conibo+Yaruro,Movima,čiβo,Shipibo-Conibo,čiβo,he-goat,2475,0.9713838640031568,True
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,Cofán,kočara,Shipibo-Conibo,kočara,spoon,1378,0.9982357982323168,True
+Spanish sphere,Aymara+Goajiro+Shipibo-Conibo,Aymara,mula,Goajiro,muuľa,mule,890,0.9903115952961374,True
+Spanish sphere,Mosetén+Muisca+Shipibo-Conibo,Mosetén,e'resya,Shipibo-Conibo,ikirisia,"temple, church",911,0.9402894992290506,True
+Spanish sphere,Aguaruna+Aymara+Yaruro,Aguaruna,puspura,Aymara,pʰuspʰuru,match (noun),1133,0.9932333164145664,True
+Spanish sphere,Cayapa+Trinitario+Yagua,Cayapa,'ka'walʸu,Yagua,kawaɲu,horse (equine),615,0.8333681590347926,True
+Spanish sphere,Guaraní+Movima+Siona,Movima,mesa,Siona,mesa,table,1775,0.9836179346520568,True
+Spanish sphere,Aymara+Itonama+Yagua,Aymara,kawalʸu,Itonama,kawayu,horse (equine),615,0.7836239252346432,True
+Spanish sphere,Aguaruna+Cayapa+Chipaya,Aguaruna,yawi,Cayapa,'lʸawi,key,1472,0.8276946294347717,True
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,Cofán,nãnãʔba,Shipibo-Conibo,manapo,brain,1583,0.9765063446460636,False
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,Cayapa,'hilu,Cofán,iro,thread,1161,0.780289533348783,True
+Spanish sphere,Guaraní+Tacana+Yagua,Guaraní,havõ,Yagua,hawũ,soap,788,0.9885837223126276,True
+Spanish sphere,Movima+Shipibo-Conibo+Yaruro,Movima,mula,Yaruro,mura,mule,890,0.986098417750298,True
+Spanish sphere,Páez+Shipibo-Conibo+Tehuelche,Páez,kluus,Shipibo-Conibo,koros,cross,1367,0.8650633049120946,True
+Spanish sphere,Guaraní+Movima+Siona,Guaraní,mesa,Siona,mesa,table,1775,0.9903735154142952,True
+Spanish sphere,Aguaruna+Embera+Siona,Aguaruna,patu,Embera,pa'tu,duck,1360,0.987459337832048,True

@@ -3,6 +3,7 @@ place names) and ask whether the proposed Pre-Greek words fit it. Method lostlan
 import os,sys; os.environ['OMP_NUM_THREADS']='1'
 import greek, wordlists as WL, lostlang2 as L, lostlang3 as M, numpy as np, pandas as pd, multiprocessing as mp
 from sklearn.metrics import roc_auc_score as AUC
+from ranking import top_share
 WL.VOW=set('aeiouyɛɔ'); NR=int(sys.argv[1]); X=greek.lists(); syl=lambda s: min(sum(c in WL.VOW for c in s),4)
 def matched(y,o,n):
     """ranking score among words with the same number of vowels (so that longer words gain nothing), averaged by size"""
@@ -11,7 +12,7 @@ def hide(a):
     d,sh,sd=a; ds=d.split(' + ') if sh else []; tot=240 if sh!=.8 else None; nat,W,y,wd,nc,nv=WL.build({**X},ds,sd,share=sh,total=tot); k,z,s=M.decide(nat,W,nc,nv,19,sd,Kmax=3)
     sp=L.Space(nc,nv); Tn,Gn=sp.enc(nat); T,G=sp.enc(W); _,zs=M.search(sp,Tn,Gn,T,G,True,sd,1); z1=zs[1]; o=M.odds(nat,W,M.donors(z1),z1,nc,nv,sd)[0].max(1) if z1.max() else np.zeros(len(W)); n=[min(sum(x>=nc for x in w),4) for w in W]; b=(y>0)*1
     r=dict(donors=d,share=sh,seed=sd,words=len(W),loans=int(b.sum()),found=k); lab=M.label(nat,W,z,s,nc,nv,sd)[0]; r.update(native_flagged=(lab[b==0]>0).mean())
-    if sh: t=np.argsort(-o)[:20]; r.update(auc=AUC(b,o),auc_same_length=matched(b,o,n),auc_length_only=AUC(b,n),top20=b[t].mean(),loans_flagged=(lab[b>0]>0).mean())
+    if sh: r.update(auc=AUC(b,o),auc_same_length=matched(b,o,n),auc_length_only=AUC(b,n),top20=top_share(b,o),loans_flagged=(lab[b>0]>0).mean())
     if len(ds)>1 and k>1: m=z>0; r['sorted']=max(np.mean([np.mean(z[m&(y==1)]==p),np.mean(z[m&(y==2)]==q)]) for p in range(1,k+1) for q in range(1,k+1) if p!=q)
     return r
 def transfer(a):

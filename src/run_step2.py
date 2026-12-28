@@ -7,7 +7,7 @@ NR,OUT=int(sys.argv[1]),sys.argv[2]; N=600
 from run_step1_data import hungarian_sets
 SETS={'invented':None,'Russian: Turkic':('ru','Turkic'),'Russian: German':('ru','German'),'Estonian: Middle Low German':('et','Middle Low German'),'Hungarian: Slavic':('hu','Slavic'),'Hungarian: Latin':('hu','Latin')}
 X=dict(ru=WL.csvlist('russian',WL.russian),et=WL.csvlist('estonian',WL.estonian),hu=hungarian_sets())
-def top(y,s,n): o=np.argsort(-s)[:n]; return (y[o]>0).mean()
+from ranking import top_share as top
 def job(a):
     t,sh,sd=a
     if t=='invented': nat,W,y=M.make_case(np.random.default_rng([sd,int(sh*100),602]),[0] if sh else [],N,share=sh); nc,nv=L.NC,L.NV; wd=None

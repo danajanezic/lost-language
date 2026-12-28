@@ -5,6 +5,7 @@ from paths import EXT
 import wordlists as WL, realdata as D, blind as B, lostlang2 as L, numpy as np, pandas as pd, multiprocessing as mp
 from run_step1_data import hungarian_sets
 from sklearn.metrics import roc_auc_score as AUC
+from ranking import top_share
 NR,OUT,V,PART=int(sys.argv[1]),sys.argv[2],int(sys.argv[3]),sys.argv[4]; N=400; C=EXT+'wold/'
 def wold():
     F=pd.read_csv(C+'forms.csv',dtype=str); out={}
@@ -23,7 +24,7 @@ def job(a):
     A=[nat[i] for i in r.permutation(len(nat))[:n-m]]; Bq=[lo[i] for i in r.permutation(len(lo))[:m]]; W=A+Bq; y=np.r_[np.zeros(len(A)),np.ones(m)]; o=r.permutation(len(W)); W=[W[i] for i in o]; y=y[o]
     (W,),nc,nv=D.ints(W); k=np.array([not L.doubled(q) for q in W]); W=[q for q,x in zip(W,k) if x]; y=y[k]
     g,od,z=B.fit_sym(W,nc,nv,sd,V); at=B.atypical(W,nc,nv); d=dict(language=l,kind=kind,seed=sd,words=len(W),loans=int(y.sum()),share=y.mean(),gain=g,group=(z>0).mean())
-    if 5<=y.sum()<len(y): t=np.argsort(-od)[:20]; u=np.argsort(-at)[:20]; d.update(auc=AUC(y,od),auc_simple=AUC(y,at),top20=y[t].mean(),top20_simple=y[u].mean(),in_group=(z[y>0]>0).mean(),nat_in_group=(z[y==0]>0).mean())
+    if 5<=y.sum()<len(y): d.update(auc=AUC(y,od),auc_simple=AUC(y,at),top20=top_share(y,od),top20_simple=top_share(y,at),in_group=(z[y>0]>0).mean(),nat_in_group=(z[y==0]>0).mean())
     return d
 if __name__=='__main__':
     job((list(X)[0],'none',99)); jobs=[(l,k,s) for l in X for k in ('none','natural','0.05','0.1','0.2') for s in range(NR)]

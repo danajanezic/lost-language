@@ -2,11 +2,25 @@
 
 Can a language that left no records be detected from the words other languages borrowed from it?
 
-This project hides the origins of known loanwords and asks a statistical method three things: was anything borrowed, from how many languages, and which words came from which? It uses only the sounds of words, plus word meanings in one test. No large language model is part of the method.
+This project hides the origins of known loanwords and asks statistical methods to find them again from the sounds and meanings of words. No large language model is part of the methods.
 
-**Short answer so far: partly.** The method often notices that a large group of words was borrowed. It cannot reliably separate one source language from another, and it is not ready to look for unknown words in Sumerian.
+**Short answer so far: yes for modern languages with many shared loans, not yet for ancient ones.** The method that works compares several unrelated languages that borrowed from the same hidden source. Looking at one language alone does not work well enough.
 
-## What works and what doesn't
+## Several languages at once
+
+Tested with everything frozen, on languages the method had never seen. It was not told the hidden language or which words were loans.
+
+| Question | Result |
+|---|---|
+| Does it find a hidden shared source? | 57 of 60 sets of three languages |
+| Does it raise false alarms? | 4 of 60 sets |
+| Are the word links right? | 88% of a sample of 210 (judged by Claude, not a specialist) |
+| Can it pick loans in a language it did not use? | 14.9 of its top 20 on average with eight comparison languages; the goal was 15. For languages expected to have at least 10 such loans: 16.7 |
+| Does it work with few loans? | Mostly not. With 20 loans per language it found 15 of 54 sets; with 40, 36 of 54 |
+
+Section 9 of [REPORT.md](REPORT.md) has the details and limits.
+
+## One language at a time
 
 | Question | Result |
 |---|---|
@@ -18,13 +32,15 @@ This project hides the origins of known loanwords and asks a statistical method 
 | Does it work without a list of native words? | No, not on real languages. |
 | Can it find Pre-Greek? | It can tell the proposed Pre-Greek words were not inherited, but not that they share one source. |
 
-Full results, with failures and limits, are in [REPORT.md](REPORT.md).
+Full results, with failures and limits, are in [REPORT.md](REPORT.md). The figure was corrected on 28 December 2026 after a reviewer found that tied scores had inflated some of its values ([issue #1](https://github.com/danajanezic/lost-language/issues/1)).
 
 ![Real loans among the top 20 picks](results/small_share_test.png)
 
 ## How it works
 
-Each word is broken into its consonants, vowels, syllable count and closed syllables. A native sound pattern is learned from words known to be native. The method then looks for groups of words that fit some other shared pattern better, and compares the evidence for zero, one, two or more such groups. Before it reports anything, it runs the same search on native words it already knows, and the finding has to beat that.
+**Several languages.** Words with the same meaning are compared across unrelated languages. The likeness has to beat the same comparison with the meanings shuffled. Which sounds replace each other in borrowed words is learned from other, known donors.
+
+**One language.** Each word is broken into its consonants, vowels, syllable count and closed syllables. A native sound pattern is learned from words known to be native. The method then looks for groups of words that fit some other shared pattern better, and compares the evidence for zero, one, two or more such groups. Before it reports anything, it runs the same search on native words it already knows, and the finding has to beat that.
 
 ## Running it
 
@@ -32,10 +48,13 @@ Needs Python 3.12 or later (3.13 was used).
 
 ```bash
 pip install -r requirements.txt
-./fetch_data.sh                          # about 130 MB into data/external
+./fetch_data.sh                          # about 170 MB into data/external
 mkdir -p try && cd try                   # scripts write to the current folder
 python ../src/run_greek.py 2             # number of runs per test
 python ../src/run_step1.py hungarian 0 2 out.csv
+python ../src/run_shared2.py shared2                       # several languages, first database
+python ../src/run_confirm.py ../data/external/ids/ confirm   # several languages, new database
+python ../src/run_confirm3.py ../data/external/ids/ eight 8  # eight comparison languages
 ```
 
 `run_step5.py` reads the two files made by `run_step4.py`, so run it inside `results/` or after:
@@ -52,6 +71,8 @@ A clean copy of this repo gave the same answers as the saved results in every ru
 | Path | What it is |
 |---|---|
 | `src/lostlang.py`, `lostlang2.py`, `lostlang3.py` | The method, versions 1 to 3. Version 2 fixed false alarms; version 3 handles vowel harmony. |
+| `src/shared2.py`, `run_shared2.py`, `run_confirm*.py` | The shared-source method and its tests (section 9). `shared.py` and `run_shared.py` are version 1. |
+| `src/known.py`, `lostlang4.py` | Matching words to dictionaries of known languages; `lostlang4.py` is an unfinished attempt that was replaced by the shared-source method |
 | `src/blind.py` | The attempt without a native word list (section 4 of the report) |
 | `src/meaning.py` | How often each meaning is borrowed (section 6) |
 | `src/greek.py`, `ancient.py`, `wordlists.py`, `realdata.py` | Word lists and spelling-to-sound rules |
@@ -62,7 +83,7 @@ A clean copy of this repo gave the same answers as the saved results in every ru
 
 ## How this was made
 
-Dana Janezic directed the project. The code, analysis and report were written with Claude, an AI model made by Anthropic. The list of Sumerian loans in Akkadian was sorted by Claude, not by a specialist. None of this has been peer reviewed.
+Dana Janezic directed the project. The code, analysis and report were written with Claude, an AI model made by Anthropic. The list of Sumerian loans in Akkadian, and the word lists in section 9, were judged by Claude, not by a specialist. None of this has been peer reviewed.
 
 ## License
 

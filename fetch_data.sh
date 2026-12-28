@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
-# Download the outside data into data/external (about 130 MB). GitHub sources are pinned to the exact versions used.
+# Download the outside data into data/external (about 170 MB). GitHub sources are pinned to the exact versions used.
 set -euo pipefail
-cd "$(dirname "$0")"; D=data/external; mkdir -p $D/wold $D/oracc
+cd "$(dirname "$0")"; D=data/external; mkdir -p $D/wold $D/oracc $D/ids
 G=https://raw.githubusercontent.com
 get(){ [ -s "$D/$2" ] || curl -fsSL --retry 3 -o "$D/$2" "$1"; echo "ok $2"; }
 W=$G/lexibank/wold/1df62b9bdc7292b35982aea49b4d5bd1951f6f3e/cldf
 for f in forms borrowings parameters; do get $W/$f.csv wold/$f.csv; done
+for f in forms languages parameters; do get $G/lexibank/ids/94d9982f2a2e3b2f8b4c352109a3e642c441d6e6/cldf/$f.csv ids/$f.csv; done
 get $G/lexibank/sabor/fdb1b40d80e96808aff32194774f7fd208e64aec/cldf/forms.csv sabor_forms.csv
 get $G/loanwordbank/gerstnerhungarian/a8af6a290735a71a0bcb99742b7da7a657b6a3ae/cldf/entries.csv gerstner_entries.csv
 get $G/uyumyuuy/hubur/22c18cad37097d5eeaff5bc9cbe6a165f3ff46a1/src/assets/epsd2_src.json epsd2_src.json

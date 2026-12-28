@@ -1,0 +1,841 @@
+donor,held_out,langs,rank,word,meaning,score,judged
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,1,papa,potato,9.41736736251308,other shared source
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,2,sapat,shoe,9.265732372794588,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,3,butug,button,8.774545429196719,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,4,puspura,match (noun),8.488361480638128,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,5,suntag,soldier,8.455052403303624,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,6,baka,cow,8.107105878649453,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,7,hapug,soap,8.1005753613361,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,8,uru,gold,7.778434546089053,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,9,kuči,pig,7.174178645781338,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,10,ispihu,mirror,6.714015342090884,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,11,kuri,gold,6.60660357010637,other shared source
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,12,asait,oil,6.421890696711084,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,13,apa-č,grandfather,5.784177988091683,not a loan or unclear
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,14,uhuč,cotton,5.633734879604778,not a loan or unclear
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,15,tumig,Sunday,5.26625753083974,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,16,bišu,cat,5.14221572575813,other shared source
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,17,'kutug,shirt,4.916860132559815,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,18,wɨ-bau,rake,4.74950944334134,not a loan or unclear
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,19,'ahus,rice,4.626234282288413,hidden donor
+Spanish,Aguaruna,Cayuvava+Cofán+Movima+Muisca+Seri+Tehuelche+Trinitario+Trumai,20,kučag,spoon,4.312564829338419,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,1,asukara,sugar,10.464996216212382,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,2,kisu,cheese,9.912311494036716,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,3,mula,mule,9.644391533290174,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,4,asnu,"ass, donkey",9.346050885205567,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,5,xurnu,oven,9.265638965154844,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,6,wutuna,button,9.16436673499823,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,7,winu,wine,9.125859864557182,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,8,surtixa,ring (for finger),9.103839062760516,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,9,asiyti,oil,8.901680312401691,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,10,misi,cat,8.59746169713531,other shared source
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,11,ilipʰanti,elephant,8.353991548277039,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,12,kʰuči,pig,7.756290334149731,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,13,uwixa,sheep,7.629427936660584,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,14,waka,cow,7.613636613419932,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,15,tata,father,7.470188775482063,not a loan or unclear
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,16,iwisa,sheep,6.877345468188659,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,17,čiwa,goat,6.828661543872134,hidden donor
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,18,mama,mother,6.817745238727187,not a loan or unclear
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,19,kuraka,"chief, chieftain",6.71912063229246,other shared source
+Spanish,Aymara,Guaraní+Movima+Páez+Siona+Tehuelche+Toba+Trumai+Yagua,20,tasa,"cup, drinking vessel",6.687493106217206,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,1,'ser'besa,beer,12.19858257030156,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,2,'ha'buna,soap,11.073494546333707,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,3,'a'su'kara,sugar,10.953570245938428,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,4,'es'kʷela,school,10.496603082888685,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,5,'li'buru,book,10.311795650249506,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,6,'mesa,table,10.196885447436124,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,7,'ka'misa,shirt,10.12329886140397,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,8,'bu'tun,button,10.094674379900598,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,9,'kic̷u,cheese,10.038745075066483,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,10,'buta,boot,10.00118346538204,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,11,'a'rusu,rice,9.912579735548457,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,12,'e'leša,"temple, church",9.799865359935795,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,13,'es'pehu,mirror,9.79726326395753,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,14,'bela,candle,9.785063859895866,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,15,'buru,"ass, donkey",9.764755503245622,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,16,'a'rus,rice,9.7035324883967,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,17,'papa,potato,9.642334532759724,other shared source
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,18,'ku'čara,spoon,9.630303121839482,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,19,'sa'patus,shoe,9.603840559401492,hidden donor
+Spanish,Cayapa,Cayuvava+Cofán+Itonama+Mosetén+Páez+Tacana+Tehuelche+Yaruro,20,'dumin-gu-ma,Sunday,9.494919380368694,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,1,haβono,soap,10.959412821589234,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,2,narasa,citrus fruit,10.24699614442306,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,3,kaβayo,horse (equine),9.717989876364417,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,4,rimo,citrus fruit,9.606133706296676,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,5,toro,bull,9.117706321317607,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,6,oro,gold,8.68955530918459,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,7,βeesa,sheep,8.346224426422978,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,8,mekado,market (place),7.863000565762121,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,9,βaka,cow,7.546527484691666,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,10,pãa,bread,7.375297034814952,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,11,plata,silver,6.798422755380341,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,12,rami'tiaæ,pair,6.777497402525718,not a loan or unclear
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,13,bææro,finish,6.699146617157027,not a loan or unclear
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,14,-čɨrɨrɨ,"roast, fry",6.513136269933922,not a loan or unclear
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,15,βaβa,grandfather,6.364823445894018,not a loan or unclear
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,16,bobobo,boil (vb),6.16950469450235,not a loan or unclear
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,17,bɔbɔbɔ,boil (vb),6.169504579925457,not a loan or unclear
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,18,lãča,boat,6.088686184553614,hidden donor
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,19,šiki,"maize, corn",6.022752114563212,not a loan or unclear
+Spanish,Cayuvava,Cofán+Goajiro+Guaraní+Mosetén+Shipibo-Conibo+Siona+Trumai+Yagua,20,de'hayuno,breakfast,6.012069534404218,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,1,iskʷela,school,10.392457368455014,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,2,kalšuna,trousers,10.045882137614536,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,3,liwru,book,9.84089028700376,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,4,kastiku,"penalty, punishment",9.8387182281095,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,5,miša,table,9.711643450582924,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,6,ora,hour,9.35221743783994,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,7,warku,boat,9.234091851851764,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,8,ikliša,"temple, church",9.192788569196466,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,9,papila,paper,8.867778760671186,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,10,miši,cat,8.478139975582987,other shared source
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,11,kučilʸu,knife,8.156141284940349,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,12,waka,cow,7.897182799000466,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,13,liči,milk (noun),7.724736699699358,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,14,tistiku,witness,7.519449368152867,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,15,kawalʸu,horse (equine),7.489418242953215,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,16,mama,mother,6.806021392139213,not a loan or unclear
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,17,yooš,God,6.356242799159416,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,18,piyuna,servant,6.2224726623831135,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,19,amiku,"friend, companion",5.927062487315736,hidden donor
+Spanish,Chipaya,Aguaruna+Goajiro+Itonama+Mosetén+Movima+Páez+Seri+Tacana,20,pertun-š,forgive,5.925253373603304,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,1,serβesa,beer,12.198582963452512,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,2,haβon,soap,10.959412079046478,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,3,βierne,Friday,10.661395504283105,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,4,saβaro,Saturday,10.625387728161778,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,5,kãčĩba,pipe,10.328040426048846,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,6,sapato,shoe,10.129848501662211,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,7,martiyo,hammer,10.110963354476045,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,8,bo'ton,button,10.094674443037388,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,9,mesa,table,10.013392764842532,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,10,bota,boot,10.001183425118718,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,11,sɨ̃daro,soldier,9.965254168866156,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,12,kaβayo,horse (equine),9.717989798156754,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,13,boro,"ass, donkey",9.707413611899227,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,14,βĩno,wine,9.658465206752746,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,15,kočara,spoon,9.630302706772094,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,16,oβeha,sheep,9.455899057051848,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,17,pari,priest,9.334858411035404,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,18,domĩgo aʔta,Sunday,9.095343381396535,hidden donor
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,19,mĩšĩ,cat,9.071050295498225,other shared source
+Spanish,Cofán,Aymara+Cayapa+Cayuvava+Siona+Tehuelche+Trinitario+Yagua+Yaruro,20,amĩgo,"friend, companion",9.05194270300682,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,1,'mesa,table,9.95146191624425,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,2,ku'ruso,cross,9.937765757200664,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,3,a'r̃o,rice,9.133116012097394,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,4,ka'wayo,horse (equine),8.956517066944748,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,5,es'peku,mirror,8.836461964552717,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,6,hã'gona,soap,8.77118967525531,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,7,'posporo,match (noun),8.592307970790579,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,8,'misi,cat,8.406708348109005,other shared source
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,9,sor'tia,ring (for finger),7.517858923197132,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,10,'ilo,thread,7.277964816902483,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,11,ča'r̃uso,saw,6.078254187109712,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,12,ka'wayo-o'ar̃a,"foal, colt",6.031260847944963,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,13,parata,money,5.9423718955664855,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,14,ka'wayo-'makira,stallion,5.749112881120463,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,15,pa'tu,duck,5.728155050877768,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,16,ani'mãrã,animal,5.501463190610838,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,17,ko'trua,kidney,5.265975207116607,not a loan or unclear
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,18,pa'ka,cow,5.231783562361485,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,19,ko'r̃a,"stable, stall",5.181984140642191,hidden donor
+Spanish,Embera,Chipaya+Cofán+Guaraní+Muisca+Páez+Shipibo-Conibo+Trinitario+Trumai,20,'peču,chest,5.095885090988964,hidden donor
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,1,muuľa,mule,6.6742310478244855,hidden donor
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,2,koko,coconut,6.513992405796011,hidden donor
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,3,paľaa,sea,5.911766074131094,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,4,asɨši hašɨ-ɨ-sɨ,fermented drink,5.897876706655236,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,5,ta-yata-ya,tool,5.492250238901059,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,6,r̃o,rice,4.874426562883499,hidden donor
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,7,pɨsiči,bat,4.563661908616509,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,8,kasipoľuin,rainbow,4.5608975776196745,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,9,muusa,cat,4.395185298106322,other shared source
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,10,ta-i,tooth,4.226172062212161,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,11,paaʔa hier̃ɨ,cow,4.20504227505703,hidden donor
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,12,paaʔa,cattle (bovine),4.030114110180654,hidden donor
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,13,akɨha ačiki,accuse,4.024871869879127,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,14,ačiaha-waa,forbid,3.984500628820084,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,15,ta-hapɨ,hand,3.892779849971874,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,16,ka-tčin-ši,"strong, mighty, powerful",3.5330929926792662,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,17,aimaka,choose,3.392022143711192,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,18,ta-ľiima,beard,3.2644248286593123,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,19,haiši,sweet potato,3.204266126943619,not a loan or unclear
+Spanish,Goajiro,Aguaruna+Guaraní+Itonama+Siona+Tacana+Tehuelche+Trumai+Yaruro,20,ayapɨha,sew,3.0512630255714823,not a loan or unclear
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,1,savaro,Saturday,10.823763764473178,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,2,asuka,sugar,10.568782667777745,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,3,mesa,table,10.259884233700696,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,4,kurusu,cross,9.937766350343392,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,5,sapatupuku,boot,9.520789533378792,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,6,poriahu,poor,8.895702056709698,not a loan or unclear
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,7,kavaǰu,horse (equine),8.8779965389507,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,8,'hača,ax,8.542223948676849,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,9,vaka,cow,8.196588332179685,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,10,ka'čiᵐbo,pipe,8.16980533118742,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,11,sapatu,shoe,8.135208742206181,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,12,ᵐboriahu,poor,7.976622631917676,not a loan or unclear
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,13,havõ,soap,7.930257515138245,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,14,kamisa,shirt,7.2242151895471505,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,15,limõ,citrus fruit,7.108195754680279,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,16,paʔi,priest,7.073781562629913,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,17,kuipe,spoon,6.735032374470269,not a loan or unclear
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,18,arro,rice,6.633115906828786,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,19,kavaǰu-raʔɨ,"foal, colt",6.3578188091590055,hidden donor
+Spanish,Guaraní,Chipaya+Embera+Itonama+Seri+Tacana+Toba+Trumai+Yagua,20,t-opepi,eyelid,6.06424582358145,not a loan or unclear
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,1,sawaro,Saturday,10.395170568692588,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,2,lomiko,Sunday,10.189476031699172,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,3,oweves,Thursday,9.98767614705872,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,4,wierene,Friday,9.851503283509642,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,5,wasuka,sugar,9.563476226366014,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,6,mariti,Tuesday,9.249757728782324,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,7,miekora,Wednesday,9.187424331052773,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,8,kawayu,horse (equine),8.774482382331687,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,9,warusu,rice,8.423745201824422,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,10,ulune,Monday,8.309678744543142,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,11,o-miči,cat,7.731644270217222,other shared source
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,12,o-liči,milk (noun),7.244183481775029,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,13,u-waka,cow,6.718655161352528,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,14,wahwono,soap,6.663835170625826,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,15,a-ha,"yes, affirmative",6.639540938600537,not a loan or unclear
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,16,u-paʔi,priest,6.549980352047598,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,17,roweta,trough,6.366950370910697,not a loan or unclear
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,18,a-wɨye,ox,6.355916722535904,hidden donor
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,19,wahdiʔke,"sick, sickness",6.354535487887144,not a loan or unclear
+Spanish,Itonama,Cofán+Mosetén+Movima+Muisca+Páez+Shipibo-Conibo+Tehuelche+Toba,20,palawɨʔta,flute,5.908221226958355,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,1,'sabaro,Saturday,10.963215426843108,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,2,haa'bo,soap,10.634723954231225,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,3,a'sukar,sugar,10.555277936023382,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,4,ka'reto,"carriage, wagon, cart",10.440379034867382,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,5,ka'misa,shirt,10.283686202268145,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,6,'keso,cheese,10.22592917397573,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,7,'fwebeš,Thursday,10.182876968350133,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,8,'buro,"ass, donkey",9.99507079541865,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,9,sa'pato,shoe,9.988650080355326,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,10,a'ros,rice,9.941255390278876,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,11,asei'tuna,olive,9.781563289405408,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,12,'marteš,Tuesday,9.765905375193627,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,13,a'seite,oil,9.652569514814717,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,14,'ora,hour,9.552914844324205,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,15,'tasa,"cup, drinking vessel",9.292513572978676,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,16,kaba'yu,horse (equine),9.266087167445418,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,17,'toro,bull,9.132883141656476,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,18,marka'tuk,market (place),9.101552287799736,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,19,'roneš,Monday,8.936557639871538,hidden donor
+Spanish,Mosetén,Aymara+Guaraní+Itonama+Muisca+Páez+Shipibo-Conibo+Tehuelche+Trumai,20,eh'pexo,mirror,8.642862574854849,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,1,mierkoles,Wednesday,11.54313771700603,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,2,eskʷela,school,11.223308864289612,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,3,asukar,sugar,10.884601853593528,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,4,semana,week,10.585044692749769,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,5,karsone,trousers,10.558015046762906,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,6,sawaɗo,Saturday,10.540320288992095,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,7,relo,"clock, timepiece",10.286704663436623,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,8,espeho,mirror,10.27930390880416,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,9,aroso,rice,10.275574544287776,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,10,βeneno,poison,10.270429910976738,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,11,kaɗena,chain,10.215750383698824,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,12,aseite,oil,10.171853551066556,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,13,keso,cheese,10.101893894713454,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,14,mesa,table,10.075835318938578,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,15,mierenes,Friday,10.065842992069287,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,16,maretes,Tuesday,10.036046329203598,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,17,kamisa,shirt,10.027873089561211,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,18,kareta,"carriage, wagon, cart",9.919770176423675,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,19,lunes,Monday,9.852095917175356,hidden donor
+Spanish,Movima,Aguaruna+Cayapa+Chipaya+Mosetén+Shipibo-Conibo+Siona+Toba+Trumai,20,weβes,Thursday,9.850251541375236,hidden donor
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,1,hycabai,horse (equine),7.005510954762489,hidden donor
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,2,fun,bread,6.148193246836898,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,3,foaba,soap,5.66312646468056,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,4,para,spade,5.1086665720720354,hidden donor
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,5,zepaba,father's brother,4.212764549696039,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,6,sosua,worm,3.657739215773356,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,7,fiqueene,soap,3.587734498198337,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,8,pquyhisio,white,3.553767026207676,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,9,sufun,bread,3.35653790326009,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,10,supqua,bat,3.1504277919852077,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,11,ta,field (for cultivation),2.9749875940810058,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,12,gacata,armpit,2.8565929646671138,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,13,atoboca,round,2.785752691874991,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,14,hosca,tobacco,2.594207872097451,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,15,zihita,frog,2.5596208630284463,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,16,sica,tooth,2.5318527600350675,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,17,isucune,"last, endure",2.4336215865158506,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,18,hicabimy,lightning,2.393585579741339,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,19,ioque,paper,2.316434193643249,not a loan or unclear
+Spanish,Muisca,Cayapa+Mosetén+Movima+Siona+Tacana+Trumai+Yagua+Yaruro,20,fiza,throat,2.270451689181429,not a loan or unclear
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,1,testigo,witness,10.497750530248348,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,2,mesa,table,10.355863423339144,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,3,libru,book,10.311796359115396,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,4,maltʸis,Tuesday,10.256670038921431,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,5,kisu,cheese,10.04993800922681,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,6,skwela,school,9.9646539064115,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,7,kastiɣo,"penalty, punishment",9.838717911769532,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,8,speehu,mirror,9.79726371474888,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,9,hulnu,oven,9.575880636619845,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,10,kmiisa,shirt,9.441889504617109,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,11,ora,hour,9.352217813597386,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,12,lʸi'mun,citrus fruit,9.336242135684444,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,13,barko,boat,9.234092082983189,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,14,patu,duck,8.93329944713547,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,15,pan,bread,8.887465585118631,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,16,spaatu,shoe,8.783234480937805,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,17,kluus,cross,8.766479178270423,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,18,tapla,board,8.60764667894828,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,19,n-amiku,"friend, companion",8.427062824005972,hidden donor
+Spanish,Páez,Aguaruna+Aymara+Cayapa+Cayuvava+Chipaya+Guaraní+Yagua+Yaruro,20,ley,law,8.365975600044239,hidden donor
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,1,san'tāř,soldier,9.642248184295774,hidden donor
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,2,tāsa,"cup, drinking vessel",9.552198495959512,hidden donor
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,3,pāř,priest,9.143385280988896,hidden donor
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,4,yoš,God,7.13359803937494,hidden donor
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,5,'mōřa,mule,7.051943123312091,hidden donor
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,6,'kamiš,shirt,6.76895602405976,hidden donor
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,7,ʔa'mōřa,mule,6.043111113094708,hidden donor
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,8,'ʔoʔřa,"ass, donkey",5.133010575805219,hidden donor
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,9,ika'tomæk,Sunday,4.7948697964591,hidden donor
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,10,'ʔækæ -kai,lead (vb),4.755172290704575,not a loan or unclear
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,11,ʔas'pāya,sword,4.606211049853682,hidden donor
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,12,-k-askaχ,divide,4.396268511135584,not a loan or unclear
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,13,īx -a'pakta,change,4.322815165088306,not a loan or unclear
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,14,ʔāt ʔa'nōʔkʷ,basket,4.310899567297357,not a loan or unclear
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,15,šīχ īk kʷi'ʔīpæ,"medicine, drug",3.975513452459885,not a loan or unclear
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,16,ʔa'paspox,paper,3.493839980962369,not a loan or unclear
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,17,-āitaχ,forbid,3.4897997134735084,not a loan or unclear
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,18,'sapim,basket,3.478502530245585,not a loan or unclear
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,19,pa'nāɬ ya'māχ,honey,3.3086513211913524,not a loan or unclear
+Spanish,Seri,Cayuvava+Chipaya+Cofán+Mosetén+Muisca+Shipibo-Conibo+Siona+Tehuelche,20,kīš,cheese,3.246276198648721,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,1,haβõ,soap,10.745929466118383,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,2,iscoira,school,10.625301231083291,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,3,asokaro,sugar,10.49618081706248,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,4,simanã,week,10.43247776347424,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,5,boro,"ass, donkey",10.35854616821798,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,6,karinã,chain,10.12049125717584,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,7,βotonis,button,9.989031646418244,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,8,narãṣ̌a,citrus fruit,9.98103946434409,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,9,sõtaro,soldier,9.957467162014035,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,10,aros,rice,9.941255542507347,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,11,kabayo,horse (equine),9.847534147704222,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,12,kočara,spoon,9.825438318791546,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,13,ora,hour,9.753291225631608,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,14,kariti,"carriage, wagon, cart",9.730673939010291,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,15,rimõ,citrus fruit,9.70226732490845,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,16,oβiha,sheep,9.4751806105429,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,17,ronis-nɨtɨ,Monday,9.178435964021324,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,18,mirikato,market (place),9.101552563640704,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,19,tiriko,wheat,9.048298429956567,hidden donor
+Spanish,Shipibo-Conibo,Cofán+Guaraní+Mosetén+Movima+Páez+Tacana+Tehuelche+Yaruro,20,koros,cross,8.921447462349125,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,1,mesa,table,10.151315525311924,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,2,aroso,rice,9.870895468479471,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,3,hueva,Thursday,9.15543747306788,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,4,hapˀõ,soap,9.112875071622884,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,5,lune,Monday,8.85595020080241,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,6,amikˀu,"friend, companion",8.624380152945086,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,7,miči,cat,8.59972634475905,other shared source
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,8,pairi,priest,8.427023506101134,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,9,sũtˀatˀo,soldier,7.638812431760146,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,10,kuči,pig,7.612323965963837,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,11,waka,cow,7.107651212198466,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,12,vierne,Friday,7.074884691490724,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,13,kˀaču,horn,6.730659428413652,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,14,kaču,horn,6.73065901451001,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,15,pete,duck,6.499899902480576,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,16,pˀete,duck,6.499899768611938,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,17,oveha,sheep,6.485213639345554,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,18,krusu,cross,6.190982329623394,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,19,čivo,goat,5.903020502643015,hidden donor
+Spanish,Siona,Aguaruna+Cayapa+Goajiro+Itonama+Páez+Seri+Tehuelche+Yaruro,20,tˀomĩkˀo,Sunday,5.849370878743227,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,1,aroso,rice,10.315721080780824,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,2,miša,table,10.20866753247255,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,3,pahoela,match (noun),10.200303539367871,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,4,tišira,"scissors, shears",10.06894164193932,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,5,ora,hour,9.662574411331144,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,6,rimo,citrus fruit,9.516844704857856,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,7,kawayo,horse (equine),9.344192125978113,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,8,perorota,"sphere, ball",8.856938326479472,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,9,miši,cat,8.79565746234406,other shared source
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,10,oro,gold,8.725799657422302,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,11,asono,"ass, donkey",8.562467151241059,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,12,dioso,God,8.27027857334985,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,13,koči,pig,8.164646891697078,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,14,kočiro,knife,7.931786888757494,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,15,waka,cow,7.759447378102887,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,16,kočiro,knife (2),7.748639230760816,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,17,iliša,"temple, church",7.563783096319667,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,18,waka,cattle (bovine),7.47757911603197,hidden donor
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,19,ď̶aweta,trough,7.280437996052716,not a loan or unclear
+Spanish,Tacana,Cayuvava+Cofán+Mosetén+Movima+Muisca+Páez+Toba+Yagua,20,wiša,sheep,7.2786784770818755,hidden donor
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,1,'ḳawl,horse (equine),8.457337087189986,hidden donor
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,2,'gaʔwoy,horse (equine),7.668572708009105,hidden donor
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,3,'heʔn-,fly (vb),5.080902000914151,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,4,'šō-,bite,3.6488362423445935,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,5,'pˀāy,marry,3.439257698746785,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,6,'ḳā,sugar,3.3032758878061315,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,7,'waw,"alone, only",3.22040841390884,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,8,'hēl-,smell (vb trans),3.0260029351335143,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,9,'ḳˀoʔn,sugar,2.993513034356249,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,10,'gōln,lion,2.9457870429794584,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,11,'tˀerḳeʔ,star,2.9420229201667296,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,12,'hoš-,cold,2.938049837319577,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,13,-e 'weytˀ-,send,2.788956307807068,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,14,'xelmn,"meal, flour",2.7122296405661994,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,15,'pātaḳ,hundred,2.5998090353246126,other shared source
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,16,'anwe,pipe,2.532037591102897,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,17,'ōwe,match (noun),2.4994123013453917,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,18,'kˀoyoʔ,spoon,2.498726386285796,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,19,'kˀoʔr,duck,2.474942680297595,not a loan or unclear
+Spanish,Tehuelche,Cayapa+Guaraní+Itonama+Muisca+Tacana+Trinitario+Trumai+Yagua,20,'wāte-,"join, unite",2.462698812752689,not a loan or unclear
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,1,wieernes,Friday,11.090210461836724,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,2,semaana,week,10.828065550611974,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,3,maartes,Tuesday,10.360071172597891,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,4,ʔasooka,sugar,10.260550032897738,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,5,fweewes,Thursday,10.088175298274416,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,6,moola,mule,9.651088283769743,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,7,ʔoora,hour,9.543067281850329,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,8,loones,Monday,9.531822583943208,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,9,pan,bread,9.00560894444022,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,10,koweewes,Thursday,8.975693554939388,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,11,domiingo,Sunday,8.765283620256788,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,12,mieerkoles,Wednesday,7.464933690016117,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,13,ʔašina,"ass, donkey",7.305971406701496,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,14,saabado,Saturday,7.297141966516705,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,15,waaka,cow,7.296156350807032,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,16,miiča,cat,7.106500949920197,other shared source
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,17,n-saako,coat,6.932934948860552,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,18,mil,thousand,6.703956279211193,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,19,dios,God,6.698540984894354,hidden donor
+Spanish,Toba,Aymara+Cayapa+Cayuvava+Embera+Muisca+Páez+Siona+Yagua,20,men-ḳaʔ,market (place),6.618560779146357,not a loan or unclear
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,1,huewesi,Thursday,11.38332966586646,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,2,hawono,soap,11.04083087849962,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,3,'sawaru,Saturday,10.491340389220008,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,4,asuka,sugar,10.195035956844736,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,5,arusu,rice,10.16438523564414,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,6,'kamisa,shirt,9.89813898127478,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,7,wʸeenesi,Friday,9.766568688261088,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,8,-hawonra,soap,9.558440096839757,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,9,maatesi,Tuesday,9.465328450287158,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,10,rimo,citrus fruit,9.280484102020994,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,11,'runesi,Monday,8.982707623841014,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,12,mic̷i,cat,8.427677358078588,other shared source
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,13,waka,cow,7.869746787949069,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,14,powre,poor,7.723472709798027,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,15,mʸee'kuresi,Wednesday,7.573462780630183,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,16,kwoyu,horse (equine),6.921245340638514,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,17,-kok'čarahi,spoon,6.733493556631814,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,18,rominko,Sunday,6.622862265577758,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,19,paʔi,priest,6.430350700327106,hidden donor
+Spanish,Trinitario,Cayapa+Cayuvava+Cofán+Itonama+Seri+Tehuelche+Trumai+Yagua,20,meme,mother,5.91904889013679,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,1,arosa,rice,9.377058437293456,other shared source
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,2,pariiau,poor,8.895701956247878,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,3,kuipeu,spoon,6.735032121387686,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,4,karakarako,"cock, rooster",5.973887353406561,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,5,kumanaʔi,bean,4.838045525139391,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,6,pits ɨrɨrɨu,"slide, slip",4.373670389904095,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,7,amundiu,cotton,3.5955289796914847,other shared source
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,8,kanauiia,sugar cane,3.504047693568768,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,9,pitʔe,parrot,3.4620674759549046,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,10,-pa,marry,3.4392572296694284,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,11,kuman,bean,3.2374537474085865,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,12,iar,master,3.083441062462722,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,13,meru,fly,3.0768541145756565,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,14,aroxo-roxo-k,sugar,2.948280688181147,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,15,-uelekuʔe,"soul, spirit",2.731589681960887,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,16,karima,"meal, flour",2.7064079164773447,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,17,tumu tumu,butterfly,2.628708163746641,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,18,tsi-auu,blue,2.362458560565005,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,19,ure ure,parrot,2.2941182473351263,not a loan or unclear
+Spanish,Trumai,Cayuvava+Cofán+Embera+Guaraní+Mosetén+Siona+Tehuelche+Toba,20,uiat,seagull,2.227602956726661,not a loan or unclear
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,1,huewesi,Thursday,10.851944954077055,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,2,sawaru,Saturday,10.257149167014594,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,3,martisi,Tuesday,10.256669521075697,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,4,byernesi,Friday,9.917267529493692,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,5,sapatu,shoe,9.821930803700504,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,6,mĩsa,table,9.819445130952491,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,7,pãtiri,priest,9.763632589040425,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,8,hasuka,sugar,9.744030710509318,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,9,myerkudi,Wednesday,9.72213972949817,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,10,hawũ,soap,9.606201472085964,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,11,hurunu,oven,9.575880364262892,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,12,patu,duck,9.340963131167632,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,13,hora,hour,8.943051697820849,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,14,harusi,rice,8.643261057709305,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,15,miči,cat,8.632991882521212,other shared source
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,16,kuči,pig,8.439805991322407,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,17,kurisi,cross,8.407785901890993,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,18,kawaɲu,horse (equine),8.318468262449723,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,19,woka,cow,8.096557639410923,hidden donor
+Spanish,Yagua,Aguaruna+Embera+Itonama+Movima+Páez+Siona+Tehuelche+Trumai,20,horo,gold,7.768213847067352,hidden donor
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,1,meča,table,10.037526599954909,hidden donor
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,2,buro,"ass, donkey",9.9498341930981,hidden donor
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,3,mõtõ,button,8.203838172457985,hidden donor
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,4,pã,bread,8.087660561496925,hidden donor
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,5,mura,mule,7.187635195234486,hidden donor
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,6,kučarila,spoon,7.147900804410776,hidden donor
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,7,koko,coconut,6.657558386466202,hidden donor
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,8,baka ieĩ,cow,6.286774885145741,hidden donor
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,9,tata-pa-reã,"lamp, torch",4.957903371516654,not a loan or unclear
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,10,tʰɔbɛ,head,3.994601722200668,not a loan or unclear
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,11,huru,"soup, broth",3.960599556715409,not a loan or unclear
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,12,yɨ̃-kʊ čoko,cheese,3.6145087608061934,not a loan or unclear
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,13,daba-pa-mẽ,pupil,3.4917529882142007,not a loan or unclear
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,14,pačo-čo-reã,"hat, cap",3.457578936644712,not a loan or unclear
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,15,habi ɛba-mẽ,son-in-law (of a woman),3.3917051079996563,not a loan or unclear
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,16,činã,citrus fruit,3.3599354021576637,not a loan or unclear
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,17,čɛrɛ,money,3.288472717080792,not a loan or unclear
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,18,niβɛ ɛrɔ,wine,3.2695294866556077,not a loan or unclear
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,19,ponẽ,plant (vb),3.101542524415281,not a loan or unclear
+Spanish,Yaruro,Aguaruna+Cayuvava+Cofán+Guaraní+Itonama+Mosetén+Muisca+Trumai,20,to pʰatɛ,board,3.0946220214708644,not a loan or unclear
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,1,sapun,soap,12.526677540451562,other shared source
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,2,kirpiʧ,brick,12.112570844516956,other shared source
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,3,ʃkola,school,12.07873483548355,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,4,stol,table,12.032326690210205,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,5,bazar,market (place),11.955901970348195,other shared source
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,6,soldat,soldier,11.873815981398993,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,7,plaʃ,cloak,11.85934876171113,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,8,zakon,law,11.696180513414696,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,9,delfin,"porpoise, dolphin",11.651394380901325,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,10,nalog,"tax, tribute",11.539149606795151,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,11,papugaĭ,parrot,11.53470606172865,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,12,ruʧka,pen,11.519560901193495,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,13,pivo,beer,11.410420494471907,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,14,kokos,coconut,11.383686016758784,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,15,kartoʃka,potato,11.37395444672184,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,16,sudia,judge (noun),11.228424057387391,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,17,ʃlapa,"hat, cap",11.194452634495317,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,18,tuʃman,enemy,11.1460047262025,other shared source
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,19,statua,statue,11.131347962878266,hidden donor
+Russian,Avar,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nogai+Selkup+Udmurt,20,xaravul,"guard, sentinel",11.119435482809967,other shared source
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,1,stol,table,12.017748624402142,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,2,bazar,market (place),11.955901651081584,other shared source
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,3,sabun,soap,11.859827949808224,other shared source
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,4,plaʃ,cloak,11.810148420470378,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,5,delfin,"porpoise, dolphin",11.651394340655274,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,6,lampa,"lamp, torch",11.506055207101182,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,7,kvadrat,square,11.274906955864148,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,8,tarakan,cockroach,11.078873958746874,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,9,gurban,"sacrifice, offering",11.056258369026637,other shared source
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,10,tufli,shoe,11.019946991799364,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,11,okean,ocean,10.982065815716007,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,12,bambuk,bamboo,10.875479377907524,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,13,ʃljapa,"hat, cap",10.79380158497145,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,14,palma,palm tree,10.769502833918354,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,15,kanoe,canoe,10.68498999804654,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,16,zejtun,olive,10.329302229826206,other shared source
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,17,akula,shark,10.306175401383737,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,18,lagun,lagoon,9.984423458056591,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,19,sitrus mejvәsi,citrus fruit,9.971089791254704,hidden donor
+Russian,Azerbaijani,Chechen+Dargwa+Erzya Mordvin+Ingush+Mari+Nenets+Tsez (Mokok dialect)+Udmurt,20,jubka,skirt,9.654573327933678,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,1,ʃēkar,sugar,12.087418778150976,other shared source
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,2,ʃkola,school,12.078734726436604,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,3,stol,table,12.0171548729141,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,4,bāzar,market (place),11.955902333659711,other shared source
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,5,plaʃ,cloak,11.844186452313838,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,6,zakon,law,11.68085663084275,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,7,ruʧka,pen,11.594572114663825,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,8,nalog,"tax, tribute",11.52386687941981,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,9,kvadrat,square,11.27490726987824,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,10,ʃlapa,"hat, cap",11.194453098170332,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,11,statuĭa,statue,11.131348737735795,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,12,port,"harbor, port",11.093382760801632,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,13,zaĭtun,olive,11.03053311640009,other shared source
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,14,bambuk,bamboo,10.875479897502489,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,15,palma,palm tree,10.768905767673736,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,16,kanoe,canoe,10.71863307980375,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,17,skulptor,sculptor,10.54857779712992,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,18,kleĭ,glue,10.342106800773072,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,19,maʧta,mast,10.266778652370196,hidden donor
+Russian,Chechen,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Nenets+Selkup+Udmurt,20,tufleʃ,shoe,10.105575996159503,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,1,sapun,soap,12.526677505723196,other shared source
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,2,stol,table,12.143873878445588,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,3,kelpiʧ,brick,12.11257112292113,other shared source
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,4,ʃkola,school,12.078734054883808,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,5,bazar,market (place),11.95590174483688,other shared source
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,6,soldat,soldier,11.873815968300208,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,7,zakon,law,11.80883787322543,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,8,ʃinʒir,chain,11.708347342756309,other shared source
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,9,nalog,"tax, tribute",11.651509016234453,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,10,delfin,"porpoise, dolphin",11.651394119951515,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,11,papugaĭ,parrot,11.534705558141722,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,12,pivo,beer,11.51876463133314,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,13,krokodil,"crocodile, alligator",11.50000024445419,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,14,kokos,coconut,11.383685445810904,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,15,kvadrat,square,11.2749077639211,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,16,port,"harbor, port",11.219280225425807,hidden donor
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,17,duʃman,enemy,11.14600454796954,other shared source
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,18,karaul,"guard, sentinel",11.119435590548022,other shared source
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,19,zaĭtun,olive,11.030533066617028,other shared source
+Russian,Dargwa,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai,20,sagiat,"clock, timepiece",10.940451771364982,other shared source
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,1,saponʸ,soap,12.249987825050788,other shared source
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,2,bazar̃,market (place),11.955902037003655,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,3,soldat,soldier,11.873816041594823,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,4,kir̃ʸpec̷ʸ,brick,11.765847960307145,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,5,c̷itr̃us,citrus fruit,11.75764744180938,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,6,delʸfin,"porpoise, dolphin",11.651394410087526,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,7,stolʸ,table,11.637462776687816,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,8,popugay,parrot,11.534705110465731,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,9,škola,school,11.502031599376084,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,10,kr̃okodil,"crocodile, alligator",11.500000194453513,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,11,nalog,"tax, tribute",11.45117736015014,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,12,kokos,coconut,11.38368534703548,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,13,dušman,enemy,11.146004485167223,other shared source
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,14,tar̃akan,cockroach,11.07887408950107,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,15,laguna,lagoon,11.057809286355372,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,16,okean,ocean,11.011962193852554,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,17,bambuk,bamboo,10.875479591644902,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,18,flʸeyta,flute,10.821726301730184,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,19,palʸma,palm tree,10.69622855160799,hidden donor
+Russian,Erzya Mordvin,Avar+Ingush+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,20,gavanʸ,"harbor, port",10.679741057278797,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,1,ʃekar,sugar,11.996749082683683,other shared source
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,2,bazar,market (place),11.95590184389091,other shared source
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,3,citrusa somaʃ,citrus fruit,11.757647455344054,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,4,iʃkola,school,11.672724872033442,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,5,delfin,"porpoise, dolphin",11.651393662055185,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,6,nalog,"tax, tribute",11.523623620113742,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,7,burʧ,pepper,11.488144221309726,other shared source
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,8,istol,table,11.482799188727505,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,9,kirpiʃk,brick,11.452510833218724,other shared source
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,10,kokos,coconut,11.383685606436035,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,11,ʃlapa,"hat, cap",11.194452722284872,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,12,laguna,lagoon,11.05780880880915,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,13,bambuka,bamboo,10.87547898276992,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,14,palma,palm tree,10.768662209770532,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,15,ruʧk,pen,10.361633162441294,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,16,salte,soldier,10.107740945309798,hidden donor
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,17,maĭmal,monkey,9.929991316817418,other shared source
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,18,sapa,soap,9.824978861324212,other shared source
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,19,kisa,pocket,9.771384531707646,other shared source
+Russian,Ingush,Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,20,saxat,"clock, timepiece",9.647232800037653,other shared source
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,1,lampa,"lamp, torch",11.446497101427331,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,2,tar̃akan,cockroach,11.078874473253984,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,3,sakkon,law,10.646786837096103,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,4,yupka,skirt,9.93360403114315,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,5,sakkar̃,sugar,9.843848181454076,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,6,kar̃təpka,potato,9.712006995991327,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,7,piwa,beer,9.070645771531767,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,8,sut,court,8.969535559880402,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,9,sutʸittɨ,judge (vb),8.522903116368171,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,10,kʸir̃masʸ,brick,8.457676998399087,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,11,aštr̃ap,fine,8.120273702582127,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,12,sʸep,pocket,8.095437653450476,other shared source
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,13,sʸer̃anka,match (noun),7.260249394666022,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,14,par̃š,sail (noun),6.979131503173731,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,15,yakar̃,anchor,6.6021968579200845,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,16,sʸos,"clock, timepiece",5.93330482071904,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,17,sʸos,hour,5.908406967565042,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,18,ar̃šik,more,5.870037550373111,not a loan or unclear
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,19,sut xoyat,judge (noun),5.4411763460118285,hidden donor
+Russian,Khanty,Avar+Azerbaijani+Dargwa+Ingush+Lak+Lezgian+Nogai+Udi,20,wur̃ŋa,crow,4.913655578690669,not a loan or unclear
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,1,kir̃pič,brick,12.112570564908392,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,2,bazar̃,market (place),11.955902361170017,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,3,saldat,soldier,11.873816573813366,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,4,c̷itr̃us,citrus fruit,11.757647557862144,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,5,tör̃elka,plate,11.7169537450644,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,6,delʸfin,"porpoise, dolphin",11.651393847120412,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,7,lampa,"lamp, torch",11.621575188146318,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,8,pöpugay,parrot,11.53470572384076,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,9,kr̃okodil,"crocodile, alligator",11.500000395019216,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,10,kar̃tupelʸ,potato,11.37395374455368,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,11,plašʸ,cloak,11.298801604466489,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,12,kor̃olʸ,"king, ruler",11.276584356283488,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,13,kvadr̃at,square,11.274907734215532,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,14,okean,ocean,11.200446644623629,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,15,statuya,statue,11.13134865457888,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,16,kar̃aul,"guard, sentinel",11.119436070200235,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,17,šlyapa,"hat, cap",11.022318455634704,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,18,kr̃olik,rabbit,10.999075756018655,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,19,por̃t,"harbor, port",10.899149985209997,hidden donor
+Russian,Komi,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Lezgian+Nogai+Udi,20,palʸma,palm tree,10.88838513701048,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,1,ʃeker,sugar,12.480666514753764,other shared source
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,2,kerpiʧ,brick,12.11257136074384,other shared source
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,3,ʃkola,school,12.078734883161696,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,4,bazar,market (place),11.95590195887374,other shared source
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,5,plaʃ,cloak,11.914471741091525,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,6,soldat,soldier,11.873816688218035,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,7,tamaku,tobacco,11.777841879402349,other shared source
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,8,kagiz,paper,11.768938836736435,other shared source
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,9,citrus emiʃ,citrus fruit,11.757647455374382,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,10,delfin,"porpoise, dolphin",11.65139387382028,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,11,zakon,law,11.604439934767198,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,12,nalog,"tax, tribute",11.59470613223816,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,13,popugaĭ,parrot,11.53470572108532,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,14,ruʧka,pen,11.519561239034733,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,15,krakadil,"crocodile, alligator",11.500000290877216,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,16,pivo,beer,11.463985320418862,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,17,kvadrat,square,11.27490724092184,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,18,ʃlapa,"hat, cap",11.194453206935563,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,19,port,"harbor, port",11.163250917028709,hidden donor
+Russian,Kumyk,Avar+Ingush+Khanty+Komi+Lezgian+Tsez (Mokok dialect)+Udi+Udmurt,20,duʃman,enemy,11.146004375606823,other shared source
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,1,ʃkola,school,12.07873486468816,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,2,bazar,market (place),11.955901453790815,other shared source
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,3,plaʃ,cloak,11.84238846390384,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,4,tammaku,tobacco,11.767379808960074,other shared source
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,5,citrus,citrus fruit,11.757647001950266,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,6,ʃinzir,chain,11.70834718484818,other shared source
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,7,delfin,"porpoise, dolphin",11.651393922718809,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,8,lampa,"lamp, torch",11.514884127638148,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,9,ruʧka,pen,11.502905553994545,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,10,krokodil,"crocodile, alligator",11.500000645837114,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,11,pivo,beer,11.393940924842829,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,12,kokos,coconut,11.383685546101304,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,13,kvadrat,square,11.27490703737278,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,14,ssudiĭa,judge (noun),11.211406652068725,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,15,ʃlapa,"hat, cap",11.1944525777106,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,16,usttul,table,11.158532491347996,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,17,duʃman,enemy,11.146004637217308,other shared source
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,18,statuĭa,statue,11.131347965228928,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,19,port,"harbor, port",11.091595365065304,hidden donor
+Russian,Lak,Azerbaijani+Khanty+Komi+Kumyk+Mari+Nenets+Nogai+Udmurt,20,kurvan,"sacrifice, offering",11.056258690238533,other shared source
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,1,ʃeker,sugar,12.480667073917145,other shared source
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,2,stol,table,12.179774680623735,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,3,kirpiʧ,brick,12.112570645171957,other shared source
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,4,ʃkola,school,12.07873477863204,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,5,plaʃ,cloak,12.006712960011996,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,6,bazar,market (place),11.955902409779249,other shared source
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,7,soldat,soldier,11.8738159698673,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,8,citrusdin emiʃ,citrus fruit,11.757647723268867,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,9,zapun,soap,11.728293508530507,other shared source
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,10,nalog,"tax, tribute",11.687667936050277,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,11,delfin,"porpoise, dolphin",11.651394391824534,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,12,pivo,beer,11.553641424735716,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,13,krokodil,"crocodile, alligator",11.500000633698155,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,14,kokos,coconut,11.383685375908646,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,15,sudĭa,judge (noun),11.376272316452315,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,16,kartufar,potato,11.373954208604776,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,17,araba,"carriage, wagon, cart",11.365315504025231,other shared source
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,18,kvadrat,square,11.27490725897703,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,19,port,"harbor, port",11.254950002430515,hidden donor
+Russian,Lezgian,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,20,okean,ocean,11.243905763781813,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,1,'c̷itr̃us,citrus fruit,11.757647616467278,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,2,za'kon,law,11.703350492260665,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,3,popu'ɣay,parrot,11.534705935138808,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,4,'šoβən,soap,11.520473487061608,other shared source
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,5,kr̃oko'ðil,"crocodile, alligator",11.500000673403552,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,6,ko'kos,coconut,11.383685498125162,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,7,pa'zar̃,market (place),11.289700860254996,other shared source
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,8,ša'ɣat,"clock, timepiece",11.282149881669689,other shared source
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,9,ša'ɣat,hour,11.257252070445729,other shared source
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,10,tuš'man,enemy,11.146004508373252,other shared source
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,11,oke'an,ocean,11.105241878647746,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,12,tar̃a'kan,cockroach,11.078874495743325,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,13,kβað'r̃atnəy,square,11.078579011947827,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,14,'kr̃olik,rabbit,10.99907647769616,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,15,'lampe,"lamp, torch",10.896399440619918,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,16,bam'buk,bamboo,10.875479304087966,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,17,la'ɣuna,lagoon,10.86852747365814,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,18,'šülʸö,oats,10.830807928065486,not a loan or unclear
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,19,'por̃t,"harbor, port",10.806736712767012,hidden donor
+Russian,Mari,Azerbaijani+Chechen+Ingush+Kumyk+Lezgian+Nogai+Tsez (Mokok dialect)+Udi,20,'palʸma,palm tree,10.79133532037256,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,1,xɨr̃bisʸ,brick,11.616483148587204,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,2,sud,court,9.88864300091574,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,3,saxar̃ʔʔ,sugar,9.45361286235966,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,4,tol,table,8.896207681670154,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,5,tolʸ,table,8.89620762691905,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,6,sʸas,hour,8.40430389335068,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,7,sʸasʔʔ,"clock, timepiece",7.877630680600168,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,8,pʸečka,oven,7.386990910690673,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,9,sudʸeŋgosʸ,judge (vb),7.175709706215848,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,10,kniga,book,6.498466471732423,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,11,sudʸesʸ,condemn,6.159703725540796,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,12,tec̷ʸaʔ,towel,6.022247450395631,not a loan or unclear
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,13,pʸečka,stove,5.808308506615342,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,14,sʸep,pocket,5.546362722236447,other shared source
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,15,yolʸc̷ʸebasʸ,measure,5.400091417962473,not a loan or unclear
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,16,war̃ŋe,crow,5.2050381078724905,not a loan or unclear
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,17,nʸaŋgar̃tasʸ,deny,5.078428585097156,not a loan or unclear
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,18,sʸer̃a,match (noun),4.969274030551905,hidden donor
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,19,saʔʔyewa,adultery,4.79020685094711,not a loan or unclear
+Russian,Nenets,Avar+Dargwa+Ingush+Kumyk+Lak+Lezgian+Nogai+Udi,20,sʸabar̃c̷ʸʔ,adze,4.578107263301316,not a loan or unclear
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,1,seker,sugar,12.480666371535628,other shared source
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,2,stol,table,12.17977444272561,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,3,plaʃ,cloak,12.006713451995628,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,4,bazar,market (place),11.955901575120237,other shared source
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,5,kerbiʃ,brick,11.937060020807944,other shared source
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,6,zakon,law,11.808838002422153,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,7,citrus emis,citrus fruit,11.757647326856038,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,8,ʃinʒir,chain,11.70834762981062,other shared source
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,9,nalog,"tax, tribute",11.68766870289756,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,10,delfin,"porpoise, dolphin",11.651393699293743,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,11,popugaĭ,parrot,11.534705890912177,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,12,sabin,soap,11.52047357518259,other shared source
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,13,krokodil,"crocodile, alligator",11.500000025449388,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,14,kokos,coconut,11.38368581974382,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,15,sudĭa,judge (noun),11.37627291905661,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,16,kvadrat,square,11.274907511604606,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,17,port,"harbor, port",11.254949827945648,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,18,okean,ocean,11.243906162109155,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,19,ĭubka,skirt,11.239482847003476,hidden donor
+Russian,Nogai,Dargwa+Erzya Mordvin+Ingush+Lezgian+Mari+Nenets+Selkup+Udmurt,20,truba,"horn, trumpet",11.22909706203922,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,1,soldat,soldier,11.873816613036125,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,2,škola,school,11.393048298349012,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,3,lampa,"lamp, torch",11.344060058805717,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,4,kar̃tofelʸ,potato,10.89728189898566,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,5,ar̃miya,army,9.977865889157917,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,6,tur̃pa,"horn, trumpet",9.928414802894954,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,7,yupka,skirt,9.850611038078062,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,8,sɔkɨr̃,sugar,9.326446191274972,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,9,nolʸ,"zero, nothing",8.40988405791551,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,10,yakor̃ʸ,anchor,7.367688920530973,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,11,okošʸka,window,6.627547665746374,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,12,ḳumɨlʸ mɔt,family,6.146823652858585,not a loan or unclear
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,13,čʸas,hour,5.820659476592057,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,14,čʸassa,"clock, timepiece",5.011486216197475,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,15,losɨ,demon (evil spirit),4.766737758884676,not a loan or unclear
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,16,lekar̃salʸmɨ,"medicine, drug",4.692679725859728,hidden donor
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,17,tor̃ḳɨ,plate,4.5402333183588,not a loan or unclear
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,18,ḳolʸ kəsɨ,earring,4.212496882862415,not a loan or unclear
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,19,sümɨkɨtɨlʸ,calm (of sea),4.004869201383752,not a loan or unclear
+Russian,Selkup,Avar+Azerbaijani+Dargwa+Ingush+Kumyk+Nogai+Tsez (Mokok dialect)+Udi,20,tor̃ḳɨ,"cup, drinking vessel",4.00310760074778,not a loan or unclear
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,1,kirpiʧ,brick,12.112570828344428,other shared source
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,2,bazar,market (place),11.95590154201822,other shared source
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,3,plaʃ,cloak,11.728272979718795,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,4,delfin,"porpoise, dolphin",11.65139373339482,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,5,tuʃman,enemy,11.146004689512724,other shared source
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,6,tarakan,cockroach,11.078874417387814,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,7,bambuk,bamboo,10.875479348149891,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,8,palma,palm tree,10.665051383995298,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,9,ʃilĭapa,"hat, cap",10.553082093489769,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,10,sopion,soap,10.48499989578278,other shared source
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,11,zaĭtun,olive,10.214512985256468,other shared source
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,12,akula,shark,10.205896616159208,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,13,ĭupka,skirt,9.942769274414331,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,14,pivo,beer,9.706875556218815,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,15,magazin,"store, shop",9.58190704047065,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,16,patinka,boot,9.520789539930574,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,17,citrusĭos ʧiixio,citrus fruit,9.51919185516424,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,18,saldat,soldier,9.373816109060316,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,19,paltu,coat,9.35003099041639,hidden donor
+Russian,Tsez (Mokok dialect),Azerbaijani+Erzya Mordvin+Khanty+Komi+Mari+Nenets+Selkup+Udmurt,20,palatka,tent,9.146482258823047,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,1,bazar,market (place),11.955902286861953,other shared source
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,2,karpiʧi,brick,11.902114325808258,other shared source
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,3,kagiz,paper,11.768938904698995,other shared source
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,4,citrus,citrus fruit,11.75764750615998,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,5,plaʃ,cloak,11.752094387416165,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,6,delfin,"porpoise, dolphin",11.651394214331212,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,7,sapiun,soap,11.569522439741297,other shared source
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,8,krakadil,"crocodile, alligator",11.500000062331583,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,9,lampa,"lamp, torch",11.425011121464028,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,10,istol,table,11.393331466908368,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,11,kokos,coconut,11.383686210829982,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,12,pivo,beer,11.30622379620903,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,13,duʃman,enemy,11.14600440893652,other shared source
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,14,sudiĭa,judge (noun),11.120811409213642,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,15,araba,"carriage, wagon, cart",11.118836409854032,other shared source
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,16,tarakan,cockroach,11.078874516602506,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,17,port,"harbor, port",11.001841994232194,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,18,krolik,rabbit,10.999076103145612,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,19,bambuk,bamboo,10.87547935663949,hidden donor
+Russian,Udi,Azerbaijani+Erzya Mordvin+Khanty+Komi+Kumyk+Mari+Nogai+Selkup,20,piʃiki,cat,10.685667164575854,other shared source
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),1,kir̃pic̷ʸ,brick,12.112570925475303,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),2,bazar̃,market (place),11.955902345912827,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),3,soldat,soldier,11.87381645728352,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),4,dʸelʸfin,"porpoise, dolphin",11.651394519181157,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),5,škola,school,11.57560084790557,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),6,nalog,"tax, tribute",11.52623053040146,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),7,lampa,"lamp, torch",11.506054784281693,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),8,kr̃okodʸil,"crocodile, alligator",11.500000950962054,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),9,kokos,coconut,11.383685290183976,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),10,tr̃uba,"horn, trumpet",11.229097127779925,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),11,plašʸ,cloak,11.186342768147382,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),12,'statuya,statue,11.131348743833223,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),13,okean,ocean,11.085559728845071,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),14,tar̃akan,cockroach,11.07887405002576,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),15,laguna,lagoon,11.05780898265668,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),16,tuflʸi,shoe,11.019947815874964,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),17,bambuk,bamboo,10.875479699315688,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),18,zalʸiv,"gulf, bay",10.864839311178676,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),19,flʸeyta,flute,10.82172702277501,hidden donor
+Russian,Udmurt,Azerbaijani+Chechen+Dargwa+Kumyk+Lak+Lezgian+Nogai+Tsez (Mokok dialect),20,palʸma,palm tree,10.771269158280823,hidden donor

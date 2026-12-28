@@ -2,7 +2,11 @@
 
 *Written with Claude, an AI model. Where the report describes a judgment or a sorting of words, Claude made it, not a specialist.*
 
-**Bottom line.** The vowel problem is fixed for single donors. Known loans can often be ranked usefully when they make up about 20% or more of a list and a list of native words is available, though Greek needed 40% or more. The method can say that words look borrowed, but it cannot reliably separate one source language from another. The method is not ready to look for unknown words in Sumerian: at a 5% share it is close to guessing, and without a trusted native list it does no better than chance on real languages.
+**Bottom line.** Comparing several unrelated languages works on modern loans; studying one language alone does not. When three unrelated languages all borrowed from the same hidden language, the method found the shared source in 57 of 60 sets of languages it had never seen, with 4 false alarms in 60 sets that were not supposed to share one. It was not told the hidden language or which words were native. It has been shown only for modern contact with many shared loans. With about 20 loans per language it usually fails (15 of 54 sets found), so it is not yet ready for the Indus Valley or for the words older than Sumerian.
+
+Sections 1 to 7 cover the earlier approach, one language at a time. Section 8 explains why that approach has a ceiling. Section 9 covers the shared-source method.
+
+**One language at a time.** The vowel problem is fixed for single donors. Known loans can often be ranked usefully when they make up about 20% or more of a list and a list of native words is available, though Greek needed 40% or more. The method can say that words look borrowed, but it cannot reliably separate one source language from another. The method is not ready to look for unknown words in Sumerian: at a 5% share it is close to guessing, and without a trusted native list it does no better than chance on real languages.
 
 "Ranking score" below means: take one real loan and one native word at random; how often does the method rank the loan as more foreign? 50% is guessing, 100% is perfect.
 
@@ -37,6 +41,21 @@ Lists of 600 words; separate native words were available for training; 10 runs e
 ![Real loans among the top 20 picks](results/small_share_test.png)
 
 Dots are averages, bars run from the lowest to the highest run, and the dashed line is random picking. The runs reuse the same loans, so they are not independent.
+
+**Correction, 28 December 2026.** The first version of this figure was too favorable in places. The test lists put the loans first, so when the method gave many words the same score, loans filled the top places by position alone. A reviewer found this ([issue #1](https://github.com/danajanezic/lost-language/issues/1)). Tied words now share the remaining places at random. Average real loans in the top 20, before and after:
+
+| Test | Share | Published | Corrected |
+|---|---|---|---|
+| Estonian: Low German | 5% | 6.8 | 1.1 |
+| Estonian: Low German | 10% | 9.6 | 2.4 |
+| Estonian: Low German | 20% | 8.7 | 7.1 |
+| Hungarian: Slavic | 10% | 4.4 | 2.6 |
+| Russian: German | 5% | 3.1 | 1.2 |
+| Invented languages | 5% | 7.8 | 4.0 |
+| Sumerian: Akkadian loans | 5% | 5.5 | 1.7 |
+| Sumerian: Akkadian loans | 10% | 7.0 | 5.2 |
+
+All other averages changed by 0.1 or less. Ranking scores and donor counts were not affected. The column `top20_simple` in the result files comes from a simpler comparison method and could not be recomputed, so it may still carry the same error. The `top20` column in `results/greek_hidden.csv`, which this report does not use, was also made before the fix.
 
 When loans were 5% of the list, only 4 to 11% of the words flagged were real loans, depending on the language. The method seldom declares a donor at shares of 5 or 10%.
 
@@ -124,6 +143,45 @@ The cluster -nth- (as in *Korinthos*) appears in 2.6% of the proposed Pre-Greek 
 
 **Limits.** The tags probably follow Beekes's dictionary to a large extent, which used sound patterns as evidence; that favors success in the first table. Sounds are read from spelling. Runs reuse the same words.
 
+## 8. Why one language is not enough
+
+To see how much the sounds of a single language can tell, a standard classifier was given the right answers and asked to separate the loans of two donors in the same language. Even so it reached only 73%, where 50% is guessing (semantic field alone: 55%; both together: 73%). A method without the answers cannot be expected to do better. Goals set for this approach, such as counting two donors correctly in 70% of tests, were therefore dropped as out of reach, not met. This check was run interactively and its script is not in the repo.
+
+## 9. Shared source: several languages at once
+
+This follows the original idea behind the project, and the advice in [issue #1](https://github.com/danajanezic/lost-language/issues/1). Take words with the same meaning from unrelated languages. If they resemble each other more than words with shuffled meanings do, the languages probably borrowed from a common source.
+
+The method learns from *other* known donors which sounds tend to replace each other when words are borrowed, how strong a likeness must be, and which meanings are often borrowed. The donor being searched for is always left out of that learning. It is not told the hidden donor, which words are native, or which are loans.
+
+### Goals and results
+
+The goals were written down before the first test. Version 1 was tested once with its rules frozen. Version 2 was redesigned after seeing that data, so its score there is not proof. It was then frozen and run on a different database, the Intercontinental Dictionary Series, on languages it had not used.
+
+| Goal | Version 1, frozen test | Version 2, same data | Version 2, frozen, new languages |
+|---|---|---|---|
+| Finds the shared source in 80% of sets | 21 of 35 (60%) | 49 of 54 (91%) | **57 of 60 (95%)** |
+| False alarms in 10% of sets or fewer | 3 of 70 (4%) | 5 of 93 (5%) | **4 of 60 (7%)** |
+| Word links that are right: 75% | 76% | 85% | **88%** (185 of 210 checked) |
+| Real loans from the hidden donor in the top 20 for a language not used: 15 | 9.6 | 16.2 | **12.9** with three languages, **14.9** with eight |
+| Guessed source form closer to the right donor word than to its other words: 75% | 97% | 99% | **99.8%** |
+
+New languages: 24 sets from Spanish America (21 found), 20 from the Russian sphere (20 found), 16 from the Arabic and Persian sphere (16 found), and 60 sets of far-apart languages as controls.
+
+**The fourth goal is only partly met.** With eight comparison languages instead of three, and nothing else changed, the average over all 42 languages was 14.9, just short of 15. Some of these languages have almost no Spanish loans, so 15 cannot be reached (Tehuelche 2, Goajiro 5, Trumai 0). For the 32 languages that a dictionary count made before the test had shown to have at least 10 Spanish-like words, or that belong to the Russian sphere, the average was 16.7, and 25 of 32 reached 15. That cut-off, and the change to eight languages, were chosen after seeing the three-language result.
+
+### What the numbers do not show
+
+- **Who judged.** The new database does not mark loans. Claude judged the word lists and links by hand, not a specialist. In the three-language round the picks were mixed with random words from the same languages, of which 3% were judged loans from the hidden donor. The eight-language picks reuse those judgments where possible (366 of 840); the rest were judged knowing they were picks. An automatic comparison with Spanish and Russian dictionaries finds fewer: on average 5.4 and 9.4 of the top 20 with three languages. The last goal was scored only on word groups that the dictionaries confirmed as loans. The comparison misses clear loans such as *kawayo* "horse" and *hapõ* "soap".
+- **"Same source" is broader than one language.** In the Russian and Arabic spheres many shared words are Persian, Turkic or Arabic. The method says that languages share a source; it does not separate several shared sources from each other. In Spanish America some links are Quechua.
+- **The false alarms are not random likenesses.** All four contain real international words, such as Karok *háma* and Rotuman *hamā* "hammer", or Avar *delfin* and Tongan *tolofini* "dolphin". They still count as false alarms, because the sets were chosen beforehand as not sharing a source.
+- **False alarms in version 2 depend on the control.** Some "different donors" control sets proved faulty: they did share a source, or had related donors such as Latin and Sranan English. The table leaves those 15 sets out and sets the decision level again (`src/rescore_shared2.py`). At that same level with the faulty sets kept in, it is 14 of 108 (13%). With the faulty sets also used to set the level, it is 9 of 108, but then only 43 of 54 shared sources are found, and 7 and 16 of 54 with 20 and 40 loans. Version 1's figure uses the original controls. The level frozen for the new languages (8.1) is the highest of the reset levels.
+- **Few loans.** On the first database, with only 20 loans kept in each language, a shared source was found in 15 of 54 sets; with 40, in 36 of 54. Chinese as the source was found in only 1 of 4 sets even with all loans.
+- **Modern words help.** In version 1, leaving out modern-world meanings lowered the top-20 score from 9.6 to 7.2, but detection hardly changed (20 of 33). Ancient contact would have none of these words.
+
+### What this means for lost languages
+
+The approach needs at least three unrelated languages that borrowed from the same lost one, word lists with shared meanings, and preferably well over 40 loans in each. The next step is to raise the success rate with few loans, for example by using more languages at once, and then to test it on ancient contact with a known answer.
+
 ## Sources
 
-Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data.
+Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data.

@@ -1,0 +1,121 @@
+group,langs,words,stat,z,links,found
+Spanish sphere,Muisca+Tehuelche+Trinitario,2535,-3.6430471442934405,-0.5950857459797136,0,False
+Spanish sphere,Aymara+Itonama+Muisca,2722,2.551921678269021,4.563464370652488,4,False
+Spanish sphere,Mosetén+Muisca+Shipibo-Conibo,3265,85.72791869586308,70.47288730332184,42,True
+Spanish sphere,Chipaya+Siona+Tacana,3318,76.5538143797425,68.74502081538884,38,True
+Spanish sphere,Cofán+Tacana+Trumai,3296,33.7918207579314,27.25367983635253,16,True
+Spanish sphere,Aymara+Itonama+Yagua,3693,64.71464733497254,50.740318153430145,29,True
+Spanish sphere,Aymara+Goajiro+Shipibo-Conibo,3305,61.05162288698398,44.30816823647162,26,True
+Spanish sphere,Cayapa+Cofán+Shipibo-Conibo,4365,412.3273508260397,233.2445691831854,144,True
+Spanish sphere,Cayapa+Cayuvava+Itonama,3640,44.94645116919762,29.934229799644108,23,True
+Spanish sphere,Shipibo-Conibo+Siona+Toba,3795,72.37661579666171,52.05018547571286,35,True
+Spanish sphere,Aguaruna+Embera+Siona,3136,50.79122531668669,47.27544166916982,32,True
+Spanish sphere,Cofán+Tehuelche+Yagua,4059,67.29061322916708,44.612945732912436,28,True
+Spanish sphere,Aguaruna+Cayapa+Chipaya,3863,115.04991151402118,101.63015982113497,50,True
+Spanish sphere,Cayapa+Seri+Yaruro,3973,18.64053750398429,16.856966062541517,13,True
+Spanish sphere,Aguaruna+Aymara+Yaruro,3369,20.073467713506112,22.15175670185519,11,True
+Spanish sphere,Movima+Shipibo-Conibo+Yaruro,3445,111.17438583361677,84.05855712338126,48,True
+Spanish sphere,Cayapa+Trinitario+Yagua,4273,181.1173663212647,86.97199977900243,66,True
+Spanish sphere,Muisca+Toba+Yaruro,3253,0.4985317464761905,4.229472153036022,1,False
+Spanish sphere,Cayapa+Cayuvava+Muisca,3540,9.260148672438767,8.623467255934667,6,True
+Spanish sphere,Cayapa+Muisca+Toba,3761,27.68192631772854,22.94577456089926,15,True
+Spanish sphere,Guaraní+Movima+Siona,4079,97.26657558132771,56.35721735346905,35,True
+Spanish sphere,Aymara+Cayuvava+Cofán,3603,63.750729081570555,41.67487041118219,29,True
+Spanish sphere,Guaraní+Tacana+Yagua,4868,98.38900750189929,38.473362798615376,45,True
+Spanish sphere,Páez+Shipibo-Conibo+Tehuelche,3337,25.529147909904513,27.417355369516173,14,True
+Russian sphere,Khanty+Kumyk+Udi,4522,698.8240996415209,334.75109592252005,198,True
+Russian sphere,Komi+Nogai+Tsez (Mokok dialect),5283,703.4827264907968,236.95067757667434,178,True
+Russian sphere,Chechen+Komi+Kumyk,5230,662.777460307123,270.40913233240855,172,True
+Russian sphere,Khanty+Kumyk+Lak,4687,701.6451112223178,344.5905056752094,205,True
+Russian sphere,Dargwa+Erzya Mordvin+Kumyk,4928,1281.4825821571383,497.2076686080658,310,True
+Russian sphere,Azerbaijani+Komi+Lezgian,5312,1268.283178052573,559.718349108715,351,True
+Russian sphere,Avar+Kumyk+Selkup,4545,731.3719758832684,508.6369744089947,189,True
+Russian sphere,Azerbaijani+Selkup+Tsez (Mokok dialect),4455,214.28829389892252,138.25178421058553,69,True
+Russian sphere,Lak+Mari+Nogai,5061,1019.091695575292,379.27914322298665,277,True
+Russian sphere,Azerbaijani+Chechen+Udmurt,4912,463.5662186886517,265.3036522598049,130,True
+Russian sphere,Azerbaijani+Chechen+Selkup,4625,206.28740921275403,122.16259417651311,66,True
+Russian sphere,Azerbaijani+Chechen+Komi,5153,384.48815123236966,196.53636543672928,113,True
+Russian sphere,Kumyk+Lak+Selkup,4512,743.464756563458,411.5324380177471,206,True
+Russian sphere,Dargwa+Komi+Nogai,5530,846.5830556707083,322.07100302632676,213,True
+Russian sphere,Kumyk+Lezgian+Udmurt,5148,1620.9368702289032,658.2847736642117,385,True
+Russian sphere,Mari+Nogai+Tsez (Mokok dialect),5081,947.6871242366722,395.1451399027139,261,True
+Russian sphere,Nogai+Selkup+Udi,4570,536.7837825805306,267.14596249452944,173,True
+Russian sphere,Avar+Khanty+Nogai,4943,501.60567700916226,213.55929811539693,132,True
+Russian sphere,Azerbaijani+Ingush+Mari,4764,310.9861608123348,186.3380318543124,112,True
+Russian sphere,Kumyk+Mari+Udi,4673,1224.4208814872147,654.7736592820768,309,True
+Arabic sphere,Avar+Azerbaijani+Persian,4862,1030.2394459457873,470.39542014262616,326,True
+Arabic sphere,Azerbaijani+Dargwa+Hausa,4972,422.7611069621366,225.26071908288384,147,True
+Arabic sphere,Azerbaijani+Hausa+Persian,4820,598.1955928645832,266.9151940352397,229,True
+Arabic sphere,Dargwa+Kumyk+Persian,5173,1624.907389750389,601.5586157141006,430,True
+Arabic sphere,Hausa+Judeo-Tat+Lezgian,5543,1383.3366935698996,500.1122784517619,392,True
+Arabic sphere,Dargwa+Hausa+Kumyk,5049,1021.0762627763845,359.53166754714977,290,True
+Arabic sphere,Hausa+Judeo-Tat+Kumyk,5491,1000.5350448419184,328.4952182421711,322,True
+Arabic sphere,Hausa+Nogai+Persian,5120,361.9198527154714,142.1689094775712,141,True
+Arabic sphere,Dargwa+Hausa+Persian,4867,358.0045553364006,147.83035197482957,133,True
+Arabic sphere,Hausa+Lezgian+Nogai,5354,972.421307171663,343.6979942206589,286,True
+Arabic sphere,Avar+Hausa+Kumyk,4815,798.8824790432869,350.6685452351881,233,True
+Arabic sphere,Avar+Hausa+Judeo-Tat,5227,514.4563793438225,174.83916295217045,158,True
+Arabic sphere,Hausa+Lezgian+Persian,4949,593.8248035995359,252.6574945415115,220,True
+Arabic sphere,Kumyk+Lak+Persian,4906,1439.9560361954123,600.6798613106162,387,True
+Arabic sphere,Hausa+Kumyk+Lezgian,5131,1189.9082701248844,465.1317200136287,329,True
+Arabic sphere,Azerbaijani+Judeo-Tat+Lak,5423,2286.361805946245,861.7721496925351,678,True
+far apart,Lezgian+Sui+Tlingit,4680,-8.053589792863331,-0.36361848126068974,1,False
+far apart,Tongan+Udi+Wa,4422,3.7794233794637577,7.489933688967756,3,False
+far apart,Bella Coola+Movima+Udi,2954,0.1369284825009316,2.9592225866597577,0,False
+far apart,Rapa Nui+Tsez (Mokok dialect)+Yaruro,3922,1.775670268742184,3.9244059168119687,2,False
+far apart,Lezgian+Maonan+Marquesan,4194,0.31681202556687493,5.261262222150147,3,False
+far apart,Chut (Ruc variety)+Tuamotuan+Udi,2784,-0.4138932569630379,1.5539492348843327,1,False
+far apart,Lak+Siona+Tlingit,3941,-2.7150047686985044,0.9139247964698387,1,False
+far apart,Dargwa+Seri+Tsimshian,3833,-4.053465528919691,0.8797574281338745,0,False
+far apart,Aymara+Chut (Ruc variety)+Nuu-chah-nulth,1987,0.7746376866195976,1.6749668177606565,0,False
+far apart,Cayuvava+Marquesan+Mulam,3446,-2.670066778792454,0.7364219613183046,0,False
+far apart,Bulang+Lak+Tehuelche,3484,-2.6494148934574557,0.9549593367475688,1,False
+far apart,Chechen+Goajiro+Nuu-chah-nulth,3534,0.3558068952073896,3.206311511619737,1,False
+far apart,Chut (Ruc variety)+Embera+Marquesan,2031,-0.44645761990669625,0.4415778223447046,0,False
+far apart,Chechen+Tacana+Tsimshian,3668,-3.1755119056684604,0.5158304578496966,0,False
+far apart,Chut (Ruc variety)+Maori+Seri,3513,-3.5191282828631696,0.34757763740129244,0,False
+far apart,Dargwa+Mulam+Tlingit,4210,-6.872135211172457,-0.6521796898703944,0,False
+far apart,Aguaruna+Maori+Sui,4918,-3.760179493803468,1.088301039846666,1,False
+far apart,Bulang+Dargwa+Trumai,3577,-5.007814376601223,-1.0119610651867519,0,False
+far apart,Lak+Seri+Tuamotuan,4125,-4.933254275102881,0.5451135444368433,0,False
+far apart,Nuu-chah-nulth+Rotuman+Trumai,2878,-2.511905502439888,-0.3788234966286539,0,False
+far apart,Embera+Mulam+Rapa Nui,3193,0.06742298102880295,2.778244105887873,1,False
+far apart,Tacana+Tongan+Tsimshian,3710,-4.546959303639461,-1.0543547627638803,0,False
+far apart,Dehong+Goajiro+Tuamotuan,3877,-2.51836437986596,-0.1308994780894544,0,False
+far apart,Cayuvava+Nuu-chah-nulth+Tongan,3736,1.66863803140119,3.022817828205547,1,False
+far apart,Dehong+Karok+Maori,4545,3.2079591815704553,4.723554844159929,4,False
+far apart,Bulang+Karok+Tuamotuan,3355,-3.2553243735339867,-0.767644344603785,0,False
+far apart,Muisca+Rotuman+Tsimshian,2940,-3.5737291785432186,-0.17965629761505308,0,False
+far apart,Cayapa+Maonan+Nuu-chah-nulth,3643,-2.5083409348217374,1.3742265309556025,0,False
+far apart,Tongan+Tsimshian+Wa,3886,-3.088740192310828,0.8345118423297265,0,False
+far apart,Bulang+Tsimshian+Udi,3278,-3.134741884429098,-0.056284629001688534,0,False
+far apart,Aguaruna+Rotuman+Tsez (Mokok dialect),4112,0.1075957406003909,3.7346157750332463,2,False
+far apart,Maonan+Tlingit+Trumai,3144,-2.116518160206885,1.3467444012499774,0,False
+far apart,Bella Coola+Chut (Ruc variety)+Páez,1867,-0.98195741581497,0.014387276961103534,0,False
+far apart,Avar+Maonan+Tongan,4427,7.5067205158378805,8.997562312831402,4,True
+far apart,Goajiro+Maori+Udi,4454,0.8220984516312908,2.2585897929164473,2,False
+far apart,Cayuvava+Dargwa+Sui,4418,-7.1633516784257,-0.08847121922918776,0,False
+far apart,Chechen+Dehong+Embera,3990,2.6626053164995502,6.918349577563122,3,False
+far apart,Bulang+Karok+Rotuman,3341,7.544595447284591,8.61889274070522,7,True
+far apart,Chechen+Rapa Nui+Wa,4354,-4.011862269733797,1.069443485627734,1,False
+far apart,Chut (Ruc variety)+Ingush+Marquesan,2777,-2.64162563444696,-0.2785694699932084,0,False
+far apart,Itonama+Tuamotuan+Udi,3590,-2.269004388015329,0.9898925577484704,1,False
+far apart,Mulam+Toba+Zuni,3463,-0.06368812005675206,2.8869977628266277,1,False
+far apart,Karok+Rapa Nui+Tacana,3341,5.203137345830419,5.545034977268721,2,False
+far apart,Avar+Chut (Ruc variety)+Marquesan,2807,-2.2466321758595287,0.10850359603000426,0,False
+far apart,Dehong+Lak+Tongan,4775,4.822415061931991,6.189369932096411,3,False
+far apart,Ingush+Tsimshian+Wa,3657,-3.7483346833955524,1.311708927134796,0,False
+far apart,Northern Haida+Páez+Tongan,3932,8.643000231010452,10.881461156706989,6,True
+far apart,Maori+Northern Haida+Udi,4494,-3.454670325573962,1.6434767369948078,1,False
+far apart,Bella Coola+Mosetén+Tsez (Mokok dialect),3255,8.246864843268964,11.146219875646931,4,True
+far apart,Bulang+Ingush+Tongan,4379,2.181266634765488,5.723197968033076,3,False
+far apart,Embera+Northern Haida+Sui,3288,-2.6560469694330324,1.0979289547450857,0,False
+far apart,Dargwa+Nuu-chah-nulth+Tehuelche,3475,-2.1739364637434755,1.9000772050728494,0,False
+far apart,Ingush+Siona+Tlingit,3944,-2.2778438726787495,1.283706444616347,0,False
+far apart,Aguaruna+Maori+Tsimshian,4196,0.6279837326934067,3.861334016120853,2,False
+far apart,Chut (Ruc variety)+Muisca+Tongan,2626,-1.560580398041035,0.3795337773996892,0,False
+far apart,Goajiro+Nuu-chah-nulth+Sui,3365,-3.176758061510661,0.5551764580471956,0,False
+far apart,Dehong+Mosetén+Tuamotuan,4056,-0.02329751603853003,1.6274452250708265,1,False
+far apart,Lak+Tuamotuan+Yagua,4626,-2.642390825624484,0.3595830412281634,0,False
+far apart,Rotuman+Sui+Tsimshian,3658,-3.188405342127174,0.893530925809535,0,False
+far apart,Dargwa+Karok+Mulam,3747,-6.324454803700217,-0.8211947670520683,0,False

@@ -3,6 +3,7 @@ python run_step3.py <runs> <out.csv>"""
 import os,sys; os.environ['OMP_NUM_THREADS']='1'
 import wordlists as WL, ancient, lostlang2 as L, lostlang3 as M, numpy as np, pandas as pd, multiprocessing as mp
 from sklearn.metrics import roc_auc_score as AUC
+from ranking import top_share
 NR,OUT=int(sys.argv[1]),sys.argv[2]; WL.VOW=set('aeiu')
 X={'Akkadian':ancient.akkadian(),'Sumerian':ancient.sumerian()[0]}; DON={'Akkadian':'Sumerian','Sumerian':'Akkadian'}
 def job(a):
@@ -10,7 +11,7 @@ def job(a):
     sp=L.Space(nc,nv); Tn,Gn=sp.enc(nat); T,G=sp.enc(W); _,zs=M.search(sp,Tn,Gn,T,G,True,sd,1); z1=zs[1]; o1,on=M.odds(nat,W,M.donors(z1),z1,nc,nv,sd) if z1.max() else (np.zeros((len(W),1)),np.zeros((len(nat),1))); o1,on=o1.max(1),on.max(1)
     simple=-L.score(L.native_model(sp,Tn,Gn,True,sd)[0],T)/(T>=0).sum(1); r=dict(language=l,share=sh,seed=sd,words=len(W),loans=int((y>0).sum()),found=k)
     for lim in (.10,.02): f=o1>np.quantile(on,1-lim); q=str(int(lim*100)); r.update({'flag'+q:int(f.sum()),'right'+q:int((f&(y>0)).sum())})
-    if sh: t=np.argsort(-o1)[:20]; u=np.argsort(-simple)[:20]; r.update(auc=AUC(y>0,o1),auc_simple=AUC(y>0,simple),top20=(y[t]>0).mean(),top20_simple=(y[u]>0).mean())
+    if sh: r.update(auc=AUC(y>0,o1),auc_simple=AUC(y>0,simple),top20=top_share(y,o1),top20_simple=top_share(y,simple))
     r.update(y=' '.join(map(str,y)),z=' '.join(map(str,z)),odds=' '.join(f'{v:.2f}' for v in o1),w=' '.join(wd)); return r
 if __name__=='__main__':
     for l in X:

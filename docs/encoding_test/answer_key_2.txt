@@ -1,0 +1,59 @@
+line	transliteration	gloss	sounds	encoding
+60	lag-bi	lag[clod (of earth)]	lagbi	☂0.25✚ 0.00:0.50○ ☂0.70▲ ☂0.00▲ 1.00:0.00○
+60	ha-ra-ri-ri	ri[impose]	harariri	☃0.70● 0.00:0.50○ ☂0.25✦ 0.00:0.50○ ☂0.25✦ 1.00:0.00○ ☂0.25✦ 1.00:0.00○
+61	ki-sahar	kisahar[soil deposit]	kisahar	☃0.70▲ 1.00:0.00○ ☃0.25● 0.00:0.50○ ☃0.70● 0.00:0.50○ ☂0.25✦
+61	us₂-bi	us[accompany]	usbi	1.00:1.00◉ ☃0.25● ☂0.00▲ 1.00:0.00○
+61	ab-sin₂	absin[furrow]	absin	0.00:0.50○ ☂0.00▲ ☃0.25● 1.00:0.00○ ☂0.25◆
+61	ha-ra-ni-ib-ra	rah[beat]	haranibra	☃0.70● 0.00:0.50○ ☂0.25✦ 0.00:0.50○ ☂0.25◆ 1.00:0.00○ ☂0.00▲ ☂0.25✦ 0.00:0.50○
+62	ki-sahar	kisahar[soil deposit]	kisahar	☃0.70▲ 1.00:0.00○ ☃0.25● 0.00:0.50○ ☃0.70● 0.00:0.50○ ☂0.25✦
+62	ka	kag[mouth]	ka	☃0.70▲ 0.00:0.50○
+62	tab-bi	tab[double]	tabi	☃0.25▲ 0.00:0.50○ ☂0.00▲ 1.00:0.00○
+62	ab-sin₂	absin[furrow]	absin	0.00:0.50○ ☂0.00▲ ☃0.25● 1.00:0.00○ ☂0.25◆
+62	ha-ra-sig-sig	sig[weak]	harasigsig	☃0.70● 0.00:0.50○ ☂0.25✦ 0.00:0.50○ ☃0.25● 1.00:0.00○ ☂0.70▲ ☃0.25● 1.00:0.00○ ☂0.70▲
+63	henbur₂-še₃	henbur[stalk]	henburše	☃0.70● 0.70:0.00○ ☂0.25◆ ☂0.00▲ 1.00:1.00◉ ☂0.25✦ ☃0.35● 0.70:0.00○
+63	a-ra-sag₉	sag[good]	arasag	0.00:0.50○ ☂0.25✦ 0.00:0.50○ ☃0.25● 0.00:0.50○ ☂0.70▲
+64	ud	ud[sun]	ud	1.00:1.00◉ ☂0.25▲
+64	henbur₂-e	henbur[stalk]	henbure	☃0.70● 0.70:0.00○ ☂0.25◆ ☂0.00▲ 1.00:1.00◉ ☂0.25✦ 0.70:0.00○
+64	ki	ki[place]	ki	☃0.70▲ 1.00:0.00○
+64	im-ma-ab-dar-ra-ta	dar[split]	imabdarata	1.00:0.00○ ☂0.00◆ 0.00:0.50○ ☂0.00▲ ☂0.25▲ 0.00:0.50○ ☂0.25✦ 0.00:0.50○ ☃0.25▲ 0.00:0.50○
+65	sizkur₂	siškur[prayer]	sizkur	☃0.25● 1.00:0.00○ ☂0.25● ☃0.70▲ 1.00:1.00◉ ☂0.25✦
+65	{d}nin-kilim-ke₄	niŋgilim[rodent]	ninkilimke	☂0.25◆ 1.00:0.00○ ☂0.25◆ ☃0.70▲ 1.00:0.00○ ☂0.25✚ 1.00:0.00○ ☂0.00◆ ☃0.70▲ 0.70:0.00○
+65	dug₄-ga-ab	dug[speak]	dugab	☂0.25▲ 1.00:1.00◉ ☂0.70▲ 0.00:0.50○ ☂0.00▲
+66	zu₂	zu[tooth]	zu	☂0.25● 1.00:1.00◉
+66	bir₅{mušen}-ra	bir[locust]	bira	☂0.00▲ 1.00:0.00○ ☂0.25✦ 0.00:0.50○
+66	bal-e-eb	bala[turn]	baleb	☂0.00▲ 0.00:0.50○ ☂0.25✚ 0.70:0.00○ ☂0.00▲
+67	ud	ud[sun]	ud	1.00:1.00◉ ☂0.25▲
+67	še	še[barley]	še	☃0.35● 0.70:0.00○
+67	ka	kag[mouth]	ka	☃0.70▲ 0.00:0.50○
+67	sal-la	sal[thin]	sala	☃0.25● 0.00:0.50○ ☂0.25✚ 0.00:0.50○
+67	ab-sin₂-na-ka	absin[furrow]	absinaka	0.00:0.50○ ☂0.00▲ ☃0.25● 1.00:0.00○ ☂0.25◆ 0.00:0.50○ ☃0.70▲ 0.00:0.50○
+67	a-ab-dirig	dirig[make more than]	abdirig	0.00:0.50○ ☂0.00▲ ☂0.25▲ 1.00:0.00○ ☂0.25✦ 1.00:0.00○ ☂0.70▲
+68	a	a[water]	a	0.00:0.50○
+68	numun	numun[seed]	numun	☂0.25◆ 1.00:1.00◉ ☂0.00◆ 1.00:1.00◉ ☂0.25◆
+68	saŋ-ŋa₂-ke₄	saŋ[head]	saŋake	☃0.25● 0.00:0.50○ ☂0.70◆ 0.00:0.50○ ☃0.70▲ 0.70:0.00○
+68	dug₄-ga-ab	dug[speak]	dugab	☂0.25▲ 1.00:1.00◉ ☂0.70▲ 0.00:0.50○ ☂0.00▲
+69	ud	ud[sun]	ud	1.00:1.00◉ ☂0.25▲
+69	še	še[barley]	še	☃0.35● 0.70:0.00○
+69	{gi}kid-ma₂-šag₄-ga-ba	kidmašagak[reed mat]	kidmašagaba	☃0.70▲ 1.00:0.00○ ☂0.25▲ ☂0.00◆ 0.00:0.50○ ☃0.35● 0.00:0.50○ ☂0.70▲ 0.00:0.50○ ☂0.00▲ 0.00:0.50○
+69	ab-gub-ba	gub[stand]	abguba	0.00:0.50○ ☂0.00▲ ☂0.70▲ 1.00:1.00◉ ☂0.00▲ 0.00:0.50○
+69	a	a[water]	a	0.00:0.50○
+69	dug₄-ga-ab	dug[speak]	dugab	☂0.25▲ 1.00:1.00◉ ☂0.70▲ 0.00:0.50○ ☂0.00▲
+70	še	še[barley]	še	☃0.35● 0.70:0.00○
+70	lillan-ba	lillan[ripe grain]	lillanba	☂0.25✚ 1.00:0.00○ ☂0.25✚ ☂0.25✚ 0.00:0.50○ ☂0.25◆ ☂0.00▲ 0.00:0.50○
+70	a	a[water]	a	0.00:0.50○
+70	dug₄-ga-ab	dug[speak]	dugab	☂0.25▲ 1.00:1.00◉ ☂0.70▲ 0.00:0.50○ ☂0.00▲
+71	ud	ud[sun]	ud	1.00:1.00◉ ☂0.25▲
+71	še	še[barley]	še	☃0.35● 0.70:0.00○
+71	luh-ha	luh[clean]	luha	☂0.25✚ 1.00:1.00◉ ☃0.70● 0.00:0.50○
+71	an-sud-a	sud[distant]	ansuda	0.00:0.50○ ☂0.25◆ ☃0.25● 1.00:1.00◉ ☂0.25▲ 0.00:0.50○
+71	a	a[water]	a	0.00:0.50○
+71	na-ab-be₂-en	e[speak]	naben	☂0.25◆ 0.00:0.50○ ☂0.00▲ 0.70:0.00○ ☂0.25◆
+71	sa-ma-na₂-aš	samana[mold]	samanaš	☃0.25● 0.00:0.50○ ☂0.00◆ 0.00:0.50○ ☂0.25◆ 0.00:0.50○ ☃0.35●
+71	ba-gig	gig[sick]	bagig	☂0.00▲ 0.00:0.50○ ☂0.70▲ 1.00:0.00○ ☂0.70▲
+72	ud	ud[sun]	ud	1.00:1.00◉ ☂0.25▲
+72	še	še[barley]	še	☃0.35● 0.70:0.00○
+72	bir	bir[scatter]	bir	☂0.00▲ 1.00:0.00○ ☂0.25✦
+72	ak-de₃	ak[do]	akde	0.00:0.50○ ☃0.70▲ ☂0.25▲ 0.70:0.00○
+72	a-ab-du₇-a	du[perfect]	abdua	0.00:0.50○ ☂0.00▲ ☂0.25▲ 1.00:1.00◉ 0.00:0.50○
+72	a	a[water]	a	0.00:0.50○
+72	dug₄-ga-ab	dug[speak]	dugab	☂0.25▲ 1.00:1.00◉ ☂0.70▲ 0.00:0.50○ ☂0.00▲

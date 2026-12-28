@@ -8,7 +8,9 @@ This project hides the origins of known loanwords and asks statistical methods t
 
 ## Several languages at once
 
-Tested with everything frozen, on languages the method had never seen. It was not told the hidden language or which words were loans.
+**Correction, 28 December 2026:** "found" below means at least two of the three languages share a source, not necessarily all three, and one language (Hausa, in 12 sets) was not new to the method. See section 9 of the report. A stricter test is running.
+
+Tested with everything frozen, on a second database. The method was not told the hidden language or which words were loans.
 
 | Question | Result |
 |---|---|

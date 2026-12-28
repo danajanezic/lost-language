@@ -2,7 +2,7 @@
 
 *Written with Claude, an AI model. Where the report describes a judgment or a sorting of words, Claude made it, not a specialist.*
 
-**Bottom line.** Comparing several unrelated languages works on modern loans; studying one language alone does not. When three unrelated languages all borrowed from the same hidden language, the method found the shared source in 57 of 60 sets of languages it had never seen, with 4 false alarms in 60 sets that were not supposed to share one. It was not told the hidden language or which words were native. It has been shown only for modern contact with many shared loans. With about 20 loans per language it usually fails (15 of 54 sets found), so it is not yet ready for the Indus Valley or for the words older than Sumerian.
+**Bottom line.** Comparing several unrelated languages works on modern loans; studying one language alone does not. When three unrelated languages all borrowed from the same hidden language, the method reported a shared source in 57 of 60 sets (see the correction in section 9: this shows that at least two of the three share one, and Hausa was not new to the method), with 4 false alarms in 60 sets that were not supposed to share one. It was not told the hidden language or which words were native. It has been shown only for modern contact with many shared loans. With about 20 loans per language it usually fails (15 of 54 sets found), so it is not yet ready for the Indus Valley or for the words older than Sumerian.
 
 Sections 1 to 7 cover the earlier approach, one language at a time. Section 8 explains why that approach has a ceiling. Section 9 covers the shared-source method.
 
@@ -168,6 +168,16 @@ The goals were written down before the first test. Version 1 was tested once wit
 New languages: 24 sets from Spanish America (21 found), 20 from the Russian sphere (20 found), 16 from the Arabic and Persian sphere (16 found), and 60 sets of far-apart languages as controls.
 
 **The fourth goal is only partly met.** With eight comparison languages instead of three, and nothing else changed, the average over all 42 languages was 14.9, just short of 15. Some of these languages have almost no Spanish loans, so 15 cannot be reached (Tehuelche 2, Goajiro 5, Trumai 0). For the 32 languages that a dictionary count made before the test had shown to have at least 10 Spanish-like words, or that belong to the Russian sphere, the average was 16.7, and 25 of 32 reached 15. That cut-off, and the change to eight languages, were chosen after seeing the three-language result.
+
+### Correction, 28 December 2026: what "found" means, and Hausa
+
+[Issue #2](https://github.com/danajanezic/lost-language/issues/2) asked whether every language in a set supports the shared source, or whether one strong pair can carry the rest. One strong pair can.
+
+- **"Found" means that at least two of the three languages share a source.** In a check on the first database, two languages kept their loans and the third kept only native words. The rule still reported a shared source in 68% of those sets. So 57 of 60 does not show that all three languages borrowed from one source. In 4 of the 57 found sets, one language had fewer than 3 links. In Cofán + Tehuelche + Yagua, Tehuelche had none. In 7 found sets, no word group spans all three languages.
+- **Hausa was not new to the method.** In 12 of the 16 Arabic-sphere sets, the script used the Hausa word list of the first database, which the method had learned from, instead of the list in the new database. The claim that all languages were unseen is wrong for those sets.
+- **Meaning alone does better than this report implied.** On the first database, ranking an unused language's words only by how often their meaning is borrowed puts 11.9 real loans in the top 20 on average. Scores for goal 4 should be read against that, not against zero.
+
+A new test with a stricter rule (every language must have support), the right Hausa list, one model that leaves out all target donors, and languages not used before is running. Its goals were fixed beforehand in `src/run_confirm4.py`.
 
 ### What the numbers do not show
 

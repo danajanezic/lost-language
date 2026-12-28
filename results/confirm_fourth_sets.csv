@@ -1,0 +1,571 @@
+part,sphere,langs,k,meaning_scores,z,weakest_language,supported,found_pooled,found,least_donor_like
+eight,few loans,Aguaruna+Chiriguano+Cofán+Tacana+Trinitario+Tuyuca+Waorani+Yagua,8,clean,110.73058934404582,15.865179946321982,8,True,True,-1
+eight,few loans,Aguaruna+Chiriguano+Cofán+Tacana+Trinitario+Tuyuca+Waorani+Yagua,8,earlier,112.22035833749126,17.154841679286264,8,True,True,-1
+eight,few loans,Aguaruna+Chiriguano+Cofán+Tacana+Trinitario+Tuyuca+Waorani+Yagua,8,none,95.06128852222008,12.880584777366645,7,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Colorado+Epena+Ignaciano+Seri+Siona+Yagua,8,clean,71.91847031815982,6.4329199052124055,7,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Colorado+Epena+Ignaciano+Seri+Siona+Yagua,8,earlier,73.98043947901702,6.283009672998268,7,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Colorado+Epena+Ignaciano+Seri+Siona+Yagua,8,none,54.771814202077174,5.252339984353823,6,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Epena+Guaraní+Seri+Shipibo-Conibo+Trinitario+Waorani,8,clean,41.514203318595946,7.202465653340401,5,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Epena+Guaraní+Seri+Shipibo-Conibo+Trinitario+Waorani,8,earlier,41.492014940791776,7.69841908957879,5,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Epena+Guaraní+Seri+Shipibo-Conibo+Trinitario+Waorani,8,none,33.349670935623756,5.602931792582163,5,True,True,-1
+eight,few loans,Aguaruna+Cavineña+Cayuvava+Chiriguano+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Shipibo-Conibo+Waorani,8,clean,55.0021013233717,6.523931315613124,5,True,True,-1
+eight,few loans,Aguaruna+Cavineña+Cayuvava+Chiriguano+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Shipibo-Conibo+Waorani,8,earlier,56.816769137961735,6.820362628239894,5,True,True,-1
+eight,few loans,Aguaruna+Cavineña+Cayuvava+Chiriguano+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Shipibo-Conibo+Waorani,8,none,47.584132161331965,4.329598038504293,5,True,True,-1
+eight,few loans,Cofán+Colorado+Embera+Guaraní+Puinave+Seri+Waorani+Yagua,8,clean,81.25958110276319,11.763899504455237,7,True,True,-1
+eight,few loans,Cofán+Colorado+Embera+Guaraní+Puinave+Seri+Waorani+Yagua,8,earlier,83.89391914658425,11.685304830758124,7,True,True,-1
+eight,few loans,Cofán+Colorado+Embera+Guaraní+Puinave+Seri+Waorani+Yagua,8,none,66.92646216320765,9.057077994836114,6,True,True,-1
+eight,few loans,Chiriguano+Cofán+Epena+Mocoví+Panare+Shipibo-Conibo+Tuyuca+Waorani,8,clean,98.58344388493725,16.434992934595705,8,True,True,-1
+eight,few loans,Chiriguano+Cofán+Epena+Mocoví+Panare+Shipibo-Conibo+Tuyuca+Waorani,8,earlier,98.02410470355618,16.915546219766817,8,True,True,-1
+eight,few loans,Chiriguano+Cofán+Epena+Mocoví+Panare+Shipibo-Conibo+Tuyuca+Waorani,8,none,82.45608148833601,11.387309238423331,7,True,True,-1
+eight,few loans,Aguaruna+Cayuvava+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Puinave+Seri+Yagua+Yaminahua,8,clean,55.74849631147042,6.391816342845779,5,True,True,-1
+eight,few loans,Aguaruna+Cayuvava+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Puinave+Seri+Yagua+Yaminahua,8,earlier,58.10571365705687,6.597342642814736,5,True,True,-1
+eight,few loans,Aguaruna+Cayuvava+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Puinave+Seri+Yagua+Yaminahua,8,none,40.181954686213764,4.220610706706151,5,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Catuquina+Cayuvava+Cofán+Guaraní+Ignaciano+Siona,8,clean,65.72920209430288,13.073827451892512,7,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Catuquina+Cayuvava+Cofán+Guaraní+Ignaciano+Siona,8,earlier,66.65777921827734,13.433170393343346,7,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Catuquina+Cayuvava+Cofán+Guaraní+Ignaciano+Siona,8,none,54.93818161561928,9.851627676647372,7,True,True,-1
+eight,few loans,Ayoreo+Colorado+Guaraní+Mocoví+Panare+Puinave+Siona+Yagua,8,clean,80.10809840084912,14.537760437227902,7,True,True,-1
+eight,few loans,Ayoreo+Colorado+Guaraní+Mocoví+Panare+Puinave+Siona+Yagua,8,earlier,81.1666317457959,14.606917101378997,7,True,True,-1
+eight,few loans,Ayoreo+Colorado+Guaraní+Mocoví+Panare+Puinave+Siona+Yagua,8,none,58.814855466054084,9.409154354470264,6,True,True,-1
+eight,few loans,Ayoreo+Chiriguano+Embera+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Seri+Waorani+Yagua,8,clean,30.861662746110717,7.757935115532254,5,True,True,-1
+eight,few loans,Ayoreo+Chiriguano+Embera+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Seri+Waorani+Yagua,8,earlier,32.72803560163582,8.450683007640155,5,True,True,-1
+eight,few loans,Ayoreo+Chiriguano+Embera+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Seri+Waorani+Yagua,8,none,21.56282199250956,5.217568854729145,4,True,True,-1
+eight,few loans,Aguaruna+Chiriguano+Epena+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Seri+Tacana+Trinitario,8,clean,44.13701974077242,9.97098623765948,5,True,True,-1
+eight,few loans,Aguaruna+Chiriguano+Epena+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Seri+Tacana+Trinitario,8,earlier,46.0234387541699,10.49571888638456,6,True,True,-1
+eight,few loans,Aguaruna+Chiriguano+Epena+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Seri+Tacana+Trinitario,8,none,31.958340374825593,7.467795153353299,5,True,True,-1
+eight,few loans,Aguaruna+Catuquina+Cayuvava+Guaraní+Pilagá+Seri+Siona+Yagua,8,clean,35.76407161710061,6.88657177251221,6,True,True,-1
+eight,few loans,Aguaruna+Catuquina+Cayuvava+Guaraní+Pilagá+Seri+Siona+Yagua,8,earlier,37.667657664080366,6.8367879146615005,7,True,True,-1
+eight,few loans,Aguaruna+Catuquina+Cayuvava+Guaraní+Pilagá+Seri+Siona+Yagua,8,none,29.11854995235774,4.650441599551088,6,True,True,-1
+eight,few loans,Aguaruna+Cayuvava+Cofán+Mocoví+Seri+Tacana+Waorani+Yaminahua,8,clean,62.18520185984284,7.610240797761267,6,True,True,-1
+eight,few loans,Aguaruna+Cayuvava+Cofán+Mocoví+Seri+Tacana+Waorani+Yaminahua,8,earlier,64.66154418992821,7.480261608655935,6,True,True,-1
+eight,few loans,Aguaruna+Cayuvava+Cofán+Mocoví+Seri+Tacana+Waorani+Yaminahua,8,none,51.42839072906365,5.236237179863387,6,True,True,-1
+eight,few loans,Aguaruna+Chiriguano+Ignaciano+Panare+Seri+Tacana+Waorani+Yaminahua,8,clean,68.63538593440093,11.198675198719318,6,True,True,-1
+eight,few loans,Aguaruna+Chiriguano+Ignaciano+Panare+Seri+Tacana+Waorani+Yaminahua,8,earlier,70.61062016908095,11.10102392767715,7,True,True,-1
+eight,few loans,Aguaruna+Chiriguano+Ignaciano+Panare+Seri+Tacana+Waorani+Yaminahua,8,none,60.03577514636768,8.291569473624534,6,True,True,-1
+eight,few loans,Ayoreo+Colorado+Embera+Pilagá+Seri+Siona+Tacana+Yaminahua,8,clean,113.37915720822357,10.472488203291325,7,True,True,-1
+eight,few loans,Ayoreo+Colorado+Embera+Pilagá+Seri+Siona+Tacana+Yaminahua,8,earlier,117.52347622267963,10.300531267272094,7,True,True,-1
+eight,few loans,Ayoreo+Colorado+Embera+Pilagá+Seri+Siona+Tacana+Yaminahua,8,none,99.8816316114968,5.845817555298773,5,True,True,-1
+eight,few loans,Aguaruna+Catuquina+Epena+Ignaciano+Seri+Siona+Waorani+Yagua,8,clean,55.30658186708062,6.6808332636465675,6,True,True,-1
+eight,few loans,Aguaruna+Catuquina+Epena+Ignaciano+Seri+Siona+Waorani+Yagua,8,earlier,57.8850733264466,6.4715336602889435,6,True,True,-1
+eight,few loans,Aguaruna+Catuquina+Epena+Ignaciano+Seri+Siona+Waorani+Yagua,8,none,44.30891147233955,5.4414983237432635,6,True,True,-1
+eight,few loans,Cayuvava+Chiriguano+Nahuatl (Sierra de Zacapoaxtla variety)+Pilagá+Puinave+Seri+Tuyuca+Waorani,8,clean,33.51600605668269,9.727283324618568,4,True,True,-1
+eight,few loans,Cayuvava+Chiriguano+Nahuatl (Sierra de Zacapoaxtla variety)+Pilagá+Puinave+Seri+Tuyuca+Waorani,8,earlier,35.27845015996359,10.147901386577303,4,True,True,-1
+eight,few loans,Cayuvava+Chiriguano+Nahuatl (Sierra de Zacapoaxtla variety)+Pilagá+Puinave+Seri+Tuyuca+Waorani,8,none,23.459491480073833,6.543957176051807,3,True,False,-1
+eight,few loans,Ayoreo+Cayuvava+Mocoví+Panare+Puinave+Seri+Yagua+Yaminahua,8,clean,58.31597593634355,10.731783603275966,5,True,True,-1
+eight,few loans,Ayoreo+Cayuvava+Mocoví+Panare+Puinave+Seri+Yagua+Yaminahua,8,earlier,58.91008973722552,11.190400139259907,6,True,True,-1
+eight,few loans,Ayoreo+Cayuvava+Mocoví+Panare+Puinave+Seri+Yagua+Yaminahua,8,none,46.21868578340231,5.850271330699202,5,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Cavineña+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Puinave+Seri+Waorani,8,clean,25.6752391335495,5.950064183901629,3,True,False,-1
+eight,few loans,Aguaruna+Ayoreo+Cavineña+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Puinave+Seri+Waorani,8,earlier,26.92593036813461,6.356552834112797,4,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Cavineña+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Puinave+Seri+Waorani,8,none,18.271423933743563,4.395394909655598,2,True,False,-1
+eight,few loans,Aguaruna+Ayoreo+Cayuvava+Embera+Ignaciano+Puinave+Waorani+Yagua,8,clean,60.43627552461564,12.024485988566271,6,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Cayuvava+Embera+Ignaciano+Puinave+Waorani+Yagua,8,earlier,63.29705458854459,12.4113558700852,6,True,True,-1
+eight,few loans,Aguaruna+Ayoreo+Cayuvava+Embera+Ignaciano+Puinave+Waorani+Yagua,8,none,45.805225985927684,8.034524311602626,5,True,True,-1
+eight,far apart,Aghul+Bella Coola+Lakkia+Nuu-chah-nulth+Nyakur+Tlingit+Tuamotuan+Yagán,8,clean,7.183690183369038,1.838185561454098,0,False,False,-1
+eight,far apart,Aghul+Bella Coola+Lakkia+Nuu-chah-nulth+Nyakur+Tlingit+Tuamotuan+Yagán,8,earlier,7.235148016785571,1.7899390489509797,0,False,False,-1
+eight,far apart,Aghul+Bella Coola+Lakkia+Nuu-chah-nulth+Nyakur+Tlingit+Tuamotuan+Yagán,8,none,6.445634867412187,1.7013407329536891,0,False,False,-1
+eight,far apart,Aghul+Bella Coola+Mang Ch+Nivaclé+Northern Haida+Rapa Nui+Southern Kam+Tlingit,8,clean,17.221444877842295,-1.0328111516290392,2,True,False,-1
+eight,far apart,Aghul+Bella Coola+Mang Ch+Nivaclé+Northern Haida+Rapa Nui+Southern Kam+Tlingit,8,earlier,18.263099964139357,-1.0693892567543146,2,True,False,-1
+eight,far apart,Aghul+Bella Coola+Mang Ch+Nivaclé+Northern Haida+Rapa Nui+Southern Kam+Tlingit,8,none,14.06804828657118,-0.6803404652309422,2,True,False,-1
+eight,far apart,Aghul+Karok+Kunza+Lakkia+Maori+Nuu-chah-nulth+Nyakur+Tsimshian,8,clean,5.059820853223645,0.15700762695857545,0,False,False,-1
+eight,far apart,Aghul+Karok+Kunza+Lakkia+Maori+Nuu-chah-nulth+Nyakur+Tsimshian,8,earlier,4.892052883545096,0.09678596737328651,0,False,False,-1
+eight,far apart,Aghul+Karok+Kunza+Lakkia+Maori+Nuu-chah-nulth+Nyakur+Tsimshian,8,none,4.3798329198590915,0.5848678575329264,0,False,False,-1
+eight,far apart,Akhvakh (Northern dialect)+Ayoreo+Hlai (Baoting variety)+Karok+Northern Haida+Nyakur+Tuamotuan+Zuni,8,clean,1.924557791753845,0.35435912862891317,0,False,False,-1
+eight,far apart,Akhvakh (Northern dialect)+Ayoreo+Hlai (Baoting variety)+Karok+Northern Haida+Nyakur+Tuamotuan+Zuni,8,earlier,1.8187330315523935,0.23990442176262886,0,False,False,-1
+eight,far apart,Akhvakh (Northern dialect)+Ayoreo+Hlai (Baoting variety)+Karok+Northern Haida+Nyakur+Tuamotuan+Zuni,8,none,2.1564200331657037,0.2647100861129828,0,False,False,-1
+eight,far apart,Akhvakh (Northern dialect)+Bella Coola+Lakkia+Mang Ch+Marquesan+Qawasqar+Tlingit+Zuni,8,clean,14.921853525923417,-0.20841549593012662,2,True,False,-1
+eight,far apart,Akhvakh (Northern dialect)+Bella Coola+Lakkia+Mang Ch+Marquesan+Qawasqar+Tlingit+Zuni,8,earlier,14.82297778191323,-0.07158568552805751,2,True,False,-1
+eight,far apart,Akhvakh (Northern dialect)+Bella Coola+Lakkia+Mang Ch+Marquesan+Qawasqar+Tlingit+Zuni,8,none,12.827548797981555,0.04413136175661531,2,True,False,-1
+eight,far apart,Akhvakh (Northern dialect)+Epena+Nuu-chah-nulth+Phong+Southern Kam+Tongan+Tsimshian+Zuni,8,clean,13.535161535920668,1.4026891429817478,0,True,False,-1
+eight,far apart,Akhvakh (Northern dialect)+Epena+Nuu-chah-nulth+Phong+Southern Kam+Tongan+Tsimshian+Zuni,8,earlier,13.769808421285987,1.157328060565846,0,True,False,-1
+eight,far apart,Akhvakh (Northern dialect)+Epena+Nuu-chah-nulth+Phong+Southern Kam+Tongan+Tsimshian+Zuni,8,none,11.043985506847688,0.8951779659388652,0,True,False,-1
+eight,far apart,Andi+Bella Coola+Cashibo+Lakkia+Nyakur+Tsimshian+Tuamotuan+Zuni,8,clean,3.1387231756844263,-0.30348373010894003,0,False,False,-1
+eight,far apart,Andi+Bella Coola+Cashibo+Lakkia+Nyakur+Tsimshian+Tuamotuan+Zuni,8,earlier,3.0413536281612936,-0.30501618741279635,0,False,False,-1
+eight,far apart,Andi+Bella Coola+Cashibo+Lakkia+Nyakur+Tsimshian+Tuamotuan+Zuni,8,none,3.098206972190763,0.07996379497080935,0,False,False,-1
+eight,far apart,Andi+Bella Coola+Catuquina+Lakkia+Northern Haida+Nuu-chah-nulth+Nyakur+Tuamotuan,8,clean,4.980021492312836,0.1703860151251897,0,False,False,-1
+eight,far apart,Andi+Bella Coola+Catuquina+Lakkia+Northern Haida+Nuu-chah-nulth+Nyakur+Tuamotuan,8,earlier,4.798957315995318,0.0749224516716311,0,False,False,-1
+eight,far apart,Andi+Bella Coola+Catuquina+Lakkia+Northern Haida+Nuu-chah-nulth+Nyakur+Tuamotuan,8,none,4.485426785580238,1.2746693949498535,0,False,False,-1
+eight,far apart,Andi+Bella Coola+Lakkia+Mlabri+Nuu-chah-nulth+Puinave+Rapa Nui+Tsimshian,8,clean,8.746315956215815,1.3882907517584613,0,False,False,-1
+eight,far apart,Andi+Bella Coola+Lakkia+Mlabri+Nuu-chah-nulth+Puinave+Rapa Nui+Tsimshian,8,earlier,8.562706610626606,1.2647527637065532,0,False,False,-1
+eight,far apart,Andi+Bella Coola+Lakkia+Mlabri+Nuu-chah-nulth+Puinave+Rapa Nui+Tsimshian,8,none,7.906773267055957,1.2044942126227765,0,False,False,-1
+eight,far apart,Andi+Karok+Maori+Nahuatl (Sierra de Zacapoaxtla variety)+Nuu-chah-nulth+Nyakur+Qau Kelao+Tsimshian,8,clean,6.473874858827808,1.6807167724059886,0,False,False,-1
+eight,far apart,Andi+Karok+Maori+Nahuatl (Sierra de Zacapoaxtla variety)+Nuu-chah-nulth+Nyakur+Qau Kelao+Tsimshian,8,earlier,6.361670944251,1.6256895164211285,0,False,False,-1
+eight,far apart,Andi+Karok+Maori+Nahuatl (Sierra de Zacapoaxtla variety)+Nuu-chah-nulth+Nyakur+Qau Kelao+Tsimshian,8,none,4.917818685783436,1.0142849327524688,0,False,False,-1
+eight,far apart,Andi+Marquesan+Nuu-chah-nulth+Nyakur+Qau Kelao+Sanapaná (Enlhet dialect)+Tsimshian+Zuni,8,clean,6.0839259907535315,0.659219839674762,0,False,False,-1
+eight,far apart,Andi+Marquesan+Nuu-chah-nulth+Nyakur+Qau Kelao+Sanapaná (Enlhet dialect)+Tsimshian+Zuni,8,earlier,5.812694429774815,0.7086661115974876,0,False,False,-1
+eight,far apart,Andi+Marquesan+Nuu-chah-nulth+Nyakur+Qau Kelao+Sanapaná (Enlhet dialect)+Tsimshian+Zuni,8,none,4.474247367316294,0.40244108903137643,0,False,False,-1
+eight,far apart,Araona+Bella Coola+Budukh+Karok+Nyakur+Rapa Nui+Southern Kam+Tsimshian,8,clean,6.234946385191961,1.613883725570167,0,False,False,-1
+eight,far apart,Araona+Bella Coola+Budukh+Karok+Nyakur+Rapa Nui+Southern Kam+Tsimshian,8,earlier,6.026666621820995,1.5799858250429715,0,False,False,-1
+eight,far apart,Araona+Bella Coola+Budukh+Karok+Nyakur+Rapa Nui+Southern Kam+Tsimshian,8,none,5.8612997131066855,0.98097285747978,0,False,False,-1
+eight,far apart,Bagvalal+Colorado+Karok+Mang Ch+Rotuman+Southern Kam+Tlingit+Tsimshian,8,clean,21.029733837228182,0.834085560847784,2,True,False,-1
+eight,far apart,Bagvalal+Colorado+Karok+Mang Ch+Rotuman+Southern Kam+Tlingit+Tsimshian,8,earlier,20.86842773553627,0.8044086685530987,2,True,False,-1
+eight,far apart,Bagvalal+Colorado+Karok+Mang Ch+Rotuman+Southern Kam+Tlingit+Tsimshian,8,none,18.037863989973665,0.934047141977487,2,True,False,-1
+eight,far apart,Bagvalal+Karok+Nuu-chah-nulth+Phong+Qau Kelao+Rotuman+Tsimshian+Yagán,8,clean,14.761042290123452,3.0329223396776417,0,True,False,-1
+eight,far apart,Bagvalal+Karok+Nuu-chah-nulth+Phong+Qau Kelao+Rotuman+Tsimshian+Yagán,8,earlier,14.43195471328824,2.925024859984144,0,True,False,-1
+eight,far apart,Bagvalal+Karok+Nuu-chah-nulth+Phong+Qau Kelao+Rotuman+Tsimshian+Yagán,8,none,10.41905277636545,2.2301142344243052,0,True,False,-1
+eight,far apart,Bella Coola+Botlikh+Chatino (Zacatepec variety)+Hlai (Baoting variety)+Mlabri+Northern Haida+Nuu-chah-nulth+Rapa Nui,8,clean,8.57243923094485,-0.9043721062700968,0,False,False,-1
+eight,far apart,Bella Coola+Botlikh+Chatino (Zacatepec variety)+Hlai (Baoting variety)+Mlabri+Northern Haida+Nuu-chah-nulth+Rapa Nui,8,earlier,8.69223527128635,-1.028120330054635,0,False,False,-1
+eight,far apart,Bella Coola+Botlikh+Chatino (Zacatepec variety)+Hlai (Baoting variety)+Mlabri+Northern Haida+Nuu-chah-nulth+Rapa Nui,8,none,6.442296878083908,-0.6991662346003814,0,False,False,-1
+eight,far apart,Bella Coola+Budukh+Chiriguano+Mang Ch+Nuu-chah-nulth+Rotuman+Southern Kam+Zuni,8,clean,21.308001331323382,-0.27436952255538166,2,True,False,-1
+eight,far apart,Bella Coola+Budukh+Chiriguano+Mang Ch+Nuu-chah-nulth+Rotuman+Southern Kam+Zuni,8,earlier,21.945532210989835,-0.2572695761158907,2,True,False,-1
+eight,far apart,Bella Coola+Budukh+Chiriguano+Mang Ch+Nuu-chah-nulth+Rotuman+Southern Kam+Zuni,8,none,16.7161167424492,-0.18011836799424968,2,True,False,-1
+eight,far apart,Bella Coola+Catuquina+Hlai (Baoting variety)+Kryz+Mang Ch+Northern Haida+Nuu-chah-nulth+Tongan,8,clean,9.641100468358681,0.9616269513206194,0,False,False,-1
+eight,far apart,Bella Coola+Catuquina+Hlai (Baoting variety)+Kryz+Mang Ch+Northern Haida+Nuu-chah-nulth+Tongan,8,earlier,9.899923658216537,0.7459503728820646,0,True,False,-1
+eight,far apart,Bella Coola+Catuquina+Hlai (Baoting variety)+Kryz+Mang Ch+Northern Haida+Nuu-chah-nulth+Tongan,8,none,6.956873247221583,0.6096910468007689,0,False,False,-1
+eight,far apart,Bella Coola+Cavineña+Karok+Mang Ch+Nuu-chah-nulth+Rotuman+Rutul+Southern Kam,8,clean,25.867577693285014,1.8748579034446835,2,True,False,-1
+eight,far apart,Bella Coola+Cavineña+Karok+Mang Ch+Nuu-chah-nulth+Rotuman+Rutul+Southern Kam,8,earlier,27.13613336184923,1.961341059648492,2,True,False,-1
+eight,far apart,Bella Coola+Cavineña+Karok+Mang Ch+Nuu-chah-nulth+Rotuman+Rutul+Southern Kam,8,none,20.629609277850125,1.889974309961132,2,True,False,-1
+eight,far apart,Bella Coola+Chamalal+Gününa Küne+Karok+Maori+Phong+Qau Kelao+Tlingit,8,clean,4.625616998178344,-0.537624108890957,0,False,False,-1
+eight,far apart,Bella Coola+Chamalal+Gününa Küne+Karok+Maori+Phong+Qau Kelao+Tlingit,8,earlier,4.4610335307080256,-0.39801789840739293,0,False,False,-1
+eight,far apart,Bella Coola+Chamalal+Gününa Küne+Karok+Maori+Phong+Qau Kelao+Tlingit,8,none,3.5644429868283076,-0.7073765152710693,0,False,False,-1
+eight,far apart,Bella Coola+Chamalal+Mang Ch+Nuu-chah-nulth+Sirionó+Southern Kam+Tongan+Zuni,8,clean,20.533426426979776,0.989497927701636,2,True,False,-1
+eight,far apart,Bella Coola+Chamalal+Mang Ch+Nuu-chah-nulth+Sirionó+Southern Kam+Tongan+Zuni,8,earlier,20.829989534015557,0.8191294160687924,2,True,False,-1
+eight,far apart,Bella Coola+Chamalal+Mang Ch+Nuu-chah-nulth+Sirionó+Southern Kam+Tongan+Zuni,8,none,16.520821521719483,0.7324891706294114,2,True,False,-1
+eight,far apart,Bella Coola+Chatino (Zacatepec variety)+Hlai (Baoting variety)+Karata+Mlabri+Northern Haida+Rapa Nui+Tlingit,8,clean,8.693940626368102,0.47920588388196794,0,False,False,-1
+eight,far apart,Bella Coola+Chatino (Zacatepec variety)+Hlai (Baoting variety)+Karata+Mlabri+Northern Haida+Rapa Nui+Tlingit,8,earlier,8.742030811682724,0.5125638028588249,0,False,False,-1
+eight,far apart,Bella Coola+Chatino (Zacatepec variety)+Hlai (Baoting variety)+Karata+Mlabri+Northern Haida+Rapa Nui+Tlingit,8,none,7.303714902197018,-0.04395814734163128,0,False,False,-1
+eight,far apart,Bella Coola+Chatino (Zacatepec variety)+Mang Ch+Maori+Qau Kelao+Rutul+Tlingit+Zuni,8,clean,8.534409610564913,-0.9876669542111869,0,False,False,-1
+eight,far apart,Bella Coola+Chatino (Zacatepec variety)+Mang Ch+Maori+Qau Kelao+Rutul+Tlingit+Zuni,8,earlier,8.819604738213137,-0.9304933603482983,0,False,False,-1
+eight,far apart,Bella Coola+Chatino (Zacatepec variety)+Mang Ch+Maori+Qau Kelao+Rutul+Tlingit+Zuni,8,none,7.4932887832807,-0.8090904758938783,0,False,False,-1
+eight,far apart,Bella Coola+Chorote+Hunzib+Lakkia+Phong+Rapa Nui+Tlingit+Tsimshian,8,clean,4.22234890330909,-0.12491022579618125,0,False,False,-1
+eight,far apart,Bella Coola+Chorote+Hunzib+Lakkia+Phong+Rapa Nui+Tlingit+Tsimshian,8,earlier,4.709251215878418,0.07793995818074381,0,False,False,-1
+eight,far apart,Bella Coola+Chorote+Hunzib+Lakkia+Phong+Rapa Nui+Tlingit+Tsimshian,8,none,3.636496863264453,0.06581910980437468,0,False,False,-1
+eight,far apart,Bella Coola+Chácobo+Hlai (Baoting variety)+Karok+Khinalug+Mlabri+Rotuman+Tsimshian,8,clean,7.436117943132408,-0.42148426134815065,0,False,False,-1
+eight,far apart,Bella Coola+Chácobo+Hlai (Baoting variety)+Karok+Khinalug+Mlabri+Rotuman+Tsimshian,8,earlier,7.485555568462554,-0.45301542886677026,0,False,False,-1
+eight,far apart,Bella Coola+Chácobo+Hlai (Baoting variety)+Karok+Khinalug+Mlabri+Rotuman+Tsimshian,8,none,5.48809413875892,-0.4564987382536865,0,False,False,-1
+eight,far apart,Bella Coola+Colorado+Hlai (Baoting variety)+Karok+Maori+Nyakur+Tindi+Zuni,8,clean,7.421185061901765,2.5117564528603675,0,False,False,-1
+eight,far apart,Bella Coola+Colorado+Hlai (Baoting variety)+Karok+Maori+Nyakur+Tindi+Zuni,8,earlier,7.361065540329755,2.6262591066743224,0,False,False,-1
+eight,far apart,Bella Coola+Colorado+Hlai (Baoting variety)+Karok+Maori+Nyakur+Tindi+Zuni,8,none,6.467610684915487,2.018171823699466,0,False,False,-1
+eight,far apart,Bella Coola+Hunzib+Lakkia+Mang Ch+Nivaclé+Nuu-chah-nulth+Rotuman+Tsimshian,8,clean,12.944243870639388,0.16807404121915004,2,True,False,-1
+eight,far apart,Bella Coola+Hunzib+Lakkia+Mang Ch+Nivaclé+Nuu-chah-nulth+Rotuman+Tsimshian,8,earlier,13.075710473655057,0.18302644524661518,2,True,False,-1
+eight,far apart,Bella Coola+Hunzib+Lakkia+Mang Ch+Nivaclé+Nuu-chah-nulth+Rotuman+Tsimshian,8,none,11.584422086752118,0.33047577962800606,1,True,False,-1
+eight,far apart,Bella Coola+Karok+Kunza+Mlabri+Northern Haida+Southern Kam+Tindi+Tongan,8,clean,10.42515122705606,2.1636872413667207,0,True,False,-1
+eight,far apart,Bella Coola+Karok+Kunza+Mlabri+Northern Haida+Southern Kam+Tindi+Tongan,8,earlier,10.616541187592416,2.2182709600416604,0,True,False,-1
+eight,far apart,Bella Coola+Karok+Kunza+Mlabri+Northern Haida+Southern Kam+Tindi+Tongan,8,none,7.968336310021926,1.5268405161838512,0,False,False,-1
+eight,far apart,Botlikh+Mang Ch+Northern Haida+Nuu-chah-nulth+Qau Kelao+Sanapaná (Enlhet dialect)+Tongan+Tsimshian,8,clean,14.367235772906694,1.590033476889366,0,True,False,-1
+eight,far apart,Botlikh+Mang Ch+Northern Haida+Nuu-chah-nulth+Qau Kelao+Sanapaná (Enlhet dialect)+Tongan+Tsimshian,8,earlier,14.341396773262984,1.2778066856248718,0,True,False,-1
+eight,far apart,Botlikh+Mang Ch+Northern Haida+Nuu-chah-nulth+Qau Kelao+Sanapaná (Enlhet dialect)+Tongan+Tsimshian,8,none,12.162772813892426,1.1280045120715128,0,True,False,-1
+eight,far apart,Catuquina+Mang Ch+Marquesan+Northern Haida+Nuu-chah-nulth+Southern Kam+Tindi+Tlingit,8,clean,18.22675300804509,1.2979330576762949,2,True,False,-1
+eight,far apart,Catuquina+Mang Ch+Marquesan+Northern Haida+Nuu-chah-nulth+Southern Kam+Tindi+Tlingit,8,earlier,19.36624690971827,1.375550506919908,2,True,False,-1
+eight,far apart,Catuquina+Mang Ch+Marquesan+Northern Haida+Nuu-chah-nulth+Southern Kam+Tindi+Tlingit,8,none,15.53406526732956,1.6308611850600334,2,True,False,-1
+eight,far apart,Chamalal+Karok+Mang Ch+Puinave+Rapa Nui+Southern Kam+Tlingit+Zuni,8,clean,22.612703451934106,-0.42941236566945984,2,True,False,-1
+eight,far apart,Chamalal+Karok+Mang Ch+Puinave+Rapa Nui+Southern Kam+Tlingit+Zuni,8,earlier,23.698932035374366,-0.33394783061291883,2,True,False,-1
+eight,far apart,Chamalal+Karok+Mang Ch+Puinave+Rapa Nui+Southern Kam+Tlingit+Zuni,8,none,18.555518865313605,-0.43225404515937227,2,True,False,-1
+eight,far apart,Chamalal+Mang Ch+Marquesan+Northern Haida+Pilagá+Qau Kelao+Tsimshian+Zuni,8,clean,9.40375562290831,1.0365180648051406,0,False,False,-1
+eight,far apart,Chamalal+Mang Ch+Marquesan+Northern Haida+Pilagá+Qau Kelao+Tsimshian+Zuni,8,earlier,9.831201423191567,1.2287002277539036,0,True,False,-1
+eight,far apart,Chamalal+Mang Ch+Marquesan+Northern Haida+Pilagá+Qau Kelao+Tsimshian+Zuni,8,none,8.33038931156804,1.349741491668445,0,False,False,-1
+eight,far apart,Chatino (Zacatepec variety)+Karok+Lakkia+Mang Ch+Northern Haida+Tsakhur+Tuamotuan+Zuni,8,clean,14.326310292541091,1.0814060254344382,2,True,False,-1
+eight,far apart,Chatino (Zacatepec variety)+Karok+Lakkia+Mang Ch+Northern Haida+Tsakhur+Tuamotuan+Zuni,8,earlier,14.529719811752798,1.0321026632891908,2,True,False,-1
+eight,far apart,Chatino (Zacatepec variety)+Karok+Lakkia+Mang Ch+Northern Haida+Tsakhur+Tuamotuan+Zuni,8,none,11.95527556544638,1.3061283273915851,2,True,False,-1
+eight,far apart,Chorote+Mang Ch+Nuu-chah-nulth+Southern Kam+Tindi+Tlingit+Tongan+Tsimshian,8,clean,21.995516716518615,1.4916395590841114,2,True,False,-1
+eight,far apart,Chorote+Mang Ch+Nuu-chah-nulth+Southern Kam+Tindi+Tlingit+Tongan+Tsimshian,8,earlier,22.347689368579996,1.5163053010193592,2,True,False,-1
+eight,far apart,Chorote+Mang Ch+Nuu-chah-nulth+Southern Kam+Tindi+Tlingit+Tongan+Tsimshian,8,none,17.770183855858736,1.309737717509977,2,True,False,-1
+eight,far apart,Chácobo+Godoberi+Karok+Mang Ch+Northern Haida+Qau Kelao+Rotuman+Tsimshian,8,clean,14.038607413373377,0.15604766741668658,0,True,False,-1
+eight,far apart,Chácobo+Godoberi+Karok+Mang Ch+Northern Haida+Qau Kelao+Rotuman+Tsimshian,8,earlier,14.517259348558117,0.13707319939170176,0,True,False,-1
+eight,far apart,Chácobo+Godoberi+Karok+Mang Ch+Northern Haida+Qau Kelao+Rotuman+Tsimshian,8,none,10.859523634149225,0.6696678240748133,0,True,False,-1
+eight,far apart,Colorado+Karata+Lakkia+Mlabri+Northern Haida+Nuu-chah-nulth+Rapa Nui+Tlingit,8,clean,6.49833127187702,1.2884099501882678,0,False,False,-1
+eight,far apart,Colorado+Karata+Lakkia+Mlabri+Northern Haida+Nuu-chah-nulth+Rapa Nui+Tlingit,8,earlier,6.514154500410691,1.1202202464940034,0,False,False,-1
+eight,far apart,Colorado+Karata+Lakkia+Mlabri+Northern Haida+Nuu-chah-nulth+Rapa Nui+Tlingit,8,none,5.798456003499512,1.3195010459681162,0,False,False,-1
+eight,far apart,Ese Ejja+Hinuq+Lakkia+Marquesan+Mlabri+Northern Haida+Nuu-chah-nulth+Tlingit,8,clean,6.053171465549724,0.6372540544056722,0,False,False,-1
+eight,far apart,Ese Ejja+Hinuq+Lakkia+Marquesan+Mlabri+Northern Haida+Nuu-chah-nulth+Tlingit,8,earlier,6.040454887087331,0.5154001823261601,0,False,False,-1
+eight,far apart,Ese Ejja+Hinuq+Lakkia+Marquesan+Mlabri+Northern Haida+Nuu-chah-nulth+Tlingit,8,none,6.8507462468167475,0.9726799049884314,0,False,False,-1
+eight,far apart,Hinuq+Hlai (Baoting variety)+Maori+Northern Haida+Nuu-chah-nulth+Nyakur+Puinave+Tsimshian,8,clean,6.80643897274083,1.514209367918198,0,False,False,-1
+eight,far apart,Hinuq+Hlai (Baoting variety)+Maori+Northern Haida+Nuu-chah-nulth+Nyakur+Puinave+Tsimshian,8,earlier,6.79817305135718,1.4324972780576402,0,False,False,-1
+eight,far apart,Hinuq+Hlai (Baoting variety)+Maori+Northern Haida+Nuu-chah-nulth+Nyakur+Puinave+Tsimshian,8,none,5.887094904958626,1.0133097019659636,0,False,False,-1
+eight,far apart,Ignaciano+Khinalug+Lakkia+Nuu-chah-nulth+Phong+Rotuman+Tsimshian+Zuni,8,clean,9.149425366903623,1.7925721352129274,0,False,False,-1
+eight,far apart,Ignaciano+Khinalug+Lakkia+Nuu-chah-nulth+Phong+Rotuman+Tsimshian+Zuni,8,earlier,9.140147949401522,1.5051971296966984,0,False,False,-1
+eight,far apart,Ignaciano+Khinalug+Lakkia+Nuu-chah-nulth+Phong+Rotuman+Tsimshian+Zuni,8,none,7.969476022532451,1.3478243761173676,0,False,False,-1
+eight,far apart,Karok+Khinalug+Lakkia+Mocoví+Northern Haida+Nuu-chah-nulth+Phong+Tongan,8,clean,13.480487866215894,0.4487124357985681,1,True,False,-1
+eight,far apart,Karok+Khinalug+Lakkia+Mocoví+Northern Haida+Nuu-chah-nulth+Phong+Tongan,8,earlier,13.644728487206134,0.46416814305023313,1,True,False,-1
+eight,far apart,Karok+Khinalug+Lakkia+Mocoví+Northern Haida+Nuu-chah-nulth+Phong+Tongan,8,none,11.089043176055034,0.2186906058662377,0,True,False,-1
+eight,far apart,Karok+Kryz+Lakkia+Phong+Rotuman+Tsimshian+Yagán+Zuni,8,clean,16.03551395390832,0.19543078340816836,1,True,False,-1
+eight,far apart,Karok+Kryz+Lakkia+Phong+Rotuman+Tsimshian+Yagán+Zuni,8,earlier,16.10694772980878,0.06842753875383893,1,True,False,-1
+eight,far apart,Karok+Kryz+Lakkia+Phong+Rotuman+Tsimshian+Yagán+Zuni,8,none,12.716910156714963,0.08661975734254748,1,True,False,-1
+new,Spanish,Chatino (Zacatepec variety)+Nahuatl (Sierra de Zacapoaxtla variety)+Panare,3,clean,8.309255131416517,2.353360813518759,0,True,False,5
+new,Spanish,Chatino (Zacatepec variety)+Nahuatl (Sierra de Zacapoaxtla variety)+Panare,3,earlier,9.211774934028712,2.647079470576186,0,True,False,5
+new,Spanish,Chatino (Zacatepec variety)+Nahuatl (Sierra de Zacapoaxtla variety)+Panare,3,none,5.812170742317913,1.2776695657451476,0,False,False,5
+new,Spanish,Epena+Sanapaná (Enlhet dialect)+Tuyuca,3,clean,23.233148157287683,18.539536086734156,3,True,True,7
+new,Spanish,Epena+Sanapaná (Enlhet dialect)+Tuyuca,3,earlier,23.27772149418298,18.617296632132145,3,True,True,7
+new,Spanish,Epena+Sanapaná (Enlhet dialect)+Tuyuca,3,none,18.658251146924783,12.85521287458616,0,True,False,7
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),3,clean,41.841736581421046,17.651176871191197,3,True,True,8
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),3,earlier,42.02358582877559,17.68107519991877,3,True,True,8
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),3,none,36.40470843036535,13.70032754129528,2,True,False,8
+new,Spanish,Kunza+Mocoví+Nahuatl (Sierra de Zacapoaxtla variety),3,clean,-0.20519811769963564,-0.3581237274209097,0,False,False,1
+new,Spanish,Kunza+Mocoví+Nahuatl (Sierra de Zacapoaxtla variety),3,earlier,-0.22250421758034228,-0.34878465439027906,0,False,False,1
+new,Spanish,Kunza+Mocoví+Nahuatl (Sierra de Zacapoaxtla variety),3,none,-0.3418883626854317,-0.38159460494171826,0,False,False,1
+new,Spanish,Gününa Küne+Mocoví+Selknam,3,clean,2.6614207797683673,0.41453211023889924,0,False,False,2
+new,Spanish,Gününa Küne+Mocoví+Selknam,3,earlier,3.204994465379426,0.391089000694671,0,False,False,2
+new,Spanish,Gününa Küne+Mocoví+Selknam,3,none,2.4637758755389823,0.3298776853544976,0,False,False,2
+new,Spanish,Chatino (Zacatepec variety)+Ese Ejja+Ignaciano,3,clean,32.89760010141107,6.305290676907426,2,True,False,2
+new,Spanish,Chatino (Zacatepec variety)+Ese Ejja+Ignaciano,3,earlier,34.069793690432014,6.845803572343725,2,True,False,2
+new,Spanish,Chatino (Zacatepec variety)+Ese Ejja+Ignaciano,3,none,31.027116216767638,6.932310101740766,2,True,False,2
+new,Spanish,Chatino (Zacatepec variety)+Epena+Nahuatl (Sierra de Zacapoaxtla variety),3,clean,8.094622857833759,5.729401441977123,0,False,False,5
+new,Spanish,Chatino (Zacatepec variety)+Epena+Nahuatl (Sierra de Zacapoaxtla variety),3,earlier,8.225777386560328,5.845598451384115,0,True,False,5
+new,Spanish,Chatino (Zacatepec variety)+Epena+Nahuatl (Sierra de Zacapoaxtla variety),3,none,7.3405778533148105,4.968525093394545,0,False,False,5
+new,Spanish,Ignaciano+Kunza+Selknam,3,clean,0.33610984432910085,-0.11002787363551958,0,False,False,1
+new,Spanish,Ignaciano+Kunza+Selknam,3,earlier,0.38537635065280806,-0.021000291737550913,0,False,False,1
+new,Spanish,Ignaciano+Kunza+Selknam,3,none,-0.18599502884934083,-0.3127956068774327,0,False,False,1
+new,Spanish,Catuquina+De'kwana+Ignaciano,3,clean,17.005631011964372,6.690627153840937,1,True,False,2
+new,Spanish,Catuquina+De'kwana+Ignaciano,3,earlier,16.5400065087084,6.925228779911217,1,True,False,2
+new,Spanish,Catuquina+De'kwana+Ignaciano,3,none,11.20598537688462,3.6777037477733696,0,True,False,2
+new,Spanish,De'kwana+Epena+Pilagá,3,clean,9.74457521228733,3.780122097012687,0,True,False,2
+new,Spanish,De'kwana+Epena+Pilagá,3,earlier,10.340964260691482,4.0448229208799,0,True,False,2
+new,Spanish,De'kwana+Epena+Pilagá,3,none,6.115451065559007,2.238627084971397,0,False,False,2
+new,Spanish,Araona+Gününa Küne+Selknam,3,clean,1.60130336303154,0.8785745897618606,0,False,False,1
+new,Spanish,Araona+Gününa Küne+Selknam,3,earlier,1.5951413937396475,0.8844470322680285,0,False,False,1
+new,Spanish,Araona+Gününa Küne+Selknam,3,none,1.23538553891956,0.6216381213261277,0,False,False,1
+new,Spanish,Epena+Nahuatl (Sierra de Zacapoaxtla variety)+Sirionó,3,clean,4.235736292199315,-0.12454308679529814,0,False,False,2
+new,Spanish,Epena+Nahuatl (Sierra de Zacapoaxtla variety)+Sirionó,3,earlier,4.2729918779028635,-0.08377105092118182,0,False,False,2
+new,Spanish,Epena+Nahuatl (Sierra de Zacapoaxtla variety)+Sirionó,3,none,3.7690479751814934,-0.19374115827790064,0,False,False,2
+new,Spanish,Lengua+Pilagá+Selknam,3,clean,-0.12873402131711664,-0.44675149759366084,0,False,False,2
+new,Spanish,Lengua+Pilagá+Selknam,3,earlier,-0.17695624371321994,-0.4711440131003233,0,False,False,2
+new,Spanish,Lengua+Pilagá+Selknam,3,none,-0.02440816955432723,-0.23894560097975903,0,False,False,2
+new,Spanish,Chatino (Zacatepec variety)+Lengua+Puinave,3,clean,11.777965411907264,2.312259403477418,0,True,False,2
+new,Spanish,Chatino (Zacatepec variety)+Lengua+Puinave,3,earlier,12.603445126851181,2.352946234490953,0,True,False,2
+new,Spanish,Chatino (Zacatepec variety)+Lengua+Puinave,3,none,8.32790199586887,1.980915550051359,0,True,False,2
+new,Spanish,Araona+Ignaciano+Selknam,3,clean,7.435014750630593,0.55322774854623,0,False,False,1
+new,Spanish,Araona+Ignaciano+Selknam,3,earlier,8.210558404508612,0.5133367203613655,0,True,False,1
+new,Spanish,Araona+Ignaciano+Selknam,3,none,5.534359273628753,0.09957893324839406,0,False,False,1
+new,Spanish,Lengua+Waorani+Yaminahua,3,clean,14.778071537261992,3.726631614090751,2,True,False,2
+new,Spanish,Lengua+Waorani+Yaminahua,3,earlier,15.702395862320362,3.7605831402279044,2,True,False,2
+new,Spanish,Lengua+Waorani+Yaminahua,3,none,15.104725175685806,3.586446752938601,1,True,False,2
+new,Spanish,Chatino (Zacatepec variety)+Mocoví+Tuyuca,3,clean,17.192979146457354,12.784584660670625,1,True,False,7
+new,Spanish,Chatino (Zacatepec variety)+Mocoví+Tuyuca,3,earlier,17.70419858613579,13.452207533070665,1,True,False,7
+new,Spanish,Chatino (Zacatepec variety)+Mocoví+Tuyuca,3,none,16.61167451408767,9.763393469227628,1,True,False,7
+new,Spanish,Chorote+Epena+Yaminahua,3,clean,9.427766611256192,2.596488089279008,1,True,False,1
+new,Spanish,Chorote+Epena+Yaminahua,3,earlier,9.585893085159343,2.6183740089549916,1,True,False,1
+new,Spanish,Chorote+Epena+Yaminahua,3,none,7.467615099565408,2.4108061242592127,0,False,False,1
+new,Spanish,Kunza+Sanapaná (Enlhet dialect)+Tuyuca,3,clean,12.579692295675775,1.2006392797732999,0,True,False,1
+new,Spanish,Kunza+Sanapaná (Enlhet dialect)+Tuyuca,3,earlier,12.384853957236661,1.6878017015198568,0,True,False,1
+new,Spanish,Kunza+Sanapaná (Enlhet dialect)+Tuyuca,3,none,9.820185868726938,2.340931930411935,0,True,False,1
+new,Spanish,Ignaciano+Selknam+Yagán,3,clean,2.7498213431389935,1.0022507356611998,0,False,False,2
+new,Spanish,Ignaciano+Selknam+Yagán,3,earlier,2.8512749142839207,0.9855038689823528,0,False,False,2
+new,Spanish,Ignaciano+Selknam+Yagán,3,none,1.7547406788836157,0.4687178522070171,0,False,False,2
+new,Spanish,Ayoreo+Kunza+Puinave,3,clean,3.702998191432988,-0.25041380680710335,0,False,False,1
+new,Spanish,Ayoreo+Kunza+Puinave,3,earlier,3.898469470755452,-0.2219688971933964,0,False,False,1
+new,Spanish,Ayoreo+Kunza+Puinave,3,none,2.0937227582562734,-0.36730579577566624,0,False,False,1
+new,Spanish,Cavineña+Chatino (Zacatepec variety)+Maca,3,clean,20.586579950891192,3.3515038087705644,2,True,False,1
+new,Spanish,Cavineña+Chatino (Zacatepec variety)+Maca,3,earlier,22.609868302009108,3.931219104240222,2,True,False,1
+new,Spanish,Cavineña+Chatino (Zacatepec variety)+Maca,3,none,16.068359251937423,3.3712512108313373,2,True,False,1
+new,Spanish,Epena+Puinave+Tuyuca,3,clean,59.303032273543955,34.87912530210745,3,True,True,7
+new,Spanish,Epena+Puinave+Tuyuca,3,earlier,58.061218324529534,35.39796284340413,3,True,True,7
+new,Spanish,Epena+Puinave+Tuyuca,3,none,46.17417697921837,27.11010215297261,3,True,True,7
+new,Spanish,De'kwana+Ese Ejja+Kunza,3,clean,4.434851715033097,2.1173178369300687,0,False,False,1
+new,Spanish,De'kwana+Ese Ejja+Kunza,3,earlier,5.283968497384703,2.209709321498925,0,False,False,1
+new,Spanish,De'kwana+Ese Ejja+Kunza,3,none,2.979586293070625,1.11312077588365,0,False,False,1
+new,Spanish,Puinave+Tuyuca+Waorani,3,clean,36.7625653344775,16.859881621537788,3,True,True,5
+new,Spanish,Puinave+Tuyuca+Waorani,3,earlier,36.50283285622527,16.641090615015013,3,True,True,5
+new,Spanish,Puinave+Tuyuca+Waorani,3,none,31.69875240290625,14.147596291920324,2,True,False,5
+new,Spanish,Ayoreo+Cavineña+Epena,3,clean,24.907111800734942,10.139913125876125,2,True,False,8
+new,Spanish,Ayoreo+Cavineña+Epena,3,earlier,24.770993738921785,10.271934137262347,2,True,False,8
+new,Spanish,Ayoreo+Cavineña+Epena,3,none,16.715722028805622,7.6417489750497305,1,True,False,8
+new,Spanish,Kunza+Selknam+Yagán,3,clean,0.949816009454017,0.3136368090573223,0,False,False,1
+new,Spanish,Kunza+Selknam+Yagán,3,earlier,0.943763930152674,0.3096076800973715,0,False,False,1
+new,Spanish,Kunza+Selknam+Yagán,3,none,0.44738846217697437,0.007959281787873973,0,False,False,1
+new,Spanish,De'kwana+Epena+Nahuatl (Sierra de Zacapoaxtla variety),3,clean,10.65409070607991,3.902612332717972,0,True,False,2
+new,Spanish,De'kwana+Epena+Nahuatl (Sierra de Zacapoaxtla variety),3,earlier,10.756598947542578,3.9701421535583434,0,True,False,2
+new,Spanish,De'kwana+Epena+Nahuatl (Sierra de Zacapoaxtla variety),3,none,7.244104058536802,2.1670023183874063,0,False,False,2
+new,Spanish,Ignaciano+Selknam+Sirionó,3,clean,0.63058870237357,-0.47522417946544554,0,False,False,2
+new,Spanish,Ignaciano+Selknam+Sirionó,3,earlier,0.4824967127483204,-0.5677759371073964,0,False,False,2
+new,Spanish,Ignaciano+Selknam+Sirionó,3,none,0.5379943505293466,-0.5399010883345999,0,False,False,2
+new,Spanish,Araona+Chatino (Zacatepec variety)+Waorani,3,clean,2.0405872472290616,0.749081268697006,0,False,False,1
+new,Spanish,Araona+Chatino (Zacatepec variety)+Waorani,3,earlier,2.243949806248766,0.9328209634423588,0,False,False,1
+new,Spanish,Araona+Chatino (Zacatepec variety)+Waorani,3,none,0.6992774243579043,-0.03787086007406347,0,False,False,1
+new,Russian,Akhvakh (Northern dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,3,clean,298.0663332760755,43.31381974946559,3,True,True,27
+new,Russian,Akhvakh (Northern dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,3,earlier,297.51140874340297,42.58501012601247,3,True,True,27
+new,Russian,Akhvakh (Northern dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,3,none,294.664147016765,35.29426642504022,3,True,True,27
+new,Russian,Chamalal+Kumyk (Karabudakhkent dialect)+Mansi,3,clean,310.91933106522157,39.61136125743762,3,True,True,22
+new,Russian,Chamalal+Kumyk (Karabudakhkent dialect)+Mansi,3,earlier,311.4689820362819,41.35715109132775,3,True,True,22
+new,Russian,Chamalal+Kumyk (Karabudakhkent dialect)+Mansi,3,none,291.4490839776462,31.87336018409621,3,True,True,22
+new,Russian,Khwarshi (Khwarshi dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,3,clean,352.01340754808234,58.71792202544172,3,True,True,27
+new,Russian,Khwarshi (Khwarshi dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,3,earlier,343.30441614201396,57.12145700077965,3,True,True,27
+new,Russian,Khwarshi (Khwarshi dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,3,none,370.3594541086047,43.672417232233954,3,True,True,27
+new,Russian,Chamalal+Kumyk (Karabudakhkent dialect)+Northern Saami,3,clean,293.55600548173146,37.35677718839551,3,True,True,27
+new,Russian,Chamalal+Kumyk (Karabudakhkent dialect)+Northern Saami,3,earlier,288.67441544473957,37.59626885764358,3,True,True,27
+new,Russian,Chamalal+Kumyk (Karabudakhkent dialect)+Northern Saami,3,none,293.4986773291873,31.69333931349583,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Hinuq+Northern Saami,3,clean,264.0039443970917,45.895258059519904,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Hinuq+Northern Saami,3,earlier,265.24278086860454,46.93371815716606,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Hinuq+Northern Saami,3,none,252.00703243766316,36.509762069502784,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Chamalal+Mansi,3,clean,222.08834568303178,37.82677167447865,3,True,True,22
+new,Russian,Azerbaijani (Terekeme dialect)+Chamalal+Mansi,3,earlier,222.97567224254752,37.76169183093634,3,True,True,22
+new,Russian,Azerbaijani (Terekeme dialect)+Chamalal+Mansi,3,none,210.26676567855137,26.999859127945477,3,True,True,22
+new,Russian,Kumyk (Karabudakhkent dialect)+Mansi+Tsakhur,3,clean,328.5566010865794,42.87136605090033,3,True,True,22
+new,Russian,Kumyk (Karabudakhkent dialect)+Mansi+Tsakhur,3,earlier,319.9491216352747,43.443318451851354,3,True,True,22
+new,Russian,Kumyk (Karabudakhkent dialect)+Mansi+Tsakhur,3,none,332.301218320731,35.23721053686736,3,True,True,22
+new,Russian,Kryz+Kumyk (Karabudakhkent dialect)+Mansi,3,clean,465.59887506402157,30.436440180212315,3,True,True,22
+new,Russian,Kryz+Kumyk (Karabudakhkent dialect)+Mansi,3,earlier,455.8391464849707,32.020283610182126,3,True,True,22
+new,Russian,Kryz+Kumyk (Karabudakhkent dialect)+Mansi,3,none,506.5262740495044,21.977766847049264,3,True,True,22
+new,Russian,Hinuq+Kumyk (Karabudakhkent dialect)+Northern Saami,3,clean,348.87699817520183,49.626423990491375,3,True,True,27
+new,Russian,Hinuq+Kumyk (Karabudakhkent dialect)+Northern Saami,3,earlier,354.52520665670596,50.528994141871806,3,True,True,27
+new,Russian,Hinuq+Kumyk (Karabudakhkent dialect)+Northern Saami,3,none,349.6519303642948,39.929668069923835,3,True,True,27
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,3,clean,407.64917261058747,18.4457020483093,3,True,True,22
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,3,earlier,402.41911298854825,19.276789780541407,3,True,True,22
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,3,none,468.37519098696066,15.632330924232628,3,True,True,22
+new,Russian,Azerbaijani (Terekeme dialect)+Khwarshi (Khwarshi dialect)+Northern Saami,3,clean,226.1074520858243,40.396501488607925,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Khwarshi (Khwarshi dialect)+Northern Saami,3,earlier,227.03057315361926,39.895972967061105,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Khwarshi (Khwarshi dialect)+Northern Saami,3,none,231.48437068987877,31.926148161743047,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Northern Saami+Rutul,3,clean,349.3311665426263,49.2394131326997,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Northern Saami+Rutul,3,earlier,350.8448816637328,48.86105870465415,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Northern Saami+Rutul,3,none,343.4615999442553,34.21981779840465,3,True,True,27
+new,Russian,Andi+Kumyk (Karabudakhkent dialect)+Mansi,3,clean,377.72999649727575,45.480506947920944,3,True,True,22
+new,Russian,Andi+Kumyk (Karabudakhkent dialect)+Mansi,3,earlier,372.2555130495866,46.66840550230535,3,True,True,22
+new,Russian,Andi+Kumyk (Karabudakhkent dialect)+Mansi,3,none,373.6527376787322,33.91503867183158,3,True,True,22
+new,Russian,Azerbaijani (Terekeme dialect)+Botlikh+Northern Saami,3,clean,245.05131774230387,43.07285697688606,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Botlikh+Northern Saami,3,earlier,241.46802374864654,43.01324166199225,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Botlikh+Northern Saami,3,none,241.11971016660655,34.48895562235823,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Chamalal+Northern Saami,3,clean,229.21739561690532,37.11392562116903,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Chamalal+Northern Saami,3,earlier,225.39657731717568,36.27914789295919,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Chamalal+Northern Saami,3,none,227.41896526381373,30.025752998581712,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Bagvalal+Northern Saami,3,clean,173.71310399697623,39.259624619822254,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Bagvalal+Northern Saami,3,earlier,171.8715450313835,38.70549822485775,3,True,True,27
+new,Russian,Azerbaijani (Terekeme dialect)+Bagvalal+Northern Saami,3,none,163.83131119119926,27.58726265500091,3,True,True,27
+new,Russian,Khwarshi (Khwarshi dialect)+Kumyk (Karabudakhkent dialect)+Mansi,3,clean,366.9613309550083,42.90685217679481,3,True,True,22
+new,Russian,Khwarshi (Khwarshi dialect)+Kumyk (Karabudakhkent dialect)+Mansi,3,earlier,367.44277489302334,43.286660983957844,3,True,True,22
+new,Russian,Khwarshi (Khwarshi dialect)+Kumyk (Karabudakhkent dialect)+Mansi,3,none,393.71223940318004,40.57327610868719,3,True,True,22
+new,Russian,Kryz+Kumyk (Karabudakhkent dialect)+Northern Saami,3,clean,446.6905919272915,46.231328989253534,3,True,True,27
+new,Russian,Kryz+Kumyk (Karabudakhkent dialect)+Northern Saami,3,earlier,451.54946810528213,47.1170975052207,3,True,True,27
+new,Russian,Kryz+Kumyk (Karabudakhkent dialect)+Northern Saami,3,none,506.2911699347373,40.770129370640504,3,True,True,27
+new,Russian,Kumyk (Karabudakhkent dialect)+Northern Saami+Tsakhur,3,clean,336.91205646654794,38.06890612422063,3,True,True,27
+new,Russian,Kumyk (Karabudakhkent dialect)+Northern Saami+Tsakhur,3,earlier,325.34006089305694,37.907432120129535,3,True,True,27
+new,Russian,Kumyk (Karabudakhkent dialect)+Northern Saami+Tsakhur,3,none,381.25831804169064,32.75776786461299,3,True,True,27
+new,Russian,Kumyk (Karabudakhkent dialect)+Mansi+Tindi,3,clean,442.6383204134144,50.239060023808904,3,True,True,22
+new,Russian,Kumyk (Karabudakhkent dialect)+Mansi+Tindi,3,earlier,437.2464475443633,52.88779776167926,3,True,True,22
+new,Russian,Kumyk (Karabudakhkent dialect)+Mansi+Tindi,3,none,406.50481405484925,34.376101220086774,3,True,True,22
+new,far apart,Aghul+Mocoví+Tsimshian,3,clean,1.5015274135490744,-1.0165324932127322,0,False,False,-1
+new,far apart,Aghul+Mocoví+Tsimshian,3,earlier,1.6410429086689433,-1.0016742165085253,0,False,False,-1
+new,far apart,Aghul+Mocoví+Tsimshian,3,none,0.8101586996253674,-0.8713549529670321,0,False,False,-1
+new,far apart,Akhvakh (Northern dialect)+Epena+Marquesan,3,clean,3.7188011832734564,-0.925258730528298,0,False,False,-1
+new,far apart,Akhvakh (Northern dialect)+Epena+Marquesan,3,earlier,3.965492372242481,-0.9283793925610274,0,False,False,-1
+new,far apart,Akhvakh (Northern dialect)+Epena+Marquesan,3,none,2.573978191770394,-1.0238209286630693,0,False,False,-1
+new,far apart,Andi+Maori+Yagán,3,clean,19.279133504888595,6.057886019176573,2,True,False,-1
+new,far apart,Andi+Maori+Yagán,3,earlier,19.578463226301785,6.2276167376222435,2,True,False,-1
+new,far apart,Andi+Maori+Yagán,3,none,16.359842904966744,4.542053589298984,2,True,False,-1
+new,far apart,Ayoreo+Marquesan+Qau Kelao,3,clean,0.7385377762355793,-0.19758250090056595,0,False,False,-1
+new,far apart,Ayoreo+Marquesan+Qau Kelao,3,earlier,0.8556533421247402,-0.17021343717994017,0,False,False,-1
+new,far apart,Ayoreo+Marquesan+Qau Kelao,3,none,1.1332330317493895,-0.02189788952580179,0,False,False,-1
+new,far apart,Bagvalal+Northern Haida+Southern Kam,3,clean,0.3815398744249456,-0.026381326054578658,0,False,False,-1
+new,far apart,Bagvalal+Northern Haida+Southern Kam,3,earlier,0.37627027855242323,0.06328294799873113,0,False,False,-1
+new,far apart,Bagvalal+Northern Haida+Southern Kam,3,none,0.44157347523283796,0.04563657122050646,0,False,False,-1
+new,far apart,Barí+Tongan+Tsakhur,3,clean,5.741969046203897,-0.1609435913713093,0,False,False,-1
+new,far apart,Barí+Tongan+Tsakhur,3,earlier,5.659674627072414,-0.18956961018190532,0,False,False,-1
+new,far apart,Barí+Tongan+Tsakhur,3,none,3.4223678510398226,-0.24101256588579578,0,False,False,-1
+new,far apart,Bella Coola+Budukh+Southern Kam,3,clean,1.109201603196623,0.5131927512247074,0,False,False,-1
+new,far apart,Bella Coola+Budukh+Southern Kam,3,earlier,1.0788047232675613,0.49930473875045234,0,False,False,-1
+new,far apart,Bella Coola+Budukh+Southern Kam,3,none,0.7998139464281957,0.2759063195889011,0,False,False,-1
+new,far apart,Bella Coola+Ese Ejja+Hinuq,3,clean,1.1833210383961905,-0.5952646109586452,0,False,False,-1
+new,far apart,Bella Coola+Ese Ejja+Hinuq,3,earlier,1.325923641079898,-0.5200130760278805,0,False,False,-1
+new,far apart,Bella Coola+Ese Ejja+Hinuq,3,none,0.45092327050387704,-0.13253527267000642,0,False,False,-1
+new,far apart,Bella Coola+Lakkia+Rotuman,3,clean,-0.5810949071253624,-0.6095759815624838,0,False,False,-1
+new,far apart,Bella Coola+Lakkia+Rotuman,3,earlier,-0.5895004078638627,-0.6241521994119107,0,False,False,-1
+new,far apart,Bella Coola+Lakkia+Rotuman,3,none,-0.17976819405013522,-0.49851723639108747,0,False,False,-1
+new,far apart,Bella Coola+Phong+Selknam,3,clean,-0.42907684576520144,-0.39659699321723707,0,False,False,-1
+new,far apart,Bella Coola+Phong+Selknam,3,earlier,-0.426373125823057,-0.39207913814667417,0,False,False,-1
+new,far apart,Bella Coola+Phong+Selknam,3,none,-0.4230379167600291,-0.4092421666856443,0,False,False,-1
+new,far apart,Botlikh+Phong+Puinave,3,clean,2.249362074400908,1.252787560148974,0,False,False,-1
+new,far apart,Botlikh+Phong+Puinave,3,earlier,2.2197340580141516,1.240597008932233,0,False,False,-1
+new,far apart,Botlikh+Phong+Puinave,3,none,1.5914858867323405,0.5065760693985535,0,False,False,-1
+new,far apart,Botlikh+Tsimshian+Tuamotuan,3,clean,-0.12769017910466673,-0.4030100652238411,0,False,False,-1
+new,far apart,Botlikh+Tsimshian+Tuamotuan,3,earlier,-0.16317141057654558,-0.4184348984602049,0,False,False,-1
+new,far apart,Botlikh+Tsimshian+Tuamotuan,3,none,-0.17122611052869025,-0.2510474437427525,0,False,False,-1
+new,far apart,Catuquina+Rutul+Zuni,3,clean,0.23794226524385007,-0.4534154127309002,0,False,False,-1
+new,far apart,Catuquina+Rutul+Zuni,3,earlier,0.27541405085439546,-0.523991957727867,0,False,False,-1
+new,far apart,Catuquina+Rutul+Zuni,3,none,0.49642957348265593,0.08442140224107497,0,False,False,-1
+new,far apart,Chamalal+Rotuman+Tlingit,3,clean,1.5681164364113716,0.1269439077897303,0,False,False,-1
+new,far apart,Chamalal+Rotuman+Tlingit,3,earlier,1.597791451373415,0.26969143611360435,0,False,False,-1
+new,far apart,Chamalal+Rotuman+Tlingit,3,none,1.2706086504079481,0.07274407579757902,0,False,False,-1
+new,far apart,Chorote+Rapa Nui+Tlingit,3,clean,-0.18649596274836208,-0.9431857280334176,0,False,False,-1
+new,far apart,Chorote+Rapa Nui+Tlingit,3,earlier,0.04954026397588305,-0.9191808613741298,0,False,False,-1
+new,far apart,Chorote+Rapa Nui+Tlingit,3,none,-0.13606358214850986,-1.2158137106236577,0,False,False,-1
+new,far apart,Chácobo+Hlai (Baoting variety)+Zuni,3,clean,2.1839608715678365,1.4125225017419112,0,False,False,-1
+new,far apart,Chácobo+Hlai (Baoting variety)+Zuni,3,earlier,2.2804422584318464,1.481539697826091,0,False,False,-1
+new,far apart,Chácobo+Hlai (Baoting variety)+Zuni,3,none,2.633497957760615,1.3197267232818541,0,False,False,-1
+new,far apart,De'kwana+Nyakur+Zuni,3,clean,0.14765016285676547,-0.3199059495620815,0,False,False,-1
+new,far apart,De'kwana+Nyakur+Zuni,3,earlier,0.23229049784023226,-0.37697237719909205,0,False,False,-1
+new,far apart,De'kwana+Nyakur+Zuni,3,none,0.4380508698189267,-0.20757811877754184,0,False,False,-1
+new,far apart,Epena+Tongan+Tsimshian,3,clean,8.321861320656755,-0.10512270194014439,0,True,False,-1
+new,far apart,Epena+Tongan+Tsimshian,3,earlier,8.772189607495223,-0.10341201988928095,0,True,False,-1
+new,far apart,Epena+Tongan+Tsimshian,3,none,5.783121407723161,-0.20809014758331434,0,False,False,-1
+new,far apart,Ese Ejja+Mlabri+Tuamotuan,3,clean,1.5260525760660546,0.758669294039136,0,False,False,-1
+new,far apart,Ese Ejja+Mlabri+Tuamotuan,3,earlier,1.5999952676162008,0.8409720790224048,0,False,False,-1
+new,far apart,Ese Ejja+Mlabri+Tuamotuan,3,none,1.1279669824853826,0.4977623419186752,0,False,False,-1
+new,far apart,Hlai (Baoting variety)+Karata+Maori,3,clean,-0.3454421317762078,-0.7267773478512288,0,False,False,-1
+new,far apart,Hlai (Baoting variety)+Karata+Maori,3,earlier,-0.3109237711676307,-0.6831368935183718,0,False,False,-1
+new,far apart,Hlai (Baoting variety)+Karata+Maori,3,none,-0.31627288229175027,-0.6358623826177143,0,False,False,-1
+new,far apart,Hlai (Baoting variety)+Khinalug+Northern Haida,3,clean,-0.08200037953147694,-0.8421018622806749,0,False,False,-1
+new,far apart,Hlai (Baoting variety)+Khinalug+Northern Haida,3,earlier,-0.10789425051690618,-0.8952099975794853,0,False,False,-1
+new,far apart,Hlai (Baoting variety)+Khinalug+Northern Haida,3,none,-0.29336438113098495,-0.5524425862586582,0,False,False,-1
+new,far apart,Hlai (Baoting variety)+Khinalug+Tuamotuan,3,clean,1.045721977274743,0.7524386439910132,0,False,False,-1
+new,far apart,Hlai (Baoting variety)+Khinalug+Tuamotuan,3,earlier,0.9388708181562504,0.6176155453735054,0,False,False,-1
+new,far apart,Hlai (Baoting variety)+Khinalug+Tuamotuan,3,none,1.0227182340819867,0.6355299879893055,0,False,False,-1
+new,far apart,Hlai (Baoting variety)+Marquesan+Yagán,3,clean,0.8809057013077042,-0.12196922264791321,0,False,False,-1
+new,far apart,Hlai (Baoting variety)+Marquesan+Yagán,3,earlier,1.2064634063837611,-0.08221161424256307,0,False,False,-1
+new,far apart,Hlai (Baoting variety)+Marquesan+Yagán,3,none,1.8007877619290293,-0.06708587078173522,0,False,False,-1
+new,far apart,Karata+Mang Ch+Zuni,3,clean,-1.0456105697644995,-1.1048592001006963,0,False,False,-1
+new,far apart,Karata+Mang Ch+Zuni,3,earlier,-1.0644285305390904,-1.1365517411450172,0,False,False,-1
+new,far apart,Karata+Mang Ch+Zuni,3,none,-0.7042796850921427,-0.949780220760934,0,False,False,-1
+new,far apart,Karata+Maori+Nuu-chah-nulth,3,clean,0.4231987603684391,-0.26256127978237015,0,False,False,-1
+new,far apart,Karata+Maori+Nuu-chah-nulth,3,earlier,0.45989606077298095,-0.2029489428268778,0,False,False,-1
+new,far apart,Karata+Maori+Nuu-chah-nulth,3,none,-0.02521670849056943,-0.8536876288218002,0,False,False,-1
+new,far apart,Lakkia+Tlingit+Tongan,3,clean,0.8206300867142827,0.003760165625294163,0,False,False,-1
+new,far apart,Lakkia+Tlingit+Tongan,3,earlier,0.924523807239259,-0.02026704937436443,0,False,False,-1
+new,far apart,Lakkia+Tlingit+Tongan,3,none,0.4043163018647481,-0.3776915791593189,0,False,False,-1
+new,far apart,Mang Ch+Northern Haida+Tuamotuan,3,clean,0.19346353470126054,0.02226177283156261,0,False,False,-1
+new,far apart,Mang Ch+Northern Haida+Tuamotuan,3,earlier,0.07431056754365084,-0.04474077090637252,0,False,False,-1
+new,far apart,Mang Ch+Northern Haida+Tuamotuan,3,none,0.4329784369724612,0.15512899354452392,0,False,False,-1
+new,far apart,Maori+Southern Kam+Tsakhur,3,clean,0.11016905554653653,-0.2790379781223895,0,False,False,-1
+new,far apart,Maori+Southern Kam+Tsakhur,3,earlier,-0.0947721648645546,-0.35526056805903405,0,False,False,-1
+new,far apart,Maori+Southern Kam+Tsakhur,3,none,0.43164804221789155,-0.4732140940614974,0,False,False,-1
+new,far apart,Marquesan+Nivaclé+Northern Haida,3,clean,-0.8639813467001327,-1.3681110844721243,0,False,False,-1
+new,far apart,Marquesan+Nivaclé+Northern Haida,3,earlier,-0.8942032595954497,-1.301362654312978,0,False,False,-1
+new,far apart,Marquesan+Nivaclé+Northern Haida,3,none,-0.9656035675130812,-1.383382519618661,0,False,False,-1
+new,far apart,Marquesan+Nuu-chah-nulth+Sanapaná (Enlhet dialect),3,clean,-0.06447017518299818,-0.24044797002703522,0,False,False,-1
+new,far apart,Marquesan+Nuu-chah-nulth+Sanapaná (Enlhet dialect),3,earlier,0.011973842396166692,-0.1740349532881535,0,False,False,-1
+new,far apart,Marquesan+Nuu-chah-nulth+Sanapaná (Enlhet dialect),3,none,0.5000421784306988,-0.21031325341578633,0,False,False,-1
+new,far apart,Marquesan+Qau Kelao+Tsimshian,3,clean,2.8485231540839795,0.9451579792867344,0,False,False,-1
+new,far apart,Marquesan+Qau Kelao+Tsimshian,3,earlier,2.953470315937795,1.030232535596233,0,False,False,-1
+new,far apart,Marquesan+Qau Kelao+Tsimshian,3,none,1.4122635481367625,0.22195851597532767,0,False,False,-1
+new,far apart,Mlabri+Rutul+Zuni,3,clean,1.4845131562946787,-0.13432285799743404,0,False,False,-1
+new,far apart,Mlabri+Rutul+Zuni,3,earlier,1.4943345686293505,-0.16228773227134718,0,False,False,-1
+new,far apart,Mlabri+Rutul+Zuni,3,none,0.9523376899438243,0.2515304969444665,0,False,False,-1
+new,far apart,Mocoví+Nuu-chah-nulth+Tuamotuan,3,clean,0.030690497681152437,-0.3854086745862209,0,False,False,-1
+new,far apart,Mocoví+Nuu-chah-nulth+Tuamotuan,3,earlier,-0.002328642833471466,-0.39724525613603384,0,False,False,-1
+new,far apart,Mocoví+Nuu-chah-nulth+Tuamotuan,3,none,0.23376921464686326,-0.4416310440115358,0,False,False,-1
+new,far apart,Nuu-chah-nulth+Nyakur+Rotuman,3,clean,2.970853223320722,0.4011231878189112,0,False,False,-1
+new,far apart,Nuu-chah-nulth+Nyakur+Rotuman,3,earlier,2.901059901057226,0.44319172199858725,0,False,False,-1
+new,far apart,Nuu-chah-nulth+Nyakur+Rotuman,3,none,2.112223789378879,0.11382635160922439,0,False,False,-1
+new,far apart,Nuu-chah-nulth+Rapa Nui+Tabasaran (Southern dialect),3,clean,-0.2515167649657766,-0.63459855023941,0,False,False,-1
+new,far apart,Nuu-chah-nulth+Rapa Nui+Tabasaran (Southern dialect),3,earlier,-0.2892129978467075,-0.624196166099142,0,False,False,-1
+new,far apart,Nuu-chah-nulth+Rapa Nui+Tabasaran (Southern dialect),3,none,-0.1838938824355223,-0.7594819245561588,0,False,False,-1
+new,far apart,Phong+Rutul+Zuni,3,clean,1.4534308523017025,-0.16949074627106683,0,False,False,-1
+new,far apart,Phong+Rutul+Zuni,3,earlier,1.2581004257690407,-0.2598969420927951,0,False,False,-1
+new,far apart,Phong+Rutul+Zuni,3,none,1.3859600880149672,0.3924225665898218,0,False,False,-1
+new,far apart,Qau Kelao+Rotuman+Zuni,3,clean,5.824491116208063,-0.876767836959233,0,False,False,-1
+new,far apart,Qau Kelao+Rotuman+Zuni,3,earlier,5.632763246110638,-0.8602354377136014,0,False,False,-1
+new,far apart,Qau Kelao+Rotuman+Zuni,3,none,4.944850734520938,-0.7595425775498524,0,False,False,-1
+new,far apart,Qau Kelao+Tlingit+Tuamotuan,3,clean,-0.7141585666498126,-0.928164837749421,0,False,False,-1
+new,far apart,Qau Kelao+Tlingit+Tuamotuan,3,earlier,-0.6905073946548452,-0.9948778953709628,0,False,False,-1
+new,far apart,Qau Kelao+Tlingit+Tuamotuan,3,none,-0.8410819612888464,-0.784483154827574,0,False,False,-1
+new,far apart,Rapa Nui+Sanapaná (Enlhet dialect)+Tsimshian,3,clean,8.51513230993931,0.2730669073538561,0,True,False,-1
+new,far apart,Rapa Nui+Sanapaná (Enlhet dialect)+Tsimshian,3,earlier,8.77902214462391,0.22085144186750316,0,True,False,-1
+new,far apart,Rapa Nui+Sanapaná (Enlhet dialect)+Tsimshian,3,none,5.153936924233488,0.41396708031633134,0,False,False,-1
+new,far apart,Rotuman+Sirionó+Zuni,3,clean,7.5813869824268805,0.0025546998278055846,0,False,False,-1
+new,far apart,Rotuman+Sirionó+Zuni,3,earlier,7.559405172156193,0.19769638659395303,0,False,False,-1
+new,far apart,Rotuman+Sirionó+Zuni,3,none,7.541834920317964,0.026131262868110707,0,False,False,-1
+new,two plus outsider,Mang Ch+Puinave+Sanapaná (Enlhet dialect),3,clean,20.298467457932183,1.6884666218108446,2,True,False,-1
+new,two plus outsider,Mang Ch+Puinave+Sanapaná (Enlhet dialect),3,earlier,20.860951950025125,1.761631494530282,2,True,False,-1
+new,two plus outsider,Mang Ch+Puinave+Sanapaná (Enlhet dialect),3,none,12.929733618772635,1.2975213314270286,0,True,False,-1
+new,two plus outsider,Epena+Nyakur+Yaminahua,3,clean,11.232304251720803,0.28155531210230844,0,True,False,-1
+new,two plus outsider,Epena+Nyakur+Yaminahua,3,earlier,11.509121380899995,0.3772566697523856,0,True,False,-1
+new,two plus outsider,Epena+Nyakur+Yaminahua,3,none,7.206138177296566,-0.02192501307102246,0,False,False,-1
+new,two plus outsider,Cavineña+Qau Kelao+Sanapaná (Enlhet dialect),3,clean,22.548328084726652,1.1943297295432838,2,True,False,-1
+new,two plus outsider,Cavineña+Qau Kelao+Sanapaná (Enlhet dialect),3,earlier,23.04639090235274,1.4456649664946593,2,True,False,-1
+new,two plus outsider,Cavineña+Qau Kelao+Sanapaná (Enlhet dialect),3,none,16.550815979983046,1.4926735758293153,2,True,False,-1
+new,two plus outsider,Colorado+Hlai (Baoting variety)+Puinave,3,clean,5.370239555990114,0.5896701696079636,0,False,False,-1
+new,two plus outsider,Colorado+Hlai (Baoting variety)+Puinave,3,earlier,5.367259274811046,0.5928355750187444,0,False,False,-1
+new,two plus outsider,Colorado+Hlai (Baoting variety)+Puinave,3,none,3.261764148506373,0.20078924212658156,0,False,False,-1
+new,two plus outsider,Chatino (Zacatepec variety)+Ignaciano+Nyakur,3,clean,30.370739578498824,0.707679427820092,2,True,False,-1
+new,two plus outsider,Chatino (Zacatepec variety)+Ignaciano+Nyakur,3,earlier,31.241775182317607,0.6994269532548905,2,True,False,-1
+new,two plus outsider,Chatino (Zacatepec variety)+Ignaciano+Nyakur,3,none,23.513992740792347,0.5744175398283562,2,True,False,-1
+new,two plus outsider,Cavineña+Colorado+Phong,3,clean,22.630895766254703,3.090447189747541,2,True,False,-1
+new,two plus outsider,Cavineña+Colorado+Phong,3,earlier,22.583872488804126,3.1489946810864913,2,True,False,-1
+new,two plus outsider,Cavineña+Colorado+Phong,3,none,23.06380622419944,2.898230633672775,2,True,False,-1
+new,two plus outsider,Epena+Mang Ch+Sanapaná (Enlhet dialect),3,clean,9.497155757618058,-0.8200933195040854,0,True,False,-1
+new,two plus outsider,Epena+Mang Ch+Sanapaná (Enlhet dialect),3,earlier,9.456947586079194,-0.8795188036669064,0,True,False,-1
+new,two plus outsider,Epena+Mang Ch+Sanapaná (Enlhet dialect),3,none,5.783245270193162,-0.6506687481857227,0,False,False,-1
+new,two plus outsider,Chatino (Zacatepec variety)+Epena+Mlabri,3,clean,6.228575453317852,0.4345038892383153,0,False,False,-1
+new,two plus outsider,Chatino (Zacatepec variety)+Epena+Mlabri,3,earlier,6.449482073404934,0.43398806165711923,0,False,False,-1
+new,two plus outsider,Chatino (Zacatepec variety)+Epena+Mlabri,3,none,4.348621775219907,0.2714732215948701,0,False,False,-1
+new,two plus outsider,Cavineña+Qau Kelao+Yaminahua,3,clean,64.53801590551652,0.21961962225848494,2,True,False,-1
+new,two plus outsider,Cavineña+Qau Kelao+Yaminahua,3,earlier,65.03065426107042,0.38858557742488364,2,True,False,-1
+new,two plus outsider,Cavineña+Qau Kelao+Yaminahua,3,none,62.55493583858389,1.054604865460845,2,True,False,-1
+new,two plus outsider,Ignaciano+Puinave+Southern Kam,3,clean,19.750138876455154,0.7064640577617939,2,True,False,-1
+new,two plus outsider,Ignaciano+Puinave+Southern Kam,3,earlier,20.310919529431303,0.9207948692428194,2,True,False,-1
+new,two plus outsider,Ignaciano+Puinave+Southern Kam,3,none,16.62611665553167,0.26987430395472467,2,True,False,-1
+new,two plus outsider,Epena+Ignaciano+Nyakur,3,clean,14.464618881435317,1.033607114889461,2,True,False,-1
+new,two plus outsider,Epena+Ignaciano+Nyakur,3,earlier,14.90069478371306,1.1565511635676624,2,True,False,-1
+new,two plus outsider,Epena+Ignaciano+Nyakur,3,none,9.715351907345005,0.33763208821039337,0,True,False,-1
+new,two plus outsider,Cavineña+Puinave+Southern Kam,3,clean,14.19582459576992,1.0405886683174428,1,True,False,-1
+new,two plus outsider,Cavineña+Puinave+Southern Kam,3,earlier,15.261926018415402,1.2783997290021722,1,True,False,-1
+new,two plus outsider,Cavineña+Puinave+Southern Kam,3,none,8.566231194322267,0.6005601374113354,0,True,False,-1
+new,two plus outsider,Ignaciano+Mang Ch+Sanapaná (Enlhet dialect),3,clean,32.488897937913734,-0.5049478315281881,2,True,False,-1
+new,two plus outsider,Ignaciano+Mang Ch+Sanapaná (Enlhet dialect),3,earlier,34.23080629582479,-0.5087902495346253,2,True,False,-1
+new,two plus outsider,Ignaciano+Mang Ch+Sanapaná (Enlhet dialect),3,none,26.092200880385732,-0.5207432286634806,2,True,False,-1
+new,two plus outsider,Colorado+Ignaciano+Phong,3,clean,16.289812060357285,1.4358201999833404,2,True,False,-1
+new,two plus outsider,Colorado+Ignaciano+Phong,3,earlier,16.1909855934974,1.5543791626911296,2,True,False,-1
+new,two plus outsider,Colorado+Ignaciano+Phong,3,none,13.02920200912767,1.6098103632766094,2,True,False,-1
+new,two plus outsider,Ignaciano+Mlabri+Yaminahua,3,clean,20.511891760227257,0.46991885785370613,2,True,False,-1
+new,two plus outsider,Ignaciano+Mlabri+Yaminahua,3,earlier,22.139391386641684,0.5299399791695452,2,True,False,-1
+new,two plus outsider,Ignaciano+Mlabri+Yaminahua,3,none,19.245750418031744,0.45342565045674865,2,True,False,-1
+new,two plus outsider,Cavineña+Chatino (Zacatepec variety)+Hlai (Baoting variety),3,clean,17.525239713345492,0.3220295085894951,2,True,False,-1
+new,two plus outsider,Cavineña+Chatino (Zacatepec variety)+Hlai (Baoting variety),3,earlier,18.996901369828095,0.3512241017738158,2,True,False,-1
+new,two plus outsider,Cavineña+Chatino (Zacatepec variety)+Hlai (Baoting variety),3,none,11.500898717916662,0.3445792115498554,0,True,False,-1
+new,two plus outsider,Colorado+Phong+Yaminahua,3,clean,28.341736094627112,1.9443138009020804,2,True,False,-1
+new,two plus outsider,Colorado+Phong+Yaminahua,3,earlier,27.82133606940101,1.886745137621474,2,True,False,-1
+new,two plus outsider,Colorado+Phong+Yaminahua,3,none,24.602922930738806,2.5993262878646073,2,True,False,-1
+new,two plus outsider,Mang Ch+Puinave+Yaminahua,3,clean,21.577117314126905,2.826963677022875,2,True,False,-1
+new,two plus outsider,Mang Ch+Puinave+Yaminahua,3,earlier,20.737656795818996,2.809628363259901,2,True,False,-1
+new,two plus outsider,Mang Ch+Puinave+Yaminahua,3,none,17.473642174350058,3.024528176556448,2,True,False,-1
+new,two plus outsider,Colorado+Epena+Nyakur,3,clean,12.951788658862368,0.594041635716759,2,True,False,-1
+new,two plus outsider,Colorado+Epena+Nyakur,3,earlier,13.539840285438634,0.6724913934096577,2,True,False,-1
+new,two plus outsider,Colorado+Epena+Nyakur,3,none,10.090395025489965,0.5953893363623319,0,True,False,-1
+new,two plus outsider,Colorado+Phong+Sanapaná (Enlhet dialect),3,clean,14.632847509225918,4.977556314082542,2,True,False,-1
+new,two plus outsider,Colorado+Phong+Sanapaná (Enlhet dialect),3,earlier,14.45542271801819,4.937133385911446,2,True,False,-1
+new,two plus outsider,Colorado+Phong+Sanapaná (Enlhet dialect),3,none,12.870284145979102,5.261685482077308,1,True,False,-1
+new,two plus outsider,Kryz+Northern Saami+Nyakur,3,clean,26.910447639807476,8.747176040669572,2,True,False,-1
+new,two plus outsider,Kryz+Northern Saami+Nyakur,3,earlier,25.23866646324969,8.846204074960042,2,True,False,-1
+new,two plus outsider,Kryz+Northern Saami+Nyakur,3,none,18.84523313539555,5.1816941487207755,2,True,False,-1
+new,two plus outsider,Bagvalal+Mansi+Qau Kelao,3,clean,12.935705709971376,-0.6026915269350708,1,True,False,-1
+new,two plus outsider,Bagvalal+Mansi+Qau Kelao,3,earlier,13.190114312765033,-0.6623566854941672,1,True,False,-1
+new,two plus outsider,Bagvalal+Mansi+Qau Kelao,3,none,9.981050396322026,-0.4635304626056409,0,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Northern Saami+Southern Kam,3,clean,15.833358486926635,0.44446655081976516,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Northern Saami+Southern Kam,3,earlier,15.703144994425951,0.5443415479574325,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Northern Saami+Southern Kam,3,none,12.729946937143984,0.6423622801595394,0,True,False,-1
+new,two plus outsider,Chamalal+Mansi+Mlabri,3,clean,21.1496260594219,0.9038772303928302,2,True,False,-1
+new,two plus outsider,Chamalal+Mansi+Mlabri,3,earlier,21.244000459466108,0.8308580222412432,2,True,False,-1
+new,two plus outsider,Chamalal+Mansi+Mlabri,3,none,14.781604165743149,0.48894037249263356,1,True,False,-1
+new,two plus outsider,Hlai (Baoting variety)+Mansi+Tsova-Tush,3,clean,7.861355885800904,0.49092964163732333,0,False,False,-1
+new,two plus outsider,Hlai (Baoting variety)+Mansi+Tsova-Tush,3,earlier,7.7140241866685955,0.41223332906184035,0,False,False,-1
+new,two plus outsider,Hlai (Baoting variety)+Mansi+Tsova-Tush,3,none,5.506906796947972,0.5308449454165025,0,False,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Mang Ch+Tindi,3,clean,164.2758280267294,-0.8701618002065927,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Mang Ch+Tindi,3,earlier,162.11985580774078,-0.8907049606069232,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Mang Ch+Tindi,3,none,166.41029694248604,-0.8424798500975088,2,True,False,-1
+new,two plus outsider,Hunzib+Mlabri+Northern Saami,3,clean,20.417097043350868,1.8062620946694206,2,True,False,-1
+new,two plus outsider,Hunzib+Mlabri+Northern Saami,3,earlier,19.973196327020883,1.8434657967021155,2,True,False,-1
+new,two plus outsider,Hunzib+Mlabri+Northern Saami,3,none,16.911726234261376,0.7591701115043814,2,True,False,-1
+new,two plus outsider,Kumyk (Karabudakhkent dialect)+Northern Saami+Nyakur,3,clean,23.49687169863543,4.939817033450263,2,True,False,-1
+new,two plus outsider,Kumyk (Karabudakhkent dialect)+Northern Saami+Nyakur,3,earlier,24.0988777391592,4.843472475677603,2,True,False,-1
+new,two plus outsider,Kumyk (Karabudakhkent dialect)+Northern Saami+Nyakur,3,none,17.298914332410472,2.505188912633824,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Karata+Nyakur,3,clean,177.05746737872593,4.292698662743225,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Karata+Nyakur,3,earlier,174.2614749580727,4.154144369615152,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Karata+Nyakur,3,none,207.0857797668721,1.830298386381354,2,True,False,-1
+new,two plus outsider,Akhvakh (Northern dialect)+Azerbaijani (Terekeme dialect)+Qau Kelao,3,clean,163.58324884872576,0.48961270563338966,2,True,False,-1
+new,two plus outsider,Akhvakh (Northern dialect)+Azerbaijani (Terekeme dialect)+Qau Kelao,3,earlier,157.8709627352187,0.6465871013074267,2,True,False,-1
+new,two plus outsider,Akhvakh (Northern dialect)+Azerbaijani (Terekeme dialect)+Qau Kelao,3,none,158.62132753304476,0.16957231228718062,2,True,False,-1
+new,two plus outsider,Godoberi+Northern Saami+Qau Kelao,3,clean,14.774721980635782,-0.2404202601605916,2,True,False,-1
+new,two plus outsider,Godoberi+Northern Saami+Qau Kelao,3,earlier,15.045897379076349,-0.05038346393366755,2,True,False,-1
+new,two plus outsider,Godoberi+Northern Saami+Qau Kelao,3,none,10.788101699831152,-0.16712905496023822,0,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Botlikh+Lakkia,3,clean,167.85230477563545,-0.6244673255181796,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Botlikh+Lakkia,3,earlier,165.73106532277382,-0.6759124277854401,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Botlikh+Lakkia,3,none,172.19314171148804,-0.8059241493984488,2,True,False,-1
+new,two plus outsider,Andi+Azerbaijani (Terekeme dialect)+Mang Ch,3,clean,276.6792046899492,-1.1674515077641003,2,True,False,-1
+new,two plus outsider,Andi+Azerbaijani (Terekeme dialect)+Mang Ch,3,earlier,276.47033512484745,-1.1833757840352754,2,True,False,-1
+new,two plus outsider,Andi+Azerbaijani (Terekeme dialect)+Mang Ch,3,none,241.7096639863975,-1.1577647988494002,2,True,False,-1
+new,two plus outsider,Botlikh+Mansi+Nyakur,3,clean,18.538737166444193,1.7906596159619679,2,True,False,-1
+new,two plus outsider,Botlikh+Mansi+Nyakur,3,earlier,19.497536080877175,1.8570984958490167,2,True,False,-1
+new,two plus outsider,Botlikh+Mansi+Nyakur,3,none,13.37368549358256,0.4087749195111341,0,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Bagvalal+Mlabri,3,clean,252.72263809663136,4.321111993349408,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Bagvalal+Mlabri,3,earlier,246.17800004079965,4.419525336849474,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Bagvalal+Mlabri,3,none,231.20947468641828,2.319614666040097,2,True,False,-1
+new,two plus outsider,Khwarshi (Khwarshi dialect)+Mansi+Nyakur,3,clean,23.40312544834086,-0.3492248744127098,2,True,False,-1
+new,two plus outsider,Khwarshi (Khwarshi dialect)+Mansi+Nyakur,3,earlier,23.32102828395579,-0.3443635500476976,2,True,False,-1
+new,two plus outsider,Khwarshi (Khwarshi dialect)+Mansi+Nyakur,3,none,17.15388423151566,-0.34278061115378566,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Hinuq+Southern Kam,3,clean,250.3555560248855,0.866206100181464,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Hinuq+Southern Kam,3,earlier,244.44297356767436,1.0177962439602215,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Hinuq+Southern Kam,3,none,242.62526464196267,0.8881501937382188,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Mlabri+Tsakhur,3,clean,603.4495703753181,2.7033241392437635,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Mlabri+Tsakhur,3,earlier,593.7273580302298,2.79325677476775,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Mlabri+Tsakhur,3,none,615.8448617296875,1.1313498660349977,2,True,False,-1
+new,two plus outsider,Khinalug+Kumyk (Karabudakhkent dialect)+Southern Kam,3,clean,509.51611326956134,-0.37726737846584246,2,True,False,-1
+new,two plus outsider,Khinalug+Kumyk (Karabudakhkent dialect)+Southern Kam,3,earlier,503.93043308777806,-0.28455768360382994,2,True,False,-1
+new,two plus outsider,Khinalug+Kumyk (Karabudakhkent dialect)+Southern Kam,3,none,505.29746220761086,-0.0463515868606148,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Mang Ch+Tsova-Tush,3,clean,126.98197626244807,0.09514270059949226,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Mang Ch+Tsova-Tush,3,earlier,125.27871422852203,0.08637242027416914,2,True,False,-1
+new,two plus outsider,Azerbaijani (Terekeme dialect)+Mang Ch+Tsova-Tush,3,none,110.17625360427094,-0.5161210996859795,2,True,False,-1

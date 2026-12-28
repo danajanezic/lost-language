@@ -40,6 +40,7 @@ def test(a):
             if v>=.7: X,Y=C.lang(p.a),C.lang(p.b); rows.append((part,sph,'+'.join(ls),p.a,X['Form'][p.ia[i]],p.b,Y['Form'][p.ib[j]],X['mean'][p.ia[i]],X['con'][p.ia[i]],float(v)))
     R2.RAW.clear(); return dict(part=part,sphere=sph,langs='+'.join(ls),k=len(ls),z=z,weakest_language=min(zl.values()),pairs=' '.join(f'{v:.1f}' for v in zp.values()),links=len(rows)),rows
 def post(pr):
+    if not pr: return [],0.      # all comparison languages from one family: no pairs to compare (fixed after a first run crashed here; nothing else changed)
     L=[R2.lr(TAB,p.x,p.bor) for p in pr]; al=np.concatenate; B=al([p.bor for p in pr]); A=al(L); w=np.clip(np.exp(.7*(B-B.mean())),.2,4); g=R2.GRID[np.argmax([np.log1p(np.minimum(q*w,.6)*(np.exp(A)-1)).sum() for q in R2.GRID])]; o=[]
     for p,q in zip(pr,L): pi=np.minimum(g*np.clip(np.exp(.7*(p.bor-B.mean())),.2,4),.6); o.append((p,pi*np.exp(q)/(1-pi+pi*np.exp(q))))
     return o,g
@@ -77,8 +78,13 @@ if __name__=='__main__':
     for l in {l for j in J for l in j[2]}|{l for v in V for l in v[2]+(v[1],)}: C.lang(l)
     print(len(J),'sets',len(V),'rankings',flush=True)
     with mp.get_context('fork').Pool(2) as p:
-        o=p.map(rank,V,chunksize=1); T=pd.DataFrame([x for v in o for x in v],columns=['sphere','held_out','langs','how','rank','word','meaning','score']); T['donor_like']=[(cS if s=='Spanish' else cR)[h] for s,h in zip(T.sphere,T.held_out)]; T.to_csv(_out+'_top20.csv',index=False)
-        o=p.map(test,J,chunksize=1)
+        o=[]
+        for v in p.imap(rank,V): o.append(v)
+        T=pd.DataFrame([x for v in o for x in v],columns=['sphere','held_out','langs','how','rank','word','meaning','score']); T['donor_like']=[(cS if s=='Spanish' else cR)[h] for s,h in zip(T.sphere,T.held_out)]; T.to_csv(_out+'_top20.csv',index=False)
+        o=[]
+        for q,v in enumerate(p.imap(test,J)):
+            o.append(v)
+            if q%10==9: pd.DataFrame([x for x,_ in o]).to_csv(_out+'_partial.csv',index=False)
     R=pd.DataFrame([x for x,_ in o]); cnt={'Spanish':cS,'Russian':cR,'few loans':cS}; R['least_donor_like']=[min(cnt[s].get(l,0) for l in ls.split('+')) if s in cnt else -1 for s,ls in zip(R.sphere,R.langs)]; R['found_pooled']=R.z>np.where(R.k>3,L8,L3); R['found_all']=R.found_pooled&(R.weakest_language>LS); R.to_csv(_out+'_sets.csv',index=False)
     pd.DataFrame([y for _,q in o for y in q],columns=['part','sphere','langs','a','word_a','b','word_b','meaning','con','prob']).to_csv(_out+'_links.csv',index=False)
     print(R.groupby(['part','sphere'],sort=False).agg(sets=('z','size'),pooled=('found_pooled','sum'),every=('found_all','sum'),zmed=('z','median'),weak=('weakest_language','median')).round(1).to_string()); e=R[(R.part=='new')&R.sphere.isin(['Spanish','Russian'])&(R.least_donor_like>=10)]; print('eligible',e.groupby('sphere')[['found_pooled','found_all']].agg(['sum','size']).to_string())

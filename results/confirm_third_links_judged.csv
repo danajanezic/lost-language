@@ -1,0 +1,211 @@
+part,sphere,langs,a,word_a,b,word_b,meaning,con,prob,judged_right
+new,Russian,Azerbaijani (Terekeme dialect)+Botlikh+Northern Saami,Azerbaijani (Terekeme dialect),kurban,Botlikh,kurban,"sacrifice, offering",1103,0.9985291250307032,True
+new,Russian,Khwarshi (Khwarshi dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,Khwarshi (Khwarshi dialect),palatince,Kumyk (Karabudakhkent dialect),palatinca,towel,1021,0.999352518033064,True
+new,Russian,Kumyk (Karabudakhkent dialect)+Mansi+Tindi,Kumyk (Karabudakhkent dialect),kartuʃka,Tindi,katuʃka,potato,593,0.9989851146996318,True
+new,Russian,Hinuq+Kumyk (Karabudakhkent dialect)+Northern Saami,Hinuq,ʧadir,Kumyk (Karabudakhkent dialect),ʧatir,tent,1316,0.9964168087092844,True
+new,Russian,Khwarshi (Khwarshi dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,Khwarshi (Khwarshi dialect),xaxiba,Kumyk (Karabudakhkent dialect),kagba,prostitute,1610,0.8690552046874574,False
+new,Russian,Chamalal+Kumyk (Karabudakhkent dialect)+Mansi,Chamalal,bel,Kumyk (Karabudakhkent dialect),bel,spade,1176,0.9943752805735242,True
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,dʒin,Kumyk (Karabudakhkent dialect),ʒin,demon (evil spirit),1973,0.8604177961529506,True
+new,Russian,Azerbaijani (Terekeme dialect)+Hinuq+Northern Saami,Azerbaijani (Terekeme dialect),eʃek,Northern Saami,ase,"ass, donkey",1862,0.8094490244489183,False
+new,Russian,Azerbaijani (Terekeme dialect)+Hinuq+Northern Saami,Azerbaijani (Terekeme dialect),ĭakor,Northern Saami,aŋkor̃,anchor,1870,0.9715392932525622,True
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,xuruldemi ĭixar,Kumyk (Karabudakhkent dialect),xorullamak,snore,1983,0.9723816222491474,False
+new,Russian,Azerbaijani (Terekeme dialect)+Khwarshi (Khwarshi dialect)+Northern Saami,Azerbaijani (Terekeme dialect),armiĭe,Khwarshi (Khwarshi dialect),armi,army,1561,0.983536504873476,True
+new,Russian,Akhvakh (Northern dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,Akhvakh (Northern dialect),pivo,Kumyk (Karabudakhkent dialect),pivo,beer,1639,0.99880038550478,True
+new,Russian,Andi+Kumyk (Karabudakhkent dialect)+Mansi,Andi,arbai,Kumyk (Karabudakhkent dialect),arbagun,Wednesday,1694,0.9338883075063646,True
+new,Russian,Akhvakh (Northern dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,Akhvakh (Northern dialect),parus,Northern Saami,bor̃yyɑs,sail (noun),786,0.9386366030437312,False
+new,Russian,Azerbaijani (Terekeme dialect)+Hinuq+Northern Saami,Azerbaijani (Terekeme dialect),ʧekmeʧi,Hinuq,ʧakmaʧi,"shoemaker, cobbler",875,0.9976264192174106,True
+new,Russian,Azerbaijani (Terekeme dialect)+Chamalal+Mansi,Azerbaijani (Terekeme dialect),kerpuʧ,Mansi,kʸir̃pasʸ,brick,1006,0.9920463605495689,True
+new,Russian,Andi+Kumyk (Karabudakhkent dialect)+Mansi,Andi,panar,Kumyk (Karabudakhkent dialect),panar,"lamp, torch",2131,0.9987980114344226,True
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,kalbasa,Kumyk (Karabudakhkent dialect),kalbasa,sausage,1874,0.9996606722981618,True
+new,Russian,Azerbaijani (Terekeme dialect)+Hinuq+Northern Saami,Azerbaijani (Terekeme dialect),kilse,Hinuq,kilisa,"temple, church",911,0.9976807242753706,True
+new,Russian,Hinuq+Kumyk (Karabudakhkent dialect)+Northern Saami,Hinuq,giadat,Kumyk (Karabudakhkent dialect),adat,custom,1747,0.9691618285778824,True
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,derziʧi,Kumyk (Karabudakhkent dialect),derzi,tailor,881,0.9982741336001992,True
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,zakun,Kumyk (Karabudakhkent dialect),zakon,law,1062,0.9994814075513694,True
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,kabag,Kumyk (Karabudakhkent dialect),kabak,gourd,411,0.9931386058445736,True
+new,Russian,Hinuq+Kumyk (Karabudakhkent dialect)+Northern Saami,Hinuq,karavul,Kumyk (Karabudakhkent dialect),karavulʧu,"guard, sentinel",1940,0.9986241228359072,True
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,eski,Kumyk (Karabudakhkent dialect),esgi,old,1229,0.9739493605523186,True
+new,Russian,Chamalal+Kumyk (Karabudakhkent dialect)+Mansi,Chamalal,bananili voga,Kumyk (Karabudakhkent dialect),banani terek,banana tree,1795,0.9851959808727871,True
+new,Russian,Hinuq+Kumyk (Karabudakhkent dialect)+Northern Saami,Hinuq,laʧen,Kumyk (Karabudakhkent dialect),laʧin,hawk,307,0.9936451203306768,True
+new,Russian,Kumyk (Karabudakhkent dialect)+Mansi+Tsakhur,Kumyk (Karabudakhkent dialect),taxʧa,Tsakhur,taxʧe,shelf,745,0.9926048902195264,True
+new,Russian,Khwarshi (Khwarshi dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,Khwarshi (Khwarshi dialect),pikru,Kumyk (Karabudakhkent dialect),pikru,"idea, notion",1609,0.9988575623611918,True
+new,Russian,Khwarshi (Khwarshi dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,Khwarshi (Khwarshi dialect),kurecina,Northern Saami,mulasen,mule,890,0.8404944524203746,False
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,uʧmuʃ sii,Kumyk (Karabudakhkent dialect),uʧmak,fly (vb),1441,0.7231850194038489,True
+new,Russian,Hinuq+Kumyk (Karabudakhkent dialect)+Northern Saami,Hinuq,bambuk,Kumyk (Karabudakhkent dialect),bambuk,bamboo,1927,0.9982680164508704,True
+new,Russian,Kumyk (Karabudakhkent dialect)+Mansi+Tindi,Mansi,sakkar̃,Tindi,ʧakar,sugar,862,0.9924870837040586,True
+new,Russian,Hinuq+Kumyk (Karabudakhkent dialect)+Northern Saami,Hinuq,ʧorpa,Kumyk (Karabudakhkent dialect),ʃorpa,"soup, broth",1547,0.9985427815034356,True
+new,Russian,Azerbaijani (Terekeme dialect)+Northern Saami+Rutul,Azerbaijani (Terekeme dialect),balug ʧigerleri,Rutul,balgud kiribir,gill,1916,0.719654354652496,False
+new,Russian,Khwarshi (Khwarshi dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,Khwarshi (Khwarshi dialect),ʃagar,Kumyk (Karabudakhkent dialect),ʃagar,"city, town",1391,0.9982964111247626,True
+new,Russian,Azerbaijani (Terekeme dialect)+Northern Saami+Rutul,Azerbaijani (Terekeme dialect),meĭit,Rutul,maĭit,corpse,767,0.980838890085664,True
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,magilim,Kumyk (Karabudakhkent dialect),mualim,teacher,1038,0.987294374693804,True
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,taxta,Kumyk (Karabudakhkent dialect),taxta,board,1227,0.997609989709484,True
+new,Russian,Azerbaijani (Terekeme dialect)+Chamalal+Mansi,Azerbaijani (Terekeme dialect),tukan,Chamalal,tukaᴴ,"store, shop",752,0.9832978113630952,True
+new,Russian,Akhvakh (Northern dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,Akhvakh (Northern dialect),xala,Kumyk (Karabudakhkent dialect),kala,fortress,1938,0.979119324179624,True
+new,Russian,Andi+Kumyk (Karabudakhkent dialect)+Mansi,Andi,allagi,Kumyk (Karabudakhkent dialect),allag,God,1944,0.9630331492298924,True
+new,Russian,Chamalal+Kumyk (Karabudakhkent dialect)+Mansi,Chamalal,kaĭda,Kumyk (Karabudakhkent dialect),kaĭda,"way, manner",488,0.9939417398696588,True
+new,Russian,Azerbaijani (Terekeme dialect)+Botlikh+Northern Saami,Azerbaijani (Terekeme dialect),popugaĭ,Botlikh,papugaĭ,parrot,882,0.9990738986454676,True
+new,Russian,Chamalal+Kumyk (Karabudakhkent dialect)+Mansi,Chamalal,inʒir,Kumyk (Karabudakhkent dialect),inʒir,fig,322,0.9985762320306336,True
+new,Russian,Azerbaijani (Terekeme dialect)+Bagvalal+Northern Saami,Azerbaijani (Terekeme dialect),ʃʼolk,Bagvalal,ʃal,silk,1641,0.9090146136676288,False
+new,Russian,Kumyk (Karabudakhkent dialect)+Mansi+Tindi,Kumyk (Karabudakhkent dialect),gakil,Tindi,akilu,mind,1562,0.7996847009914976,True
+new,Russian,Azerbaijani (Terekeme dialect)+Botlikh+Northern Saami,Botlikh,beʃen,Northern Saami,beɑssi,nest,539,0.7094089983914356,False
+new,Russian,Azerbaijani (Terekeme dialect)+Khwarshi (Khwarshi dialect)+Northern Saami,Azerbaijani (Terekeme dialect),aʧi istavut,Khwarshi (Khwarshi dialect),meku istibat,chili pepper,919,0.9879218072911592,True
+new,Russian,Azerbaijani (Terekeme dialect)+Northern Saami+Rutul,Azerbaijani (Terekeme dialect),duʃman,Rutul,duʃman,enemy,1358,0.9986570411129584,True
+new,Russian,Azerbaijani (Terekeme dialect)+Hinuq+Northern Saami,Azerbaijani (Terekeme dialect),maʧta,Hinuq,maʧta,mast,184,0.9969160271662776,True
+new,Russian,Kryz+Kumyk (Karabudakhkent dialect)+Mansi,Kryz,fermer,Kumyk (Karabudakhkent dialect),permer,farmer,979,0.9995428231473265,True
+new,Russian,Azerbaijani (Terekeme dialect)+Hinuq+Northern Saami,Hinuq,bambuk,Northern Saami,bambu,bamboo,1927,0.9982867964364934,True
+new,Russian,Chamalal+Kumyk (Karabudakhkent dialect)+Mansi,Chamalal,xalk,Kumyk (Karabudakhkent dialect),xalk,people (populace),789,0.9884047712597512,True
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,lempe,Kumyk (Karabudakhkent dialect),lampa,"lamp, torch",2131,0.9990615754134822,True
+new,Russian,Chamalal+Kumyk (Karabudakhkent dialect)+Mansi,Chamalal,xaᴴʧ,Kumyk (Karabudakhkent dialect),kanʧ,idol,1945,0.7915090615742426,False
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,derin,Kumyk (Karabudakhkent dialect),teren,deep,1593,0.9900726656540008,True
+new,Russian,Kumyk (Karabudakhkent dialect)+Mansi+Tindi,Kumyk (Karabudakhkent dialect),port,Tindi,port,"harbor, port",610,0.9989432660284148,True
+new,Russian,Azerbaijani (Terekeme dialect)+Botlikh+Northern Saami,Azerbaijani (Terekeme dialect),ʃupxelenmag,Botlikh,ʃakarkila vagi,suspect,1841,0.7947372484164207,False
+new,Russian,Azerbaijani (Terekeme dialect)+Chamalal+Mansi,Azerbaijani (Terekeme dialect),ĭakor,Mansi,yakar̃,anchor,1870,0.9682181102157876,True
+new,Russian,Azerbaijani (Terekeme dialect)+Bagvalal+Northern Saami,Azerbaijani (Terekeme dialect),kerpuʧ,Bagvalal,kirpiʧ,brick,1006,0.999352518033064,True
+new,Russian,Azerbaijani (Terekeme dialect)+Hinuq+Northern Saami,Azerbaijani (Terekeme dialect),ʧaĭnik,Hinuq,ʧaĭnik,kettle,854,0.9993134450411696,True
+new,Russian,Azerbaijani (Terekeme dialect)+Hinuq+Northern Saami,Azerbaijani (Terekeme dialect),saglam,Hinuq,sagav,"well, health",1364,0.9052889152534492,False
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,dʒagil,Kumyk (Karabudakhkent dialect),ʒagil,young,1207,0.976034736814712,True
+new,Russian,Hinuq+Kumyk (Karabudakhkent dialect)+Northern Saami,Hinuq,uʧitel,Kumyk (Karabudakhkent dialect),uʧitel,teacher,1038,0.9989937559654692,True
+new,Russian,Andi+Kumyk (Karabudakhkent dialect)+Mansi,Andi,adati,Kumyk (Karabudakhkent dialect),adat,custom,1747,0.9850582295659316,True
+new,Russian,Azerbaijani (Terekeme dialect)+Chamalal+Mansi,Azerbaijani (Terekeme dialect),ordek,Chamalal,ordek,duck,1360,0.9974527941394732,True
+new,Russian,Azerbaijani (Terekeme dialect)+Bagvalal+Northern Saami,Azerbaijani (Terekeme dialect),aʧi istavut,Bagvalal,ʃiʃub puʧ,chili pepper,919,0.7314831865833743,False
+new,Russian,Budukh+Kumyk (Karabudakhkent dialect)+Mansi,Budukh,paltuk,Kumyk (Karabudakhkent dialect),palto,coat,603,0.9988766399528048,True
+new,Russian,Akhvakh (Northern dialect)+Kumyk (Karabudakhkent dialect)+Northern Saami,Akhvakh (Northern dialect),citrus,Kumyk (Karabudakhkent dialect),citrus emiʃ,citrus fruit,1126,0.9977986242465596,True
+new,Spanish,Chatino (Zacatepec variety)+Mocoví+Tuyuca,Chatino (Zacatepec variety),kʷiʔĩ,Mocoví,n-kiʔi,"ghost, phantom",1175,0.790381126199013,False
+new,Spanish,Chatino (Zacatepec variety)+Mocoví+Tuyuca,Chatino (Zacatepec variety),špatu,Tuyuca,sa'patu,shoe,1381,0.9818943769417252,True
+new,Spanish,Chatino (Zacatepec variety)+Ese Ejja+Ignaciano,Chatino (Zacatepec variety),ka're ta,Ignaciano,karreta,"carriage, wagon, cart",122,0.9970469112643752,True
+new,Spanish,Epena+Puinave+Tuyuca,Epena,so'perna,Tuyuca,sa'pea,"hat, cap",2130,0.7556414365374389,False
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),Ignaciano,kamisa,Sanapaná (Enlhet dialect),kamisa,shirt,1622,0.9958945840928356,True
+new,Spanish,Epena+Sanapaná (Enlhet dialect)+Tuyuca,Sanapaná (Enlhet dialect),oora,Tuyuca,'ora,hour,1353,0.7469835041967137,True
+new,Spanish,Chatino (Zacatepec variety)+Nahuatl (Sierra de Zacapoaxtla variety)+Panare,Chatino (Zacatepec variety),'toru,Panare,toro,bull,1008,0.882483586475221,True
+new,Spanish,Lengua+Waorani+Yaminahua,Lengua,martiyo,Yaminahua,mãritičo,hammer,1481,0.937107196460596,True
+new,Spanish,Epena+Puinave+Tuyuca,Epena,pʰa'ratʰu,Puinave,palatu,dish,481,0.9974293136832532,True
+new,Spanish,Chatino (Zacatepec variety)+Ese Ejja+Ignaciano,Ese Ejja,čixoko,Ignaciano,sekaku,"spring, well",2144,0.8154012878349736,False
+new,Spanish,Lengua+Waorani+Yaminahua,Waorani,koko,Yaminahua,koko,coconut,970,0.9868659471329472,True
+new,Spanish,Ayoreo+Cavineña+Epena,Ayoreo,a'sukar,Epena,asu'kʰara,sugar,862,0.9971745907303332,True
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),Ignaciano,-puyera,Sanapaná (Enlhet dialect),polyeera,skirt,1600,0.9606831740023892,True
+new,Spanish,Chorote+Epena+Yaminahua,Chorote,-koxokin,Yaminahua,oko-kĩ,cough,879,0.733814248187642,False
+new,Spanish,Ayoreo+Cavineña+Epena,Cavineña,miši,Epena,'miči,cat,1208,0.9691474476243342,True
+new,Spanish,Cavineña+Chatino (Zacatepec variety)+Maca,Cavineña,tata,Maca,-tata,father,1217,0.8801201057126458,False
+new,Spanish,Ayoreo+Cavineña+Epena,Ayoreo,ugu'ru-i,Epena,ũ'kʰuru,some,1241,0.7080767336955702,False
+new,Spanish,Ayoreo+Cavineña+Epena,Cavineña,aroso,Epena,a'r̃osa 'tau,rice,926,0.8424010089696168,True
+new,Spanish,Chatino (Zacatepec variety)+Mocoví+Tuyuca,Chatino (Zacatepec variety),'vīdriu,Tuyuca,'bidru,glass,604,0.9896070880821584,True
+new,Spanish,Chatino (Zacatepec variety)+Ese Ejja+Ignaciano,Chatino (Zacatepec variety),ku'čara,Ignaciano,kučara,spoon,1378,0.9949319435837004,True
+new,Spanish,Catuquina+De'kwana+Ignaciano,De'kwana,mēši,Ignaciano,miši,cat,1208,0.9277547059853632,True
+new,Spanish,Araona+Ignaciano+Selknam,Araona,koc̷i,Ignaciano,kuči,pig,1337,0.8500461686002272,True
+new,Spanish,Ayoreo+Cavineña+Epena,Ayoreo,arose,Cavineña,aroso,rice,926,0.989843292746412,True
+new,Spanish,Ayoreo+Cavineña+Epena,Ayoreo,kureseei,Epena,ku'ruso,cross,1367,0.9770752417636662,True
+new,Spanish,Epena+Sanapaná (Enlhet dialect)+Tuyuca,Epena,'mesa,Sanapaná (Enlhet dialect),meesa,table,1775,0.9553033187860754,True
+new,Spanish,Epena+Sanapaná (Enlhet dialect)+Tuyuca,Sanapaná (Enlhet dialect),meesa,Tuyuca,'bẽsa,table,1775,0.8735150401028293,True
+new,Spanish,Chatino (Zacatepec variety)+Lengua+Puinave,Chatino (Zacatepec variety),tu-naʔã 'wenta'nã,Puinave,bentana,window,1375,0.8636788011209753,True
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),Ayoreo,oo ta ta ta ta,Ignaciano,-'etatahika,shake,1909,0.7375738709066524,False
+new,Spanish,Chorote+Epena+Yaminahua,Epena,'pʰakʰa,Yaminahua,βakka,cattle (bovine),1153,0.775844215385199,True
+new,Spanish,Epena+Puinave+Tuyuca,Epena,ĩ'gres-te,Puinave,iglesia,"temple, church",911,0.9866250493842372,True
+new,Spanish,Chorote+Epena+Yaminahua,Epena,kʰu'sar̃a,Yaminahua,kočara,spoon,1378,0.9863614877837495,True
+new,Spanish,Epena+Puinave+Tuyuca,Puinave,papeda,Tuyuca,pa'pera,paper,648,0.9470689038664388,True
+new,Spanish,Chorote+Epena+Yaminahua,Epena,'kʰokʰo,Yaminahua,koko,coconut,970,0.9874699004420574,True
+new,Spanish,Chatino (Zacatepec variety)+Mocoví+Tuyuca,Mocoví,'ʔora,Tuyuca,'ora,hour,1353,0.8685017334483374,True
+new,Spanish,Puinave+Tuyuca+Waorani,Tuyuca,'paa-keo,Waorani,pãã kæ-po,threaten,1192,0.7403414414155985,False
+new,Spanish,Catuquina+De'kwana+Ignaciano,De'kwana,mesai,Ignaciano,mesa,table,1775,0.9502457084158734,True
+new,Spanish,Cavineña+Chatino (Zacatepec variety)+Maca,Cavineña,heheʔe,Chatino (Zacatepec variety),hahaʔã,"yes, affirmative",1268,0.7898639808383591,False
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),Ayoreo,arose,Sanapaná (Enlhet dialect),aaros,rice,926,0.9735467296898346,True
+new,Spanish,Epena+Puinave+Tuyuca,Epena,'mesa,Puinave,mesa,table,1775,0.9915982651967068,True
+new,Spanish,Ayoreo+Cavineña+Epena,Ayoreo,a'sukar,Cavineña,asoka,sugar,862,0.9803968960964164,True
+new,Spanish,Ayoreo+Cavineña+Epena,Cavineña,rimo,Epena,li'mona,citrus fruit,1126,0.9455367621468536,True
+new,Spanish,Ayoreo+Cavineña+Epena,Cavineña,ewe ebari,Epena,e'wa warida,young,1207,0.9262315576698444,False
+new,Spanish,Puinave+Tuyuca+Waorani,Tuyuca,'kuku,Waorani,koko,coconut,970,0.9376367829166632,True
+new,Spanish,Chatino (Zacatepec variety)+Ese Ejja+Ignaciano,Chatino (Zacatepec variety),kunuʔ,Ese Ejja,kono,worm,1219,0.7512124123003363,False
+new,Spanish,Lengua+Waorani+Yaminahua,Lengua,dios,Yaminahua,nios,God,1944,0.7447265456265162,True
+new,Spanish,Epena+Sanapaná (Enlhet dialect)+Tuyuca,Sanapaná (Enlhet dialect),kučaara,Tuyuca,ku'sara,spoon,1378,0.9736871351076558,True
+new,Spanish,Puinave+Tuyuca+Waorani,Puinave,-tek-ot,Waorani,tæ̃æ̃ kõta-ĩ,chair,1476,0.9805810112352654,False
+new,Spanish,Chorote+Epena+Yaminahua,Chorote,isek waso,Yaminahua,ṣ̌akočo,centipede,1974,0.8693595273550042,False
+new,Spanish,Araona+Ignaciano+Selknam,Araona,aloso,Ignaciano,arusu,rice,926,0.8893903304064001,True
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),Ayoreo,'plata-dieʔ,Ignaciano,plata,money,1559,0.8169347657608897,True
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),Ayoreo,tamo'koi,Ignaciano,tamuku,dog,2009,0.9313146801046592,False
+new,Spanish,Chatino (Zacatepec variety)+Nahuatl (Sierra de Zacapoaxtla variety)+Panare,Chatino (Zacatepec variety),ku'čara,Panare,kučara,spoon,1378,0.9821592692250288,True
+new,Spanish,Ayoreo+Cavineña+Epena,Cavineña,koroso,Epena,ku'ruso,cross,1367,0.9982921372649992,True
+new,Spanish,Chorote+Epena+Yaminahua,Epena,'mesa,Yaminahua,mĩsa,table,1775,0.95853615015857,True
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),Ignaciano,nu'eweki,Sanapaná (Enlhet dialect),nuewe,nine,1483,0.9356954300717334,True
+new,Spanish,Epena+Puinave+Tuyuca,Puinave,sapatu,Tuyuca,sa'patu,shoe,1381,0.9974815221974264,True
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),Ayoreo,eskʷela,Sanapaná (Enlhet dialect),eskweela,school,673,0.9970469112643752,True
+new,Spanish,Cavineña+Chatino (Zacatepec variety)+Maca,Cavineña,wiereneši,Chatino (Zacatepec variety),wi'er ne,Friday,1692,0.980745747809352,True
+new,Spanish,Cavineña+Chatino (Zacatepec variety)+Maca,Cavineña,kiso,Chatino (Zacatepec variety),kišu,cheese,1569,0.9766445102403476,True
+new,Spanish,Epena+Sanapaná (Enlhet dialect)+Tuyuca,Epena,kʰu'sar̃a,Sanapaná (Enlhet dialect),kučaara,spoon,1378,0.974125430538531,True
+new,Spanish,Chorote+Epena+Yaminahua,Epena,asu'kʰara,Yaminahua,asoka,sugar,862,0.8763460838634243,True
+new,Spanish,Araona+Ignaciano+Selknam,Araona,misi,Ignaciano,miši,cat,1208,0.9313536869566836,True
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),Ayoreo,a'sukar,Sanapaná (Enlhet dialect),asuuka,sugar,862,0.9754491453233708,True
+new,Spanish,Epena+Puinave+Tuyuca,Puinave,butuna,Tuyuca,bũ'tũ-pe,button,757,0.9305043312073272,True
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),Ignaciano,'saisiʔe,Sanapaná (Enlhet dialect),seis,six,1703,0.7425763489736589,True
+new,Spanish,Lengua+Waorani+Yaminahua,Waorani,tape-bõ,Yaminahua,čopa βɨro,button,757,0.7712567720742499,False
+new,Spanish,Ayoreo+Ignaciano+Sanapaná (Enlhet dialect),Ignaciano,were,Sanapaná (Enlhet dialect),werte,green,1425,0.8191635184677468,True
+new,Spanish,Lengua+Waorani+Yaminahua,Waorani,podoto,Yaminahua,poroto,bean,832,0.9730421673434037,True
+new,Spanish,Chatino (Zacatepec variety)+Lengua+Puinave,Chatino (Zacatepec variety),'patu,Puinave,patu,duck,1360,0.9248639316920662,True
+new,Spanish,Epena+Puinave+Tuyuca,Epena,'čokʰo,Tuyuca,so'tɨ,"pitcher, jug",270,0.7201288483123466,False
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Cayuvava,plata,Ignaciano,-platane,silver,759,0.965421478994318,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Cayuvava,kaβayo,Ignaciano,kawayu,horse (equine),615,0.9422477753433164,True
+eight,few loans,Cayuvava+Colorado+Epena+Guaraní+Ignaciano+Seri+Siona+Yagua,Cayuvava,βapo,Epena,ba'poro,ship,740,0.9184484800178292,True
+eight,few loans,Aguaruna+Cavineña+Cayuvava+Embera+Guaraní+Puinave+Tuyuca+Waorani,Cavineña,rimo,Guaraní,limõ,citrus fruit,1126,0.9787045352499611,True
+eight,few loans,Aguaruna+Ayoreo+Catuquina+Embera+Seri+Toba+Tuyuca+Waorani,Ayoreo,arose,Tuyuca,a'rusu,rice,926,0.8587008050714937,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Ignaciano,kučara,Panare,kučara,spoon,1378,0.9936497516519902,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Ayoreo,ibagi'e-de,Embera,ǰi-ba'ri-de,host,1545,0.7917351915193007,False
+eight,few loans,Aguaruna+Ayoreo+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Siona+Toba+Trinitario+Yaminahua,Trinitario,c̷mapa,Yaminahua,čii mapo,ashes,646,0.8563831008815012,False
+eight,few loans,Cayuvava+Colorado+Epena+Guaraní+Ignaciano+Seri+Siona+Yagua,Cayuvava,rimo,Guaraní,limõ,citrus fruit,1126,0.9802070104845952,True
+eight,few loans,Chiriguano+Cofán+Colorado+Panare+Toba+Tuyuca+Waorani+Yagua,Panare,semana,Yagua,simyanu,week,1469,0.9801910405362202,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Nahuatl (Sierra de Zacapoaxtla variety)+Puinave+Shipibo-Conibo+Tuyuca+Yagua,Ayoreo,se'mana,Yagua,simyanu,week,1469,0.9747350470430152,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Nahuatl (Sierra de Zacapoaxtla variety)+Puinave+Shipibo-Conibo+Tuyuca+Yagua,Puinave,mesa,Yagua,mĩsa,table,1775,0.9646736994097792,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Colorado,miʰ'sa,Ignaciano,mesa,table,1775,0.939660274516388,True
+eight,few loans,Catuquina+Cofán+Embera+Ignaciano+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Toba+Tuyuca,Cofán,'ora,Toba,ʔoora,hour,1353,0.8920765144060223,True
+eight,few loans,Catuquina+Cofán+Embera+Ignaciano+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Toba+Tuyuca,Cofán,φororoʔkʰo,Tuyuca,tõõ-rõ-ri-wɨ,flute,777,0.8284706816544958,False
+eight,few loans,Ayoreo+Cofán+Colorado+Guaraní+Ignaciano+Panare+Siona+Tacana,Cofán,kaβayo,Guaraní,kavaǰu,horse (equine),615,0.9550419655965704,True
+eight,few loans,Aguaruna+Ayoreo+Cayuvava+Cofán+Guaraní+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Shipibo-Conibo,Guaraní,kurusu,Shipibo-Conibo,koros,cross,1367,0.9821768370756784,True
+eight,few loans,Cayuvava+Colorado+Epena+Guaraní+Ignaciano+Seri+Siona+Yagua,Epena,ku'ruso,Siona,krusu,cross,1367,0.983209048018102,True
+eight,few loans,Aguaruna+Ayoreo+Cayuvava+Cofán+Guaraní+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Shipibo-Conibo,Guaraní,kavaǰu,Shipibo-Conibo,kabayo,horse (equine),615,0.9439403715442594,True
+eight,few loans,Aguaruna+Ayoreo+Cayuvava+Cofán+Guaraní+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Shipibo-Conibo,Cofán,kočara,Shipibo-Conibo,kočara,spoon,1378,0.9954530590268896,True
+eight,few loans,Aguaruna+Ayoreo+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Siona+Toba+Trinitario+Yaminahua,Toba,fweewes,Trinitario,huewesi,Thursday,1693,0.9932619174558676,True
+eight,few loans,Chiriguano+Cofán+Colorado+Panare+Toba+Tuyuca+Waorani+Yagua,Panare,miči,Yagua,miči,cat,1208,0.974342288717344,True
+eight,few loans,Aguaruna+Ayoreo+Cayuvava+Cofán+Guaraní+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Shipibo-Conibo,Cofán,'čʰičʰiʔkʰo,Shipibo-Conibo,čičika,knife (2),3210,0.990477132575857,False
+eight,few loans,Aguaruna+Cavineña+Cayuvava+Embera+Guaraní+Puinave+Tuyuca+Waorani,Aguaruna,baka,Cavineña,waka,cow,1007,0.7388511776592314,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Nahuatl (Sierra de Zacapoaxtla variety)+Puinave+Shipibo-Conibo+Tuyuca+Yagua,Cayuvava,haβono,Shipibo-Conibo,haβõ,soap,788,0.9408111701586512,True
+eight,few loans,Chiriguano+Cofán+Colorado+Panare+Toba+Tuyuca+Waorani+Yagua,Cofán,kočara,Panare,kučara,spoon,1378,0.9912999442148994,True
+eight,few loans,Aguaruna+Ayoreo+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Siona+Toba+Trinitario+Yaminahua,Siona,krusu,Yaminahua,koros,cross,1367,0.842470320492896,True
+eight,few loans,Aguaruna+Ayoreo+Catuquina+Embera+Seri+Toba+Tuyuca+Waorani,Aguaruna,sapat,Tuyuca,sa'patu,shoe,1381,0.952901113113083,True
+eight,few loans,Chiriguano+Cofán+Colorado+Panare+Toba+Tuyuca+Waorani+Yagua,Panare,semento,Waorani,tẽbẽto,mortar,1731,0.9805320332963968,True
+eight,few loans,Cayuvava+Colorado+Epena+Guaraní+Ignaciano+Seri+Siona+Yagua,Seri,san'tāř,Yagua,sũtaru,soldier,1941,0.8672125566909584,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Embera,'mura,Panare,mura,mule,890,0.9499152608516044,True
+eight,few loans,Aguaruna+Cavineña+Cayuvava+Embera+Guaraní+Puinave+Tuyuca+Waorani,Aguaruna,hača,Cavineña,hača,ax,677,0.9081199458275432,True
+eight,few loans,Aguaruna+Ayoreo+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Siona+Toba+Trinitario+Yaminahua,Toba,dios,Yaminahua,nios,God,1944,0.784695274939234,True
+eight,few loans,Chiriguano+Cofán+Colorado+Panare+Toba+Tuyuca+Waorani+Yagua,Chiriguano,mesa,Colorado,miʰ'sa,table,1775,0.9451831618485806,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Cayuvava,βaka,Panare,paʔka,cow,1007,0.7845830368548109,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Cayuvava,uera,Ignaciano,-puyera,skirt,1600,0.7667355683583184,False
+eight,few loans,Aguaruna+Ayoreo+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Siona+Toba+Trinitario+Yaminahua,Panare,oweha,Siona,oveha,sheep,1331,0.972982384727344,True
+eight,few loans,Aguaruna+Cavineña+Cayuvava+Embera+Guaraní+Puinave+Tuyuca+Waorani,Embera,'mesa,Guaraní,mesa,table,1775,0.9844667765635964,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Ayoreo,se'mana,Panare,semana,week,1469,0.9970469112643752,True
+eight,few loans,Chiriguano+Cofán+Colorado+Panare+Toba+Tuyuca+Waorani+Yagua,Cofán,kočʰi,Panare,kučiɲa,pig,1337,0.7450461976377114,True
+eight,few loans,Catuquina+Cofán+Embera+Ignaciano+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Toba+Tuyuca,Cofán,aro,Embera,a'r̃o,rice,926,0.8879659069596995,True
+eight,few loans,Aguaruna+Ayoreo+Cayuvava+Cofán+Guaraní+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Shipibo-Conibo,Guaraní,ka'rreta,Shipibo-Conibo,kariti,"carriage, wagon, cart",122,0.9803110791836788,True
+eight,few loans,Aguaruna+Ayoreo+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Siona+Toba+Trinitario+Yaminahua,Siona,očo,Yaminahua,očo,eight,1705,0.8932348047985504,True
+eight,few loans,Chiriguano+Cofán+Colorado+Panare+Toba+Tuyuca+Waorani+Yagua,Colorado,di'yosi,Toba,dios,God,1944,0.9508492247183666,True
+eight,few loans,Cayuvava+Colorado+Epena+Guaraní+Ignaciano+Seri+Siona+Yagua,Epena,asu'kʰara,Guaraní,asuka,sugar,862,0.9372227629062496,True
+eight,few loans,Aguaruna+Ayoreo+Cayuvava+Cofán+Guaraní+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Shipibo-Conibo,Guaraní,limõ,Shipibo-Conibo,rima,citrus fruit,1126,0.9146762263087668,True
+eight,few loans,Catuquina+Cofán+Embera+Ignaciano+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Toba+Tuyuca,Embera,'misi,Ignaciano,miši,cat,1208,0.9712829604427328,True
+eight,few loans,Ayoreo+Cofán+Colorado+Guaraní+Ignaciano+Panare+Siona+Tacana,Siona,aroso,Tacana,aroso,rice,926,0.9977473325716372,True
+eight,few loans,Aguaruna+Catuquina+Cayuvava+Colorado+Guaraní+Puinave+Tuyuca+Yagua,Catuquina,mesa,Puinave,mesa,table,1775,0.982955534255959,True
+eight,few loans,Catuquina+Cofán+Embera+Ignaciano+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Toba+Tuyuca,Embera,'mesa,Tuyuca,'bẽsa,table,1775,0.9201028464639628,True
+eight,few loans,Ayoreo+Cofán+Colorado+Guaraní+Ignaciano+Panare+Siona+Tacana,Guaraní,'toro,Panare,toro,bull,1008,0.992255932607736,True
+eight,few loans,Aguaruna+Ayoreo+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Siona+Toba+Trinitario+Yaminahua,Siona,vierne,Toba,wieernes,Friday,1692,0.9932338659384408,True
+eight,few loans,Aguaruna+Cofán+Colorado+Embera+Nahuatl (Sierra de Zacapoaxtla variety)+Toba+Trinitario+Tuyuca,Aguaruna,kuči,Cofán,kočʰi,pig,1337,0.9254073728721112,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Panare,oweha,Yaminahua,omiha,sheep,1331,0.8148236827171286,True
+eight,few loans,Aguaruna+Cavineña+Cayuvava+Embera+Guaraní+Puinave+Tuyuca+Waorani,Cavineña,karosone,Puinave,kasuna,trousers,809,0.8747387109456275,True
+eight,few loans,Aguaruna+Cofán+Colorado+Embera+Nahuatl (Sierra de Zacapoaxtla variety)+Toba+Trinitario+Tuyuca,Cofán,haβon,Trinitario,-hawonra,soap,788,0.9382731324961188,True
+eight,few loans,Aguaruna+Ayoreo+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Siona+Toba+Trinitario+Yaminahua,Aguaruna,baka,Siona,waka,cow,1007,0.7765616780155223,True
+eight,few loans,Catuquina+Cofán+Embera+Ignaciano+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Toba+Tuyuca,Ignaciano,kawayu,Nahuatl (Sierra de Zacapoaxtla variety),kabayoh,horse (equine),615,0.8841190137643473,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Colorado,meʰ'se,Embera,'misi,cat,1208,0.7087784349073898,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Ayoreo,pe'lota,Colorado,peloto,"sphere, ball",1845,0.9970469112643752,True
+eight,few loans,Ayoreo+Cofán+Colorado+Guaraní+Ignaciano+Panare+Siona+Tacana,Colorado,ko'rosi,Siona,krusu,cross,1367,0.9604477480279834,True
+eight,few loans,Aguaruna+Cavineña+Cayuvava+Embera+Guaraní+Puinave+Tuyuca+Waorani,Cavineña,kareto,Guaraní,ka'rreta,"carriage, wagon, cart",122,0.9968701181837702,True
+eight,few loans,Aguaruna+Ayoreo+Nahuatl (Sierra de Zacapoaxtla variety)+Panare+Siona+Toba+Trinitario+Yaminahua,Siona,hueva,Trinitario,huewesi,Thursday,1693,0.7312078281430892,True
+eight,few loans,Catuquina+Cofán+Embera+Ignaciano+Nahuatl (Sierra de Zacapoaxtla variety)+Seri+Toba+Tuyuca,Catuquina,βoi,Toba,woi,ox,1169,0.8726178647453365,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Embera+Ignaciano+Panare+Seri+Yaminahua,Embera,a'kusa,Panare,kuča,needle,1382,0.7465857731122783,True
+eight,few loans,Ayoreo+Cayuvava+Colorado+Nahuatl (Sierra de Zacapoaxtla variety)+Puinave+Shipibo-Conibo+Tuyuca+Yagua,Ayoreo,pe'heei,Yagua,pahi,"tapioca, manioc, cassava",925,0.8603453365509139,False
+eight,few loans,Ayoreo+Cofán+Colorado+Guaraní+Ignaciano+Panare+Siona+Tacana,Colorado,miʰ'sa,Siona,mesa,table,1775,0.9704147083171536,True
+eight,few loans,Ayoreo+Cofán+Colorado+Guaraní+Ignaciano+Panare+Siona+Tacana,Cofán,'ora,Tacana,ora,hour,1353,0.9534746293830896,True
+eight,few loans,Chiriguano+Cofán+Colorado+Panare+Toba+Tuyuca+Waorani+Yagua,Cofán,'ora,Yagua,hora,hour,1353,0.7203743757993617,True
+eight,few loans,Chiriguano+Cofán+Colorado+Panare+Toba+Tuyuca+Waorani+Yagua,Cofán,dotoro,Waorani,dotodo,physician,597,0.983957867354419,True

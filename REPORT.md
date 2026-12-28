@@ -2,9 +2,9 @@
 
 *Written with Claude, an AI model. Where the report describes a judgment or a sorting of words, Claude made it, not a specialist.*
 
-**Bottom line.** Comparing several unrelated languages works on modern loans; studying one language alone does not. When three unrelated languages all borrowed from the same hidden language, the method reported a shared source in 57 of 60 sets (see the correction in section 9: this shows that at least two of the three share one, and Hausa was not new to the method), with 4 false alarms in 60 sets that were not supposed to share one. It was not told the hidden language or which words were native. It has been shown only for modern contact with many shared loans. With about 20 loans per language it usually fails (15 of 54 sets found), so it is not yet ready for the Indus Valley or for the words older than Sumerian.
+**Bottom line.** Comparing several unrelated languages works on modern loans; studying one language alone does not. In the strictest tests, every language in a set of three, and at least half in a set of eight, had to show support of its own. On new sets of languages, the method found the hidden source in 19 of 20 sets of eight languages with few loans each, and in 20 of 20 qualifying sets of three, all from the Russian sphere. It raised no false alarms in 40 control sets of eight and 80 of three. It was not told the hidden language or which words were loans. It has not been tested on ancient languages, so it is not yet ready for the Indus Valley or for the words older than Sumerian.
 
-Sections 1 to 7 cover the earlier approach, one language at a time. Section 8 explains why that approach has a ceiling. Section 9 covers the shared-source method.
+Sections 1 to 7 cover the earlier approach, one language at a time. Section 8 explains why that approach has a ceiling. Section 9 covers the shared-source method, and section 10 the stricter tests of it.
 
 **One language at a time.** The vowel problem is fixed for single donors. Known loans can often be ranked usefully when they make up about 20% or more of a list and a list of native words is available, though Greek needed 40% or more. The method can say that words look borrowed, but it cannot reliably separate one source language from another. The method is not ready to look for unknown words in Sumerian: at a 5% share it is close to guessing, and without a trusted native list it does no better than chance on real languages.
 
@@ -177,7 +177,7 @@ New languages: 24 sets from Spanish America (21 found), 20 from the Russian sphe
 - **Hausa was not new to the method.** In 12 of the 16 Arabic-sphere sets, the script used the Hausa word list of the first database, which the method had learned from, instead of the list in the new database. The claim that all languages were unseen is wrong for those sets.
 - **Meaning alone does better than this report implied.** On the first database, ranking an unused language's words only by how often their meaning is borrowed puts 11.9 real loans in the top 20 on average. Scores for goal 4 should be read against that, not against zero.
 
-A new test with a stricter rule (every language must have support), the right Hausa list, one model that leaves out all target donors, and languages not used before is running. Its goals were fixed beforehand in `src/run_confirm4.py`.
+Section 10 reports stricter tests in which every language must have support, with the right Hausa list, one model that leaves out all target donors, and languages not used before.
 
 ### What the numbers do not show
 
@@ -188,9 +188,64 @@ A new test with a stricter rule (every language must have support), the right Ha
 - **Few loans.** On the first database, with only 20 loans kept in each language, a shared source was found in 15 of 54 sets; with 40, in 36 of 54. Chinese as the source was found in only 1 of 4 sets even with all loans.
 - **Modern words help.** In version 1, leaving out modern-world meanings lowered the top-20 score from 9.6 to 7.2, but detection hardly changed (20 of 33). Ancient contact would have none of these words.
 
-### What this means for lost languages
+## 10. Stricter tests: does every language support the source?
 
-The approach needs at least three unrelated languages that borrowed from the same lost one, word lists with shared meanings, and preferably well over 40 loans in each. The next step is to raise the success rate with few loans, for example by using more languages at once, and then to test it on ancient contact with a known answer.
+**All five goals are met, with limits.** The first goal was tested for Russian contact only. The fourth sits exactly on its line, and its words were judged by Claude. The fifth was missed at first and met on new sets after a rule change.
+
+These tests answer [issue #2](https://github.com/danajanezic/lost-language/issues/2). Rules and goals were fixed in the scripts before each run. An independent rerun reported in [issue #6](https://github.com/danajanezic/lost-language/issues/6) reproduced all 120 decisions of section 9 and the development figures below.
+
+### What changed
+
+- **A stricter meaning of "found".** A set of three now counts only if every language has enough evidence of its own (level 14.7), as well as enough evidence in total. On the first database, when only two of three languages shared a source, the old rule said "found" in 111 of 162 sets and the new rule in 8 of 162. The price: with all three sharing, it finds 37 of 54 instead of 49 of 54.
+- **One model for everything**, learned only from English, French and Chinese loans. Spanish, Russian and Arabic are all left out at once.
+- **Evidence from all comparison languages is added up** when ranking the words of an unused language, instead of taking the single best match.
+- **New languages**: 34 from the Americas and 23 from the Russian sphere that section 9 did not use. Two of the Russian-sphere lists are dialects of languages that were used, and most of the others are close relatives of used languages.
+- **Hausa** now comes from the right database.
+
+### First stricter test (`run_confirm4.py`)
+
+| Goal, set beforehand | Result | Met? |
+|---|---|---|
+| 1. Every language supported in 80% of eligible new sets of three | 20 of 20, all from the Russian sphere. No Spanish set qualified, because every draw held a language with fewer than 10 Spanish-like words | Yes, for one sphere only |
+| 2. "Shared by all three" reported wrongly in 10% of sets or fewer | 0 of 40 far-apart sets; 0 of 40 sets of two sharing languages plus an outsider | Yes |
+| 3. Links right: 75% | 176 of 210 (84%) | Yes |
+| 4. Top 20 for unused eligible languages: 15 real loans, and more than meaning alone | 15.1 against 5.6 for meaning alone, 31 languages | Yes, narrowly |
+| 5. Eight languages with few loans: found in 80%, with 10% false alarms or fewer | Found 12 of 12, but 2 of 12 far-apart sets passed too (17%) | **No** |
+
+**The sets of section 9, scored again with the stricter rule:** Spanish 10 of 24, Russian 19 of 20, Arabic 16 of 16 (with the right Hausa list), far-apart 0 of 60. So 45 of 60 sets show support from every language, against 57 of 60 under the old rule.
+
+**The 30 new Spanish-contact sets, none of them eligible:** 4 had support from every language, and 18 passed the old rule. Many of these languages have only a handful of Spanish loans in the list.
+
+### Follow-up test (`run_confirm5.py`)
+
+Two problems remained, so two things changed. Both were fixed before the run.
+
+- **Eight languages:** a source is now reported only if at least half of the languages have enough evidence of their own.
+- **Meaning scores:** they no longer count Spanish, Russian or Arabic loans. Issue #6 pointed out that they still did, even though the sound learning left those donors out.
+
+| Goal, set beforehand | Result | Met? |
+|---|---|---|
+| Eight languages with few loans: found in 80% | 19 of 20 new sets | Yes |
+| Eight far-apart languages: 10% false alarms or fewer | 0 of 40 new sets | Yes |
+| Every language supported in 80% of eligible sets of three | 20 of 20, Russian sphere only (same sets as above) | Yes, for one sphere only |
+| "Shared by all three" reported wrongly in 10% or fewer | 0 of 80 (same sets as above) | Yes |
+| Top 20 for unused eligible languages: 15 | 15.0, against 4.7 for meaning alone; 21 of 31 languages reach 15 | Yes, with no margin |
+
+- **The old rule for eight languages was poor.** On the 40 new far-apart sets it would have reported a source in 18. The "14.9 with eight languages" figure in section 9 concerns ranking and is not affected.
+- **The leak in the meaning scores hardly mattered.** With the earlier scores the figures are 20 of 20 found, 0 of 40 false alarms and a top 20 of 15.1. With no meaning scores at all, 18 of 20 are found and 0 of 40 are false alarms.
+
+### Limits
+
+- **Judging.** Claude judged the words and links. In the first stricter test the method's picks and the meaning-only picks were shuffled together without labels. In the follow-up only nine of the method's picks were new. A few judgments the other way would put goal 4 below its line.
+- **Northern Saami scores 0 of 20** in goal 4. Its international words came through Scandinavian and Finnish, not Russian, so none count. Without it the average is 15.5.
+- **Repeated languages.** The sets reuse the same languages, so they are not independent, and a specific percentage should not be read as precise.
+- **"Few loans" means 5 to 25 words that closely resemble the Spanish word** for the same meaning. The dictionary check misses many real loans, so the true number is higher.
+- **Shared source is still broader than one language**, as in section 9. In the Russian sphere most languages also share Persian, Arabic and Turkic words.
+- **All of this is modern contact.** Nothing here has been tested on ancient languages.
+
+## What this means for lost languages
+
+The approach needs several unrelated languages that borrowed from the same lost one, and word lists with shared meanings. Using eight languages at once makes up for having few loans in each. The next step is a test on ancient contact with a known answer.
 
 ## Sources
 

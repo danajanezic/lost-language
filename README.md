@@ -8,19 +8,20 @@ This project hides the origins of known loanwords and asks statistical methods t
 
 ## Several languages at once
 
-**Correction, 28 December 2026:** "found" below means at least two of the three languages share a source, not necessarily all three, and one language (Hausa, in 12 sets) was not new to the method. See section 9 of the report. A stricter test is running.
-
-Tested with everything frozen, on a second database. The method was not told the hidden language or which words were loans.
+Tested with rules and goals fixed beforehand. The method was not told the hidden language or which words were loans. A source counts as found only if enough of the languages show support of their own.
 
 | Question | Result |
 |---|---|
-| Does it find a hidden shared source? | 57 of 60 sets of three languages |
-| Does it raise false alarms? | 4 of 60 sets |
-| Are the word links right? | 88% of a sample of 210 (judged by Claude, not a specialist) |
-| Can it pick loans in a language it did not use? | 14.9 of its top 20 on average with eight comparison languages; the goal was 15. For languages expected to have at least 10 such loans: 16.7 |
-| Does it work with few loans? | Mostly not. With 20 loans per language it found 15 of 54 sets; with 40, 36 of 54 |
+| Does it find a source shared by eight languages with few loans each? | 19 of 20 sets |
+| Does it find a source shared by all of three languages? | 20 of 20 qualifying sets, all with Russian contact. On an earlier, harder mix of sets: 45 of 60 |
+| Does it raise false alarms? | 0 of 40 control sets of eight, 0 of 80 control sets of three |
+| Are the word links right? | 84% of a sample of 210 |
+| Can it pick loans in a language it did not use? | 15.0 of its top 20 on average, against 4.7 from word meaning alone |
+| Does it work on ancient languages? | Not tested yet |
 
-Section 9 of [REPORT.md](REPORT.md) has the details and limits.
+Claude judged the links and picks, not a specialist. Earlier versions of this page said the method found 57 of 60 sets of three. That rule could also count sets where only two languages shared a source.
+
+Sections 9 and 10 of [REPORT.md](REPORT.md) have the details and limits.
 
 ## One language at a time
 
@@ -57,6 +58,8 @@ python ../src/run_step1.py hungarian 0 2 out.csv
 python ../src/run_shared2.py shared2                       # several languages, first database
 python ../src/run_confirm.py ../data/external/ids/ confirm   # several languages, new database
 python ../src/run_confirm3.py ../data/external/ids/ eight 8  # eight comparison languages
+python ../src/run_confirm4.py ../data/external/ids/ third    # stricter test (about 45 minutes)
+python ../src/run_confirm5.py ../data/external/ids/ fourth third_sets.csv   # follow-up (over an hour)
 ```
 
 `run_step5.py` reads the two files made by `run_step4.py`, so run it inside `results/` or after:
@@ -73,7 +76,7 @@ A clean copy of this repo gave the same answers as the saved results in every ru
 | Path | What it is |
 |---|---|
 | `src/lostlang.py`, `lostlang2.py`, `lostlang3.py` | The method, versions 1 to 3. Version 2 fixed false alarms; version 3 handles vowel harmony. |
-| `src/shared2.py`, `run_shared2.py`, `run_confirm*.py` | The shared-source method and its tests (section 9). `shared.py` and `run_shared.py` are version 1. |
+| `src/shared2.py`, `run_shared2.py`, `run_confirm*.py` | The shared-source method and its tests (sections 9 and 10). `shared.py` and `run_shared.py` are version 1. |
 | `src/known.py`, `lostlang4.py` | Matching words to dictionaries of known languages; `lostlang4.py` is an unfinished attempt that was replaced by the shared-source method |
 | `src/blind.py` | The attempt without a native word list (section 4 of the report) |
 | `src/meaning.py` | How often each meaning is borrowed (section 6) |
@@ -85,7 +88,7 @@ A clean copy of this repo gave the same answers as the saved results in every ru
 
 ## How this was made
 
-Dana Janezic directed the project. The code, analysis and report were written with Claude, an AI model made by Anthropic. The list of Sumerian loans in Akkadian, and the word lists in section 9, were judged by Claude, not by a specialist. None of this has been peer reviewed.
+Dana Janezic directed the project. The code, analysis and report were written with Claude, an AI model made by Anthropic. The list of Sumerian loans in Akkadian, and the word lists in sections 9 and 10, were judged by Claude, not by a specialist. None of this has been peer reviewed.
 
 ## License
 

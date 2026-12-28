@@ -1,0 +1,383 @@
+donor,langs,k,kind,loans_each,seed,z,share,links,right
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,8,shared,20,0,8.368434536103615,0.003,12,7
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,8,shared,20,1,6.659631566874548,0.003,10,5
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,8,shared,20,2,12.278462767552432,0.003,18,5
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,8,shared,20,3,7.228986784948153,0.003,11,6
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,8,shared,20,4,11.85073820521975,0.003,17,11
+Spanish,Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,20,0,,0.003,10,4
+Spanish,ImbaburaQuechua+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,20,0,,0.003,10,4
+Spanish,ImbaburaQuechua+Mapudungun+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,20,0,,0.003,7,3
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,20,0,,0.003,5,3
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+Wichi+Yaqui+Kalina,7,shared,20,0,,0.003,8,3
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Yaqui+Kalina,7,shared,20,0,,0.003,5,1
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Kalina,7,shared,20,0,,0.003,7,4
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui,7,shared,20,0,,0.003,10,7
+Spanish,Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,20,1,,0.003,11,5
+Spanish,ImbaburaQuechua+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,20,1,,0.003,11,5
+Spanish,ImbaburaQuechua+Mapudungun+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,20,1,,0.003,9,6
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,20,1,,0.003,7,6
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+Wichi+Yaqui+Kalina,7,shared,20,1,,0.003,12,7
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Yaqui+Kalina,7,shared,20,1,,0.003,11,7
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Kalina,7,shared,20,1,,0.003,8,4
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui,7,shared,20,1,,0.003,7,4
+Spanish,Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,20,2,,0.003,16,8
+Spanish,ImbaburaQuechua+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,20,2,,0.003,12,4
+Spanish,ImbaburaQuechua+Mapudungun+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,20,2,,0.003,8,1
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,20,2,,0.003,9,3
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+Wichi+Yaqui+Kalina,7,shared,20,2,,0.003,18,5
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Yaqui+Kalina,7,shared,20,2,,0.003,13,5
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Kalina,7,shared,20,2,,0.003,14,4
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui,7,shared,20,2,,0.003,16,5
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,8,shared,40,0,26.3487508226932,0.003,43,34
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,8,shared,40,1,22.470749973744137,0.003,31,24
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,8,shared,40,2,25.185889597865657,0.003,37,24
+Spanish,Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,40,0,,0.003,28,22
+Spanish,ImbaburaQuechua+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,40,0,,0.003,25,19
+Spanish,ImbaburaQuechua+Mapudungun+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,40,0,,0.003,23,16
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,40,0,,0.003,26,21
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+Wichi+Yaqui+Kalina,7,shared,40,0,,0.003,27,18
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Yaqui+Kalina,7,shared,40,0,,0.003,20,13
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Kalina,7,shared,40,0,,0.003,28,22
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui,7,shared,40,0,,0.003,39,32
+Spanish,Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,40,1,,0.003,28,20
+Spanish,ImbaburaQuechua+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,40,1,,0.003,34,25
+Spanish,ImbaburaQuechua+Mapudungun+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,40,1,,0.003,25,21
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,40,1,,0.003,20,18
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+Wichi+Yaqui+Kalina,7,shared,40,1,,0.003,28,22
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Yaqui+Kalina,7,shared,40,1,,0.003,21,17
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Kalina,7,shared,40,1,,0.003,25,20
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui,7,shared,40,1,,0.003,28,23
+Spanish,Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,40,2,,0.003,33,24
+Spanish,ImbaburaQuechua+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,40,2,,0.003,32,22
+Spanish,ImbaburaQuechua+Mapudungun+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,40,2,,0.003,24,17
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,40,2,,0.003,22,16
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+Wichi+Yaqui+Kalina,7,shared,40,2,,0.003,28,15
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Yaqui+Kalina,7,shared,40,2,,0.003,25,18
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Kalina,7,shared,40,2,,0.003,28,17
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui,7,shared,40,2,,0.003,32,21
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,8,shared,0,0,1046.563027367265,0.08,1441,1275
+Spanish,Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,0,0,,0.04,865,795
+Spanish,ImbaburaQuechua+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,0,0,,0.04,964,887
+Spanish,ImbaburaQuechua+Mapudungun+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,0,0,,0.08,1003,901
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+TarifiytBerber+Wichi+Yaqui+Kalina,7,shared,0,0,,0.08,1011,900
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+Wichi+Yaqui+Kalina,7,shared,0,0,,0.08,1312,1164
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Yaqui+Kalina,7,shared,0,0,,0.04,954,885
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Kalina,7,shared,0,0,,0.04,796,725
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui,7,shared,0,0,,0.08,1370,1240
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,8,natives only,0,0,4.853785492232282,0.003,5,0
+Spanish,ImbaburaQuechua+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Wichi+Yaqui+Kalina,8,different donors,0,0,5.436256331538773,0.003,7,0
+Spanish,Kalina+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Yaqui,6,natives only,0,1,3.5602741059455556,0.003,4,0
+Spanish,Kalina+Mapudungun+Otomi+Qeqchi+TarifiytBerber+Yaqui,6,different donors,0,1,4.957208654696954,0.003,6,0
+Spanish,ImbaburaQuechua+Kalina+Mapudungun+Qeqchi+TarifiytBerber+Wichi,6,natives only,0,2,3.416371816224506,0.003,2,0
+Spanish,ImbaburaQuechua+Kalina+Mapudungun+Qeqchi+TarifiytBerber+Wichi,6,different donors,0,2,5.308883463028668,0.003,4,0
+Spanish,ImbaburaQuechua+Kalina+Mapudungun+Qeqchi+TarifiytBerber+Wichi,6,natives only,0,3,2.937151862657172,0.003,2,0
+Spanish,ImbaburaQuechua+Kalina+Mapudungun+Qeqchi+TarifiytBerber+Wichi,6,different donors,0,3,4.717842704727776,0.003,4,0
+Spanish,ImbaburaQuechua+Mapudungun+Qeqchi+TarifiytBerber+Wichi+Yaqui,6,natives only,0,4,1.5175045566889482,0.003,1,0
+Spanish,ImbaburaQuechua+Mapudungun+Qeqchi+TarifiytBerber+Wichi+Yaqui,6,different donors,0,4,0.7937716211822649,0.003,1,0
+Spanish,ImbaburaQuechua+Kalina+Otomi+TarifiytBerber+Wichi+Yaqui,6,natives only,0,5,1.6647200831643512,0.003,1,0
+Spanish,ImbaburaQuechua+Kalina+Otomi+TarifiytBerber+Wichi+Yaqui,6,different donors,0,5,2.807811970376458,0.003,3,0
+Russian,Archi+Bezhta+Ket+KildinSaami+Sakha,5,shared,20,0,44.52117575850501,0.01,23,10
+Russian,Archi+Bezhta+Ket+KildinSaami+Sakha,5,shared,20,1,29.554687852216237,0.003,11,3
+Russian,Archi+Bezhta+Ket+KildinSaami+Sakha,5,shared,20,2,26.34509243641215,0.003,13,4
+Russian,Archi+Bezhta+Ket+KildinSaami+Sakha,5,shared,20,3,32.91632222964597,0.01,18,5
+Russian,Archi+Bezhta+Ket+KildinSaami+Sakha,5,shared,20,4,49.73714064164362,0.01,24,10
+Russian,Ket+KildinSaami+Sakha,3,shared,20,0,,0.003,1,1
+Russian,Ket+KildinSaami+Sakha,3,shared,20,0,,0.003,1,1
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,shared,20,0,,0.01,11,2
+Russian,Archi+Bezhta+Ket+Sakha,4,shared,20,0,,0.003,7,6
+Russian,Archi+Bezhta+Ket+KildinSaami,4,shared,20,0,,0.01,18,8
+Russian,Ket+KildinSaami+Sakha,3,shared,20,1,,0.003,1,1
+Russian,Ket+KildinSaami+Sakha,3,shared,20,1,,0.003,1,1
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,shared,20,1,,0.01,13,3
+Russian,Archi+Bezhta+Ket+Sakha,4,shared,20,1,,0.003,2,1
+Russian,Archi+Bezhta+Ket+KildinSaami,4,shared,20,1,,0.003,7,2
+Russian,Ket+KildinSaami+Sakha,3,shared,20,2,,0.003,2,0
+Russian,Ket+KildinSaami+Sakha,3,shared,20,2,,0.003,2,0
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,shared,20,2,,0.01,12,2
+Russian,Archi+Bezhta+Ket+Sakha,4,shared,20,2,,0.003,4,3
+Russian,Archi+Bezhta+Ket+KildinSaami,4,shared,20,2,,0.01,13,4
+Russian,Archi+Bezhta+Ket+KildinSaami+Sakha,5,shared,40,0,68.36016575785864,0.01,34,16
+Russian,Archi+Bezhta+Ket+KildinSaami+Sakha,5,shared,40,1,100.59156516687467,0.01,34,16
+Russian,Archi+Bezhta+Ket+KildinSaami+Sakha,5,shared,40,2,63.58398208216277,0.01,28,9
+Russian,Ket+KildinSaami+Sakha,3,shared,40,0,,0.01,10,7
+Russian,Ket+KildinSaami+Sakha,3,shared,40,0,,0.01,10,7
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,shared,40,0,,0.02,30,16
+Russian,Archi+Bezhta+Ket+Sakha,4,shared,40,0,,0.01,18,16
+Russian,Archi+Bezhta+Ket+KildinSaami,4,shared,40,0,,0.01,23,10
+Russian,Ket+KildinSaami+Sakha,3,shared,40,1,,0.01,7,5
+Russian,Ket+KildinSaami+Sakha,3,shared,40,1,,0.01,7,5
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,shared,40,1,,0.02,35,15
+Russian,Archi+Bezhta+Ket+Sakha,4,shared,40,1,,0.01,15,13
+Russian,Archi+Bezhta+Ket+KildinSaami,4,shared,40,1,,0.01,25,11
+Russian,Ket+KildinSaami+Sakha,3,shared,40,2,,0.003,3,1
+Russian,Ket+KildinSaami+Sakha,3,shared,40,2,,0.003,3,1
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,shared,40,2,,0.02,35,15
+Russian,Archi+Bezhta+Ket+Sakha,4,shared,40,2,,0.01,13,11
+Russian,Archi+Bezhta+Ket+KildinSaami,4,shared,40,2,,0.01,21,7
+Russian,Archi+Bezhta+Ket+KildinSaami+Sakha,5,shared,0,0,676.0826835644878,0.08,327,254
+Russian,Ket+KildinSaami+Sakha,3,shared,0,0,,0.08,128,96
+Russian,Ket+KildinSaami+Sakha,3,shared,0,0,,0.08,128,96
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,shared,0,0,,0.08,248,198
+Russian,Archi+Bezhta+Ket+Sakha,4,shared,0,0,,0.04,136,127
+Russian,Archi+Bezhta+Ket+KildinSaami,4,shared,0,0,,0.04,117,80
+Russian,Archi+Bezhta+Ket+KildinSaami+Sakha,5,natives only,0,0,3.9269257962677,0.003,2,0
+Russian,Archi+Bezhta+Ket+KildinSaami+Sakha,5,different donors,0,0,4.339076875812267,0.003,2,0
+Russian,Bezhta+Ket+KildinSaami+Sakha,4,natives only,0,1,5.8299165308058205,0.003,2,0
+Russian,Bezhta+Ket+KildinSaami+Sakha,4,different donors,0,1,10.640841865125033,0.003,4,0
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,natives only,0,2,5.832761654512477,0.003,2,0
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,different donors,0,2,4.66657584668153,0.003,2,0
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,natives only,0,3,5.430203430430362,0.003,2,0
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,different donors,0,3,6.264221877419155,0.003,2,0
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,natives only,0,4,5.737632425213112,0.003,2,0
+Russian,Archi+Bezhta+KildinSaami+Sakha,4,different donors,0,4,5.688694453060591,0.003,2,0
+Russian,Archi+Ket+KildinSaami+Sakha,4,natives only,0,5,0.7692170780796315,0.003,0,0
+Russian,Archi+Ket+KildinSaami+Sakha,4,different donors,0,5,1.1519122113742553,0.003,0,0
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,9,shared,20,0,17.993380665843592,0.003,25,15
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,9,shared,20,1,13.871581829078735,0.003,19,10
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,9,shared,20,2,20.267587433756415,0.003,27,18
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,9,shared,20,3,16.65236524895539,0.003,26,17
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,9,shared,20,4,23.41461811991013,0.003,29,19
+English,Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,20,0,,0.003,17,13
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,20,0,,0.01,31,16
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,20,0,,0.01,31,16
+English,Hausa+Hawaiian+Indonesian+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,20,0,,0.003,17,12
+English,Hausa+Hawaiian+Indonesian+Japanese+Swahili+Thai+Malagasy+Gurindji,8,shared,20,0,,0.003,17,10
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Thai+Malagasy+Gurindji,8,shared,20,0,,0.003,17,8
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Malagasy+Gurindji,8,shared,20,0,,0.003,19,10
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,20,0,,0.01,31,16
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy,8,shared,20,0,,0.003,25,15
+English,Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,20,1,,0.003,20,16
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,20,1,,0.003,9,7
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,20,1,,0.003,9,7
+English,Hausa+Hawaiian+Indonesian+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,20,1,,0.003,21,17
+English,Hausa+Hawaiian+Indonesian+Japanese+Swahili+Thai+Malagasy+Gurindji,8,shared,20,1,,0.003,16,9
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Thai+Malagasy+Gurindji,8,shared,20,1,,0.003,14,6
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Malagasy+Gurindji,8,shared,20,1,,0.003,13,5
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,20,1,,0.003,9,7
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy,8,shared,20,1,,0.003,19,10
+English,Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,20,2,,0.003,15,10
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,20,2,,0.01,29,16
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,20,2,,0.01,29,16
+English,Hausa+Hawaiian+Indonesian+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,20,2,,0.003,23,19
+English,Hausa+Hawaiian+Indonesian+Japanese+Swahili+Thai+Malagasy+Gurindji,8,shared,20,2,,0.003,23,16
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Thai+Malagasy+Gurindji,8,shared,20,2,,0.003,22,14
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Malagasy+Gurindji,8,shared,20,2,,0.01,41,20
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,20,2,,0.01,29,16
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy,8,shared,20,2,,0.003,26,17
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,9,shared,40,0,51.53933971190358,0.01,97,66
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,9,shared,40,1,47.65275936944169,0.01,93,65
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,9,shared,40,2,47.596425347589104,0.01,94,64
+English,Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,40,0,,0.003,34,30
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,40,0,,0.01,62,47
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,40,0,,0.01,62,47
+English,Hausa+Hawaiian+Indonesian+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,40,0,,0.01,66,46
+English,Hausa+Hawaiian+Indonesian+Japanese+Swahili+Thai+Malagasy+Gurindji,8,shared,40,0,,0.01,63,42
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Thai+Malagasy+Gurindji,8,shared,40,0,,0.01,63,38
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Malagasy+Gurindji,8,shared,40,0,,0.01,68,45
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,40,0,,0.01,62,47
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy,8,shared,40,0,,0.01,97,66
+English,Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,40,1,,0.01,68,47
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,40,1,,0.02,76,56
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,40,1,,0.02,76,56
+English,Hausa+Hawaiian+Indonesian+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,40,1,,0.01,71,53
+English,Hausa+Hawaiian+Indonesian+Japanese+Swahili+Thai+Malagasy+Gurindji,8,shared,40,1,,0.01,60,41
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Thai+Malagasy+Gurindji,8,shared,40,1,,0.01,58,36
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Malagasy+Gurindji,8,shared,40,1,,0.01,59,39
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,40,1,,0.02,76,56
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy,8,shared,40,1,,0.01,93,65
+English,Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,40,2,,0.01,65,45
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,40,2,,0.01,56,42
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,40,2,,0.01,56,42
+English,Hausa+Hawaiian+Indonesian+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,40,2,,0.01,75,55
+English,Hausa+Hawaiian+Indonesian+Japanese+Swahili+Thai+Malagasy+Gurindji,8,shared,40,2,,0.01,70,49
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Thai+Malagasy+Gurindji,8,shared,40,2,,0.01,63,40
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Malagasy+Gurindji,8,shared,40,2,,0.01,63,42
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,40,2,,0.01,56,42
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy,8,shared,40,2,,0.01,91,62
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,9,shared,0,0,141.38083412109225,0.02,244,195
+English,Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,0,0,,0.01,134,112
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,0,0,,0.02,158,136
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,0,0,,0.02,158,136
+English,Hausa+Hawaiian+Indonesian+Kanuri+Swahili+Thai+Malagasy+Gurindji,8,shared,0,0,,0.01,124,104
+English,Hausa+Hawaiian+Indonesian+Japanese+Swahili+Thai+Malagasy+Gurindji,8,shared,0,0,,0.02,177,147
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Thai+Malagasy+Gurindji,8,shared,0,0,,0.01,126,102
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Malagasy+Gurindji,8,shared,0,0,,0.02,192,153
+English,Hausa+Japanese+Kanuri+Swahili+Thai+Gurindji,6,shared,0,0,,0.02,158,136
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy,8,shared,0,0,,0.02,242,193
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,9,natives only,0,0,8.257964352924427,0.003,9,0
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Swahili+Thai+Malagasy+Gurindji,9,different donors,0,0,8.196761926693764,0.003,11,0
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Malagasy+Swahili,7,natives only,0,1,8.99965422459671,0.003,8,0
+English,Hausa+Hawaiian+Indonesian+Japanese+Kanuri+Malagasy+Swahili,7,different donors,0,1,7.888881830042768,0.003,10,0
+English,Gurindji+Hausa+Hawaiian+Japanese+Kanuri+Swahili+Thai,7,natives only,0,2,8.968497952961894,0.003,4,0
+English,Gurindji+Hausa+Hawaiian+Japanese+Kanuri+Swahili+Thai,7,different donors,0,2,9.346299021891605,0.003,7,0
+English,Gurindji+Hausa+Hawaiian+Japanese+Kanuri+Malagasy+Swahili,7,natives only,0,3,6.321579600934354,0.003,5,0
+English,Gurindji+Hausa+Hawaiian+Japanese+Kanuri+Malagasy+Swahili,7,different donors,0,3,8.042243977324684,0.003,8,0
+English,Gurindji+Hausa+Hawaiian+Japanese+Kanuri+Swahili+Thai,7,natives only,0,4,8.029448279817217,0.003,4,0
+English,Gurindji+Hausa+Hawaiian+Japanese+Kanuri+Swahili+Thai,7,different donors,0,4,9.151121165029565,0.003,7,0
+English,Hausa+Indonesian+Japanese+Kanuri+Malagasy+Swahili+Thai,7,natives only,0,5,6.837833096573493,0.003,6,0
+English,Hausa+Indonesian+Japanese+Kanuri+Malagasy+Swahili+Thai,7,different donors,0,5,8.950318289313639,0.003,7,0
+French,Hausa+TarifiytBerber+Kalina+Malagasy+Dutch+Romanian+English,7,shared,20,0,22.25365170170749,0.003,16,8
+French,Hausa+TarifiytBerber+Kalina+Malagasy+Dutch+Romanian+English,7,shared,20,1,15.978378872189028,0.003,10,4
+French,Hausa+TarifiytBerber+Kalina+Malagasy+Dutch+Romanian+English,7,shared,20,2,17.92688536820797,0.003,12,4
+French,Hausa+TarifiytBerber+Kalina+Malagasy+Dutch+Romanian+English,7,shared,20,3,17.533219201895424,0.003,13,5
+French,Hausa+TarifiytBerber+Kalina+Malagasy+Dutch+Romanian+English,7,shared,20,4,15.6685776333253,0.003,10,4
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,20,0,,0.003,6,0
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,20,0,,0.003,6,0
+French,Hausa+TarifiytBerber+Malagasy+Dutch+Romanian+English,6,shared,20,0,,0.003,6,2
+French,Hausa+TarifiytBerber+Kalina+Dutch+Romanian+English,6,shared,20,0,,0.003,10,4
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,20,0,,0.003,4,4
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,20,0,,0.003,4,4
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,20,0,,0.003,4,4
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,20,1,,0.003,7,3
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,20,1,,0.003,7,3
+French,Hausa+TarifiytBerber+Malagasy+Dutch+Romanian+English,6,shared,20,1,,0.003,11,5
+French,Hausa+TarifiytBerber+Kalina+Dutch+Romanian+English,6,shared,20,1,,0.003,9,3
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,20,1,,0.003,3,3
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,20,1,,0.003,3,3
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,20,1,,0.003,3,3
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,20,2,,0.003,5,1
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,20,2,,0.003,5,1
+French,Hausa+TarifiytBerber+Malagasy+Dutch+Romanian+English,6,shared,20,2,,0.003,8,3
+French,Hausa+TarifiytBerber+Kalina+Dutch+Romanian+English,6,shared,20,2,,0.003,10,3
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,20,2,,0.003,3,3
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,20,2,,0.003,3,3
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,20,2,,0.003,3,3
+French,Hausa+TarifiytBerber+Kalina+Malagasy+Dutch+Romanian+English,7,shared,40,0,39.45476381820273,0.01,45,21
+French,Hausa+TarifiytBerber+Kalina+Malagasy+Dutch+Romanian+English,7,shared,40,1,29.863579557938664,0.01,39,18
+French,Hausa+TarifiytBerber+Kalina+Malagasy+Dutch+Romanian+English,7,shared,40,2,29.646356116088196,0.01,38,17
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,40,0,,0.01,21,5
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,40,0,,0.01,21,5
+French,Hausa+TarifiytBerber+Malagasy+Dutch+Romanian+English,6,shared,40,0,,0.01,27,13
+French,Hausa+TarifiytBerber+Kalina+Dutch+Romanian+English,6,shared,40,0,,0.01,26,10
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,40,0,,0.01,13,11
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,40,0,,0.01,13,11
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,40,0,,0.01,13,11
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,40,1,,0.01,20,5
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,40,1,,0.01,20,5
+French,Hausa+TarifiytBerber+Malagasy+Dutch+Romanian+English,6,shared,40,1,,0.01,27,12
+French,Hausa+TarifiytBerber+Kalina+Dutch+Romanian+English,6,shared,40,1,,0.003,13,6
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,40,1,,0.01,14,12
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,40,1,,0.01,14,12
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,40,1,,0.01,14,12
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,40,2,,0.01,19,5
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,40,2,,0.01,19,5
+French,Hausa+TarifiytBerber+Malagasy+Dutch+Romanian+English,6,shared,40,2,,0.003,15,9
+French,Hausa+TarifiytBerber+Kalina+Dutch+Romanian+English,6,shared,40,2,,0.003,12,5
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,40,2,,0.01,12,10
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,40,2,,0.01,12,10
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,40,2,,0.01,12,10
+French,Hausa+TarifiytBerber+Kalina+Malagasy+Dutch+Romanian+English,7,shared,0,0,104.12676547282051,0.02,125,83
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,0,0,,0.02,75,48
+French,Kalina+Malagasy+Dutch+Romanian+English,5,shared,0,0,,0.02,75,48
+French,Hausa+TarifiytBerber+Malagasy+Dutch+Romanian+English,6,shared,0,0,,0.02,96,69
+French,Hausa+TarifiytBerber+Kalina+Dutch+Romanian+English,6,shared,0,0,,0.01,37,23
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,0,0,,0.01,22,20
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,0,0,,0.01,22,20
+French,Hausa+TarifiytBerber+Kalina+Malagasy,4,shared,0,0,,0.01,22,20
+French,Hausa+TarifiytBerber+Kalina+Malagasy+Dutch+Romanian+English,7,natives only,0,0,1.9518007552067347,0.003,0,0
+French,Hausa+TarifiytBerber+Kalina+Malagasy+Dutch+Romanian+English,7,different donors,0,0,2.86707798916813,0.003,1,0
+French,Dutch+English+Kalina+Malagasy+TarifiytBerber,5,natives only,0,1,0.3757267694291172,0.003,0,0
+French,Dutch+English+Kalina+Malagasy+TarifiytBerber,5,different donors,0,1,3.957312401176172,0.003,2,0
+French,Dutch+English+Hausa+Romanian+TarifiytBerber,5,natives only,0,2,1.3083162509494457,0.003,0,0
+French,Dutch+English+Hausa+Romanian+TarifiytBerber,5,different donors,0,2,2.787911484562197,0.003,1,0
+French,Dutch+Hausa+Malagasy+Romanian+TarifiytBerber,5,natives only,0,3,1.6583023565998305,0.003,0,0
+French,Dutch+Hausa+Malagasy+Romanian+TarifiytBerber,5,different donors,0,3,2.142080625449961,0.003,1,0
+French,English+Hausa+Malagasy+Romanian+TarifiytBerber,5,natives only,0,4,2.6065796443237876,0.003,0,0
+French,English+Hausa+Malagasy+Romanian+TarifiytBerber,5,different donors,0,4,2.061117555307316,0.003,0,0
+French,Dutch+English+Hausa+Kalina+Romanian,5,natives only,0,5,0.8560855680061218,0.003,0,0
+French,Dutch+English+Hausa+Kalina+Romanian,5,different donors,0,5,3.249848395711245,0.003,1,0
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri+Swahili,5,shared,20,0,10.761778164707719,0.003,5,2
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri+Swahili,5,shared,20,1,9.265478542721716,0.003,4,2
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri+Swahili,5,shared,20,2,11.991827240920655,0.003,4,1
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri+Swahili,5,shared,20,3,8.515143832139557,0.003,3,1
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri+Swahili,5,shared,20,4,8.74741174159355,0.003,5,3
+Arabic,Hausa+TarifiytBerber+Kanuri+Swahili,4,shared,20,0,,0.01,9,3
+Arabic,Archi+Kanuri+Swahili,3,shared,20,0,,0.003,1,0
+Arabic,Archi+Kanuri+Swahili,3,shared,20,0,,0.003,1,0
+Arabic,Archi+Hausa+TarifiytBerber+Swahili,4,shared,20,0,,0.003,1,0
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri,4,shared,20,0,,0.003,2,1
+Arabic,Hausa+TarifiytBerber+Kanuri+Swahili,4,shared,20,1,,0.01,8,2
+Arabic,Archi+Kanuri+Swahili,3,shared,20,1,,0.003,1,0
+Arabic,Archi+Kanuri+Swahili,3,shared,20,1,,0.003,1,0
+Arabic,Archi+Hausa+TarifiytBerber+Swahili,4,shared,20,1,,0.003,0,0
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri,4,shared,20,1,,0.003,2,1
+Arabic,Hausa+TarifiytBerber+Kanuri+Swahili,4,shared,20,2,,0.003,2,0
+Arabic,Archi+Kanuri+Swahili,3,shared,20,2,,0.003,1,0
+Arabic,Archi+Kanuri+Swahili,3,shared,20,2,,0.003,1,0
+Arabic,Archi+Hausa+TarifiytBerber+Swahili,4,shared,20,2,,0.003,0,0
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri,4,shared,20,2,,0.003,2,1
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri+Swahili,5,shared,40,0,17.96712033021428,0.01,22,11
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri+Swahili,5,shared,40,1,9.659651374654098,0.003,3,2
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri+Swahili,5,shared,40,2,10.14646747882881,0.003,4,1
+Arabic,Hausa+TarifiytBerber+Kanuri+Swahili,4,shared,40,0,,0.01,16,8
+Arabic,Archi+Kanuri+Swahili,3,shared,40,0,,0.003,0,0
+Arabic,Archi+Kanuri+Swahili,3,shared,40,0,,0.003,0,0
+Arabic,Archi+Hausa+TarifiytBerber+Swahili,4,shared,40,0,,0.003,2,1
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri,4,shared,40,0,,0.01,10,5
+Arabic,Hausa+TarifiytBerber+Kanuri+Swahili,4,shared,40,1,,0.01,18,9
+Arabic,Archi+Kanuri+Swahili,3,shared,40,1,,0.003,2,1
+Arabic,Archi+Kanuri+Swahili,3,shared,40,1,,0.003,2,1
+Arabic,Archi+Hausa+TarifiytBerber+Swahili,4,shared,40,1,,0.003,3,2
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri,4,shared,40,1,,0.003,2,1
+Arabic,Hausa+TarifiytBerber+Kanuri+Swahili,4,shared,40,2,,0.01,14,5
+Arabic,Archi+Kanuri+Swahili,3,shared,40,2,,0.003,2,2
+Arabic,Archi+Kanuri+Swahili,3,shared,40,2,,0.003,2,2
+Arabic,Archi+Hausa+TarifiytBerber+Swahili,4,shared,40,2,,0.003,2,2
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri,4,shared,40,2,,0.003,2,1
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri+Swahili,5,shared,0,0,251.6498817610959,0.04,225,187
+Arabic,Hausa+TarifiytBerber+Kanuri+Swahili,4,shared,0,0,,0.08,249,195
+Arabic,Archi+Kanuri+Swahili,3,shared,0,0,,0.02,39,32
+Arabic,Archi+Kanuri+Swahili,3,shared,0,0,,0.02,39,32
+Arabic,Archi+Hausa+TarifiytBerber+Swahili,4,shared,0,0,,0.04,121,107
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri,4,shared,0,0,,0.04,83,65
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri+Swahili,5,natives only,0,0,8.468836264802995,0.003,2,0
+Arabic,Archi+Hausa+TarifiytBerber+Kanuri+Swahili,5,different donors,0,0,9.591348435954522,0.003,3,0
+Arabic,Hausa+Kanuri+Swahili+TarifiytBerber,4,natives only,0,1,6.65034889779032,0.003,2,0
+Arabic,Hausa+Kanuri+Swahili+TarifiytBerber,4,different donors,0,1,9.201643061429252,0.01,8,0
+Arabic,Archi+Hausa+Kanuri+Swahili,4,natives only,0,2,6.043298271007205,0.003,2,0
+Arabic,Archi+Hausa+Kanuri+Swahili,4,different donors,0,2,7.611063359985557,0.003,3,0
+Arabic,Archi+Hausa+Kanuri+Swahili,4,natives only,0,3,7.871465713155972,0.003,2,0
+Arabic,Archi+Hausa+Kanuri+Swahili,4,different donors,0,3,9.301151044843955,0.003,3,0
+Arabic,Archi+Hausa+Kanuri+Swahili,4,natives only,0,4,5.435435541464305,0.003,2,0
+Arabic,Archi+Hausa+Kanuri+Swahili,4,different donors,0,4,10.359905637569343,0.003,3,0
+Arabic,Archi+Kanuri+Swahili+TarifiytBerber,4,natives only,0,5,2.3308255454060376,0.003,1,0
+Arabic,Archi+Kanuri+Swahili+TarifiytBerber,4,different donors,0,5,9.708290855854212,0.003,4,0
+Chinese,Japanese+Oroqen+Vietnamese+WhiteHmong,4,shared,20,0,2.8858944304872303,0.003,1,0
+Chinese,Japanese+Oroqen+Vietnamese+WhiteHmong,4,shared,20,1,3.3061506048748326,0.003,1,0
+Chinese,Japanese+Oroqen+Vietnamese+WhiteHmong,4,shared,20,2,3.8968890739131816,0.003,1,0
+Chinese,Japanese+Oroqen+Vietnamese+WhiteHmong,4,shared,20,3,5.287771325955249,0.003,1,1
+Chinese,Japanese+Oroqen+Vietnamese+WhiteHmong,4,shared,20,4,3.033084808947681,0.003,1,0
+Chinese,Oroqen+Vietnamese+WhiteHmong,3,shared,20,0,,0.003,1,0
+Chinese,Japanese+Vietnamese+WhiteHmong,3,shared,20,0,,0.003,1,0
+Chinese,Japanese+Oroqen+WhiteHmong,3,shared,20,0,,0.003,0,0
+Chinese,Japanese+Oroqen+Vietnamese,3,shared,20,0,,0.003,0,0
+Chinese,Oroqen+Vietnamese+WhiteHmong,3,shared,20,1,,0.003,0,0
+Chinese,Japanese+Vietnamese+WhiteHmong,3,shared,20,1,,0.003,0,0
+Chinese,Japanese+Oroqen+WhiteHmong,3,shared,20,1,,0.003,0,0
+Chinese,Japanese+Oroqen+Vietnamese,3,shared,20,1,,0.003,0,0
+Chinese,Oroqen+Vietnamese+WhiteHmong,3,shared,20,2,,0.003,0,0
+Chinese,Japanese+Vietnamese+WhiteHmong,3,shared,20,2,,0.003,0,0
+Chinese,Japanese+Oroqen+WhiteHmong,3,shared,20,2,,0.003,0,0
+Chinese,Japanese+Oroqen+Vietnamese,3,shared,20,2,,0.003,0,0
+Chinese,Japanese+Oroqen+Vietnamese+WhiteHmong,4,shared,40,0,3.9237331819079233,0.003,0,0
+Chinese,Japanese+Oroqen+Vietnamese+WhiteHmong,4,shared,40,1,3.815905901320021,0.003,0,0
+Chinese,Japanese+Oroqen+Vietnamese+WhiteHmong,4,shared,40,2,2.9256296950349445,0.003,0,0
+Chinese,Oroqen+Vietnamese+WhiteHmong,3,shared,40,0,,0.003,0,0
+Chinese,Japanese+Vietnamese+WhiteHmong,3,shared,40,0,,0.003,0,0
+Chinese,Japanese+Oroqen+WhiteHmong,3,shared,40,0,,0.003,0,0
+Chinese,Japanese+Oroqen+Vietnamese,3,shared,40,0,,0.003,0,0
+Chinese,Oroqen+Vietnamese+WhiteHmong,3,shared,40,1,,0.003,0,0
+Chinese,Japanese+Vietnamese+WhiteHmong,3,shared,40,1,,0.003,0,0
+Chinese,Japanese+Oroqen+WhiteHmong,3,shared,40,1,,0.003,0,0
+Chinese,Japanese+Oroqen+Vietnamese,3,shared,40,1,,0.003,0,0
+Chinese,Oroqen+Vietnamese+WhiteHmong,3,shared,40,2,,0.003,0,0
+Chinese,Japanese+Vietnamese+WhiteHmong,3,shared,40,2,,0.003,0,0
+Chinese,Japanese+Oroqen+WhiteHmong,3,shared,40,2,,0.003,0,0
+Chinese,Japanese+Oroqen+Vietnamese,3,shared,40,2,,0.003,0,0
+Chinese,Japanese+Oroqen+Vietnamese+WhiteHmong,4,shared,0,0,9.136316410047037,0.003,3,3
+Chinese,Oroqen+Vietnamese+WhiteHmong,3,shared,0,0,,0.003,0,0
+Chinese,Japanese+Vietnamese+WhiteHmong,3,shared,0,0,,0.003,2,2
+Chinese,Japanese+Oroqen+WhiteHmong,3,shared,0,0,,0.003,1,1
+Chinese,Japanese+Oroqen+Vietnamese,3,shared,0,0,,0.01,12,10
+Chinese,Japanese+Oroqen+Vietnamese+WhiteHmong,4,natives only,0,0,2.3099077933298306,0.003,1,0
+Chinese,Japanese+Oroqen+Vietnamese+WhiteHmong,4,different donors,0,0,3.9708384584034033,0.003,2,0

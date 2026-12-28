@@ -2,7 +2,7 @@
 
 Ticket: [#4](https://github.com/danajanezic/lost-language/issues/4), parent [#3](https://github.com/danajanezic/lost-language/issues/3). Line numbers refer to this repo at `9bc1481`.
 
-**Main finding.** WOLD states a donor, a source word, a certainty and a direct or earlier step for many loans, but its link to a source-form record is empty and it has no etymon ID. IDS has no filled loan or cognate information, so any loan label on IDS words in this repo is our own estimate.
+**Main finding, for the structured fields of the three files fetched from each dataset.** WOLD states a donor, a source word, a certainty and a direct or earlier step for many loans. Its `Source_Form_ID` column, which would link a loan to a source-form record, is empty. That is a link to a record, not an etymon identifier; separately, no etymon ID column was found. In IDS, the `Loan` and `Cognacy` columns are empty, and no donor or source-form column was found. Comments and unfetched files were not searched, so whether either dataset holds such information elsewhere is unverified. The loan labels that this repo puts on IDS words are our own estimates.
 
 How each field is marked:
 
@@ -34,7 +34,7 @@ How each field is marked:
 | Donor label | **Observed**, then **derived** | `Source_languoid` in `borrowings.csv`. The code merges some labels, such as Old French into French and Middle Chinese into Chinese (`realdata.py:4`, applied at `run_shared.py:16`) |
 | Source form | **Observed**, incomplete | `Source_word` in `borrowings.csv`, filled in 20,625 of 21,624 rows. Read at `run_shared.py:16`; used only to score guessed source forms (`run_shared2.py:108-115`). Its spelling or transcription system is **unverified** |
 | Source meaning | **Observed**, not used | `Source_meaning`, filled in 20,671 of 21,624 rows |
-| Link to a source record | **Observed as empty** | `Source_Form_ID` exists but has no value in any of the 21,624 rows |
+| Link to a source record | **Observed as empty** | `Source_Form_ID` exists but has no value in any of the 21,624 rows. It would point to a form record, not to an etymon |
 | Etymon ID | **None found** | No column with this role in the three fetched files. The unfetched files were not searched, so this is **unverified** for the dataset as a whole |
 | Direction | **Observed** as recipient to stated source | Each row points from `Target_Form_ID` (the recipient word) to a source word and languoid. It does not state individual sound changes |
 | Direct or mediated | **Observed**, partly used | `Source_relation`: 17,677 `immediate` and 3,947 `earlier` rows. The loader drops `earlier` (`run_shared.py:15`) |
@@ -64,10 +64,10 @@ How each field is marked:
 
 | Needed for #3 | WOLD | IDS |
 |---|---|---|
-| Recipient word with stated donor | Yes, observed | No |
-| Donor form for a recipient word | Yes for many, observed, notation unverified | No |
-| Two recipient words confirmed to share an etymon | Not stated. Matching donor and source word could suggest candidates, but that would be derived and would need checking | No |
-| Mediated chains | Partly, through `earlier` rows that the loader now drops | No |
+| Recipient word with stated donor | Yes, observed | Not found in the fetched structured fields |
+| Donor form for a recipient word | Yes for many, observed, notation unverified | Not found in the fetched structured fields |
+| Two recipient words confirmed to share an etymon | Not found in the fetched structured fields. Matching donor and source word could suggest candidates, but that would be derived and would need checking | Not found in the fetched structured fields (`Cognacy` is empty) |
+| Mediated chains | Partly, through `earlier` rows that the loader now drops | Not found in the fetched structured fields |
 
 ## Unresolved questions
 

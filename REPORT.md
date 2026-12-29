@@ -1020,6 +1020,27 @@ The level of 8.1 was set on lists of a thousand words. A list of fifty can hardl
 
 **State of the Mediterranean case after sections 35 to 38.** The whole Latin list passes the long-list level against Greek (section 35) and its pairs do not look like plain Greek loans (section 37). The part of the list that an old dictionary leaves unmarked is clearly above its controls in every run but has not passed a rule set in advance (sections 36 and 38). The case is strong evidence that the approach can work on a lost language. It is not yet a clean pass.
 
+## 39. Counting linked words that are not plain loans (`run_medit5.py`)
+
+**This is the fourth look at the same Latin list, and it should be weighed as such.** The rule was fixed before the run, but it was chosen knowing how sections 35, 36 and 38 came out.
+
+Rule: for a Latin list, count its words that link at .5 or more to a Greek word of unknown source, where the pair's fit to the Greek loan pattern (section 37) is below the range of 95% of real loans. The list is supported if its count is above the counts of all 40 random lists of the same size.
+
+| Latin list | Words linked | Of them not plain loans | Random lists: highest count | Random lists at or above | Supported | Expected | Met |
+|---|---|---|---|---|---|---|---|
+| Unknown source, Greek counterpart per Wigman, not marked as Greek loans | 6 | 6 | 2 | 0 | yes | yes | yes |
+| Unknown source, no Greek counterpart per Wigman | 0 | 0 | 2 | 40 | no | no | yes |
+
+**Both goals met.** The six words are *lilium* (λείριον), *hirundo* (χελιδών), *malva* (μαλάχη), *cantherius* (κάνθων), *ardea* (ἐρῳδιός) and *supparum*. The typical random list has none; the highest has two.
+
+Three things keep this modest:
+
+- The loan-pattern filter made no difference in this run. All six linked words were already irregular, and so were the few links of the random lists. The pass comes from counting linked words in place of the evidence score of section 38, which a single strong chance pair can inflate.
+- *supparum* was linked to σπολάς, not to the σίφαρος that Wigman names, so one of the six is probably a wrong pair. *ardea* lies just under the line (1.97 against 2.03).
+- Six words is a small number, and this is one case.
+
+**Where the Mediterranean case stands.** Sections 35, 37 and 39 pass rules fixed before each run; sections 36 and 38 do not. Every control stayed silent in every run. The words that carry the result are ones a specialist had already picked out.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

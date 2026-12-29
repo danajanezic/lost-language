@@ -102,3 +102,31 @@ def record_number_valid(value):
     a float (even 1.0), a string of digits, None, zero and negative numbers all give False,
     and so does an instance of a subclass of int. There is no upper bound."""
     return type(value) is int and value >= 1
+
+
+_ENTRY_TEXT = ("relation", "certain", "languoid", "languoid_glottocode", "source_word",
+               "source_meaning", "source_form_id", "row_comment")
+
+
+def source_row_entry_valid(entry):
+    """True if one entry of `source_rows` is well formed:
+
+    source_row_id       a string that is not empty and not only ordinary spaces
+    source_row_number   a logical record number (record_number_valid)
+    the eight text fields relation, certain, languoid, languoid_glottocode, source_word,
+    source_meaning, source_form_id, row_comment, each with its `_state` companion, following
+    the scalar rules (scalar_text_valid)
+
+    Relation and certainty text is not interpreted: any present string is accepted as it is.
+    Anything else gives False: an entry that is not a mapping, a missing field or state, or a
+    value that does not fit its state. Extra fields are ignored. Nothing is changed."""
+    if not isinstance(entry, Mapping):
+        return False
+    if "source_row_id" not in entry or "source_row_number" not in entry:
+        return False
+    row_id = entry["source_row_id"]
+    if not isinstance(row_id, str) or row_id.strip(" ") == "":
+        return False
+    if not record_number_valid(entry["source_row_number"]):
+        return False
+    return all(scalar_text_valid(entry, name) for name in _ENTRY_TEXT)

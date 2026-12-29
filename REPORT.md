@@ -555,6 +555,68 @@ So the Arabic finding does not hang on the neighbour pairs for four of the five 
 
 This agrees with the reviewer's check. Burushaski's place in the leftover group rests on Kharia alone, and section 12 already traced that pair to Persian words the filter missed. What holds up is the cluster of Kurux, the Munda languages and Nihali, which are neighbours.
 
+## 20. The oldest known cases, and a mixed stand-in rule (`run_robust2.py`, `run_robust3.py`)
+
+**The rule now holds on three of four known cases and half of the fourth.** Both runs were fixed before they ran.
+
+### Same-continent stand-ins on the two oldest cases: one goal missed
+
+| Goal | Result |
+|---|---|
+| Akkadian (Sumerian, Elamite, Hittite, Aramaic): all four supported | 4 of 4, **met** |
+| Sanskrit and Pali in Southeast Asia: Indonesian, and at least four of five | 5 of 5, **met** |
+| Outsiders: none of six supported | Maori counted as supported in the Akkadian group, **missed** |
+
+Maori beat every stand-in in all five draws (evidence 7.3, best stand-in 4.2), which is as much as Hittite (5.5) and close to Elamite (9.1). So with stand-ins from one continent only, a language of a very different sound type can pass. Section 14 showed the opposite failure for far-away stand-ins.
+
+### Mixed stand-ins on all four cases
+
+New rule: 30 stand-ins, 15 from the same continent outside the contact area and 15 from the Americas and Oceania, drawn at random. Four more, drawn the same way, join each group as outsiders. Five draws, as before.
+
+| Goal | Result |
+|---|---|
+| Arabic before 1800: all five | 5 of 5, **met** |
+| Old Chinese: at least seven of nine | 8 of 9 (White Hmong 2 of 5 draws), **met** |
+| Akkadian: all four | Sumerian and Aramaic 5 of 5 draws; Elamite and Hittite 3 of 5, **missed** |
+| Sanskrit and Pali: Indonesian, and at least four of five | 5 of 5, **met** |
+| Outsiders: at most 1 of 16 | 0 of 16, **met** |
+
+| Case | Weakest real member (evidence) | Best stand-in | Strongest outsider |
+|---|---|---|---|
+| Arabic | Archi 56 | 12 | 6.4 |
+| Chinese | Central Thai 6.4, supported; White Hmong 4.8, not | 5 to 6 | 4.1 |
+| Akkadian | Hittite 5.8, Elamite 7.3, not supported | 5 to 8 | 3.7 |
+| Sanskrit | Indonesian 19 | 8.8 | 55 (Andi), not supported |
+
+**Reading.** For contact up to about 1,500 years old the mixed rule finds the members and rejects every outsider. For the 2,500 to 4,500 year old case it finds the two languages with the most shared words and cannot tell the other two from chance. That is the age of the Indus question, so on such data the method should be expected to see only the strongest links, if any.
+
+The Andi outsider in the Sanskrit group has high evidence (55) because its stand-ins of the same area reach 67. It is rejected, correctly, only because those stand-ins are in the pool.
+
+## 21. Correction: sections 12 to 14 depended on Python's hash order (issue #19)
+
+**The reviewer was right, and the fixed code removes the only positive readings.** The filter that marks words as explained by a known source walked through Python sets before drawing random comparison words. The order of a set changes with Python's hash seed, which was not fixed. The reviewer showed that another seed flips 1,546 filter decisions. The published numbers of sections 12 to 14 therefore cannot be reproduced exactly.
+
+The loops are now sorted (`run_southasia.py`, `run_power.py`, `run_eurasia.py`). Rerun under hash seeds 0 and 1, the word table, the support table and every number below are identical.
+
+| Section | Published | With the fixed code |
+|---|---|---|
+| 12, stages A, B, C: languages supported of 9 | 6, 6, 7 | 6, 6, 7 |
+| 12, links in A, B, C | 547, 237, 52 | 547, 237, 51 |
+| 12, both words explained in A and B | 72%, 67% | 72%, 63% |
+| 12, Sumerian, Akkadian, Elamite | .077, .205, .769 | .103, .308, .744 |
+| 13, second run: Sanskrit rest and Proto-Dravidian, both ways | .077, .026 | .077, .026 |
+| 13, second run: Sanskrit rest in the whole group | .026, yes | .128, **no** |
+| 13, second run: Burushaski with the Sanskrit rest and Proto-Dravidian | .026, yes | .103, **no** |
+| 14, nothing planted | found, 3 of 4 lists | **not found**, 1 of 4 |
+| 14, ten meanings planted | 10 of 10 | 10 of 10 |
+| 14, Eurasian stand-ins, nothing planted | 0 of 4 | 0 of 4 |
+
+**What changes.** The two "yes" answers in section 13 and the false alarm in section 14 are gone. With the fixed code the goal "nothing planted: not found" is met even with far-away stand-ins. Section 14 explained that false alarm by geography; the cleaner explanation is the unstable filter, and the reviewer notes that a changed pair score cannot isolate the effect of geography. The mixed rule of section 20 does not depend on that argument.
+
+**What does not change.** No test shows a lost donor. The search still detects ten planted meanings.
+
+**Still open from the same review.** The planted runs reuse stand-in scores from the unplanted lists, and only 14 of the 133 planted meanings were already in all four lists, so planting also adds overlap. Both can make the search look more sensitive than it is. "About ten" in section 14 is not a bound on surviving ancient words. Sections 16 to 18 use the same filter and have not been rerun; their conclusions were all negative.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

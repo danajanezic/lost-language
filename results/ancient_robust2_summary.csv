@@ -1,0 +1,16 @@
+case,outsider,language,draws_supported,evidence,best_standin,supported
+Near East,False,Sumerian,5,18.68,3.57,True
+Near East,False,Elamite,5,9.07,3.33,True
+Near East,False,Hittite,4,5.47,2.88,True
+Near East,False,Ancient Aramaic,5,17.7,3.81,True
+Near East,True,Zuni,3,4.59,4.15,False
+Near East,True,Yagua,1,1.71,4.15,False
+Near East,True,Maori,5,7.26,4.15,True
+Southeast Asia,False,Central Thai,5,1240.16,93.62,True
+Southeast Asia,False,Shan,5,265.94,93.62,True
+Southeast Asia,False,Surin Khmer,5,444.93,92.35,True
+Southeast Asia,False,Nyakur,5,1049.7,92.35,True
+Southeast Asia,False,Indonesian,5,18.35,11.44,True
+Southeast Asia,True,Zuni,0,2.16,98.96,False
+Southeast Asia,True,Yagua,0,9.6,98.96,False
+Southeast Asia,True,Maori,0,3.62,11.44,False

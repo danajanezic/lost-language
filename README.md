@@ -81,7 +81,7 @@ A clean copy of this repo gave the same answers as the saved results in every ru
 | `src/shared2.py`, `run_shared2.py`, `run_confirm*.py` | The shared-source method and its tests (sections 9 and 10). `shared.py` and `run_shared.py` are version 1. |
 | `src/run_ancient.py`, `run_standins.py`, `run_dated.py`, `run_premodern.py`, `links_chinese.py` | Tests on ancient contact (section 11) |
 | `src/run_southasia.py`, `southasia.py`, `run_sanskrit.py`, `run_sanskrit2.py`, `run_power.py`, `run_eurasia.py` | South Asian search (sections 12 to 14) |
-| `src/run_robust.py` | Dated cases under stricter rules (section 15) |
+| `src/run_robust.py`, `run_robust2.py`, `run_robust3.py` | Known cases under stricter rules (sections 15 and 20) |
 | `src/run_trade.py`, `run_trade2.py`, `run_trade3.py`, `run_trade4.py` | South Asia and Mesopotamia with trade goods (sections 16 to 18) |
 | `src/known.py`, `lostlang4.py` | Matching words to dictionaries of known languages; `lostlang4.py` is an unfinished attempt that was replaced by the shared-source method |
 | `src/blind.py` | The attempt without a native word list (section 4 of the report) |

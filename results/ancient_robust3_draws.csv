@@ -1,0 +1,196 @@
+case,draw,language,outsider,evidence,best_standin,supported
+Arabic,0,Hausa,False,441.06,11.05,True
+Arabic,0,Kanuri,False,421.66,14.68,True
+Arabic,0,Swahili,False,303.84,13.56,True
+Arabic,0,TarifiytBerber,False,159.55,11.05,True
+Arabic,0,Archi,False,55.85,11.97,True
+Arabic,0,Phong,True,6.41,15.39,False
+Arabic,0,Southern Kam,True,0.19,15.39,False
+Arabic,0,Lengua,True,-0.56,15.39,False
+Arabic,0,Maca,True,0.39,15.39,False
+Arabic,1,Hausa,False,550.37,11.95,True
+Arabic,1,Kanuri,False,518.63,12.87,True
+Arabic,1,Swahili,False,350.2,11.68,True
+Arabic,1,TarifiytBerber,False,154.28,11.95,True
+Arabic,1,Archi,False,57.9,16.52,True
+Arabic,1,Phong,True,6.12,16.33,False
+Arabic,1,Southern Kam,True,0.1,16.33,False
+Arabic,1,Lengua,True,0.43,16.33,False
+Arabic,1,Maca,True,-0.02,16.33,False
+Arabic,2,Hausa,False,542.46,12.06,True
+Arabic,2,Kanuri,False,559.12,14.67,True
+Arabic,2,Swahili,False,272.92,13.64,True
+Arabic,2,TarifiytBerber,False,119.34,12.06,True
+Arabic,2,Archi,False,45.59,9.76,True
+Arabic,2,Phong,True,6.6,15.9,False
+Arabic,2,Southern Kam,True,0.14,15.9,False
+Arabic,2,Lengua,True,0.21,15.9,False
+Arabic,2,Maca,True,0.62,15.9,False
+Arabic,3,Hausa,False,402.64,9.5,True
+Arabic,3,Kanuri,False,370.32,10.95,True
+Arabic,3,Swahili,False,370.99,9.46,True
+Arabic,3,TarifiytBerber,False,158.64,9.5,True
+Arabic,3,Archi,False,59.94,11.16,True
+Arabic,3,Phong,True,5.93,12.4,False
+Arabic,3,Southern Kam,True,0.62,12.4,False
+Arabic,3,Lengua,True,-0.08,12.4,False
+Arabic,3,Maca,True,0.78,12.4,False
+Arabic,4,Hausa,False,523.52,11.35,True
+Arabic,4,Kanuri,False,527.2,16.21,True
+Arabic,4,Swahili,False,273.02,7.51,True
+Arabic,4,TarifiytBerber,False,142.82,11.35,True
+Arabic,4,Archi,False,51.44,16.36,True
+Arabic,4,Phong,True,6.53,16.54,False
+Arabic,4,Southern Kam,True,0.53,16.54,False
+Arabic,4,Lengua,True,-0.44,16.54,False
+Arabic,4,Maca,True,0.91,16.54,False
+Chinese,0,Japanese,False,66.35,6.28,True
+Chinese,0,Vietnamese,False,190.95,5.98,True
+Chinese,0,WhiteHmong,False,6.3,6.26,True
+Chinese,0,Central Thai,False,5.74,5.66,True
+Chinese,0,Zhuang-Longzhou,False,62.22,5.66,True
+Chinese,0,Sui,False,48.34,5.66,True
+Chinese,0,Southern Kam,False,42.07,5.66,True
+Chinese,0,Mulam,False,49.78,5.66,True
+Chinese,0,Maonan,False,33.43,5.66,True
+Chinese,0,Khanty,True,3.02,6.35,False
+Chinese,0,Mansi,True,4.1,6.35,False
+Chinese,0,Zuni,True,2.87,6.35,False
+Chinese,0,Tlingit,True,3.34,6.35,False
+Chinese,1,Japanese,False,64.45,5.18,True
+Chinese,1,Vietnamese,False,171.49,4.73,True
+Chinese,1,WhiteHmong,False,4.95,4.62,True
+Chinese,1,Central Thai,False,7.19,2.48,True
+Chinese,1,Zhuang-Longzhou,False,59.38,2.48,True
+Chinese,1,Sui,False,43.9,2.48,True
+Chinese,1,Southern Kam,False,38.1,2.48,True
+Chinese,1,Mulam,False,41.43,2.48,True
+Chinese,1,Maonan,False,32.35,2.48,True
+Chinese,1,Khanty,True,4.02,4.58,False
+Chinese,1,Mansi,True,6.17,4.58,True
+Chinese,1,Zuni,True,3.82,4.58,False
+Chinese,1,Tlingit,True,2.23,4.58,False
+Chinese,2,Japanese,False,38.95,4.43,True
+Chinese,2,Vietnamese,False,176.77,4.93,True
+Chinese,2,WhiteHmong,False,2.94,4.99,False
+Chinese,2,Central Thai,False,5.52,4.97,True
+Chinese,2,Zhuang-Longzhou,False,58.43,4.97,True
+Chinese,2,Sui,False,34.01,4.97,True
+Chinese,2,Southern Kam,False,43.52,4.97,True
+Chinese,2,Mulam,False,32.32,4.97,True
+Chinese,2,Maonan,False,28.47,4.97,True
+Chinese,2,Khanty,True,0.95,5.07,False
+Chinese,2,Mansi,True,1.36,5.07,False
+Chinese,2,Zuni,True,2.96,5.07,False
+Chinese,2,Tlingit,True,3.28,5.07,False
+Chinese,3,Japanese,False,48.22,6.72,True
+Chinese,3,Vietnamese,False,192.34,6.81,True
+Chinese,3,WhiteHmong,False,4.6,6.36,False
+Chinese,3,Central Thai,False,6.38,3.87,True
+Chinese,3,Zhuang-Longzhou,False,70.15,3.87,True
+Chinese,3,Sui,False,31.08,3.87,True
+Chinese,3,Southern Kam,False,51.09,3.87,True
+Chinese,3,Mulam,False,41.58,3.87,True
+Chinese,3,Maonan,False,31.64,3.87,True
+Chinese,3,Khanty,True,2.6,6.23,False
+Chinese,3,Mansi,True,3.81,6.23,False
+Chinese,3,Zuni,True,4.92,6.23,False
+Chinese,3,Tlingit,True,3.92,6.23,False
+Chinese,4,Japanese,False,54.13,5.24,True
+Chinese,4,Vietnamese,False,213.3,5.93,True
+Chinese,4,WhiteHmong,False,4.76,6.86,False
+Chinese,4,Central Thai,False,6.79,4.97,True
+Chinese,4,Zhuang-Longzhou,False,75.97,4.97,True
+Chinese,4,Sui,False,45.66,4.97,True
+Chinese,4,Southern Kam,False,51.13,4.97,True
+Chinese,4,Mulam,False,41.75,4.97,True
+Chinese,4,Maonan,False,29.46,4.97,True
+Chinese,4,Khanty,True,2.71,6.85,False
+Chinese,4,Mansi,True,4.24,6.85,False
+Chinese,4,Zuni,True,6.39,6.85,False
+Chinese,4,Tlingit,True,3.89,6.85,False
+Akkadian,0,Sumerian,False,17.84,6.59,True
+Akkadian,0,Elamite,False,9.71,7.08,True
+Akkadian,0,Hittite,False,5.76,4.36,True
+Akkadian,0,Ancient Aramaic,False,12.94,4.27,True
+Akkadian,0,Dehong,True,-1.7,7.43,False
+Akkadian,0,Phong,True,3.63,7.43,False
+Akkadian,0,Tlingit,True,0.38,7.43,False
+Akkadian,0,Bella Coola,True,1.28,7.43,False
+Akkadian,1,Sumerian,False,22.72,7.65,True
+Akkadian,1,Elamite,False,5.67,8.01,False
+Akkadian,1,Hittite,False,4.47,6.31,False
+Akkadian,1,Ancient Aramaic,False,16.78,4.57,True
+Akkadian,1,Dehong,True,-0.81,8.85,False
+Akkadian,1,Phong,True,4.36,8.85,False
+Akkadian,1,Tlingit,True,1.59,8.85,False
+Akkadian,1,Bella Coola,True,0.32,8.85,False
+Akkadian,2,Sumerian,False,12.4,6.86,True
+Akkadian,2,Elamite,False,7.33,6.1,True
+Akkadian,2,Hittite,False,2.53,5.58,False
+Akkadian,2,Ancient Aramaic,False,14.74,4.93,True
+Akkadian,2,Dehong,True,-1.36,6.75,False
+Akkadian,2,Phong,True,2.0,6.75,False
+Akkadian,2,Tlingit,True,1.7,6.75,False
+Akkadian,2,Bella Coola,True,0.19,6.75,False
+Akkadian,3,Sumerian,False,25.99,7.11,True
+Akkadian,3,Elamite,False,11.69,7.01,True
+Akkadian,3,Hittite,False,6.31,4.63,True
+Akkadian,3,Ancient Aramaic,False,18.95,5.5,True
+Akkadian,3,Dehong,True,-0.93,7.9,False
+Akkadian,3,Phong,True,5.06,7.9,False
+Akkadian,3,Tlingit,True,-0.21,7.9,False
+Akkadian,3,Bella Coola,True,0.76,7.9,False
+Akkadian,4,Sumerian,False,19.9,8.56,True
+Akkadian,4,Elamite,False,6.9,9.1,False
+Akkadian,4,Hittite,False,7.08,5.97,True
+Akkadian,4,Ancient Aramaic,False,19.51,5.35,True
+Akkadian,4,Dehong,True,-1.25,9.66,False
+Akkadian,4,Phong,True,3.68,9.66,False
+Akkadian,4,Tlingit,True,1.1,9.66,False
+Akkadian,4,Bella Coola,True,0.68,9.66,False
+Sanskrit,0,Central Thai,False,1123.39,63.45,True
+Sanskrit,0,Shan,False,290.83,63.45,True
+Sanskrit,0,Surin Khmer,False,423.5,62.8,True
+Sanskrit,0,Nyakur,False,989.22,62.8,True
+Sanskrit,0,Indonesian,False,19.08,8.95,True
+Sanskrit,0,Selkup,True,10.46,66.81,False
+Sanskrit,0,Andi,True,58.14,66.81,False
+Sanskrit,0,Panare,True,3.63,66.81,False
+Sanskrit,0,Kunza,True,0.34,66.81,False
+Sanskrit,1,Central Thai,False,1106.34,64.75,True
+Sanskrit,1,Shan,False,283.12,64.75,True
+Sanskrit,1,Surin Khmer,False,489.78,63.35,True
+Sanskrit,1,Nyakur,False,896.75,63.35,True
+Sanskrit,1,Indonesian,False,12.53,5.1,True
+Sanskrit,1,Selkup,True,10.69,65.57,False
+Sanskrit,1,Andi,True,52.82,65.57,False
+Sanskrit,1,Panare,True,3.2,65.57,False
+Sanskrit,1,Kunza,True,0.07,65.57,False
+Sanskrit,2,Central Thai,False,1174.15,65.14,True
+Sanskrit,2,Shan,False,290.35,65.14,True
+Sanskrit,2,Surin Khmer,False,448.34,64.05,True
+Sanskrit,2,Nyakur,False,1012.96,64.05,True
+Sanskrit,2,Indonesian,False,22.62,8.84,True
+Sanskrit,2,Selkup,True,9.14,67.07,False
+Sanskrit,2,Andi,True,50.03,67.07,False
+Sanskrit,2,Panare,True,2.46,67.07,False
+Sanskrit,2,Kunza,True,0.16,67.07,False
+Sanskrit,3,Central Thai,False,1064.64,70.46,True
+Sanskrit,3,Shan,False,222.98,70.46,True
+Sanskrit,3,Surin Khmer,False,428.86,68.73,True
+Sanskrit,3,Nyakur,False,853.93,68.73,True
+Sanskrit,3,Indonesian,False,21.07,9.05,True
+Sanskrit,3,Selkup,True,8.44,71.76,False
+Sanskrit,3,Andi,True,59.82,71.76,False
+Sanskrit,3,Panare,True,3.61,71.76,False
+Sanskrit,3,Kunza,True,0.19,71.76,False
+Sanskrit,4,Central Thai,False,1189.42,69.57,True
+Sanskrit,4,Shan,False,276.91,69.57,True
+Sanskrit,4,Surin Khmer,False,440.23,69.42,True
+Sanskrit,4,Nyakur,False,1024.43,69.42,True
+Sanskrit,4,Indonesian,False,16.25,7.96,True
+Sanskrit,4,Selkup,True,9.08,70.73,False
+Sanskrit,4,Andi,True,55.03,70.73,False
+Sanskrit,4,Panare,True,3.09,70.73,False
+Sanskrit,4,Kunza,True,0.39,70.73,False

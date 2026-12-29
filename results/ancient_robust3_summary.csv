@@ -1,0 +1,40 @@
+case,outsider,language,draws_supported,evidence,best_standin,supported
+Arabic,False,Hausa,5,523.52,11.35,True
+Arabic,False,Kanuri,5,518.63,14.67,True
+Arabic,False,Swahili,5,303.84,11.68,True
+Arabic,False,TarifiytBerber,5,154.28,11.35,True
+Arabic,False,Archi,5,55.85,11.97,True
+Arabic,True,Phong,0,6.41,15.9,False
+Arabic,True,Southern Kam,0,0.19,15.9,False
+Arabic,True,Lengua,0,-0.08,15.9,False
+Arabic,True,Maca,0,0.62,15.9,False
+Chinese,False,Japanese,5,54.13,5.24,True
+Chinese,False,Vietnamese,5,190.95,5.93,True
+Chinese,False,WhiteHmong,2,4.76,6.26,False
+Chinese,False,Central Thai,5,6.38,4.97,True
+Chinese,False,Zhuang-Longzhou,5,62.22,4.97,True
+Chinese,False,Sui,5,43.9,4.97,True
+Chinese,False,Southern Kam,5,43.52,4.97,True
+Chinese,False,Mulam,5,41.58,4.97,True
+Chinese,False,Maonan,5,31.64,4.97,True
+Chinese,True,Khanty,0,2.71,6.23,False
+Chinese,True,Mansi,1,4.1,6.23,False
+Chinese,True,Zuni,0,3.82,6.23,False
+Chinese,True,Tlingit,0,3.34,6.23,False
+Akkadian,False,Sumerian,5,19.9,7.11,True
+Akkadian,False,Elamite,3,7.33,7.08,False
+Akkadian,False,Hittite,3,5.76,5.58,False
+Akkadian,False,Ancient Aramaic,5,16.78,4.93,True
+Akkadian,True,Dehong,0,-1.25,7.9,False
+Akkadian,True,Phong,0,3.68,7.9,False
+Akkadian,True,Tlingit,0,1.1,7.9,False
+Akkadian,True,Bella Coola,0,0.68,7.9,False
+Sanskrit,False,Central Thai,5,1123.39,65.14,True
+Sanskrit,False,Shan,5,283.12,65.14,True
+Sanskrit,False,Surin Khmer,5,440.23,64.05,True
+Sanskrit,False,Nyakur,5,989.22,64.05,True
+Sanskrit,False,Indonesian,5,19.08,8.84,True
+Sanskrit,True,Selkup,0,9.14,67.07,False
+Sanskrit,True,Andi,0,55.03,67.07,False
+Sanskrit,True,Panare,0,3.2,67.07,False
+Sanskrit,True,Kunza,0,0.19,67.07,False

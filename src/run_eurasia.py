@@ -47,7 +47,7 @@ if __name__=='__main__':
         for l in G4:
             n=f'{l}#{k}.{dr}' if k else l; names[k,dr,l]=n
             if not k: continue
-            x=base[base.l==l]; put=[c for c in ch if c in A[SRC[l]]]; x=x[~x.con.isin(put)]; add.append(pd.concat([x,pd.DataFrame(dict(l=l,con=put,mean='planted',Form=[A[SRC[l]][c] for c in put]))]).assign(l=n)); FA[n]=FA[l]
+            x=base[base.l==l]; put=[c for c in sorted(ch) if c in A[SRC[l]]]; x=x[~x.con.isin(put)]; add.append(pd.concat([x,pd.DataFrame(dict(l=l,con=put,mean='planted',Form=[A[SRC[l]][c] for c in put]))]).assign(l=n)); FA[n]=FA[l]
     C.F=pd.concat([base]+add,ignore_index=True); R2.LG.clear(); need=sorted({tuple(sorted((names[k,dr,x],names[k,dr,y]))) for k,dr in J for x,y in itertools.combinations(G4,2)}|{tuple(sorted((s,y))) for s in ST for y in G4})
     for l in {l for n in need for l in n}: C.lang(l)
     print(len(need),'pairs',flush=True); Z={}

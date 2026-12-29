@@ -1,0 +1,76 @@
+case,draw,language,outsider,evidence,best_standin,supported
+Near East,0,Sumerian,False,18.68,3.57,True
+Near East,0,Elamite,False,7.95,3.33,True
+Near East,0,Hittite,False,5.47,2.88,True
+Near East,0,Ancient Aramaic,False,14.67,3.81,True
+Near East,0,Zuni,True,1.19,4.15,False
+Near East,0,Yagua,True,-0.53,4.15,False
+Near East,0,Maori,True,4.73,4.15,True
+Near East,1,Sumerian,False,21.79,3.15,True
+Near East,1,Elamite,False,10.5,2.54,True
+Near East,1,Hittite,False,7.11,1.87,True
+Near East,1,Ancient Aramaic,False,17.7,3.01,True
+Near East,1,Zuni,True,4.18,3.03,True
+Near East,1,Yagua,True,3.32,3.03,True
+Near East,1,Maori,True,5.06,3.03,True
+Near East,2,Sumerian,False,18.64,4.28,True
+Near East,2,Elamite,False,8.72,3.77,True
+Near East,2,Hittite,False,3.87,4.17,False
+Near East,2,Ancient Aramaic,False,18.44,4.55,True
+Near East,2,Zuni,True,4.62,4.5,True
+Near East,2,Yagua,True,1.13,4.5,False
+Near East,2,Maori,True,8.26,4.5,True
+Near East,3,Sumerian,False,14.31,4.7,True
+Near East,3,Elamite,False,10.33,4.15,True
+Near East,3,Hittite,False,3.98,3.76,True
+Near East,3,Ancient Aramaic,False,14.14,4.47,True
+Near East,3,Zuni,True,4.59,4.71,False
+Near East,3,Yagua,True,2.36,4.71,False
+Near East,3,Maori,True,9.16,4.71,True
+Near East,4,Sumerian,False,22.02,3.11,True
+Near East,4,Elamite,False,9.07,2.61,True
+Near East,4,Hittite,False,6.32,2.85,True
+Near East,4,Ancient Aramaic,False,18.13,3.42,True
+Near East,4,Zuni,True,5.21,3.0,True
+Near East,4,Yagua,True,1.71,3.0,False
+Near East,4,Maori,True,7.26,3.0,True
+Southeast Asia,0,Central Thai,False,1240.16,93.62,True
+Southeast Asia,0,Shan,False,270.26,93.62,True
+Southeast Asia,0,Surin Khmer,False,460.49,92.69,True
+Southeast Asia,0,Nyakur,False,1049.7,92.69,True
+Southeast Asia,0,Indonesian,False,18.47,11.6,True
+Southeast Asia,0,Zuni,True,3.62,98.96,False
+Southeast Asia,0,Yagua,True,9.93,98.96,False
+Southeast Asia,0,Maori,True,-0.82,11.6,False
+Southeast Asia,1,Central Thai,False,1123.38,95.24,True
+Southeast Asia,1,Shan,False,244.6,95.24,True
+Southeast Asia,1,Surin Khmer,False,414.47,92.35,True
+Southeast Asia,1,Nyakur,False,944.07,92.35,True
+Southeast Asia,1,Indonesian,False,21.19,10.77,True
+Southeast Asia,1,Zuni,True,2.16,99.18,False
+Southeast Asia,1,Yagua,True,6.91,99.18,False
+Southeast Asia,1,Maori,True,3.77,10.77,False
+Southeast Asia,2,Central Thai,False,1258.64,95.78,True
+Southeast Asia,2,Shan,False,261.59,95.78,True
+Southeast Asia,2,Surin Khmer,False,444.93,93.76,True
+Southeast Asia,2,Nyakur,False,1075.66,93.76,True
+Southeast Asia,2,Indonesian,False,18.35,11.44,True
+Southeast Asia,2,Zuni,True,3.87,100.49,False
+Southeast Asia,2,Yagua,True,9.6,100.49,False
+Southeast Asia,2,Maori,True,3.62,11.44,False
+Southeast Asia,3,Central Thai,False,1019.43,74.63,True
+Southeast Asia,3,Shan,False,265.94,74.63,True
+Southeast Asia,3,Surin Khmer,False,431.69,75.43,True
+Southeast Asia,3,Nyakur,False,851.53,75.43,True
+Southeast Asia,3,Indonesian,False,11.98,5.09,True
+Southeast Asia,3,Zuni,True,2.09,75.82,False
+Southeast Asia,3,Yagua,True,10.07,75.82,False
+Southeast Asia,3,Maori,True,4.17,5.09,False
+Southeast Asia,4,Central Thai,False,1240.35,87.49,True
+Southeast Asia,4,Shan,False,290.52,87.49,True
+Southeast Asia,4,Surin Khmer,False,461.3,85.82,True
+Southeast Asia,4,Nyakur,False,1070.29,85.82,True
+Southeast Asia,4,Indonesian,False,16.89,12.42,True
+Southeast Asia,4,Zuni,True,1.39,92.87,False
+Southeast Asia,4,Yagua,True,7.19,92.87,False
+Southeast Asia,4,Maori,True,1.98,12.42,False

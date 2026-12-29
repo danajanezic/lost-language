@@ -29,8 +29,8 @@ def explain(W,K,srcs):
     """for every word: chance of a source word this alike, and which source; NaN if the sources have no word for the meaning"""
     D=collections.defaultdict(list); seen=set()
     for s in srcs:
-        for c,fs in K[s].items():
-            for f in fs:
+        for c,fs in sorted(K[s].items()):          # sorted: the order of a set depends on Python's hash seed (issue #19)
+            for f in sorted(fs):
                 q=tuple(cd(f))
                 if ok(q) and (c,q) not in seen: seen.add((c,q)); D[c].append((q,s,f))
     pool=[q for v in D.values() for q,_,_ in v]; r=np.random.default_rng(1); pool=[pool[i] for i in r.permutation(len(pool))[:4000]]; tab=R2.TAB[M]; PP,PL=mat(pool); p=np.full(len(W),np.nan); s=np.array(['']*len(W),object); f=s.copy()

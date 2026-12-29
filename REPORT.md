@@ -973,6 +973,33 @@ Lewis & Short marks the Latin words it regards as Greek loans. Of Wigman's words
 
 **Where this leaves the project.** With two recipient languages, a specialist's marking on each side, and dictionaries with meanings, the method picks out the words that go back to a shared lost source and stays silent on the controls. That is the Indus design with the data the Indus case lacks. What it cannot do yet is rule out that one recipient passed the words to the other.
 
+## 37. Plain Greek loan, or not? (`run_medit3.py`)
+
+Section 36 could not tell a word that Latin took from Greek from a word that both took from a lost language. This section adds a way to ask.
+
+Greek loans in Latin follow a regular pattern: each Greek sound has its usual Latin replacement. Lewis & Short gives the Greek original for 4,426 Latin loans. The pattern was learned from 3,540 of them by aligning the two words sound by sound. The other 886 were held out. Any Latin-Greek pair then gets a fit: how well it follows the loan pattern, per sound.
+
+Goals were written before the run.
+
+| Goal | Result | Met |
+|---|---|---|
+| 1. The fit separates held-out loans from the same loans with the Greek words shuffled (area under the curve at least .95) | .998 | yes |
+| 2. Wigman's 28 Latin-Greek pairs fit the loan pattern worse than real loans (area at least .80, rank test p below .01) | .953, p = 2e-16 | yes |
+
+The median fit is 2.58 for held-out loans, 0.81 for Wigman's pairs and -0.81 for shuffled pairs. By construction 95% of real loans lie above 2.03. **23 of Wigman's 28 pairs lie below it.** *ficus* and σῦκον (-1.66), *laurus* and δάφνη (-2.20), *citrus* and κέδρος (-0.01), *hirundo* and χελιδών (0.14) are far below. *calx* (2.47), *menta* (2.63), *supparum*, *frigo* and *calix* look like ordinary loans to this measure.
+
+The same measure on the 19 pairs that the method itself linked in section 35 (an addition made after the run, with the same model): 17 lie below 2.03, area .968. Three of those are only just below (*cupressus* 2.02, *ardea* 1.97, *balaena* 1.95), so the count depends on where the line is drawn; the shift of the whole group does not.
+
+**Taken together with section 35:** the method finds that the Latin and Greek words of unknown source belong together, and a second, independent measure says most of those pairs do not look like words Latin simply took from Greek. That is the specialist's conclusion, reached here from word lists, dictionaries and known loans.
+
+**Limits.**
+
+- Wigman picked his words partly because they are irregular against Greek. Goal 2 shows the measure reproduces his judgment. It does not show the judgment is right.
+- A very old loan from Greek, taken before the regular pattern settled, would also look irregular. The measure cannot tell that from a separate borrowing.
+- The loan pattern comes from one dictionary's marks, and that dictionary dates from 1879.
+
+**The candidates of section 36, sorted by this measure.** Of the 90 pairs read back from that run, 55 lie below the line and 35 above. Those above look like plain Greek loans (*narcissus, cerasus, lepra, topazos*; also *cera* and κηρός). Many of those below are only Latin derivatives with long endings, which lowers the fit (*purpurarius, sandaliarius, gubernator*). Leaving those aside, the irregular pairs are *scintilla* and σπινθήρ, *belua* and πέλωρ, *macellum* and μάγειρος, *ilex* and σμῖλαξ, *silex* and χάλιξ, *specus* and σπέος, *ensis* and ἔγχος, *laridum* and λαρινός, *resina* and ῥητίνη, *pulpitum*, *cumulus*. They remain unjudged candidates.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

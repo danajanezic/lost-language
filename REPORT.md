@@ -1041,6 +1041,24 @@ Three things keep this modest:
 
 **Where the Mediterranean case stands.** Sections 35, 37 and 39 pass rules fixed before each run; sections 36 and 38 do not. Every control stayed silent in every run. The words that carry the result are ones a specialist had already picked out.
 
+## 40. The same rule on a fresh Latin list: no replication (`run_medit6.py`)
+
+Sections 35 to 39 all leaned on Wigman's list. This run took a list that had not been looked at: the 104 Latin words whose etymology Lewis & Short itself calls doubtful, unknown, uncertain or obscure, without Wigman's words and without marked Greek loans. The rule of section 39 was applied unchanged. Goal, written beforehand: the list is supported.
+
+| Latin list | Words linked | Random lists: highest count | Random lists at or above | Supported | Expected | Met |
+|---|---|---|---|---|---|---|
+| Etymology doubtful per Lewis & Short (104) | 0 | 3 | 40 | no | yes | **no** |
+
+**Not one word linked.** The goal failed.
+
+The list explains why. It holds *habeo, mitto, omnis, tempus, mons, piscis, sanguis, uxor*: everyday Latin words whose inner history puzzled a dictionary of 1879. Most are not candidates for a loan from a lost Mediterranean language at all, and several have accepted inherited etymologies today. The prediction that this list would share words with Greek's unknown layer was mine and was wrong.
+
+What the run does and does not show:
+
+- The rule did not raise a false alarm on 104 Latin words of murky origin. That is worth something as a control.
+- It is not a second confirmation. The Mediterranean result still rests on one specialist's list.
+- A fair replication needs a list made by someone who judged the words to be loans from an unknown source: Wiktionary's Latin substrate categories, de Vaan's dictionary, or a list for a third language such as Armenian or Albanian. None of these could be reached from here.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

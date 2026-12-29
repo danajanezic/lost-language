@@ -18,6 +18,7 @@ from run_medit import T,Q,C,R2,R1,S2,M,FA,cd,ok,EXT
 import re,collections,itertools,numpy as np,pandas as pd,multiprocessing as mp
 from scipy.stats import fisher_exact
 NL,NG=4,10
+NC=16   # the meanings are also dealt into 16 groups, each scored apart: whole blocks at once ran out of memory (two starts were killed, no output)
 def lk(pair):
     R2.LEAVE=[]; one=lambda l:np.ones(len(C.lang(l)['L']),bool); o=[]
     for p,po in Q.post([R2.Pair(M,pair[0],pair[1],one(pair[0]),one(pair[1]),7,0)])[0]:
@@ -35,7 +36,7 @@ if __name__=='__main__':
         m=wide(Mg,g,gl)
         if m and len(s)>=2: LS.setdefault(k,s); rows+=[('L',c,n,LS[k],k) for c,n in m]
     W=pd.DataFrame(rows,columns=['l','con','mean','Form','key']); W=W[~W.con.isin(modern)&~W.key.isin(loanmark)]; W['c']=[tuple(cd(x)) for x in W.Form]; W=W[[ok(c) for c in W.c]].drop_duplicates(['l','con','c']).reset_index(drop=True)
-    both=set(W.con[W.l=='L'])&set(W.con[W.l=='G']); W=W[W.con.isin(both)]; rr=np.random.default_rng(60); W=W.iloc[rr.permutation(len(W))]; W['blk']=W.groupby(['l','con']).cumcount()//6; W=W[((W.l=='L')&(W.blk<NL))|((W.l=='G')&(W.blk<NG))]; W['l']=W.l+W.blk.astype(str)
+    both=set(W.con[W.l=='L'])&set(W.con[W.l=='G']); W=W[W.con.isin(both)]; rr=np.random.default_rng(60); W=W.iloc[rr.permutation(len(W))]; W['blk']=W.groupby(['l','con']).cumcount()//6; W=W[((W.l=='L')&(W.blk<NL))|((W.l=='G')&(W.blk<NG))]; cm={c:i%NC for i,c in enumerate(sorted(set(W.con)))}; W['l']=W.l+W.blk.astype(str)+'m'+W.con.map(cm).astype(str)
     tested=set(W.key[W.l.str.startswith('L')]); print('Latin words tested',len(tested),'| Greek words',W.key[W.l.str.startswith('G')].nunique(),'| rows',len(W),flush=True)
     kl={C.clean(s):k for k,s in sorted(LS.items(),reverse=True) if k in tested}; kg={}
     for let in sorted(set(W.key[W.l.str.startswith('G')]),reverse=True): kg[C.clean(GS[let])]=let
@@ -58,8 +59,9 @@ if __name__=='__main__':
             if c: v,gk=max((fit(LS[k],GS[x]),x) for x in c); sc.append((v,k,gk))
         sc.sort(reverse=True); prs=sc[:max(60,len(sc)//4)]; S_,g_=R3.learn([(LS[k],GS[gk]) for v,k,gk in prs]); fit=mk(S_,g_)
     rc=np.random.default_rng(51); ix=rc.permutation(len(prs)); ho=[prs[i] for i in ix[:len(prs)//5]]; tr=[prs[i] for i in ix[len(prs)//5:]]; Sc,gc=R3.learn([(LS[k],GS[gk]) for v,k,gk in tr]); COG=mk(Sc,gc); tC=float(np.percentile([COG(LS[k],GS[gk]) for v,k,gk in ho],5)); print(f'inherited pairs {len(prs)} | loan line {tL:.2f} | cognate line {tC:.2f}',flush=True)
-    PR=[(f'L{i}',f'G{j}') for i in range(NL) for j in range(NG) if f'L{i}' in R2.LG and f'G{j}' in R2.LG]
-    with mp.get_context('fork').Pool(2) as q: LN=[x for v in q.imap(lk,PR,chunksize=1) for x in v]
+    PR=[(f'L{i}m{c}',f'G{j}m{c}') for c in range(NC) for i in range(NL) for j in range(NG) if f'L{i}m{c}' in R2.LG and f'G{j}m{c}' in R2.LG]
+    LN=[]
+    for n_,pr in enumerate(PR): LN+=lk(pr); (print('block pair',n_+1,'of',len(PR),'links so far',len(LN),flush=True) if n_%40==39 else None)   # one at a time: two at once ran out of memory and hung
     best={}
     for la,gr,mn,v in LN:
         k=kl.get(la); gk=kg.get(gr)

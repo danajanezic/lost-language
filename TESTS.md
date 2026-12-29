@@ -16,7 +16,8 @@ One line per run, as issue #38 asks. This log starts at section 34. Earlier runs
 | 2026-12-29 | 39 | run_medit5.py | 5c3d6d3 (with results) | count of linked words that are not plain loans | 2 of 2 met; fourth look at the same list | section 38 |
 | 2026-12-29 | 40 | run_medit6.py | 2405b72 (with results) | same rule on Lewis & Short's doubtful etymologies | fail | need for fresh data |
 | 2026-12-29 | 41 | run_medit7.py | 91d42e9 (with results) | same rule on de Vaan's words without Indo-European source | fail (control met) | section 40 |
-| 2026-12-29 | 42 | run_blind.py | this commit (with results) | blind: method lists residue first, marks checked after; 3 checks | 1 of 3 met; residue is noise | sections 40, 41, issue #33 |
-| 2026-12-29 | 43 | run_blind2.py | committed before results were read | blind, with the project's own model for "related" | pending | section 42 |
+| 2026-12-29 | 42 | run_blind.py | 2d159de (with results) | blind: method lists residue first, marks checked after; 3 checks | 1 of 3 met; residue is noise | sections 40, 41, issue #33 |
+| 2026-12-29 | 43 | run_blind2.py | f588090 (before results) | blind, with the project's own model for "related" | starts 1 and 2 killed for lack of memory, no output | section 42 |
+| 2026-12-29 | 43 | run_blind2.py | f588090; meanings dealt into 16 groups afterwards to fit memory | same checks | 1 of 3 met; residue is mostly derived words | memory |
 
 Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39 as the tested list; 42 and 43 as an after-check only.

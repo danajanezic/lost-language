@@ -1105,6 +1105,39 @@ Checks fixed beforehand:
 
 A second design replaces step 1 with the project's own shared-source model and keeps the three checks as they are (`run_blind2.py`). Its rules were committed before its results were known, as issue #38 asks.
 
+## 43. The blind test with the project's own model: failed as well (`run_blind2.py`)
+
+Same plan as section 42, with step 1 done by the shared-source model: a Latin word counts as related to a Greek word of the same meaning if the model links them with probability .5 or more. The three checks were kept word for word, and the script with its rules was committed (f588090) before any result was read.
+
+Two starts were killed for lack of memory and produced no output. For the third, the meanings were dealt into 16 groups scored one after another. That is a change in how the work is cut up, not in the checks, but it was made after the rules commit and is recorded here for that reason.
+
+- **Tested:** 23,945 Latin headwords against 64,617 Greek ones.
+- **Related:** 4,913 Latin words.
+
+| Class | Latin words |
+|---|---|
+| Residue | 2,306 |
+| Inherited | 2,025 |
+| Plain loan | 582 |
+
+| Check | Result | Met |
+|---|---|---|
+| E1. Wigman's words with a Greek counterpart are over-represented in the residue | 3 of 52, against 2,303 of 23,893 other words; odds ratio 0.6 | **no** |
+| E2. His words without one are not | 0 of 39 | yes |
+| E3. Residue pairs have Greek words of unknown origin more often than inherited pairs do | 68 of 113 against 64 of 128; odds ratio 1.5, p = .07 | **no** |
+
+**It failed again, for a reason that is now clear.** The residue holds 2,306 words, a tenth of the dictionary. Almost all are derived and compound words: *gubernator*, *bibliothecarius*, *octosyllabus*, *praenosco*. Their stems are Greek loans or shared prefixes, and their endings make them fit neither the loan pattern nor the inherited pattern, both of which were learned from simple words. A few dozen real lost-language words cannot be seen among two thousand of these.
+
+The run also shows a second weakness. With every Greek word as a candidate, the model pairs Wigman's words with the wrong partner as often as the right one: *malva* with μαλακός "soft" instead of μαλάχη, *columba* with λέμβος. In section 35 the Greek side was already narrowed to words of unknown source, and that narrowing was doing part of the work.
+
+**What sections 34 to 43 add up to.**
+
+- Given a specialist's list on both sides, the method finds the pairs he found and is silent on his other words and on the controls (35, 37, 39).
+- It does not pass once the list is split (36), under a size-matched level (38), on two fresh lists (40, 41), or when it has to find the words itself (42, 43).
+- So for a lost language the method, as it stands, can check a specialist's proposal. It cannot yet make one. That is the honest answer to the question this project began with.
+
+What would have to change for a blind search to have a chance: strip Latin and Greek words to their stems before comparing, so that derivatives collapse onto the word they come from; and learn the loan and inherited patterns well enough that "fits neither" is rare for ordinary words.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

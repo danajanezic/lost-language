@@ -644,6 +644,26 @@ A list is supported if no stand-in fits the other three as well. A draw is found
 
 **For the Indus question.** The search on the real lists finds nothing. Under this measure that means fewer than about twenty words of the kind planted here are shared across the Sanskrit rest, Proto-Dravidian, Burushaski and Sumerian lists. Older, altered or meaning-shifted words in any number could still be there unseen.
 
+## 23. The Arabic case with dated words only (`run_robust4.py`, issue #16)
+
+**Both goals met.** Section 11 said "before 1800", which claimed more than the filters did: Archi kept 926 words with no date, and Tarifiyt Berber only dropped words dated after 1900. This run keeps only words that the World Loanword Database dates and drops the periods it marks as modern. The claim tested is "words dated before about 1900". Rule of section 20: mixed stand-ins, four random outsiders, five draws. Fixed before the run.
+
+| Language | Dated words kept | Draws supported, of 5 | Evidence (median) | Best stand-in |
+|---|---|---|---|---|
+| Hausa | 1,506 | 5 | 540 | 4.3 |
+| Kanuri | 1,452 | 5 | 548 | 8.5 |
+| Swahili | 1,311 | 5 | 307 | 5.4 |
+| Tarifiyt Berber | 1,347 | 5 | 145 | 4.3 |
+| Archi | 287 | 5 | 32 | 8.3 |
+| Four outsiders (Sui, Wa, Bella Coola, Aché) | | 0 each | 0.5 to 1.7 | 8.3 |
+
+| Goal | Result |
+|---|---|
+| At least four of the five languages supported | 5 of 5, **met** |
+| At most one of four outsiders supported | 0 of 4, **met** |
+
+Archi keeps its support with only 287 dated words. The limits of section 11 still apply: much of the evidence between Hausa and Kanuri is direct sharing, and only 187 of 415 links in the earlier run had Arabic labels on both sides.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

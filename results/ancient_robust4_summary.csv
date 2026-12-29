@@ -1,0 +1,10 @@
+outsider,language,draws_supported,evidence,best_standin,supported
+False,Hausa,5,540.42,4.25,True
+False,Kanuri,5,547.69,8.48,True
+False,Swahili,5,306.96,5.43,True
+False,TarifiytBerber,5,144.73,4.25,True
+False,Archi,5,32.23,8.31,True
+True,Sui,0,0.46,8.26,False
+True,Wa,0,1.73,8.26,False
+True,Bella Coola,0,1.54,8.26,False
+True,Aché,0,1.04,8.26,False

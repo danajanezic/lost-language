@@ -21,5 +21,6 @@ One line per run, as issue #38 asks. This log starts at section 34. Earlier runs
 | 2026-12-29 | 43 | run_blind2.py | f588090; meanings dealt into 16 groups afterwards to fit memory | same checks | 1 of 3 met; residue is mostly derived words | memory |
 | 2026-12-29 | 44 | run_blind3.py | 9cc2b91 (pushed before the run) | blind, simple Latin words and Greek words with any etymology entry; same 3 checks | 2 of 3 met; E1 missed narrowly (odds ratio 4.6, p = .016) | section 43 |
 | 2026-12-29 | 44 | (cell, not a script) | none; thought of after the run | are leftover words more often without an Indo-European source in de Vaan | no (2 of 25 against 2 of 34) | section 44 |
+| 2026-12-30 | 45 | run_blind4.py | 625b942 (pushed before the run) | blind ranking of simple Latin words; 3 checks | 2 of 3 met: E1 at the edge (area .6502 against .65), E3 failed in the wrong direction | section 44 |
 
-Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39 as the tested list; 42, 43 and 44 as an after-check only.
+Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39 as the tested list; 42 to 45 as an after-check only.

@@ -1180,6 +1180,24 @@ It is still a weak instrument:
 
 The leftover is no richer in words without an Indo-European source than the inherited class is (2 of 25 against 2 of 34, p = .57). And 23 of its 77 words, three in ten, have an accepted Indo-European source, so they are in the leftover by mistake. Of the two words without one, *careo* and *saxum*, neither is paired with a convincing Greek word. This check was thought of after the run and is small, but it cuts against the reading above: by de Vaan's marks the leftover looks no different from the rest. The signal in E3 rests on Wiktionary's Greek tags alone.
 
+## 45. Fourth blind test: ranking instead of sorting (`run_blind4.py`)
+
+The boxes of sections 42 to 44 leaked, so this design has no boxes for the words it tests. Each simple Latin word gets one number: how unlikely it is that its best Greek word of the same meaning is that close by chance. Two kinds of words are taken out first as known: those with an Indo-European source in de Vaan (844) and those whose best pair fits the Greek loan pattern (67). 2,607 words remain and are ranked. The script was committed and pushed (625b942) before it ran.
+
+| Check | Result | Needed | Met |
+|---|---|---|---|
+| E1. Wigman's words with a Greek counterpart rank higher than other words | 36 words; area under the curve .6502, p = .001; 4 in the top 100 | area .65, p below .01 | yes, by a hair |
+| E2. His words without one do not | 33 words; area .518, p = .36 | p above .05 | yes |
+| E3. The 100 top-ranked words have Greek partners of unknown origin more often than the rest | 43 of 100 against 1,500 of 2,448 | more often, p below .01 | **no: less often** |
+
+**Two of three again, and not the same two as in section 44.**
+
+- **E1 passes at the very edge.** The area under the curve is .6502 against a bar of .65. Half of Wigman's words rank in the top fifth; the half-dozen best are *ardea* (29th), *cantherius*, *tamarix*, *caupo*, *malva*, *lilium*. But a result that clears its bar in the fourth decimal should not be leaned on.
+- **E3 fails in the wrong direction.** The top of the ranking is not where Greek's unknown layer sits. It is full of numerals (*quinquaginta* with πεντήκοντα, *triginta* with τριάκοντα), which are inherited but are not headwords in de Vaan, and of Greek loans the dictionary does not mark (*physica*, *sittace*, *iambicinus*). Their Greek partners are inherited words.
+- Between them sit a few pairs of the kind looked for: *laridum* and λαρινός (20th), *resina* and ῥητίνη (26th), *ardea* and ἐρῳδιός (29th), *pulpitum* and βαλβίς.
+
+**Reading across the four blind runs.** Wigman's words do stand out from ordinary Latin words, about as much in a ranking (section 45) as in a sorted leftover (section 44). What does not work is everything around them: the lists of what is already known are incomplete, so known inherited words and known loans crowd the top. The limit is the knowledge fed in, more than the scoring.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

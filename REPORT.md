@@ -801,6 +801,34 @@ The check passed: Turner's Dravidian words with Tamil, 24.7.
 
 **What would separate the two.** Restrict both lists to words attested in the Vedic period, where the forms are old on both sides, or compare the neighbour's word with the modern Indo-Aryan form directly and keep only the cases where it is closer to the old one.
 
+## 30. Vedic-period words only (`run_neighbours3.py`)
+
+**Nihali passes again, more strongly; Kharia does not. The likeliest reading is still borrowing through Marathi.** Both the unknown-origin list and the matched inherited baseline were cut down to entries that Turner marks as attested in the Vedic period, which leaves 81 unknown-origin words. Everything else as in section 29. Fixed before the run.
+
+| Neighbour | Vedic unknown-origin words | Matched Vedic inherited words | Draws passed, of 5 | Draws beating the baseline | Lead |
+|---|---|---|---|---|---|
+| Nihali | 16.7 | 1.5 | 5 | 5 | **yes** |
+| Kharia | 6.9 | -0.1 | 0 | 5 | no |
+| Mundari | 2.8 | 0.0 | 0 | 5 | no |
+| Korku | 1.5 | 0.0 | 0 | 5 | no |
+| Burushaski | 1.5 | -0.1 | 0 | 4 | no |
+| Santali | 0.7 | -0.1 | 0 | 4 | no |
+| Tamil | 1.0 | -0.1 | 0 | 5 | no |
+
+The baseline never passed. The check passed: Turner's Dravidian words with Tamil, 32.9.
+
+**The Nihali links.** Twelve at one half or more: "rice" (*taṇḍulá*, *tāndur*), "stick" (*daṇḍá*, *dānḍo*), "deer" (*hariṇá*, *haran*), "plough" (*lā́ṅgala*, *nāngar*), "white" (*pāṇḍú*, *pānder*), "snake" (*dunduba*, *ḍeːnḍu*), and again "elephant", which does not belong in the list.
+
+**So the doubt of section 29 is answered, and a nearer one takes its place.** These are old words on the Sanskrit side, so "late spelling" does not explain the result. But the Nihali forms look like the Marathi forms of the same words, as far as I know them: Marathi has close equivalents for rice, plough, deer and white. Nihali is spoken among Marathi and Korku speakers and has borrowed heavily from both. The simplest account is that Nihali took these words from Marathi, and that they score above inherited words because they kept their shape in Indo-Aryan: words with clusters like *ṇḍ* change little over two thousand years, while inherited clusters such as *st* wear down (*hasta* to *hāt*). I have not checked the Marathi forms against a dictionary.
+
+**What the method can and cannot do here.** It can show that a set of words is shared more than chance and more than a matched baseline. It cannot tell which way a word travelled, or whether it went through a third language that is still spoken. For a lost source that left words in Sanskrit, every later Indo-Aryan language is such a third language. Telling these apart needs the sound history of each word, which is specialist work.
+
+**Where the Indus question stands after thirty sections.**
+
+- The method finds known contact up to about 2,000 years old reliably, and the Akkadian case in part (sections 20, 23, 25, 27).
+- Between South Asia and Mesopotamia it finds nothing (sections 12 to 26).
+- Inside South Asia it recovers the Dravidian loans in Sanskrit (section 27) and shows that Sanskrit's unexplained words are shared with Nihali beyond a matched baseline (sections 29, 30). That is the pattern a lost language would leave, and also the pattern of ordinary borrowing through Marathi.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

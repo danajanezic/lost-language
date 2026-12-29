@@ -23,6 +23,8 @@ Every field that can lack a value has a companion field `<name>_state` with exac
 | `not_fetched` | The value could exist only in a file that was not fetched. The field is null |
 | `join_failed` | The value comes through a join that found no row or more than one. The field is null |
 
+These five states are for fields that hold one value. The list of source rows is the one exception and has three states of its own, defined under "Source rows".
+
 `blank` means that nothing was recorded. It never means "no", "none" or "native". A column that is empty in every row of a dataset, such as IDS `Loan`, is still `blank`, row by row.
 
 ## Fields of the record
@@ -38,7 +40,7 @@ Types: *string* is Unicode text as in the source; *integer* counts from 1; *list
 | `revision` | string | yes | Full commit hash of the pinned dataset (`fetch_data.sh`) |
 | `source_file` | string | yes | `cldf/forms.csv` |
 | `form_row_id` | string | yes | `forms.csv` `ID` |
-| `form_row_number` | integer | yes | Line of the row among the data rows of `forms.csv` at that revision |
+| `form_row_number` | integer | yes | Number of the logical CSV record among the data records of `forms.csv` at that revision, header not counted. A record whose quoted field runs over several lines counts once |
 
 `form_row_id` must be unique within a dataset and revision. If it is not, no record is built for the rows that share it, and the clash is reported.
 
@@ -78,12 +80,22 @@ When `parameter_join` is not `matched`, the two joined fields have state `join_f
 
 ### Source rows
 
-`source_rows` is a list, possibly empty, with one entry for every row of WOLD `borrowings.csv` whose `Target_Form_ID` equals `form_row_id`. `source_rows_state` is `present` when the list has entries, `blank` when the file was read and has no such row, and `column_absent` for IDS, which has no such file among those fetched.
+`source_rows` does not follow the scalar rule that a missing value is null. It is a list, and it comes from looking up `form_row_id` in the `Target_Form_ID` column of the dataset's source table (WOLD `borrowings.csv`). It has its own state field with exactly three values, and each goes with exactly one kind of value:
+
+| `source_rows_state` | `source_rows` | Meaning |
+|---|---|---|
+| `matched` | a list with one entry or more, in file order | The source table was fetched and the lookup found these rows. Every matching row is an entry; none is dropped or merged |
+| `lookup_empty` | an empty list, `[]` | The source table was fetched, the lookup was completed, and no row has this `Target_Form_ID` |
+| `table_not_fetched` | null | No source table of this dataset is among the fetched files, so no lookup took place |
+
+No other combination is valid: `matched` with an empty list, `lookup_empty` with null, or `table_not_fetched` with a list must be rejected. The scalar states `present`, `blank`, `column_absent`, `not_fetched` and `join_failed` are never used for `source_rows_state`.
+
+**Both `lookup_empty` and `table_not_fetched` leave borrowing unknown.** `lookup_empty` says only that the fetched table has no row for this form. It does not say that the word is native, that it has no donor, or that anyone examined it. `table_not_fetched` says that nothing was looked up. Neither may be used as a negative example. Every record of the pinned IDS files has `table_not_fetched`. A WOLD record has `matched` or `lookup_empty`.
 
 | Field of an entry | Type | Required | Source |
 |---|---|---|---|
 | `source_row_id` | string | yes | `borrowings.csv` `ID` |
-| `source_row_number` | integer | yes | Line of the row among the data rows of `borrowings.csv` |
+| `source_row_number` | integer | yes | Number of the logical CSV record among the data records of `borrowings.csv`, counted the same way |
 | `relation`, `relation_state` | string | state required | `Source_relation` (`immediate`, `earlier`, or whatever the cell holds) |
 | `certain`, `certain_state` | string | state required | `Source_certain` (`yes`, `no`, or whatever the cell holds) |
 | `languoid`, `languoid_state` | string | state required | `Source_languoid`, not merged with any other name |
@@ -133,7 +145,7 @@ age                  (null)                age_state             blank
 loan                 (null)                loan_state            blank
 cognacy              (null)                cognacy_state         column_absent
 comment              (null)                comment_state         blank
-source_rows_state    present
+source_rows_state    matched
 source_rows
   1  source_row_id 9001  source_row_number 15003
      relation immediate (present)   certain no (present)
@@ -161,12 +173,12 @@ What the example shows:
 - **Absent columns are named as such.** `cognacy_state` is `column_absent` for this WOLD record.
 - **The source word is kept whole.** `*damu ~ dami` is not split or stripped. Rule 2.7 later reads the marks.
 
-An IDS record has the same shape. Its `borrowed`, `calqued` and `age` have state `column_absent`, its `loan` and `cognacy` have state `blank` in every row of the pinned file, and its `source_rows` is empty with state `column_absent`.
+An IDS record has the same shape. Its `borrowed`, `calqued` and `age` have state `column_absent`, its `loan` and `cognacy` have state `blank` in every row of the pinned file, and its `source_rows` is null with state `table_not_fetched`.
 
 ## How unavailable annotations stay unknown
 
 - No field has a default value. A null field always has a state that says why it is null.
-- A consumer may not read `blank`, `column_absent`, `not_fetched` or `join_failed` as a negative. In particular, an empty `source_rows` list does not show that a word is native (see "What may not be used as a negative example" in the eligibility rules).
+- A consumer may not read `blank`, `column_absent`, `not_fetched` or `join_failed` as a negative. The same holds for the list states `lookup_empty` and `table_not_fetched`. In particular, an empty `source_rows` list does not show that a word is native (see "What may not be used as a negative example" in the eligibility rules).
 - When a later ticket fetches more files, a `not_fetched` state can change to `present` or `blank`. That makes a new record under the new revision. The old record is not edited.
 
 ## Questions for review

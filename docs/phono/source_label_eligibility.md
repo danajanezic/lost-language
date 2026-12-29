@@ -6,7 +6,8 @@ These rules say what a source record may be used for. They use only what the rec
 
 ## Terms
 
-- **Record:** one row of WOLD `forms.csv`, plus every row of `borrowings.csv` whose `Target_Form_ID` equals its `ID`. For IDS, one row of `forms.csv`.
+- **Record:** one row of WOLD `forms.csv`, plus every row of `borrowings.csv` whose `Target_Form_ID` equals its `ID`, plus the row of `parameters.csv` whose `ID` equals its `Parameter_ID`. For IDS, one row of `forms.csv`, plus its `parameters.csv` row found the same way.
+- **Concept join:** `Concepticon_ID` is not a column of `forms.csv`. It is read from the `parameters.csv` of the same dataset, by `forms.Parameter_ID` = `parameters.ID`. The join **fails** if `Parameter_ID` is blank, if no `parameters.csv` row has that `ID`, or if more than one does. A failed join is never repaired by matching concept names. A join that finds exactly one row whose `Concepticon_ID` is blank has not failed: the concept has no ID.
 - **Immediate row, earlier row:** a `borrowings.csv` row whose `Source_relation` is `immediate` or `earlier`.
 - **Blank:** empty, or only spaces.
 - **Same:** equal after Unicode NFC normalization and trimming outer spaces. No other change is made. In particular, donor names are not merged, so `Old French` and `French` differ.
@@ -76,10 +77,16 @@ Question: may two recipient words be paired as *possibly* going back to one sour
 | 3.2 | Use 1 is EXCLUDED for either record | EXCLUDED | `no_documented_donor` |
 | 3.3 | Use 1 is REVIEW for either record | REVIEW | `donor_under_review` |
 | 3.4 | The two donors are not the same | EXCLUDED | `different_donor_labels` |
-| 3.5 | `Concepticon_ID` is blank for either record | EXCLUDED | `concept_id_missing` |
-| 3.6 | The two `Concepticon_ID` values differ | EXCLUDED | `different_concepts` |
-| 3.7 | `Segments` is blank for either record | EXCLUDED | `recipient_sounds_missing` |
-| 3.8 | Anything else | ELIGIBLE, as weak evidence only | `same_donor_same_concept` |
+| 3.5 | The concept join fails for either record | REVIEW | `concept_join_failed` |
+| 3.6 | `Concepticon_ID` is blank for either record | EXCLUDED | `concept_id_missing` |
+| 3.7 | The two `Concepticon_ID` values differ | EXCLUDED | `different_concepts` |
+| 3.8 | `Segments` is blank for either record | EXCLUDED | `recipient_sounds_missing` |
+| 3.9 | `calqued` is neither blank nor `0. No evidence for calquing` for either record | REVIEW | `possible_calque` |
+| 3.10 | Anything else | ELIGIBLE, as weak evidence only | `same_donor_same_concept` |
+
+**Rule 3.9 is needed because a loan translation copies a meaning, not sounds.** Two such words can share donor and concept and still say nothing about how sounds correspond. The condition is the same as in rule 2.6. It comes after the EXCLUDED rules, so a pair that lacks needed evidence is excluded and not sent to a person, and before rule 3.10, so no possible calque becomes weak evidence unreviewed. One flagged record is enough. A blank `calqued` passes, but blank means that nothing was recorded, not that calquing was ruled out. Such a pair carries the note `calque_not_recorded`.
+
+In the pinned WOLD files, `calqued` is blank for 57,568 of 64,289 words. Ten words are `1. clearly borrowed` and also probably or clearly calqued. All ten have `Segments`, six are `4. Clearly calqued`, and three of those six have an immediate row with `Source_certain` = `yes`. Every `Parameter_ID` in the pinned WOLD `forms.csv` matches exactly one `parameters.csv` row, so rule 3.5 matches nothing there. 459 words belong to the 355 concepts without a `Concepticon_ID`.
 
 A pair that passes must be stored with the label `weak`. Donors often have several words for one meaning, so a weak pair may join two different source words. It must also carry the note `recipient_relatedness_unchecked`, because the fetched WOLD files do not give language families, and related recipients may share an inherited word.
 
@@ -153,6 +160,14 @@ All words and languages here are made up. "I" is an immediate row and "E" an ear
 | 23 | As 19, and a model says that they share an etymon | ELIGIBLE, weak `same_donor_same_concept` | EXCLUDED `no_etymon_evidence` |
 | 24 | Donors Old Donorish and Donorish, same concept, different source words | EXCLUDED `different_donor_labels` | EXCLUDED `no_etymon_evidence` |
 | 25 | One WOLD record as in 1 and one IDS record, same concept | EXCLUDED `no_documented_donor` | EXCLUDED `no_etymon_evidence` |
+| 26 | As 19, one record has `calqued` = `4. Clearly calqued` | REVIEW `possible_calque` | EXCLUDED `no_etymon_evidence` |
+| 27 | As 26, different concepts | EXCLUDED `different_concepts` | EXCLUDED `no_etymon_evidence` |
+| 28 | As 26, the other record has blank `Segments` | EXCLUDED `recipient_sounds_missing` | EXCLUDED `no_etymon_evidence` |
+| 29 | As 19, one record's `Parameter_ID` has no `parameters.csv` row | REVIEW `concept_join_failed` | EXCLUDED `no_etymon_evidence` |
+| 30 | As 19, one record's `Parameter_ID` matches two `parameters.csv` rows | REVIEW `concept_join_failed` | EXCLUDED `no_etymon_evidence` |
+| 31 | As 19, one record's concept has a blank `Concepticon_ID` | EXCLUDED `concept_id_missing` | EXCLUDED `no_etymon_evidence` |
+
+Example 26 shows the precedence: every condition of weak evidence holds, and rule 3.9 still comes first. Examples 27 and 28 show that a missing requirement comes before the calque check.
 
 ## Evidence not available in the fetched fields
 

@@ -43,3 +43,7 @@ Read from a local copy and not redistributed here. `PerseusDL/lexica` at commit 
 | `grc/lsj/*.xml`, the 27 files concatenated in the shell's sorted order (`cat grc/lsj/*.xml`) | `540b6f365eaab96a346ec2c595e8bdccd8a7aa603fb7a189700375eae107dfe5` |
 
 The Latin word list of section 35 is typed into `src/run_medit.py`. It follows chapter 4 of A. M. Wigman, *Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon* (Leiden 2023, hdl.handle.net/1887/3655644), as read from the online copy on 29 December 2026 through an automatic text summary. The summary called its own lists partial, and they have not been checked against the PDF by a person.
+
+## de Vaan's dictionary as linked data (section 41)
+
+`CIRCSE/EtymologicalDictionaryLatin` at commit `91fceb590f6b278609e41d3dc4da8350a2809b34`, file `data/BrillEDL.ttl`, passed as the fifth argument of `src/run_medit7.py`. License CC BY-NC-SA 4.0; the dictionary itself is copyrighted by Brill. Not redistributed here.

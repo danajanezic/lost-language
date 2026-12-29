@@ -1059,6 +1059,25 @@ What the run does and does not show:
 - It is not a second confirmation. The Mediterranean result still rests on one specialist's list.
 - A fair replication needs a list made by someone who judged the words to be loans from an unknown source: Wiktionary's Latin substrate categories, de Vaan's dictionary, or a list for a third language such as Armenian or Albanian. None of these could be reached from here.
 
+## 41. A second fresh list, made by a specialist: no replication either (`run_medit7.py`)
+
+Section 40 failed on a list that was the wrong kind. This run used a proper one. de Vaan's *Etymological Dictionary of Latin* (2008) is available as linked data from the LiLa project. It records, for each of 1,443 Latin words, the Proto-Italic and Proto-Indo-European forms the word goes back to. For 211 words he gives no Indo-European form. Without Wigman's words and marked Greek loans, 158 of them could be matched to the Latin dictionary. As a control, 158 words for which he does give an Indo-European form were drawn at random. Rule of section 39, unchanged. Goals written beforehand: the first list is supported, the second is not.
+
+| Latin list | Words linked | Of them not plain loans | Random lists: median | Random lists: highest | Random lists at or above | Supported | Expected | Met |
+|---|---|---|---|---|---|---|---|---|
+| No Indo-European source per de Vaan (158) | 5 | 4 | 1 | 8 | 3 | no | yes | **no** |
+| Indo-European source per de Vaan (158) | 4 | 4 | 1 | 6 | 4 | no | no | yes |
+
+**The goal failed.** The words without an Indo-European source link to Greek's unknown layer no more than random Latin nouns do, and no more than plainly inherited words do. The links themselves look like chance: *ergo* with a Greek verb, *careo* with κολούω, *lustrum* with λοῖσθος. Two are worth a glance, *fascis* with φάσκωλος and *catinus* with κώθων.
+
+**What this means for sections 35 to 39.** Two fresh lists have now failed, one of the wrong kind and one of the right kind. The likely reason for the second is plain: Wigman worked through de Vaan's dictionary and took the words that have a believable Greek counterpart. What is left is what he judged unconvincing, and the method agrees with him there too. So the picture is consistent, but it is also narrow:
+
+- On the words a specialist had already paired with Greek, the method finds the pairing and keeps quiet on his other words and on every control.
+- On words nobody had paired, it finds nothing beyond chance.
+- It has therefore confirmed a specialist's judgment three ways and discovered nothing of its own. Whether it could find a lost-language layer that no specialist has marked is still not shown.
+
+At 158 words the random lists reached counts of 6 and 8, against 2 at 50 words. The count rule gets noisier as lists grow, which any later use should allow for.
+
 ## Sources
 
-Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.
+Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

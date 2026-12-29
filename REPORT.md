@@ -1078,6 +1078,33 @@ Section 40 failed on a list that was the wrong kind. This run used a proper one.
 
 At 158 words the random lists reached counts of 6 and 8, against 2 at 50 words. The count rule gets noisier as lists grow, which any later use should allow for.
 
+## 42. The method goes first: a blind test that failed (`run_blind.py`)
+
+Sections 35 to 41 started from a specialist's list. Here no list of lost-language words was used on either side. The method had only what a worker on a real case would have: words known to be inherited, and loans known to come from a written language. It had to find the rest itself, and the specialists' marks were looked at only afterwards.
+
+- **Tested:** 26,520 Latin headwords not marked as Greek loans, against 76,884 Greek headwords.
+- **Step 1:** find Latin words with a Greek word of the same meaning that fits better than 40 draws of random Greek words.
+- **Step 2:** set aside pairs that fit the pattern of plain Greek loans, and pairs that fit the pattern of inherited words (learned from 234 pairs such as *pater* and πατήρ, *duo* and δύο).
+- **What is left is the residue:** the method's own candidates for a lost common source.
+
+| Class | Latin words |
+|---|---|
+| Plain loan | 790 |
+| Inherited | 588 |
+| Residue | 107 |
+
+Checks fixed beforehand:
+
+| Check | Result | Met |
+|---|---|---|
+| E1. Wigman's words with a Greek counterpart are over-represented in the residue | 0 of 52 | **no** |
+| E2. His words without one are not | 0 of 40 | yes |
+| E3. Residue pairs have Greek words of unknown origin more often than inherited pairs do | 6 of 6 against 13 of 23, p = .06 | **no** |
+
+**It failed plainly.** Not one of Wigman's words reached the residue. The residue is rubbish: long derived and compound words that happen to share a stretch of sounds, such as *sesquiobolus* with ἡμιωβέλιον. The fault is in step 1. My quick test for "related" took the best of up to 200 Greek candidates by alignment fit, and long words win that contest by accident.
+
+A second design replaces step 1 with the project's own shared-source model and keeps the three checks as they are (`run_blind2.py`). Its rules were committed before its results were known, as issue #38 asks.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

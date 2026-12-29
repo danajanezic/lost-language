@@ -1,0 +1,22 @@
+# Log of test runs
+
+One line per run, as issue #38 asks. This log starts at section 34. Earlier runs (sections 10 to 33) are described in REPORT.md as "fixed before the run"; that was not recorded in separate commits and has to be taken on trust.
+
+"Rules commit" is the commit that first held the script with its goals. Where it is the same commit as the results, the order cannot be checked from the history.
+
+| Date (UTC) | Section | Script | Rules commit | Question | Outcome | Prompted by |
+|---|---|---|---|---|---|---|
+| 2026-12-29 | 34 | run_pregreek.py | aadb1a1 (with results) | Pre-Greek words with Hittite, Sumerian, Akkadian, Elamite | fail; own check failed too | change of target |
+| 2026-12-29 | 34 | run_pregreek.py | same | first start crashed on argument handling, no output; rerun unchanged | restarted | bug |
+| 2026-12-29 | 35 | run_medit.py | aadb1a1 (with results) | Wigman's Latin list with Greek words of unknown source; 4 goals | 3 of 4 goals met | section 34 |
+| 2026-12-29 | 36 | run_medit2.py | aadb1a1 (with results) | does it survive a split by dictionary loan marks | no | section 35 |
+| 2026-12-29 | 37 | run_medit3.py | 70cb923 (with results) | do Wigman's pairs fit the Greek loan pattern | 2 of 2 goals met | section 36 |
+| 2026-12-29 | 37 | (cell, not a script) | none | same measure on the 19 pairs linked in section 35 | 17 of 19 below the line | added after the run |
+| 2026-12-29 | 38 | run_medit4.py | 81705ed (with results) | size-matched random lists; 5 goals | 3 of 5 met; main goal missed | section 36 |
+| 2026-12-29 | 39 | run_medit5.py | 5c3d6d3 (with results) | count of linked words that are not plain loans | 2 of 2 met; fourth look at the same list | section 38 |
+| 2026-12-29 | 40 | run_medit6.py | 2405b72 (with results) | same rule on Lewis & Short's doubtful etymologies | fail | need for fresh data |
+| 2026-12-29 | 41 | run_medit7.py | 91d42e9 (with results) | same rule on de Vaan's words without Indo-European source | fail (control met) | section 40 |
+| 2026-12-29 | 42 | run_blind.py | this commit (with results) | blind: method lists residue first, marks checked after; 3 checks | 1 of 3 met; residue is noise | sections 40, 41, issue #33 |
+| 2026-12-29 | 43 | run_blind2.py | committed before results were read | blind, with the project's own model for "related" | pending | section 42 |
+
+Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39 as the tested list; 42 and 43 as an after-check only.

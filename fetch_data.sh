@@ -17,3 +17,15 @@ get $O/saao/saa01/gloss-akk-x-neoass.json oracc/gloss-akk-x-neoass.json
 get $G/nltk/nltk_data/gh-pages/packages/corpora/wordnet.zip wordnet.zip
 S=$( (sha256sum $D/wordnet.zip 2>/dev/null || shasum -a 256 $D/wordnet.zip) | cut -d' ' -f1)
 [ "$S" = cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59 ] || echo "note: wordnet.zip differs from the version used here; section 6 numbers may shift slightly"
+
+# South Asian inputs for sections 12 to 18. Not redistributed here. Put them in a folder of your choice and pass it as the third argument
+# of src/run_southasia.py and the scripts built on it.  Needs git-lfs for the Jambu word table.
+if [ "${SOUTHASIA:-}" != "" ]; then
+  mkdir -p "$SOUTHASIA/nel" "$SOUTHASIA/jambu"
+  N=https://raw.githubusercontent.com/lexibank/northeuralex/e9a8119f25cf6078299132d8c4e7db338d46ff23/cldf   # tag v4.1
+  for f in forms languages parameters; do curl -sL -o "$SOUTHASIA/nel/$f.csv" "$N/$f.csv"; done
+  git clone --filter=blob:limit=20m https://github.com/moli-mandala/data "$SOUTHASIA/repo"
+  ( cd "$SOUTHASIA/repo" && git checkout 4e9cc2fec595946387a6e6e56691ba05ff15e159 && git lfs pull --include cldf/forms.csv )
+  cp "$SOUTHASIA/repo/cldf/forms.csv" "$SOUTHASIA/jambu/forms_full.csv"; cp "$SOUTHASIA/repo/cldf/languages.csv" "$SOUTHASIA/jambu/languages.csv"
+  ( cd "$SOUTHASIA" && sha256sum nel/forms.csv nel/languages.csv nel/parameters.csv jambu/forms_full.csv )   # compare with DATA_SOURCES.md
+fi

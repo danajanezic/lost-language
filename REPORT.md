@@ -664,6 +664,19 @@ A list is supported if no stand-in fits the other three as well. A draw is found
 
 Archi keeps its support with only 287 dated words. The limits of section 11 still apply: much of the evidence between Hausa and Kanuri is direct sharing, and only 187 of 415 links in the earlier run had Arabic labels on both sides.
 
+## 24. Sections 16 to 18 rerun with the fixed filter
+
+Section 21 left the four trade-goods runs unchecked. They were run again with the hash-order fix (hash seed 0). No conclusion changes.
+
+| Run | Sumerian with Akkadian | Pairs across the two sides that pass | Sanskrit with Proto-Dravidian, with Tamil | Sesame pair, rank |
+|---|---|---|---|---|
+| Section 16 | 248, now 245 | 0 of 6, now 0 of 6 | 2.5, now 2.6 | |
+| Section 17, second version | 193, now 203 | 0 of 8, now 0 of 8 | 2.1 and -0.6, now 2.8 and 0.1 | words did not meet |
+| Section 17, third version | 223, now 209 | 0 of 8, now 0 of 8 | 1.7 and -0.5, now 2.3 and -0.4 | words did not meet |
+| Section 18 | 212, now 223 | 0 of 8, now 0 of 8 | not scored | 1,324 of 90,952, now 1,302 of 90,808 |
+
+Sanskrit *dīpa* and Akkadian *dipāru* "lamp" is still the first candidate in all four. The files in `results/` for these runs are now the rerun ones.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

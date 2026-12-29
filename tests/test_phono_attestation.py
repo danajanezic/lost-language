@@ -8,6 +8,7 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
 from phono_attestation import source_rows_valid as ok  # noqa: E402
 from phono_attestation import scalar_text_valid as sv  # noqa: E402
+from phono_attestation import record_id_valid as rv  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -154,6 +155,78 @@ class ScalarInputIsLeftAlone(unittest.TestCase):
             sv(rec, name)
             self.assertEqual(rec, before)
             self.assertIs(rec[name], value)
+            self.assertEqual(list(rec), list(before))
+
+
+REV = "0" * 40
+
+
+def ident(dataset="wold", revision=REV, row="Alphish-7-12-1", **extra):
+    rec = {"record_id": dataset + ":" + revision + ":" + row, "dataset": dataset, "revision": revision, "form_row_id": row}
+    rec.update(extra)
+    return rec
+
+
+class RecordIdAllowed(unittest.TestCase):
+    def test_both_datasets(self):
+        self.assertIs(rv(ident("wold")), True)
+        self.assertIs(rv(ident("ids", row="123-456-1")), True)
+
+    def test_row_id_is_opaque(self):
+        for row in ("a:b:c", " padded ", "UPPER-lower", "x", "7", "\u00e9-1", "a b"):
+            self.assertIs(rv(ident(row=row)), True, repr(row))
+
+    def test_other_fields_are_ignored(self):
+        self.assertIs(rv(ident(form=5, form_state="nonsense", source_rows="x", revision_checked=False)), True)
+
+
+class RecordIdRejected(unittest.TestCase):
+    def test_missing_keys(self):
+        for key in ("record_id", "dataset", "revision", "form_row_id"):
+            rec = ident()
+            del rec[key]
+            self.assertIs(rv(rec), False, key)
+        self.assertIs(rv({}), False)
+
+    def test_blank_or_wrong_type(self):
+        for key in ("record_id", "dataset", "revision", "form_row_id"):
+            for value in ("", " ", "   ", None, 7, True, b"wold", ["wold"], ("wold",)):
+                rec = ident()
+                rec[key] = value
+                self.assertIs(rv(rec), False, (key, value))
+
+    def test_unknown_dataset(self):
+        for dataset in ("WOLD", "Wold", "wold ", " ids", "northeuralex", "jambu", "wold:ids"):
+            self.assertIs(rv(ident(dataset)), False, dataset)
+
+    def test_inconsistent_identity(self):
+        good = ident()
+        for rid in ("ids:" + REV + ":Alphish-7-12-1", "wold:" + "1" * 40 + ":Alphish-7-12-1", "wold:" + REV + ":Alphish-7-12-2",
+                    "wold:" + REV + ":alphish-7-12-1", "wold:" + REV + ":Alphish-7-12-1 ", " wold:" + REV + ":Alphish-7-12-1",
+                    "wold-" + REV + "-Alphish-7-12-1", "wold:" + REV, REV + ":wold:Alphish-7-12-1", "Alphish-7-12-1:" + REV + ":wold",
+                    "wold::" + REV + ":Alphish-7-12-1", "wold:" + REV + ":Alphish-7-12-1:extra"):
+            rec = dict(good, record_id=rid)
+            self.assertIs(rv(rec), False, rid)
+
+    def test_components_are_not_normalized(self):
+        rec = ident(row=" Alphish-7-12-1")
+        rec["record_id"] = "wold:" + REV + ":Alphish-7-12-1"
+        self.assertIs(rv(rec), False)
+        rec = ident(revision=REV.upper().replace("0", "A"))
+        rec["record_id"] = "wold:" + "a" * 40 + ":Alphish-7-12-1"
+        self.assertIs(rv(rec), False)
+
+    def test_record_is_not_a_mapping(self):
+        for rec in (None, [], "wold", 3, list(ident().items())):
+            self.assertIs(rv(rec), False)
+
+
+class RecordIdInputIsLeftAlone(unittest.TestCase):
+    def test_nothing_is_changed(self):
+        for rec in (ident(note=[1, 2]), dict(ident(), record_id="x"), dict(ident(), dataset=None), {"record_id": "a"}):
+            before = copy.deepcopy(rec)
+            rv(rec)
+            self.assertEqual(rec, before)
             self.assertEqual(list(rec), list(before))
 
 

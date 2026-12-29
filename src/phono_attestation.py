@@ -3,6 +3,7 @@
 Two separate checks, each on one part of a record:
   source_rows_valid   the combination of `source_rows_state` and `source_rows` (ticket #21)
   scalar_text_valid   one optional text field and its `<name>_state` (ticket #24)
+  record_id_valid     `record_id` against `dataset`, `revision` and `form_row_id` (ticket #27)
 Entry contents, joins, provenance and whole records are not checked."""
 from collections.abc import Mapping
 
@@ -67,3 +68,28 @@ def scalar_text_valid(record, name):
     if state in _MISSING_STATES:
         return value is None
     return False
+
+
+_DATASETS = frozenset(("wold", "ids"))
+_ID_KEYS = ("record_id", "dataset", "revision", "form_row_id")
+
+
+def record_id_valid(record):
+    """True if the identity fields agree: `record_id`, `dataset`, `revision` and `form_row_id`
+    are all strings that are not empty and not only ordinary spaces, `dataset` is "wold" or
+    "ids", and `record_id` equals exactly dataset + ":" + revision + ":" + form_row_id.
+
+    The row ID is opaque: it is not parsed, trimmed or normalized, and may itself hold colons.
+    Whether the revision is a real commit, and whether the row ID is unique, is not checked.
+    Other fields are ignored. Nothing is changed."""
+    if not isinstance(record, Mapping):
+        return False
+    for key in _ID_KEYS:
+        if key not in record:
+            return False
+        value = record[key]
+        if not isinstance(value, str) or value.strip(" ") == "":
+            return False
+    if record["dataset"] not in _DATASETS:
+        return False
+    return record["record_id"] == record["dataset"] + ":" + record["revision"] + ":" + record["form_row_id"]

@@ -4,7 +4,7 @@ Can a language that left no records be detected from the words other languages b
 
 This project hides the origins of known loanwords and asks statistical methods to find them again from the sounds and meanings of words. No large language model is part of the methods.
 
-**Short answer so far: yes for modern languages with many shared loans, only partly for ancient ones.** The method that works compares several unrelated languages that borrowed from the same hidden source. Looking at one language alone does not work well enough.
+**Short answer so far: yes where the contact is known and dense enough, up to about two thousand years back; no detection of a lost language.** The method that works compares several unrelated languages that borrowed from the same hidden source. Looking at one language alone does not work well enough. Applied to South Asia and Mesopotamia, the question that started the project, it finds nothing that survives its controls.
 
 ## Several languages at once
 
@@ -17,14 +17,15 @@ Tested with rules and goals fixed beforehand. The method was not told the hidden
 | Does it raise false alarms? | 0 of 40 control sets of eight, 0 of 80 control sets of three |
 | Are the word links right? | 84% of a sample of 210 |
 | Can it pick loans in a language it did not use? | 15.0 of its top 20 on average, against 4.7 from word meaning alone |
-| Does it work on ancient contact? | Partly. With words dated before the modern era, it found old Chinese loans in 8 of 19 sets (all 6 without White Hmong, 2 of 13 with it) and Arabic loans from before 1800 in 7 of 7 |
+| Does it work on older contact with a known answer? | Yes under the strictest rule reached (stand-ins from near and far, random outsiders, five draws): Arabic before about 1900, 5 of 5 languages; old Chinese, 8 of 9; Sanskrit in Southeast Asia, 5 of 5; outsiders 0 of 16 (sections 20, 23). Akkadian, 2,500 to 4,500 years old: 2 of 4 languages with the usual model, 4 of 4 by a thin margin with a model learned from older loans (section 25) |
 | Does it see known ancient contact in South Asia? | Yes. Given the Sanskrit words that Turner's dictionary derives from Dravidian, it links them to Tamil and Proto-Dravidian with strong evidence (29 and 32, level 8.1) and recovers textbook loans (section 27) |
-| Does it find a lost language in South Asia? | No. The search finds nothing between the South Asian lists and Sumerian, Akkadian or Elamite (sections 12 to 24). Twenty planted meanings were the smallest tested number that was always found, which does not bound what survives |
-| Do the dated cases hold under stricter rules? | Yes. Arabic 5 of 5 languages, old Chinese 8 of 9, outsiders 0 of 6 (section 15) |
+| Does it find a lost language in South Asia? | No. Nothing between the South Asian lists and Sumerian, Akkadian or Elamite in any version (sections 12 to 26). Sanskrit's unexplained words are shared with Nihali beyond a matched baseline, but that disappears once words shared with modern Indo-Aryan are set aside (sections 28 to 31) |
+| How many shared words does the search need? | Twenty planted meanings were the smallest tested number that was always found; ten were not. This does not bound what survives in the real lists (section 22) |
+| What went wrong along the way? | A word-loader bug (section 11), a filter that depended on Python's hash order (section 21), stand-ins that were too easy to beat (sections 14, 20), and filters that removed the very loans being looked for (section 27). Each was found by a failed goal or by the independent reviews in the issues |
 
 Claude judged the links and picks, not a specialist. Earlier versions of this page said the method found 57 of 60 sets of three. That rule could also count sets where only two languages shared a source.
 
-Sections 9 to 11 of [REPORT.md](REPORT.md) have the details and limits.
+Sections 9 to 31 of [REPORT.md](REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
 
 ## One language at a time
 

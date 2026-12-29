@@ -1170,6 +1170,16 @@ It is still a weak instrument:
 
 **Reading across sections 42 to 44:** the blind search went from nothing, to noise, to a leftover that is measurably enriched for what it is looking for. The step that made the difference was removing derived words, not a change to the scoring.
 
+**Added after the run: a further check, which does not support the result.** de Vaan's dictionary was not used in this run's classes, so it can serve as a third, independent mark. Among the related Latin words that his dictionary covers:
+
+| Class | Indo-European source per de Vaan | No Indo-European source | Not in de Vaan |
+|---|---|---|---|
+| Inherited | 32 | 2 | 66 |
+| Plain loan | 25 | 1 | 51 |
+| Residue | 23 | 2 | 52 |
+
+The leftover is no richer in words without an Indo-European source than the inherited class is (2 of 25 against 2 of 34, p = .57). And 23 of its 77 words, three in ten, have an accepted Indo-European source, so they are in the leftover by mistake. Of the two words without one, *careo* and *saxum*, neither is paired with a convincing Greek word. This check was thought of after the run and is small, but it cuts against the reading above: by de Vaan's marks the leftover looks no different from the rest. The signal in E3 rests on Wiktionary's Greek tags alone.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

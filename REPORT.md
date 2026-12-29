@@ -777,6 +777,30 @@ The check passed: Turner's Dravidian words with Tamil, 26.6, in 5 of 5 draws.
 
 **What would settle it.** A baseline of inherited nouns from the same fields (plants, animals, tools), and a check of whether the neighbour's form goes back to the Sanskrit shape or to an older one. *nāngar* against Sanskrit *lā́ṅgala* is the kind of pair a specialist would look at: the n- is also found in Munda and Dravidian words for the plough.
 
+## 29. The same question with a matched baseline (`run_neighbours2.py`)
+
+**The lead holds for Nihali and Kharia under the stricter comparison, with one remaining doubt.** Section 28's baseline was too easy to beat. Here, for every draw, a fresh sample of inherited words was drawn with the same number of words in each field of meaning as the unknown-origin list (plants, animals, artifacts, food, body parts, people and so on, from WordNet). An entry that gives a Sanskrit root no longer counts as of unknown origin. Fixed before the run, which needed two restarts for coding slips before any score was produced.
+
+A lead needs all three: the unknown-origin list passes (above 8.1 in at least four of five draws), it beats the matched baseline in at least four draws, and the baseline itself does not pass.
+
+| Neighbour | Unknown-origin words | Matched inherited words | Draws where unknown passes | Draws where it beats the baseline | Baseline passes | Lead |
+|---|---|---|---|---|---|---|
+| Nihali | 13.4 | 0.1 | 4 | 5 | never | **yes** |
+| Kharia | 8.5 | -0.2 | 4 | 5 | never | **yes** |
+| Korku | 6.6 | 0.0 | 1 | 5 | never | no |
+| Mundari | 6.3 | -0.2 | 2 | 5 | never | no |
+| Santali | 6.3 | -0.2 | 0 | 5 | never | no |
+| Burushaski | 5.1 | 0.5 | 2 | 4 | never | no |
+| Tamil | 3.6 | 0.2 | 0 | 5 | never | no |
+
+The check passed: Turner's Dravidian words with Tamil, 24.7.
+
+**What this shows.** Inherited Sanskrit words of the same kinds leave no trace in these neighbours that the method can see (evidence about zero everywhere). The words Turner could not explain do, in every neighbour, and clearly so in Nihali and Kharia. With Nihali there are 23 links at one half or more, led by "rice", "stick", "boat", "rhinoceros", "bark", "deer", "plough" and "white".
+
+**The remaining doubt.** The two lists may differ in age of form, not only in origin. An inherited word reached Hindi or Marathi through two thousand years of sound change, so what a neighbour borrowed no longer looks like the Sanskrit entry: *hasta* "hand" became *hāth*. Many of Turner's unexplained entries are first attested late and are written in a shape close to the modern one, such as *ḍōṅga* "boat" or *ṭōppa* "cap". A neighbour that borrowed those from Hindi would match the entry well. So the result could mean "late words survive in recognisable form" and not "these languages share an older source". *hastín* "elephant" is still in the list, because its bracket names no root.
+
+**What would separate the two.** Restrict both lists to words attested in the Vedic period, where the forms are old on both sides, or compare the neighbour's word with the modern Indo-Aryan form directly and keep only the cases where it is closer to the old one.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

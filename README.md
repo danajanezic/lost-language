@@ -84,7 +84,7 @@ A clean copy of this repo gave the same answers as the saved results in every ru
 | `src/run_southasia.py`, `southasia.py`, `run_sanskrit.py`, `run_sanskrit2.py`, `run_power.py`, `run_eurasia.py`, `run_power2.py`, `run_indus.py` | South Asian search (sections 12 to 14, 21, 22, 26) |
 | `src/run_robust.py`, `run_robust2.py`, `run_robust3.py`, `run_robust4.py`, `run_robust5.py` | Known cases under stricter rules (sections 15, 20, 23 and 25) |
 | `src/run_trade.py`, `run_trade2.py`, `run_trade3.py`, `run_trade4.py` | South Asia and Mesopotamia with trade goods (sections 16 to 18) |
-| `src/run_turner.py`, `run_neighbours.py` | Turner's foreign-marked Sanskrit words against Dravidian and the neighbours (sections 27 and 28) |
+| `src/run_turner.py`, `run_neighbours.py`, `run_neighbours2.py` | Turner's foreign-marked Sanskrit words against Dravidian and the neighbours (sections 27 to 29) |
 | `src/known.py`, `lostlang4.py` | Matching words to dictionaries of known languages; `lostlang4.py` is an unfinished attempt that was replaced by the shared-source method |
 | `src/blind.py` | The attempt without a native word list (section 4 of the report) |
 | `src/meaning.py` | How often each meaning is borrowed (section 6) |

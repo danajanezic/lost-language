@@ -10,6 +10,7 @@ from phono_attestation import source_rows_valid as ok  # noqa: E402
 from phono_attestation import scalar_text_valid as sv  # noqa: E402
 from phono_attestation import record_id_valid as rv  # noqa: E402
 from phono_attestation import record_number_valid  # noqa: E402
+from phono_attestation import source_row_entry_valid as ev  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -254,6 +255,83 @@ class RecordNumberRejected(unittest.TestCase):
         class Number(int):
             pass
         self.assertIs(record_number_valid(Number(3)), False)
+
+
+_TEXT = ("relation", "certain", "languoid", "languoid_glottocode", "source_word",
+         "source_meaning", "source_form_id", "row_comment")
+
+
+def _entry(**over):
+    e = {"source_row_id": "9001", "source_row_number": 15003,
+         "relation": "immediate", "relation_state": "present",
+         "certain": "no", "certain_state": "present",
+         "languoid": "Donorish", "languoid_state": "present",
+         "languoid_glottocode": None, "languoid_glottocode_state": "blank",
+         "source_word": "tamu", "source_word_state": "present",
+         "source_meaning": "salt", "source_meaning_state": "present",
+         "source_form_id": None, "source_form_id_state": "blank",
+         "row_comment": None, "row_comment_state": "blank"}
+    e.update(over)
+    return e
+
+
+class SourceRowEntryAllowed(unittest.TestCase):
+    def test_worked_example(self):
+        self.assertIs(ev(_entry()), True)
+
+    def test_every_text_field_may_be_missing_in_each_way(self):
+        for name in _TEXT:
+            for state in ("blank", "column_absent", "not_fetched", "join_failed"):
+                self.assertIs(ev(_entry(**{name: None, name + "_state": state})), True, (name, state))
+
+    def test_unfamiliar_relation_and_certainty_are_kept(self):
+        self.assertIs(ev(_entry(relation="via trade jargon?", certain="perhaps")), True)
+
+    def test_text_is_not_interpreted(self):
+        self.assertIs(ev(_entry(source_word="*damu ~ dami", languoid=" Old Donorish ")), True)
+
+    def test_extra_fields_are_ignored(self):
+        self.assertIs(ev(_entry(note=3, source_rows_state="matched")), True)
+
+    def test_first_record(self):
+        self.assertIs(ev(_entry(source_row_number=1)), True)
+
+
+class SourceRowEntryRejected(unittest.TestCase):
+    def test_not_a_mapping(self):
+        for v in (None, [], "entry", 3, list(_entry().items())):
+            self.assertIs(ev(v), False, repr(v))
+
+    def test_missing_fields(self):
+        for key in list(_entry()):
+            e = _entry()
+            del e[key]
+            self.assertIs(ev(e), False, key)
+
+    def test_row_id(self):
+        for v in ("", "   ", None, 9001, ["9001"]):
+            self.assertIs(ev(_entry(source_row_id=v)), False, repr(v))
+
+    def test_row_number(self):
+        for v in (0, -1, True, 1.0, "15003", None):
+            self.assertIs(ev(_entry(source_row_number=v)), False, repr(v))
+
+    def test_inconsistent_states(self):
+        for name in _TEXT:
+            self.assertIs(ev(_entry(**{name: None, name + "_state": "present"})), False, name)
+            self.assertIs(ev(_entry(**{name: "x", name + "_state": "blank"})), False, name)
+            self.assertIs(ev(_entry(**{name: "", name + "_state": "present"})), False, name)
+            self.assertIs(ev(_entry(**{name: "x", name + "_state": "matched"})), False, name)
+            self.assertIs(ev(_entry(**{name: 5, name + "_state": "present"})), False, name)
+
+
+class SourceRowEntryInputIsLeftAlone(unittest.TestCase):
+    def test_nothing_is_changed(self):
+        for e in (_entry(), _entry(source_row_id=""), _entry(extra=[1, 2])):
+            before = copy.deepcopy(e)
+            ev(e)
+            self.assertEqual(e, before)
+            self.assertEqual(list(e), list(before))
 
 
 if __name__ == "__main__":

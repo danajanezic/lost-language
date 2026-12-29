@@ -1000,6 +1000,26 @@ The same measure on the 19 pairs that the method itself linked in section 35 (an
 
 **The candidates of section 36, sorted by this measure.** Of the 90 pairs read back from that run, 55 lie below the line and 35 above. Those above look like plain Greek loans (*narcissus, cerasus, lepra, topazos*; also *cera* and κηρός). Many of those below are only Latin derivatives with long endings, which lowers the fit (*purpurarius, sandaliarius, gubernator*). Leaving those aside, the irregular pairs are *scintilla* and σπινθήρ, *belua* and πέλωρ, *macellum* and μάγειρος, *ilex* and σμῖλαξ, *silex* and χάλιξ, *specus* and σπέος, *ensis* and ἔγχος, *laridum* and λαρινός, *resina* and ῥητίνη, *pulpitum*, *cumulus*. They remain unjudged candidates.
 
+## 38. A level that fits short lists (`run_medit4.py`)
+
+The level of 8.1 was set on lists of a thousand words. A list of fifty can hardly reach it, and it says nothing about chance for a list that short. New rule, fixed before the run: draw 40 random lists with as many dictionary words as the list under test, score each the same way, and call the list supported only if its evidence is above all 40. A list of chance words passes 1 time in 41.
+
+| List | Compared with | Evidence | Random lists: median | Random lists: highest | Random lists at or above | Supported | Expected | Met |
+|---|---|---|---|---|---|---|---|---|
+| Latin unknown-source words with a Greek counterpart, not marked as Greek loans (53) | Greek non-inherited | 4.66 | 0.05 | 9.08 | 1 | no | yes | **no** |
+| Latin unknown-source words without a Greek counterpart (41) | Greek non-inherited | 0.15 | 0.02 | 4.77 | 14 | no | no | yes |
+| Latin unknown-source words, all (105) | Greek inherited | -0.39 | 0.98 | 14.37 | 40 | no | no | yes |
+| Greek loans from Semitic (82) | Ancient Aramaic | -0.10 | 0.00 | 4.94 | 38 | no | yes | **no** |
+| Greek loans from Semitic (82) | Akkadian | 1.89 | -0.04 | 0.43 | 0 | yes | yes | yes |
+
+**Three of five goals met.**
+
+- **The Semitic check of section 35 is repaired for Akkadian.** Greek's Semitic loans fit Akkadian better than every one of 40 random Greek lists. The evidence is small (1.89) but chance lists stay near zero there.
+- **With Aramaic it fails outright.** The Aramaic list is a survey list of everyday meanings. Greek's Semitic loans are mostly trade goods and biblical terms, and the two hardly meet.
+- **The main goal misses by one list.** The Latin words that the dictionary does not treat as Greek loans score 4.66, above 39 of the 40 random lists. One random list scored 9.08. The rule asked for all 40, so this is a miss. Random Latin nouns are not pure chance against Greek: some are Greek loans the dictionary does not mark, as section 36 showed. That makes the comparison stricter than intended, but the rule was fixed beforehand and stands.
+
+**State of the Mediterranean case after sections 35 to 38.** The whole Latin list passes the long-list level against Greek (section 35) and its pairs do not look like plain Greek loans (section 37). The part of the list that an old dictionary leaves unmarked is clearly above its controls in every run but has not passed a rule set in advance (sections 36 and 38). The case is strong evidence that the approach can work on a lost language. It is not yet a clean pass.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

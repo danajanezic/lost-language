@@ -1,0 +1,6 @@
+list,partner,evidence,random_median,random_max,random_at_or_above,supported,expected,met
+LatSubGrOwn,GreekNon,4.66,0.05,9.08,1,False,True,False
+LatSubNo,GreekNon,0.15,0.02,4.77,14,False,False,True
+LatSub,GreekInh,-0.39,0.98,14.37,40,False,False,True
+GreekSem,Ancient Aramaic,-0.1,-0.0,4.94,38,False,True,False
+GreekSem,Akkadian,1.89,-0.04,0.43,0,True,True,True

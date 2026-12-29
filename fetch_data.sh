@@ -29,3 +29,11 @@ if [ "${SOUTHASIA:-}" != "" ]; then
   cp "$SOUTHASIA/repo/cldf/forms.csv" "$SOUTHASIA/jambu/forms_full.csv"; cp "$SOUTHASIA/repo/cldf/languages.csv" "$SOUTHASIA/jambu/languages.csv"
   ( cd "$SOUTHASIA" && sha256sum nel/forms.csv nel/languages.csv nel/parameters.csv jambu/forms_full.csv )   # compare with DATA_SOURCES.md
 fi
+
+# Greek and Latin dictionaries for sections 35 and 36 (about 420 MB). Not redistributed here. Pass "$PERSEUS/CTS_XML_TEI/perseus/pdllex/"
+# as the fourth argument of src/run_medit.py and src/run_medit2.py.
+if [ "${PERSEUS:-}" != "" ]; then
+  git clone --filter=blob:none --sparse https://github.com/PerseusDL/lexica "$PERSEUS"
+  ( cd "$PERSEUS" && git checkout 1c34cdf756c63cf37db61bd366d733431dbd7aa0 && git sparse-checkout set CTS_XML_TEI/perseus/pdllex/grc/lsj CTS_XML_TEI/perseus/pdllex/lat/ls \
+    && cd CTS_XML_TEI/perseus/pdllex && sha256sum lat/ls/*.xml && cat grc/lsj/*.xml | sha256sum )   # compare with DATA_SOURCES.md
+fi

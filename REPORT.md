@@ -891,6 +891,88 @@ Taken together the eight goods with links give a combined chance value of .95: n
 
 **Four of the twelve goods could not be compared at all,** because the dictionaries on hand gloss them differently or lack them on one side. For the trade that this project started from, the word lists are simply too thin.
 
+## 34. A new target: Pre-Greek, with the survey lists (`run_pregreek.py`)
+
+After section 33 the target was changed. The Indus question cannot be answered with the word lists that exist, so the method was aimed at a lost language that left far more words behind: the language, or languages, spoken in Greece before Greek. Section 7 looked at Greek alone. This section asks the project's own question: do the Pre-Greek words in Greek share a source with words of other old languages of the region?
+
+The first try used only the survey lists already on hand. 148 Ancient Greek words of the survey carry Wiktionary's Pre-Greek tag and no other (136 meanings). They were compared with Hittite, Sumerian, Akkadian and Elamite under the mixed stand-in rule of section 20.
+
+| Greek list | Partners | Draws supported (of 5) | Evidence (median) | Best stand-in (median) |
+|---|---|---|---|---|
+| Pre-Greek words | Sumerian, Akkadian, Elamite | 0 | -0.04 | 1.25 |
+| Pre-Greek words | Hittite | 0 | 0.07 | 1.36 |
+| Inherited words (check) | Hittite | 2 | 0.13 | 0.30 |
+| Inherited words | Sumerian, Akkadian, Elamite | 1 | 0.16 | 1.02 |
+
+**Nothing, and the check failed too.** Greek and Hittite are related, so the inherited Greek words should have fitted Hittite. They did in only two draws of five, with evidence near zero. The method is built for borrowed words and does not see a family tie that old in lists this short. So this run cannot say that Pre-Greek words have no relatives in those languages. It can only say that the survey lists are too thin to ask.
+
+## 35. The lost languages of the Mediterranean, seen from two sides (`run_medit.py`)
+
+**This is the first test in the project where the source language is really lost and the answer can still be checked.**
+
+Greek and Latin both took words from languages that were never written down. For each language a specialist has marked which words those are, working on that language alone:
+
+- **Greek side.** Words that Wiktionary derives from a Pre-Greek or other substrate, or gives as of unknown origin (largely after Beekes 2010), and not as inherited or Semitic. 1,365 words with meanings.
+- **Latin side.** The Latin words that Wigman (2023) accepts as taken from an unknown source, as far as chapter 4 of his dissertation names them: 110 words, of which 105 were found in the dictionary. He reports a Greek counterpart for 68 of them and none for 42.
+
+Words and English meanings come from two dictionaries in the Perseus Digital Library: Liddell-Scott-Jones for Greek and Lewis & Short for Latin. Meanings were matched as in section 27. The rule is that of section 27 as well: evidence against shuffled meanings above 8.1 in at least four of five draws.
+
+The goals were written into the script before it ran.
+
+| Latin or Greek list | Compared with | Shared meanings | Evidence (median) | Draws passed (of 5) | Expected | Met |
+|---|---|---|---|---|---|---|
+| Latin words from an unknown source, all | Greek non-inherited | 209 | 13.6 | 5 | pass | yes |
+| ... those with a Greek counterpart per Wigman | Greek non-inherited | 128 | 12.4 | 5 | pass | yes |
+| ... those without | Greek non-inherited | 98 | -0.05 | 0 | fail | yes |
+| Latin words from an unknown source, all | Greek inherited | 119 | -0.44 | 0 | fail | yes |
+| Random Latin nouns, same number | Greek non-inherited | 124 | 1.1 | 0 | fail | yes |
+| Greek inherited | Akkadian | 1,057 | 1.2 | 0 | fail | yes |
+| Greek inherited | Sumerian | 813 | 1.8 | 0 | fail | yes |
+| Greek words borrowed from Semitic | Akkadian | 104 | 2.8 | 0 | pass | **no** |
+
+**The method finds the shared lost source, and only where the specialist says there is one.** The Latin words he traces to an unknown source fit the Greek words of unknown source strongly. The Latin words for which he found no Greek counterpart do not fit at all, and neither do random Latin nouns. Against inherited Greek words the same Latin list gives nothing.
+
+Word pairs it linked with a probability of .7 or more include *balaena* and φάλλαινα (whale), *calix* and κύλιξ (cup), *cupressus* and κυπάρισσος (cypress), *calx* and χάλιξ (pebble, limestone), *buxus* and πύξος (box tree), *lilium* and λείριον (lily), *hirundo* and χελιδών (swallow). At .5 or more it also has *malva* and μαλάχη (mallow), *ardea* and ἐρῳδιός (heron), *baculum* and βακτηρία (staff). 19 pairs reached .5. A few are wrong on their face, such as *ferrum* with a Greek word for "age".
+
+Wigman's chapter gives a Greek counterpart by name for 28 of his words. Of those 28 pairs, 15 have both words in the two lists and 11 also share a matched meaning. The method linked 6 of the 11: *buxus*, *calx*, *balaena*, *cupressus*, *hirundo*, *calix*. It missed *ficus* and σῦκον, *pirum* and ἄπιον, *funda* and σφενδόνη, *laurus* and δάφνη, *cucumis* and σικύα. Those pairs differ too much in sound for a method that learned its sound replacements from modern loans.
+
+**The Semitic check failed.** Greek has 64 listed loans from Semitic languages, many of them late and biblical. Against Akkadian the evidence was 2.8, with three good links (κύμινον and *kamūnu* for cumin among them). That is below the level. So the Akkadian, Sumerian and Hittite questions below were asked with a test that has not shown it could see such a tie.
+
+| Question | Evidence (median) | Draws passed |
+|---|---|---|
+| Greek non-inherited with Akkadian | -0.25 | 0 |
+| Greek non-inherited with Sumerian | 2.1 | 0 |
+| Greek non-inherited with Hittite | 2.4 | 0 |
+| Latin unknown-source words with Akkadian | -0.27 | 0 |
+| Latin unknown-source words with Sumerian | -0.01 | 0 |
+
+Single links of interest: κάνναβις with Akkadian *qunnabu* (hemp), ῥητίνη with *ladinnu* (resin), ἴασπις with *jašpû* (jasper), and Greek κρώπιον with Hittite *kullupi-* (sickle). These are known wandering words or loans, not a pattern.
+
+**Limits.**
+
+- The run cannot tell a word that Latin and Greek each took from a lost language from a word that Latin took from Greek. Section 36 looks at this and the result is weaker there.
+- The Latin list is the part of Wigman's list that one chapter names, read from the online copy. His full list is in his chapter 2.
+- Wigman chose his words partly because they have odd-looking counterparts elsewhere, Greek included. The two lists are independent of this method but not fully of each other.
+- Every dictionary entry with the listed spelling was taken, so *calx* "heel" came along with *calx* "limestone".
+- The level of 8.1 was set on long lists. For lists of a hundred words the controls here stayed below 1.5.
+
+## 36. Follow-up: are these just Greek loans in Latin? (`run_medit2.py`)
+
+Written after section 35 was seen. Rule and lists unchanged.
+
+Lewis & Short marks the Latin words it regards as Greek loans. Of Wigman's words with a Greek counterpart, it marks 11 (*balaena, buxus, caballus, calix, carbasus, citrus, cupressus, ervum, guberno, menta, sirpe*) and leaves 57 unmarked.
+
+| Latin list | Words with meanings | Evidence with Greek non-inherited (median, each draw) | Draws passed |
+|---|---|---|---|
+| Marked as a Greek loan | 11 | 5.8 (5.8, 9.8, 4.4, 4.4, 8.4) | 2 |
+| Not marked | 47 | 4.1 (1.7, 4.1, 5.0, 3.6, 6.9) | 0 |
+
+**Neither half passes alone.** The pass in section 35 needed both. For the words that the dictionary does not treat as Greek loans the evidence is above zero in every draw and above every small-list control of section 35, but it stays under the level. The honest reading: the method shows that Latin's unknown-source words and Greek's unknown-source words belong together. It does not show that Latin got them from the lost language and not by way of Greek. Wigman argues word by word that many could not have come through Greek (*cupressus*, for one). That argument rests on details of sound that this method does not model.
+
+**To identify more.** The same comparison was run for every other Latin noun that Lewis & Short does not mark as Greek (5,304 words after matching). It passes easily (evidence 49, 5 of 5), and 97 word pairs link at .7 or more. Most are plain Greek loans or their derivatives that the dictionary does not mark at that entry: *purpuro, nectareus, gubernator, sandaliarius, narcissus, cerasus*. Among the rest are pairs that a specialist might want to look at: *scintilla* and σπινθήρ (spark), *resina* and ῥητίνη (resin), *cera* and κηρός (wax), *specus* and σπέος (cave), *laridum* and λαρινός (fat), *silex* and χάλιξ (pebble), *ilex* and σμῖλαξ (oak), *belua* and πέλωρ (monster). These are candidates, not findings. Nobody has judged them, and some are surely chance.
+
+**Where this leaves the project.** With two recipient languages, a specialist's marking on each side, and dictionaries with meanings, the method picks out the words that go back to a shared lost source and stays silent on the controls. That is the Indus design with the data the Indus case lacks. What it cannot do yet is rule out that one recipient passed the words to the other.
+
 ## Sources
 
-Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.
+Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

@@ -31,3 +31,15 @@ These files are read from local copies and are not redistributed here. SHA-256 o
 | `jambu/forms_full.csv` (Jambu, moli-mandala/data) | `15191ed1fb6d43a53c877196a324f5bb60e54cc87d9a76cb7a3c32119dd0997d` |
 
 The NorthEuraLex files are `cldf/` of `lexibank/northeuralex` at `e9a8119f25cf6078299132d8c4e7db338d46ff23` (tag v4.1); a fresh download at that commit gives the same three hashes. The Jambu word table is `cldf/forms.csv` of `moli-mandala/data` at `4e9cc2fec595946387a6e6e56691ba05ff15e159`, a Git LFS object whose identifier is the hash above. `SOUTHASIA=<folder> sh fetch_data.sh` fetches all four and prints their hashes. The Jambu download step in that script was written from the local clone and has not been run again from scratch.
+
+## Greek and Latin dictionaries (sections 35 and 36)
+
+Read from a local copy and not redistributed here. `PerseusDL/lexica` at commit `1c34cdf756c63cf37db61bd366d733431dbd7aa0`, folders `CTS_XML_TEI/perseus/pdllex/grc/lsj` (Liddell-Scott-Jones) and `CTS_XML_TEI/perseus/pdllex/lat/ls` (Lewis & Short). License: CC BY-SA, credit to the Perseus Digital Library, http://www.perseus.tufts.edu/.
+
+| File | SHA-256 |
+|---|---|
+| `lat/ls/lat.ls.perseus-eng1.xml` | `421782f2b444f2705077745e7b0455314bb0ebaee3d66acf0110f88e4b5a121c` |
+| `lat/ls/lat.ls.perseus-eng2.xml` | `933ba8fde0ef06823f69a130c95ba6f345ece3cb1603514b17972d1edd421d32` |
+| `grc/lsj/*.xml`, the 27 files concatenated in the shell's sorted order (`cat grc/lsj/*.xml`) | `540b6f365eaab96a346ec2c595e8bdccd8a7aa603fb7a189700375eae107dfe5` |
+
+The Latin word list of section 35 is typed into `src/run_medit.py`. It follows chapter 4 of A. M. Wigman, *Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon* (Leiden 2023, hdl.handle.net/1887/3655644), as read from the online copy on 29 December 2026 through an automatic text summary. The summary called its own lists partial, and they have not been checked against the PDF by a person.

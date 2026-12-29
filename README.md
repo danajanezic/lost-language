@@ -4,7 +4,7 @@ Can a language that left no records be detected from the words other languages b
 
 This project hides the origins of known loanwords and asks statistical methods to find them again from the sounds and meanings of words. No large language model is part of the methods.
 
-**Short answer so far: yes where the contact is known and dense enough, up to about two thousand years back; no detection of a lost language.** The method that works compares several unrelated languages that borrowed from the same hidden source. Looking at one language alone does not work well enough. Applied to South Asia and Mesopotamia, the question that started the project, it finds nothing that survives its controls.
+**Short answer so far: yes where the contact is known and dense enough, up to about two thousand years back. For a language that is really lost, one test with a checkable answer worked: the words that Latin and Greek took from unwritten Mediterranean languages (section 35). Nothing was found for the Indus question.** The method that works compares several unrelated languages that borrowed from the same hidden source. Looking at one language alone does not work well enough. Applied to South Asia and Mesopotamia, the question that started the project, it finds nothing that survives its controls.
 
 ## Several languages at once
 
@@ -20,12 +20,13 @@ Tested with rules and goals fixed beforehand. The method was not told the hidden
 | Does it work on older contact with a known answer? | Yes under the strictest rule reached (stand-ins from near and far, random outsiders, five draws): Arabic before about 1900, 5 of 5 languages; old Chinese, 8 of 9; Sanskrit in Southeast Asia, 5 of 5; outsiders 0 of 16 (sections 20, 23). Akkadian, 2,500 to 4,500 years old: 2 of 4 languages with the usual model, 4 of 4 by a thin margin with a model learned from older loans (section 25) |
 | Does it see known ancient contact in South Asia? | Yes. Given the Sanskrit words that Turner's dictionary derives from Dravidian, it links them to Tamil and Proto-Dravidian with strong evidence (29 and 32, level 8.1) and recovers textbook loans (section 27) |
 | Does it find a lost language in South Asia? | No. Nothing between the South Asian lists and Sumerian, Akkadian or Elamite in any version (sections 12 to 26). Sanskrit's unexplained words are shared with Nihali beyond a matched baseline, but that disappears once words shared with modern Indo-Aryan are set aside (sections 28 to 32) |
+| Does it find a really lost language anywhere? | In one checkable case. Latin words that a specialist traces to an unknown source fit the Greek words of unknown source (evidence 13.6, level 8.1, 5 of 5 draws). The Latin words for which he found no Greek counterpart give -0.05, random Latin nouns 1.1. It cannot yet tell whether Latin got such words directly or by way of Greek: split by a dictionary's loan marks, neither half passes alone (sections 35, 36) |
 | How many shared words does the search need? | Twenty planted meanings were the smallest tested number that was always found; ten were not. This does not bound what survives in the real lists (section 22) |
 | What went wrong along the way? | A word-loader bug (section 11), a filter that depended on Python's hash order (section 21), stand-ins that were too easy to beat (sections 14, 20), and filters that removed the very loans being looked for (section 27). Each was found by a failed goal or by the independent reviews in the issues |
 
 Claude judged the links and picks, not a specialist. Earlier versions of this page said the method found 57 of 60 sets of three. That rule could also count sets where only two languages shared a source.
 
-Sections 9 to 33 of [REPORT.md](REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
+Sections 9 to 36 of [REPORT.md](REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
 
 ## One language at a time
 
@@ -37,7 +38,7 @@ Sections 9 to 33 of [REPORT.md](REPORT.md) have the details and limits. Sections
 | Does it separate two real donors? | No. |
 | Does it work when loans are 5% of the list? | No. Close to guessing. |
 | Does it work without a list of native words? | No, not on real languages. |
-| Can it find Pre-Greek? | It can tell the proposed Pre-Greek words were not inherited, but not that they share one source. |
+| Can it find Pre-Greek? | From Greek alone it can tell the proposed Pre-Greek words were not inherited, but not that they share one source. With Latin as a second witness it does better: see section 35. |
 
 Full results, with failures and limits, are in [REPORT.md](REPORT.md). The figure was corrected on 28 December 2026 after a reviewer found that tied scores had inflated some of its values ([issue #1](https://github.com/danajanezic/lost-language/issues/1)).
 

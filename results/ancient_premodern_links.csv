@@ -1,0 +1,803 @@
+langs,a,word_a,label_a,b,word_b,label_b,meaning,prob
+Hausa+Kanuri+Swahili,Hausa,gunki,not a loan,Kanuri,gunki,Hausa,statue,0.9995189394674023
+Hausa+Kanuri+Swahili,Hausa,kʷaɗo,not a loan,Kanuri,kokko,not a loan,latch or door-bolt,0.9602147510003389
+Hausa+Kanuri+Swahili,Hausa,ganima,Arabic,Kanuri,ganima,Arabic,booty,0.9993721900624085
+Hausa+Kanuri+Swahili,Hausa,jihama,not a loan,Kanuri,hamma,Arabic,to yawn,0.9432761995476738
+Hausa+Kanuri+Swahili,Hausa,malami,Kanuri,Kanuri,malɨm,Arabic,teacher,0.99069532013821
+Hausa+Kanuri+Swahili,Hausa,sulke,Kanuri,Kanuri,sulwe,Arabic,armour,0.9991995027597974
+Hausa+Kanuri+Swahili,Hausa,ʃariʔaa,Arabic,Kanuri,ʃara,Arabic,law,0.9623338177355217
+Hausa+Kanuri+Swahili,Hausa,alkama,Arabic,Kanuri,laama,Arabic,wheat,0.7964594792878554
+Hausa+Kanuri+Swahili,Hausa,ɗankasuwa,not a loan,Kanuri,kasuwuma,not a loan,merchant,0.9055519026551735
+Hausa+Kanuri+Swahili,Hausa,naasiri,Arabic,Kanuri,asir,Arabic,secret,0.9897420244556698
+Hausa+Kanuri+Swahili,Hausa,albaʃi,Arabic,Kanuri,alwusur,Arabic,wages,0.9955415785395577
+Hausa+Kanuri+Swahili,Hausa,loɸi,Unidentified,Kanuri,lofi,not a loan,pipe,0.9997032330027427
+Hausa+Kanuri+Swahili,Hausa,lemo,Arabic,Kanuri,lemun,Arabic,citrus fruit,0.998430933263995
+Hausa+Kanuri+Swahili,Hausa,ʃaida,Arabic,Kanuri,ʃadama,not a loan,witness,0.916209589331019
+Hausa+Kanuri+Swahili,Hausa,hidʒabi,Arabic,Kanuri,hidʒap,Arabic,veil,0.9998004784948656
+Hausa+Kanuri+Swahili,Hausa,zaituuni,Arabic,Kanuri,zaitun,Arabic,olive,0.9999177335655987
+Hausa+Kanuri+Swahili,Hausa,ɓarawo,not a loan,Kanuri,barwu,not a loan,thief,0.9946560927131569
+Hausa+Kanuri+Swahili,Hausa,unguluu,not a loan,Kanuri,ngɨrmu,not a loan,vulture,0.8849345143052466
+Hausa+Kanuri+Swahili,Hausa,ʃi,not a loan,Kanuri,ʃi,not a loan,he,0.8785919148170066
+Hausa+Kanuri+Swahili,Hausa,azakari,Arabic,Kanuri,zakar,Arabic,penis,0.9917721119488461
+Hausa+Kanuri+Swahili,Hausa,ɸiɸike,not a loan,Kanuri,fefeto,not a loan,wing,0.9446214733870737
+Hausa+Kanuri+Swahili,Hausa,naʔam,Arabic,Kanuri,naam,Arabic,yes,0.7945415648534735
+Hausa+Kanuri+Swahili,Hausa,ina,Kanuri,Kanuri,jinna,not a loan,aunt,0.970611780987404
+Hausa+Kanuri+Swahili,Hausa,siɸiri,Arabic,Kanuri,sɨfɨri,Hausa,zero,0.9998351391437933
+Hausa+Kanuri+Swahili,Hausa,munaɸuntʃi,not a loan,Kanuri,nɨmmɨnafuk,Arabic,deceit,0.8381161885019657
+Hausa+Kanuri+Swahili,Hausa,tʃokalimaijasʼa,not a loan,Kanuri,tʃokkolŋulondoa,not a loan,fork,0.8552092527260196
+Hausa+Kanuri+Swahili,Hausa,ʃaka,Arabic,Kanuri,ʃegɨ,Arabic,doubt,0.7261914593967023
+Hausa+Kanuri+Swahili,Hausa,ʃiruu,not a loan,Kanuri,sɨriu,Hausa,quiet,0.8802225633852722
+Hausa+Kanuri+Swahili,Hausa,mailaima,Kanuri,Kanuri,laima,Arabic,tent,0.9937851681487833
+Hausa+Kanuri+Swahili,Hausa,alade,Yoruba,Kanuri,alade,Hausa,pig,0.9985932916618848
+Hausa+Kanuri+Swahili,Hausa,gaduu,not a loan,Kanuri,godu,not a loan,boar,0.9889937306415633
+Hausa+Kanuri+Swahili,Hausa,zinarija,Kanuri,Kanuri,dinar,Arabic,gold,0.9959829384060178
+Hausa+Kanuri+Swahili,Hausa,taga,Kanuri,Kanuri,takka,Arabic,window,0.9643216208510862
+Hausa+Kanuri+Swahili,Hausa,kaka,not a loan,Kanuri,kaka,not a loan,grandfather,0.9866643981445992
+Hausa+Kanuri+Swahili,Hausa,masoro,not a loan,Kanuri,mosoro,Hausa,pepper,0.9999177335655987
+Hausa+Kanuri+Swahili,Hausa,birni,Kanuri,Kanuri,bɨla,not a loan,town,0.7954354784550018
+Hausa+Kanuri+Swahili,Hausa,birni,Kanuri,Kanuri,bɨrɲi,not a loan,town,0.9991807470339739
+Hausa+Kanuri+Swahili,Hausa,kore,not a loan,Kanuri,kɨli,not a loan,green,0.9049004773170334
+Hausa+Kanuri+Swahili,Hausa,ɽake,Yoruba,Kanuri,reke,Hausa,sugar cane,0.987927959966636
+Hausa+Kanuri+Swahili,Hausa,kʷaranga,not a loan,Kanuri,kuraŋa,not a loan,ladder,0.9757230966427932
+Hausa+Kanuri+Swahili,Hausa,mako,Kanuri,Kanuri,mage,not a loan,week,0.9387188046638512
+Hausa+Kanuri+Swahili,Hausa,baha,Arabic,Kanuri,bahar,Arabic,sea,0.9955895257988
+Hausa+Kanuri+Swahili,Hausa,kaka,not a loan,Kanuri,kaka,not a loan,grandmother,0.9852745625953364
+Hausa+Kanuri+Swahili,Hausa,aska,not a loan,Kanuri,aska,Hausa,razor,0.9968854113354526
+Hausa+Kanuri+Swahili,Hausa,bukuruu,Kanuri,Kanuri,buwur,not a loan,bowl,0.9990639953003828
+Hausa+Kanuri+Swahili,Hausa,kʷando,not a loan,Kanuri,kɨndai,not a loan,basket,0.9591209351479033
+Hausa+Kanuri+Swahili,Hausa,ɸarko,not a loan,Kanuri,burwo,not a loan,beginning,0.9391942971555236
+Hausa+Kanuri+Swahili,Hausa,ɸuska,not a loan,Kanuri,fɨska,not a loan,face,0.9974703470345806
+Hausa+Kanuri+Swahili,Hausa,ɽago,not a loan,Kanuri,lage,not a loan,lazy,0.9301660351906654
+Hausa+Kanuri+Swahili,Hausa,sama,Arabic,Kanuri,sami,Arabic,heaven,0.929660295410114
+Hausa+Kanuri+Swahili,Hausa,bindiga,Kanuri,Kanuri,bunduge,Arabic,gun,0.9998633464828914
+Hausa+Kanuri+Swahili,Hausa,tʃukuu,not a loan,Kanuri,tʃuku,not a loan,cheese,0.9999177335655987
+Hausa+Kanuri+Swahili,Hausa,dankali,Arabic,Kanuri,daŋali,Hausa,sweet potato,0.9984712981271477
+Hausa+Kanuri+Swahili,Hausa,kʷaɗo,not a loan,Kanuri,kokko,not a loan,lock,0.9683546948959227
+Hausa+Kanuri+Swahili,Hausa,kalma,Arabic,Kanuri,kalima,Arabic,word,0.9906315046905966
+Hausa+Kanuri+Swahili,Hausa,toɸi,not a loan,Kanuri,dantobi,Hausa,skirt,0.9729104483382879
+Hausa+Kanuri+Swahili,Hausa,ɸatari,Kanuri,Kanuri,fatali,not a loan,skirt,0.9997666267935598
+Hausa+Kanuri+Swahili,Hausa,ɽago,not a loan,Kanuri,lage,not a loan,weak,0.9010768164865469
+Hausa+Kanuri+Swahili,Hausa,dabara,Arabic,Kanuri,dawari,Hausa,idea,0.9973955578465679
+Hausa+Kanuri+Swahili,Hausa,karuwa,Kanuri,Kanuri,karua,not a loan,prostitute,0.9834974229620547
+Hausa+Kanuri+Swahili,Hausa,launi,Arabic,Kanuri,lannu,Arabic,colour/color,0.9856904787856083
+Hausa+Kanuri+Swahili,Hausa,bajana,Arabic,Kanuri,bajentɨ,Arabic,to explain,0.9390346026957466
+Hausa+Kanuri+Swahili,Hausa,sarka,not a loan,Kanuri,salga,not a loan,chain,0.9983367354409189
+Hausa+Kanuri+Swahili,Hausa,alharini,Arabic,Kanuri,haril,Arabic,silk,0.9771110236592027
+Hausa+Kanuri+Swahili,Hausa,abada,Arabic,Kanuri,abada,Arabic,never,0.9975079527184869
+Hausa+Kanuri+Swahili,Hausa,rubuuta,Kanuri,Kanuri,ruwutɨ,Berber,to write,0.9985893617021089
+Hausa+Kanuri+Swahili,Hausa,kulum,Arabic,Kanuri,kullum,Hausa,always,0.9990728125783922
+Hausa+Kanuri+Swahili,Hausa,danga,not a loan,Kanuri,daŋa,not a loan,fence,0.9409691052532181
+Hausa+Kanuri+Swahili,Hausa,zana,not a loan,Kanuri,daŋa,not a loan,fence,0.9604553486710976
+Hausa+Kanuri+Swahili,Hausa,dʒumaʔa,Arabic,Kanuri,dʒumma,Arabic,Friday,0.9970332415776563
+Hausa+Kanuri+Swahili,Hausa,alhamis,Arabic,Kanuri,lamise,Arabic,Thursday,0.9919109987084825
+Hausa+Kanuri+Swahili,Hausa,laraba,Arabic,Kanuri,larawa,Arabic,Wednesday,0.999379310497713
+Hausa+Kanuri+Swahili,Hausa,talata,Arabic,Kanuri,talagɨ,Arabic,Tuesday,0.9691717585844944
+Hausa+Kanuri+Swahili,Hausa,litinin,Arabic,Kanuri,litilin,Arabic,Monday,0.9997476959735548
+Hausa+Kanuri+Swahili,Hausa,lahadi,Arabic,Kanuri,lade,Arabic,Sunday,0.8063004210640914
+Hausa+Kanuri+Swahili,Hausa,subdi,Kanuri,Kanuri,sɨbde,Arabic,Saturday,0.9998922399230944
+Hausa+Kanuri+Swahili,Hausa,sama,Arabic,Kanuri,sami,Arabic,sky,0.9524949093942195
+Hausa+Kanuri+Swahili,Hausa,tʃinja,not a loan,Kanuri,tʃanza,not a loan,hip,0.7800770090678769
+Hausa+Kanuri+Swahili,Hausa,kabari,Arabic,Kanuri,kawuri,Hausa,grave,0.996250536214026
+Hausa+Kanuri+Swahili,Hausa,sakʼa,not a loan,Kanuri,saga,not a loan,loom,0.9087049395062327
+Hausa+Kanuri+Swahili,Hausa,dubuu,not a loan,Kanuri,duwu,not a loan,a thousand,0.9991148379850612
+Hausa+Kanuri+Swahili,Hausa,gora,not a loan,Kanuri,gora,Hausa,bamboo,0.9981218751624424
+Hausa+Kanuri+Swahili,Hausa,karanta,Kanuri,Kanuri,kɨratɨ,Arabic,to study,0.9573390049597912
+Hausa+Kanuri+Swahili,Hausa,ijali,Arabic,Kanuri,jal,Arabic,family,0.9488447977627184
+Hausa+Kanuri+Swahili,Hausa,gunki,not a loan,Kanuri,gunki,Hausa,idol,0.9993018143021789
+Hausa+Kanuri+Swahili,Hausa,zarto,Kanuri,Kanuri,darto,not a loan,saw,0.9991737480359997
+Hausa+Kanuri+Swahili,Hausa,kʷalekʷale,Voltaic,Kanuri,kolekole,not a loan,canoe,0.9997769363241975
+Hausa+Kanuri+Swahili,Hausa,maɸitʃi,not a loan,Kanuri,ambɨti,not a loan,fan,0.8744244536415926
+Hausa+Kanuri+Swahili,Hausa,ʃaiɗan,Arabic,Kanuri,ʃetan,Arabic,demon,0.9853315376272539
+Hausa+Kanuri+Swahili,Hausa,babani,Kanuri,Kanuri,bawagana,not a loan,father's brother,0.9062615964353153
+Hausa+Kanuri+Swahili,Hausa,araduu,Arabic,Kanuri,rade,Arabic,bolt of lightning,0.8585335761760502
+Hausa+Kanuri+Swahili,Hausa,siriri,not a loan,Kanuri,serser,not a loan,thin,0.8143913022789623
+Hausa+Kanuri+Swahili,Hausa,turba,not a loan,Kanuri,turwo,not a loan,path,0.9972482097229686
+Hausa+Kanuri+Swahili,Hausa,ɸilaɸili,not a loan,Kanuri,fɨlaifɨlai,not a loan,paddle,0.9986367943460945
+Hausa+Kanuri+Swahili,Hausa,ubakinta,Kanuri,Kanuri,awatʃinta,not a loan,stepfather,0.977547269984038
+Hausa+Kanuri+Swahili,Hausa,ɸure,not a loan,Kanuri,fɨle,Hausa,flower,0.9803555514902833
+Hausa+Kanuri+Swahili,Hausa,baba,Kanuri,Kanuri,bawa,not a loan,father's sister,0.9847836762834262
+Hausa+Kanuri+Swahili,Hausa,babani,Kanuri,Kanuri,bawa,not a loan,father's sister,0.8994814291243212
+Hausa+Kanuri+Swahili,Hausa,ina,Kanuri,Kanuri,jinna,not a loan,mother's sister,0.9351069001756551
+Hausa+Kanuri+Swahili,Hausa,kʼuluu,not a loan,Kanuri,kunu,not a loan,dough,0.8922518609540705
+Hausa+Kanuri+Swahili,Hausa,basila,Unidentified,Kanuri,masilla,Arabic,awl,0.9983496836836542
+Hausa+Kanuri+Swahili,Hausa,kʼera,not a loan,Kanuri,karo,not a loan,to forge,0.7840547390537003
+Hausa+Kanuri+Swahili,Hausa,kiliʃi,Kanuri,Kanuri,kɨlɨsɨ,not a loan,rug,0.9997325639960881
+Hausa+Kanuri+Swahili,Hausa,jiwaʔazi,not a loan,Kanuri,ʃiwa,Arabic,to preach,0.791683511293096
+Hausa+Kanuri+Swahili,Hausa,kakani,not a loan,Kanuri,kaka,not a loan,grandparents,0.8280131336119761
+Hausa+Kanuri+Swahili,Hausa,alah,Arabic,Kanuri,ala,Arabic,god,0.8996139871605834
+Hausa+Kanuri+Swahili,Hausa,zaure,not a loan,Kanuri,dʒaure,not a loan,meeting house,0.9872141541096193
+Hausa+Kanuri+Swahili,Hausa,kʷaɗo,not a loan,Kanuri,kokko,not a loan,padlock,0.9542148140368958
+Hausa+Kanuri+Swahili,Hausa,kutuɸo,Kanuri,Kanuri,kɨtɨfo,not a loan,to pound,0.9989940642645918
+Hausa+Kanuri+Swahili,Hausa,almakaʃi,Arabic,Kanuri,magasu,Hausa,scissors or shears,0.9562345790308183
+Hausa+Kanuri+Swahili,Hausa,tʃaɸa,not a loan,Kanuri,tʃambalta,not a loan,to splash,0.794643397987956
+Hausa+Kanuri+Swahili,Hausa,dunduu,not a loan,Kanuri,dundu,not a loan,yam,0.9997921372278618
+Hausa+Kanuri+Swahili,Hausa,kʷaɗo,not a loan,Kanuri,kokko,not a loan,frog,0.8897279839347741
+Hausa+Kanuri+Swahili,Hausa,tabat,Arabic,Kanuri,tawat,Arabic,certain,0.9983619969468088
+Hausa+Kanuri+Swahili,Hausa,dankalinnasara,not a loan,Kanuri,daŋalinasara,not a loan,potato,0.999743905326403
+Hausa+Kanuri+Swahili,Hausa,likita,English (West African Coastal),Kanuri,lita,Hausa,physician,0.9501610403389212
+Hausa+Kanuri+Swahili,Hausa,daba,Kanuri,Kanuri,dabba,Arabic,animal,0.998604984434402
+Hausa+Kanuri+Swahili,Hausa,darma,not a loan,Kanuri,dalma,Hausa,lead,0.9986050256105647
+Hausa+Kanuri+Swahili,Hausa,kʼadangare,not a loan,Kanuri,gadaŋare,not a loan,lizard,0.9991879065371323
+Hausa+Kanuri+Swahili,Hausa,kasuwa,Kanuri,Kanuri,kasuwu,Arabic,market,0.9997679124980969
+Hausa+Kanuri+Swahili,Hausa,baha,Arabic,Kanuri,bahar,Arabic,ocean,0.9960353555354295
+Hausa+Kanuri+Swahili,Hausa,takarda,Tamasheq,Kanuri,kakkade,Arabic,paper,0.9943424284876864
+Hausa+Kanuri+Swahili,Hausa,adini,Arabic,Kanuri,adin,Hausa,religion,0.9988759705050663
+Hausa+Kanuri+Swahili,Hausa,makaranta,not a loan,Kanuri,makarandi,Hausa,school,0.9999177335655987
+Hausa+Kanuri+Swahili,Hausa,huuhuu,not a loan,Kanuri,fufu,not a loan,lung,0.9917142141368079
+Hausa+Kanuri+Swahili,Hausa,jiwalkʼija,not a loan,Kanuri,jiwalto,not a loan,to shine,0.9945402255474073
+Hausa+Kanuri+Swahili,Hausa,bija,not a loan,Kanuri,bijatɨ,Hausa,to pay,0.9837864949723295
+Hausa+Kanuri+Swahili,Hausa,saʔaa,Arabic,Kanuri,sa,Arabic,good luck,0.7779463263970773
+Hausa+Kanuri+Swahili,Hausa,karanta,Kanuri,Kanuri,kɨratɨ,Arabic,to read,0.9483910396644123
+Hausa+Kanuri+Swahili,Hausa,alɸidʒir,Arabic,Kanuri,fadʒar,Arabic,dawn,0.8281793413305949
+Hausa+Kanuri+Swahili,Hausa,abu,not a loan,Kanuri,awo,Hausa,thing,0.8592210238167872
+Hausa+Kanuri+Swahili,Hausa,nasara,Arabic,Kanuri,kɨnasar,Arabic,victory,0.945371877681409
+Hausa+Kanuri+Swahili,Hausa,dʒamaʔaa,Arabic,Kanuri,dʒama,Arabic,people,0.9918372966858242
+Hausa+Kanuri+Swahili,Hausa,alkʼalami,Arabic,Kanuri,algalam,Arabic,pen,0.9998572463522871
+Hausa+Kanuri+Swahili,Hausa,bargo,Tubu,Kanuri,borko,not a loan,blanket,0.998684764629846
+Hausa+Kanuri+Swahili,Hausa,tumbi,not a loan,Kanuri,timbi,Hausa,stomach,0.9994337079836846
+Hausa+Kanuri+Swahili,Hausa,tautau,Kanuri,Kanuri,tautau,not a loan,spider,0.9994266835642572
+Hausa+Kanuri+Swahili,Hausa,sakani,Arabic,Kanuri,sakkan,Arabic,kettle,0.9996035538828749
+Hausa+Kanuri+Swahili,Hausa,dalili,Arabic,Kanuri,dalil,Arabic,cause,0.9996484053753347
+Hausa+Kanuri+Swahili,Hausa,alkʼali,Arabic,Kanuri,lɨgali,Arabic,judge,0.9601766883534352
+Hausa+Kanuri+Swahili,Hausa,sukari,Arabic,Kanuri,suwur,Arabic,sugar,0.9895576987758375
+Hausa+Kanuri+Swahili,Hausa,ajaba,Nupe,Kanuri,ajawa,Hausa,banana,0.9981976284650776
+Hausa+Kanuri+Swahili,Hausa,haradʒi,Arabic,Kanuri,aradʒi,Arabic,tax,0.9984101130580121
+Hausa+Kanuri+Swahili,Hausa,aku,Kanuri,Kanuri,aku,Arabic,parrot,0.9907390278143793
+Hausa+Kanuri+Swahili,Hausa,alɸadari,Arabic,Kanuri,lawatɨra,Arabic,mule,0.7237033012287789
+Hausa+Kanuri+Swahili,Hausa,lokatʃi,Kanuri,Kanuri,loktu,Arabic,time,0.9781808568959346
+Hausa+Kanuri+Swahili,Hausa,saʔaa,Arabic,Kanuri,sa,Arabic,time,0.703970103665454
+Hausa+Kanuri+Swahili,Hausa,ganga,not a loan,Kanuri,gaŋa,not a loan,drum,0.8868222712799875
+Hausa+Kanuri+Swahili,Hausa,barkono,Mande,Kanuri,barwuno,Hausa,chili pepper,0.999728402811893
+Hausa+Kanuri+Swahili,Hausa,inabi,Arabic,Kanuri,jinabi,Arabic,grape,0.999438009981335
+Hausa+Kanuri+Swahili,Hausa,ʃinkaɸa,Unidentified,Kanuri,ʃankawa,Unidentified,rice,0.9993224434358162
+Hausa+Kanuri+Swahili,Hausa,ʃaʔir,Arabic,Kanuri,ʃair,Arabic,barley,0.9978266143194952
+Hausa+Kanuri+Swahili,Hausa,garuu,Kanuri,Kanuri,garu,not a loan,wall,0.9962986954291265
+Hausa+Kanuri+Swahili,Hausa,kʷakʷa,Unidentified,Kanuri,kwakwa,Unidentified,coconut,0.778255271314376
+Hausa+Kanuri+Swahili,Hausa,taba,Arabic,Kanuri,tawa,Hausa,tobacco,0.9973863293196968
+Hausa+Kanuri+Swahili,Hausa,bebe,not a loan,Kanuri,bebe,not a loan,deaf,0.9992108878923225
+Hausa+Kanuri+Swahili,Hausa,malami,Kanuri,Swahili,mwalimu,Arabic,teacher,0.9797865500487766
+Hausa+Kanuri+Swahili,Hausa,ʃaʔiri,Arabic,Swahili,mʃairi,not a loan,poet,0.9976707612587652
+Hausa+Kanuri+Swahili,Hausa,ʃariʔaa,Arabic,Swahili,ʃeria,Arabic,law,0.9982756823393938
+Hausa+Kanuri+Swahili,Hausa,naasiri,Arabic,Swahili,siri,Arabic,secret,0.9920940557432878
+Hausa+Kanuri+Swahili,Hausa,lemo,Arabic,Swahili,limau,Portuguese,citrus fruit,0.988131710879639
+Hausa+Kanuri+Swahili,Hausa,lemo,Arabic,Swahili,ⁿdimu,Arabic,citrus fruit,0.7935352972145799
+Hausa+Kanuri+Swahili,Hausa,ʃaida,Arabic,Swahili,ʃahiɗi,Arabic,witness,0.9850256596220234
+Hausa+Kanuri+Swahili,Hausa,zaituuni,Arabic,Swahili,zeituni,Arabic,olive,0.9999177335655987
+Hausa+Kanuri+Swahili,Hausa,azakari,Arabic,Swahili,ðakari,Arabic,penis,0.8595642430403944
+Hausa+Kanuri+Swahili,Hausa,giwa,not a loan,Swahili,teⁿbo,not a loan,elephant,0.7533241185508538
+Hausa+Kanuri+Swahili,Hausa,siɸiri,Arabic,Swahili,sifuri,Arabic,zero,0.9998973550007311
+Hausa+Kanuri+Swahili,Hausa,ʃaka,Arabic,Swahili,ʃaka,Arabic,doubt,0.9978966488312175
+Hausa+Kanuri+Swahili,Hausa,aboki,not a loan,Swahili,rafiki,Arabic,friend,0.8983695976365064
+Hausa+Kanuri+Swahili,Hausa,biri,not a loan,Swahili,tuⁿbili,not a loan,monkey,0.9740439881676033
+Hausa+Kanuri+Swahili,Hausa,ɸasa,not a loan,Swahili,pasua,not a loan,to split,0.9860211079743034
+Hausa+Kanuri+Swahili,Hausa,ba,not a loan,Swahili,pa,not a loan,to give,0.7358528951110819
+Hausa+Kanuri+Swahili,Hausa,daʔira,Arabic,Swahili,ɗuara,Arabic,circle,0.8742871299662842
+Hausa+Kanuri+Swahili,Hausa,baha,Arabic,Swahili,ɓahari,Arabic,sea,0.9850832787339642
+Hausa+Kanuri+Swahili,Hausa,guduma,not a loan,Swahili,ɲuⁿdo,not a loan,hammer,0.9061562063301212
+Hausa+Kanuri+Swahili,Hausa,sarki,not a loan,Swahili,sultani,Arabic,king,0.7354796548026835
+Hausa+Kanuri+Swahili,Hausa,ɸahimta,Arabic,Swahili,fahamu,Arabic,to understand,0.8680759062590799
+Hausa+Kanuri+Swahili,Hausa,bindiga,Kanuri,Swahili,ɓuⁿduki,Arabic,gun,0.9544539120159823
+Hausa+Kanuri+Swahili,Hausa,launi,Arabic,Swahili,raⁿgi,Hindi-Urdu,colour/color,0.7392518205106191
+Hausa+Kanuri+Swahili,Hausa,dʒika,not a loan,Swahili,mdʒuku,not a loan,grandchild,0.7847077240375755
+Hausa+Kanuri+Swahili,Hausa,dʒika,not a loan,Swahili,mdʒuku,not a loan,grandson,0.7708027210679438
+Hausa+Kanuri+Swahili,Hausa,dʒika,not a loan,Swahili,mdʒuku,not a loan,granddaughter,0.7708027210679438
+Hausa+Kanuri+Swahili,Hausa,alharini,Arabic,Swahili,hariri,Arabic,silk,0.961259577838648
+Hausa+Kanuri+Swahili,Hausa,dangi,not a loan,Swahili,ⁿduɠu,not a loan,relatives,0.7193789875834394
+Hausa+Kanuri+Swahili,Hausa,abada,Arabic,Swahili,aɓaɗani,Arabic,never,0.9901881331373031
+Hausa+Kanuri+Swahili,Hausa,dʒumaʔa,Arabic,Swahili,idʒuma,Arabic,Friday,0.9859265422729226
+Hausa+Kanuri+Swahili,Hausa,alhamis,Arabic,Swahili,alhamisi,Arabic,Thursday,0.9997572803761503
+Hausa+Kanuri+Swahili,Hausa,ʃida,not a loan,Swahili,sita,Arabic,six,0.9344654079375818
+Hausa+Kanuri+Swahili,Hausa,aʃirin,Arabic,Swahili,iʃirini,Arabic,twenty,0.9983501030271618
+Hausa+Kanuri+Swahili,Hausa,kʼololowa,not a loan,Swahili,kilele,Arabic,top,0.794843215216726
+Hausa+Kanuri+Swahili,Hausa,kabari,Arabic,Swahili,kaɓuri,Arabic,grave,0.999318194040747
+Hausa+Kanuri+Swahili,Hausa,haɗari,Arabic,Swahili,hatari,Arabic,danger,0.9949485024920156
+Hausa+Kanuri+Swahili,Hausa,dʒaraba,Arabic,Swahili,dʒariɓu,Arabic,to try,0.9988580593545049
+Hausa+Kanuri+Swahili,Hausa,tuhumta,Arabic,Swahili,tuhumu,Arabic,to suspect,0.995654118880856
+Hausa+Kanuri+Swahili,Hausa,kʷalekʷale,Voltaic,Swahili,ⁿgalawa,Hindi-Urdu,canoe,0.7015882259501519
+Hausa+Kanuri+Swahili,Hausa,ʃaiɗan,Arabic,Swahili,ʃetani,Arabic,demon,0.9372568751050225
+Hausa+Kanuri+Swahili,Hausa,babani,Kanuri,Swahili,ɓaɓa,not a loan,father's brother,0.980108976491941
+Hausa+Kanuri+Swahili,Hausa,araduu,Arabic,Swahili,raɗi,Arabic,bolt of lightning,0.9339664671528654
+Hausa+Kanuri+Swahili,Hausa,tʃakuɗa,not a loan,Swahili,tʃaⁿgaɲa,not a loan,to stir or to mix,0.7543333016479371
+Hausa+Kanuri+Swahili,Hausa,jizubi,not a loan,Swahili,suɓu,Arabic,to cast,0.8307143901343752
+Hausa+Kanuri+Swahili,Hausa,nama,Benue-Congo,Swahili,ɲama,not a loan,flesh,0.8134817583494475
+Hausa+Kanuri+Swahili,Hausa,jisala,not a loan,Swahili,sali,Arabic,to pray,0.8509327883503652
+Hausa+Kanuri+Swahili,Hausa,bunsuruu,not a loan,Swahili,ɓeɓeru,Hindi-Urdu,he-goat,0.7559343306254807
+Hausa+Kanuri+Swahili,Hausa,buusa,not a loan,Swahili,puta,not a loan,to thresh,0.8666783270166882
+Hausa+Kanuri+Swahili,Hausa,kiliʃi,Kanuri,Swahili,zulia,Arabic,rug,0.7293750789740067
+Hausa+Kanuri+Swahili,Hausa,tauna,not a loan,Swahili,tafuna,not a loan,to chew,0.9309911929457749
+Hausa+Kanuri+Swahili,Hausa,sakʼa,not a loan,Swahili,suka,not a loan,to weave or plait/braid,0.8225268225557175
+Hausa+Kanuri+Swahili,Hausa,almakaʃi,Arabic,Swahili,mkasi,Arabic,scissors or shears,0.969506818583469
+Hausa+Kanuri+Swahili,Hausa,ɸiɸita,not a loan,Swahili,pepea,not a loan,to fan,0.9561129896290685
+Hausa+Kanuri+Swahili,Hausa,zuurija,Arabic,Swahili,ðuria,Arabic,descendants,0.7851498909102128
+Hausa+Kanuri+Swahili,Hausa,tabo,not a loan,Swahili,kovu,not a loan,scar,0.7596627630482847
+Hausa+Kanuri+Swahili,Hausa,kʼumba,not a loan,Swahili,koⁿbe,not a loan,shell,0.8848020194223247
+Hausa+Kanuri+Swahili,Hausa,kasuwa,Kanuri,Swahili,soko,Arabic,market,0.7477544028146998
+Hausa+Kanuri+Swahili,Hausa,nama,Benue-Congo,Swahili,ɲama,not a loan,meat,0.8153004020383335
+Hausa+Kanuri+Swahili,Hausa,baha,Arabic,Swahili,ɓahari,Arabic,ocean,0.9865768063856223
+Hausa+Kanuri+Swahili,Hausa,adini,Arabic,Swahili,ɗini,Arabic,religion,0.9992868780420653
+Hausa+Kanuri+Swahili,Hausa,mutum,not a loan,Swahili,mtu,not a loan,person,0.8811511955600554
+Hausa+Kanuri+Swahili,Hausa,malaka,Arabic,Swahili,miliki,Arabic,to own,0.7393954803649666
+Hausa+Kanuri+Swahili,Hausa,tadʒiri,Arabic,Swahili,tadʒiri,Arabic,rich,0.999384560867695
+Hausa+Kanuri+Swahili,Hausa,alɸidʒir,Arabic,Swahili,alfadʒiri,Arabic,dawn,0.9990928578987085
+Hausa+Kanuri+Swahili,Hausa,alɸidʒir,Arabic,Swahili,weupewaalfadʒiri,not a loan,dawn,0.9406731491927304
+Hausa+Kanuri+Swahili,Hausa,kʼʷai,not a loan,Swahili,jai,not a loan,egg,0.7009578768002281
+Hausa+Kanuri+Swahili,Hausa,sabuli,Kanuri,Swahili,saɓuni,Arabic,soap,0.9999176019119632
+Hausa+Kanuri+Swahili,Hausa,alkʼalami,Arabic,Swahili,kalamu,Arabic,pen,0.9984085358570349
+Hausa+Kanuri+Swahili,Hausa,tumbi,not a loan,Swahili,tuⁿbo,not a loan,stomach,0.9155120283431016
+Hausa+Kanuri+Swahili,Hausa,sukari,Arabic,Swahili,sukari,Arabic,sugar,0.9999177335655987
+Hausa+Kanuri+Swahili,Hausa,wutandʒahanama,not a loan,Swahili,dʒahanamu,Arabic,hell,0.9968665381027275
+Hausa+Kanuri+Swahili,Hausa,zina,Arabic,Swahili,zina,Arabic,adultery,0.9974483761909876
+Hausa+Kanuri+Swahili,Hausa,ʃaʔir,Arabic,Swahili,ʃajiri,Arabic,barley,0.9853623403086147
+Hausa+Kanuri+Swahili,Hausa,ɓauna,not a loan,Swahili,ⁿboɠo,not a loan,buffalo,0.7864121975807252
+Hausa+Kanuri+Swahili,Hausa,litaɸi,Arabic,Swahili,kitaɓu,Arabic,book,0.950666336527912
+Hausa+Kanuri+Swahili,Hausa,duunija,Arabic,Swahili,ɗunia,Arabic,world,0.9969815131437365
+Hausa+Kanuri+Swahili,Hausa,taba,Arabic,Swahili,tuⁿbaku,Arabic,tobacco,0.9275774199223284
+Hausa+Kanuri+Swahili,Kanuri,malɨm,Arabic,Swahili,mwalimu,Arabic,teacher,0.9847568794597243
+Hausa+Kanuri+Swahili,Kanuri,ʃara,Arabic,Swahili,ʃeria,Arabic,law,0.9749107721087277
+Hausa+Kanuri+Swahili,Kanuri,howum,Arabic,Swahili,hukumu,Arabic,judgment,0.9795898963806479
+Hausa+Kanuri+Swahili,Kanuri,asir,Arabic,Swahili,siri,Arabic,secret,0.944777608950503
+Hausa+Kanuri+Swahili,Kanuri,lemun,Arabic,Swahili,limau,Portuguese,citrus fruit,0.9821352577675547
+Hausa+Kanuri+Swahili,Kanuri,lemun,Arabic,Swahili,ⁿdimu,Arabic,citrus fruit,0.7491100426767426
+Hausa+Kanuri+Swahili,Kanuri,fowoli,not a loan,Swahili,pwani,not a loan,shore,0.821933575200421
+Hausa+Kanuri+Swahili,Kanuri,zaitun,Arabic,Swahili,zeituni,Arabic,olive,0.9998887045926993
+Hausa+Kanuri+Swahili,Kanuri,bawa,not a loan,Swahili,ɓaɓa,not a loan,father,0.9850205737891208
+Hausa+Kanuri+Swahili,Kanuri,lorusa,Arabic,Swahili,arusi,Arabic,wedding,0.9604182790491989
+Hausa+Kanuri+Swahili,Kanuri,ʃame,Arabic,Swahili,mʃuma,Arabic,candle,0.9733535387646763
+Hausa+Kanuri+Swahili,Kanuri,dʒaawu,Arabic,Swahili,dʒiɓu,Arabic,to answer,0.9722964718882277
+Hausa+Kanuri+Swahili,Kanuri,sɨfɨri,Hausa,Swahili,sifuri,Arabic,zero,0.9998973550007311
+Hausa+Kanuri+Swahili,Kanuri,tʃidi,not a loan,Swahili,ntʃi,not a loan,country,0.8294509239159522
+Hausa+Kanuri+Swahili,Kanuri,kuwui,not a loan,Swahili,kuku,not a loan,chicken,0.8671233393595281
+Hausa+Kanuri+Swahili,Kanuri,tʃidija,not a loan,Swahili,tʃini,not a loan,down,0.844969326425264
+Hausa+Kanuri+Swahili,Kanuri,sa,Arabic,Swahili,sa,Arabic,hour,0.9899635090907087
+Hausa+Kanuri+Swahili,Kanuri,bahar,Arabic,Swahili,ɓahari,Arabic,sea,0.9989967362306098
+Hausa+Kanuri+Swahili,Kanuri,tʃidija,not a loan,Swahili,tʃini,not a loan,under,0.84352492389996
+Hausa+Kanuri+Swahili,Kanuri,bunduge,Arabic,Swahili,ɓuⁿduki,Arabic,gun,0.9995620826591788
+Hausa+Kanuri+Swahili,Kanuri,maʃidi,Arabic,Swahili,msikiti,Arabic,mosque,0.9641566794247936
+Hausa+Kanuri+Swahili,Kanuri,kɨɲeri,not a loan,Swahili,kiɗiri,not a loan,squirrel,0.929250929489218
+Hausa+Kanuri+Swahili,Kanuri,mija,Arabic,Swahili,mia,Arabic,a hundred,0.9686860271353527
+Hausa+Kanuri+Swahili,Kanuri,haril,Arabic,Swahili,hariri,Arabic,silk,0.999444719222161
+Hausa+Kanuri+Swahili,Kanuri,abada,Arabic,Swahili,aɓaɗani,Arabic,never,0.9899789790078557
+Hausa+Kanuri+Swahili,Kanuri,dʒumma,Arabic,Swahili,idʒuma,Arabic,Friday,0.9966150195377353
+Hausa+Kanuri+Swahili,Kanuri,lamise,Arabic,Swahili,alhamisi,Arabic,Thursday,0.9985158252710169
+Hausa+Kanuri+Swahili,Kanuri,kɨmbɨlate,not a loan,Swahili,koⁿbelaⁿbeɠa,not a loan,shoulderblade,0.994546175596865
+Hausa+Kanuri+Swahili,Kanuri,kawuri,Hausa,Swahili,kaɓuri,Arabic,grave,0.999281466012655
+Hausa+Kanuri+Swahili,Kanuri,bajil,Arabic,Swahili,ɓahili,Arabic,stingy,0.9962881974052994
+Hausa+Kanuri+Swahili,Kanuri,fisattɨ,not a loan,Swahili,fitʃuasiri,not a loan,to betray,0.8211475980187465
+Hausa+Kanuri+Swahili,Kanuri,askɨr,Arabic,Swahili,askari,Arabic,soldier,0.9952946982394548
+Hausa+Kanuri+Swahili,Kanuri,ʃetan,Arabic,Swahili,ʃetani,Arabic,demon,0.9996353935210922
+Hausa+Kanuri+Swahili,Kanuri,magasu,Hausa,Swahili,patasi,Hindi-Urdu,chisel,0.8494109013050222
+Hausa+Kanuri+Swahili,Kanuri,bɨrbɨr,not a loan,Swahili,vuⁿbi,not a loan,dust,0.7255764329388009
+Hausa+Kanuri+Swahili,Kanuri,rade,Arabic,Swahili,raɗi,Arabic,bolt of lightning,0.9879223172978986
+Hausa+Kanuri+Swahili,Kanuri,surokura,not a loan,Swahili,uroho,not a loan,greedy,0.7290921689642361
+Hausa+Kanuri+Swahili,Kanuri,salitɨ,Arabic,Swahili,sali,Arabic,to pray,0.9422197304059219
+Hausa+Kanuri+Swahili,Kanuri,abattɨ,Arabic,Swahili,aɓuɗu,Arabic,to worship,0.8527579145124186
+Hausa+Kanuri+Swahili,Kanuri,magasu,Hausa,Swahili,mkasi,Arabic,scissors or shears,0.9686930850826203
+Hausa+Kanuri+Swahili,Kanuri,musuwar,not a loan,Swahili,msumari,Arabic,nail,0.9899604938801667
+Hausa+Kanuri+Swahili,Kanuri,nur,Arabic,Swahili,nuru,Arabic,light,0.9481121139051637
+Hausa+Kanuri+Swahili,Kanuri,kasuwu,Arabic,Swahili,soko,Arabic,market,0.7946791059465922
+Hausa+Kanuri+Swahili,Kanuri,bahar,Arabic,Swahili,ɓahari,Arabic,ocean,0.9990984623344923
+Hausa+Kanuri+Swahili,Kanuri,sum,not a loan,Swahili,sumu,Arabic,poison,0.9925066882340802
+Hausa+Kanuri+Swahili,Kanuri,adin,Hausa,Swahili,ɗini,Arabic,religion,0.9907340568619365
+Hausa+Kanuri+Swahili,Kanuri,fufu,not a loan,Swahili,mapafu,not a loan,lung,0.8755025529695406
+Hausa+Kanuri+Swahili,Kanuri,tʃidija,not a loan,Swahili,tʃini,not a loan,bottom,0.9067563895026922
+Hausa+Kanuri+Swahili,Kanuri,tʃidijan,not a loan,Swahili,tʃinitʃini,not a loan,low,0.9511765404202345
+Hausa+Kanuri+Swahili,Kanuri,fi,not a loan,Swahili,pi,not a loan,which?,0.7624113748378717
+Hausa+Kanuri+Swahili,Kanuri,fadʒar,Arabic,Swahili,alfadʒiri,Arabic,dawn,0.9617259286540939
+Hausa+Kanuri+Swahili,Kanuri,marandʒibe,not a loan,Swahili,merikeɓu,Arabic,ship,0.9890186387101736
+Hausa+Kanuri+Swahili,Kanuri,algalam,Arabic,Swahili,kalamu,Arabic,pen,0.974607353475334
+Hausa+Kanuri+Swahili,Kanuri,timbi,Hausa,Swahili,tuⁿbo,not a loan,stomach,0.7637962501718545
+Hausa+Kanuri+Swahili,Kanuri,suwur,Arabic,Swahili,sukari,Arabic,sugar,0.9857166607051204
+Hausa+Kanuri+Swahili,Kanuri,ʃair,Arabic,Swahili,ʃajiri,Arabic,barley,0.994278527202116
+Hausa+Kanuri+Swahili,Kanuri,kitawu,Arabic,Swahili,kitaɓu,Arabic,book,0.9998141482707822
+Hausa+Kanuri+Swahili,Kanuri,duɲa,Arabic,Swahili,ɗunia,Arabic,world,0.7359913027019894
+Hausa+Kanuri+Swahili,Kanuri,tawa,Hausa,Swahili,tuⁿbaku,Arabic,tobacco,0.7684518234583472
+Hausa+Kanuri+Swahili,Kanuri,zahir,Arabic,Swahili,ðahiri,Arabic,clear,0.8681099798230711
+Hausa+Kanuri+Archi,Hausa,gunki,not a loan,Kanuri,gunki,Hausa,statue,0.9989746398544296
+Hausa+Kanuri+Archi,Hausa,kʷaɗo,not a loan,Kanuri,kokko,not a loan,latch or door-bolt,0.9082993149742015
+Hausa+Kanuri+Archi,Hausa,ganima,Arabic,Kanuri,ganima,Arabic,booty,0.9987268901531953
+Hausa+Kanuri+Archi,Hausa,jihama,not a loan,Kanuri,hamma,Arabic,to yawn,0.8978799291944459
+Hausa+Kanuri+Archi,Hausa,malami,Kanuri,Kanuri,malɨm,Arabic,teacher,0.980548798220279
+Hausa+Kanuri+Archi,Hausa,sulke,Kanuri,Kanuri,sulwe,Arabic,armour,0.998328120873186
+Hausa+Kanuri+Archi,Hausa,ʃariʔaa,Arabic,Kanuri,ʃara,Arabic,law,0.9221561279594993
+Hausa+Kanuri+Archi,Hausa,ɗankasuwa,not a loan,Kanuri,kasuwuma,not a loan,merchant,0.8172573221283892
+Hausa+Kanuri+Archi,Hausa,naasiri,Arabic,Kanuri,asir,Arabic,secret,0.9791413754775906
+Hausa+Kanuri+Archi,Hausa,albaʃi,Arabic,Kanuri,alwusur,Arabic,wages,0.9887103255879001
+Hausa+Kanuri+Archi,Hausa,loɸi,Unidentified,Kanuri,lofi,not a loan,pipe,0.9990546688842228
+Hausa+Kanuri+Archi,Hausa,lemo,Arabic,Kanuri,lemun,Arabic,citrus fruit,0.996595191933735
+Hausa+Kanuri+Archi,Hausa,ʃaida,Arabic,Kanuri,ʃadama,not a loan,witness,0.8352548589610458
+Hausa+Kanuri+Archi,Hausa,hidʒabi,Arabic,Kanuri,hidʒap,Arabic,veil,0.9993916165981378
+Hausa+Kanuri+Archi,Hausa,zaituuni,Arabic,Kanuri,zaitun,Arabic,olive,0.9997378229211625
+Hausa+Kanuri+Archi,Hausa,ɓarawo,not a loan,Kanuri,barwu,not a loan,thief,0.9842879910040385
+Hausa+Kanuri+Archi,Hausa,unguluu,not a loan,Kanuri,ngɨrmu,not a loan,vulture,0.8014009065286491
+Hausa+Kanuri+Archi,Hausa,ʃi,not a loan,Kanuri,ʃi,not a loan,he,0.7977733166620168
+Hausa+Kanuri+Archi,Hausa,azakari,Arabic,Kanuri,zakar,Arabic,penis,0.9840182524284574
+Hausa+Kanuri+Archi,Hausa,ɸiɸike,not a loan,Kanuri,fefeto,not a loan,wing,0.8988478436684209
+Hausa+Kanuri+Archi,Hausa,ina,Kanuri,Kanuri,jinna,not a loan,aunt,0.9400396350518444
+Hausa+Kanuri+Archi,Hausa,siɸiri,Arabic,Kanuri,sɨfɨri,Hausa,zero,0.9995473066680196
+Hausa+Kanuri+Archi,Hausa,munaɸuntʃi,not a loan,Kanuri,nɨmmɨnafuk,Arabic,deceit,0.7314337217045532
+Hausa+Kanuri+Archi,Hausa,ʃiruu,not a loan,Kanuri,sɨriu,Hausa,quiet,0.7924793398746007
+Hausa+Kanuri+Archi,Hausa,mailaima,Kanuri,Kanuri,laima,Arabic,tent,0.9835620612772064
+Hausa+Kanuri+Archi,Hausa,alade,Yoruba,Kanuri,alade,Hausa,pig,0.9972914481944448
+Hausa+Kanuri+Archi,Hausa,gaduu,not a loan,Kanuri,godu,not a loan,boar,0.9779995038658411
+Hausa+Kanuri+Archi,Hausa,zinarija,Kanuri,Kanuri,dinar,Arabic,gold,0.9910081677154868
+Hausa+Kanuri+Archi,Hausa,taga,Kanuri,Kanuri,takka,Arabic,window,0.926657959626559
+Hausa+Kanuri+Archi,Hausa,kaka,not a loan,Kanuri,kaka,not a loan,grandfather,0.9745437285863974
+Hausa+Kanuri+Archi,Hausa,masoro,not a loan,Kanuri,mosoro,Hausa,pepper,0.9997378229211625
+Hausa+Kanuri+Archi,Hausa,birni,Kanuri,Kanuri,bɨrɲi,not a loan,town,0.997930374980169
+Hausa+Kanuri+Archi,Hausa,kore,not a loan,Kanuri,kɨli,not a loan,green,0.8283183794803081
+Hausa+Kanuri+Archi,Hausa,ɽake,Yoruba,Kanuri,reke,Hausa,sugar cane,0.9767099827449939
+Hausa+Kanuri+Archi,Hausa,kʷaranga,not a loan,Kanuri,kuraŋa,not a loan,ladder,0.9545834407658814
+Hausa+Kanuri+Archi,Hausa,mako,Kanuri,Kanuri,mage,not a loan,week,0.8802803942295739
+Hausa+Kanuri+Archi,Hausa,baha,Arabic,Kanuri,bahar,Arabic,sea,0.9906689799956899
+Hausa+Kanuri+Archi,Hausa,kaka,not a loan,Kanuri,kaka,not a loan,grandmother,0.9721635059826723
+Hausa+Kanuri+Archi,Hausa,aska,not a loan,Kanuri,aska,Hausa,razor,0.9934345764431158
+Hausa+Kanuri+Archi,Hausa,bukuruu,Kanuri,Kanuri,buwur,not a loan,bowl,0.9975957428344102
+Hausa+Kanuri+Archi,Hausa,kʷando,not a loan,Kanuri,kɨndai,not a loan,basket,0.9190971054956927
+Hausa+Kanuri+Archi,Hausa,ɸarko,not a loan,Kanuri,burwo,not a loan,beginning,0.865042177343192
+Hausa+Kanuri+Archi,Hausa,ɸuska,not a loan,Kanuri,fɨska,not a loan,face,0.9950016754509065
+Hausa+Kanuri+Archi,Hausa,ɽago,not a loan,Kanuri,lage,not a loan,lazy,0.8506060540595554
+Hausa+Kanuri+Archi,Hausa,sama,Arabic,Kanuri,sami,Arabic,heaven,0.8706308831158498
+Hausa+Kanuri+Archi,Hausa,bindiga,Kanuri,Kanuri,bunduge,Arabic,gun,0.9996279569667552
+Hausa+Kanuri+Archi,Hausa,tʃukuu,not a loan,Kanuri,tʃuku,not a loan,cheese,0.9997378229211625
+Hausa+Kanuri+Archi,Hausa,dankali,Arabic,Kanuri,daŋali,Hausa,sweet potato,0.9966835605009279
+Hausa+Kanuri+Archi,Hausa,kʷaɗo,not a loan,Kanuri,kokko,not a loan,lock,0.9170718325794726
+Hausa+Kanuri+Archi,Hausa,kalma,Arabic,Kanuri,kalima,Arabic,word,0.9826161805407259
+Hausa+Kanuri+Archi,Hausa,toɸi,not a loan,Kanuri,dantobi,Hausa,skirt,0.939753205526789
+Hausa+Kanuri+Archi,Hausa,ɸatari,Kanuri,Kanuri,fatali,not a loan,skirt,0.9994628319361668
+Hausa+Kanuri+Archi,Hausa,ɽago,not a loan,Kanuri,lage,not a loan,weak,0.8268492010544409
+Hausa+Kanuri+Archi,Hausa,dabara,Arabic,Kanuri,dawari,Hausa,idea,0.9939551723354507
+Hausa+Kanuri+Archi,Hausa,karuwa,Kanuri,Kanuri,karua,not a loan,prostitute,0.9658409047601515
+Hausa+Kanuri+Archi,Hausa,launi,Arabic,Kanuri,lannu,Arabic,colour/color,0.9681948860272593
+Hausa+Kanuri+Archi,Hausa,bajana,Arabic,Kanuri,bajentɨ,Arabic,to explain,0.8871771897758863
+Hausa+Kanuri+Archi,Hausa,sarka,not a loan,Kanuri,salga,not a loan,chain,0.9955821704992646
+Hausa+Kanuri+Archi,Hausa,alharini,Arabic,Kanuri,haril,Arabic,silk,0.9305202154193374
+Hausa+Kanuri+Archi,Hausa,abada,Arabic,Kanuri,abada,Arabic,never,0.9953284973081181
+Hausa+Kanuri+Archi,Hausa,rubuuta,Kanuri,Kanuri,ruwutɨ,Berber,to write,0.9970882070986485
+Hausa+Kanuri+Archi,Hausa,kulum,Arabic,Kanuri,kullum,Hausa,always,0.9981532331511588
+Hausa+Kanuri+Archi,Hausa,danga,not a loan,Kanuri,daŋa,not a loan,fence,0.8871835667530007
+Hausa+Kanuri+Archi,Hausa,zana,not a loan,Kanuri,daŋa,not a loan,fence,0.9229711241106674
+Hausa+Kanuri+Archi,Hausa,dʒumaʔa,Arabic,Kanuri,dʒumma,Arabic,Friday,0.9936483567883764
+Hausa+Kanuri+Archi,Hausa,alhamis,Arabic,Kanuri,lamise,Arabic,Thursday,0.9824039330307867
+Hausa+Kanuri+Archi,Hausa,laraba,Arabic,Kanuri,larawa,Arabic,Wednesday,0.9986038784205874
+Hausa+Kanuri+Archi,Hausa,talata,Arabic,Kanuri,talagɨ,Arabic,Tuesday,0.9339362547278899
+Hausa+Kanuri+Archi,Hausa,litinin,Arabic,Kanuri,litilin,Arabic,Monday,0.9994246240050733
+Hausa+Kanuri+Archi,Hausa,subdi,Kanuri,Kanuri,sɨbde,Arabic,Saturday,0.9997003542200981
+Hausa+Kanuri+Archi,Hausa,sama,Arabic,Kanuri,sami,Arabic,sky,0.9080667977624447
+Hausa+Kanuri+Archi,Hausa,kabari,Arabic,Kanuri,kawuri,Hausa,grave,0.9928844796991806
+Hausa+Kanuri+Archi,Hausa,sakʼa,not a loan,Kanuri,saga,not a loan,loom,0.8380370093345492
+Hausa+Kanuri+Archi,Hausa,dubuu,not a loan,Kanuri,duwu,not a loan,a thousand,0.9976938940015561
+Hausa+Kanuri+Archi,Hausa,gora,not a loan,Kanuri,gora,Hausa,bamboo,0.9960301265757923
+Hausa+Kanuri+Archi,Hausa,karanta,Kanuri,Kanuri,kɨratɨ,Arabic,to study,0.9101774126454396
+Hausa+Kanuri+Archi,Hausa,ijali,Arabic,Kanuri,jal,Arabic,family,0.9082815177187011
+Hausa+Kanuri+Archi,Hausa,gunki,not a loan,Kanuri,gunki,Hausa,idol,0.9985104365876131
+Hausa+Kanuri+Archi,Hausa,zarto,Kanuri,Kanuri,darto,not a loan,saw,0.9982012718978865
+Hausa+Kanuri+Archi,Hausa,kʷalekʷale,Voltaic,Kanuri,kolekole,not a loan,canoe,0.9994757501577174
+Hausa+Kanuri+Archi,Hausa,maɸitʃi,not a loan,Kanuri,ambɨti,not a loan,fan,0.7894769114388295
+Hausa+Kanuri+Archi,Hausa,ʃaiɗan,Arabic,Kanuri,ʃetan,Arabic,demon,0.9678683080877183
+Hausa+Kanuri+Archi,Hausa,babani,Kanuri,Kanuri,bawagana,not a loan,father's brother,0.8383626967506379
+Hausa+Kanuri+Archi,Hausa,araduu,Arabic,Kanuri,rade,Arabic,bolt of lightning,0.7586036799193724
+Hausa+Kanuri+Archi,Hausa,turba,not a loan,Kanuri,turwo,not a loan,path,0.9946407293473618
+Hausa+Kanuri+Archi,Hausa,ɸilaɸili,not a loan,Kanuri,fɨlaifɨlai,not a loan,paddle,0.9972268996472827
+Hausa+Kanuri+Archi,Hausa,ubakinta,Kanuri,Kanuri,awatʃinta,not a loan,stepfather,0.9590619211517234
+Hausa+Kanuri+Archi,Hausa,ɸure,not a loan,Kanuri,fɨle,Hausa,flower,0.9614267563249129
+Hausa+Kanuri+Archi,Hausa,baba,Kanuri,Kanuri,bawa,not a loan,father's sister,0.9709880729540374
+Hausa+Kanuri+Archi,Hausa,babani,Kanuri,Kanuri,bawa,not a loan,father's sister,0.8223031121960132
+Hausa+Kanuri+Archi,Hausa,ina,Kanuri,Kanuri,jinna,not a loan,mother's sister,0.8844992060241509
+Hausa+Kanuri+Archi,Hausa,kʼuluu,not a loan,Kanuri,kunu,not a loan,dough,0.8076250900912787
+Hausa+Kanuri+Archi,Hausa,basila,Unidentified,Kanuri,masilla,Arabic,awl,0.9968929365856095
+Hausa+Kanuri+Archi,Hausa,kiliʃi,Kanuri,Kanuri,kɨlɨsɨ,not a loan,rug,0.9991480461443882
+Hausa+Kanuri+Archi,Hausa,kakani,not a loan,Kanuri,kaka,not a loan,grandparents,0.7131574571638275
+Hausa+Kanuri+Archi,Hausa,alah,Arabic,Kanuri,ala,Arabic,god,0.7889108805648288
+Hausa+Kanuri+Archi,Hausa,zaure,not a loan,Kanuri,dʒaure,not a loan,meeting house,0.9761285122807781
+Hausa+Kanuri+Archi,Hausa,kʷaɗo,not a loan,Kanuri,kokko,not a loan,padlock,0.8987140398980074
+Hausa+Kanuri+Archi,Hausa,kutuɸo,Kanuri,Kanuri,kɨtɨfo,not a loan,to pound,0.998010035381654
+Hausa+Kanuri+Archi,Hausa,almakaʃi,Arabic,Kanuri,magasu,Hausa,scissors or shears,0.9128526391818311
+Hausa+Kanuri+Archi,Hausa,dunduu,not a loan,Kanuri,dundu,not a loan,yam,0.999497812020634
+Hausa+Kanuri+Archi,Hausa,kʷaɗo,not a loan,Kanuri,kokko,not a loan,frog,0.7738382874325574
+Hausa+Kanuri+Archi,Hausa,tabat,Arabic,Kanuri,tawat,Arabic,certain,0.9968668183553241
+Hausa+Kanuri+Archi,Hausa,dankalinnasara,not a loan,Kanuri,daŋalinasara,not a loan,potato,0.9995182175969258
+Hausa+Kanuri+Archi,Hausa,likita,English (West African Coastal),Kanuri,lita,Hausa,physician,0.8914607552293717
+Hausa+Kanuri+Archi,Hausa,daba,Kanuri,Kanuri,dabba,Arabic,animal,0.997034774584477
+Hausa+Kanuri+Archi,Hausa,darma,not a loan,Kanuri,dalma,Hausa,lead,0.9969772297419384
+Hausa+Kanuri+Archi,Hausa,kʼadangare,not a loan,Kanuri,gadaŋare,not a loan,lizard,0.9984252845129392
+Hausa+Kanuri+Archi,Hausa,kasuwa,Kanuri,Kanuri,kasuwu,Arabic,market,0.9992605964765018
+Hausa+Kanuri+Archi,Hausa,baha,Arabic,Kanuri,bahar,Arabic,ocean,0.9910688548790556
+Hausa+Kanuri+Archi,Hausa,takarda,Tamasheq,Kanuri,kakkade,Arabic,paper,0.9821869440745807
+Hausa+Kanuri+Archi,Hausa,adini,Arabic,Kanuri,adin,Hausa,religion,0.9969011823750944
+Hausa+Kanuri+Archi,Hausa,makaranta,not a loan,Kanuri,makarandi,Hausa,school,0.9997378229211625
+Hausa+Kanuri+Archi,Hausa,huuhuu,not a loan,Kanuri,fufu,not a loan,lung,0.9836522058495335
+Hausa+Kanuri+Archi,Hausa,jiwalkʼija,not a loan,Kanuri,jiwalto,not a loan,to shine,0.989723794987377
+Hausa+Kanuri+Archi,Hausa,bija,not a loan,Kanuri,bijatɨ,Hausa,to pay,0.9666964804195709
+Hausa+Kanuri+Archi,Hausa,karanta,Kanuri,Kanuri,kɨratɨ,Arabic,to read,0.8990859301967479
+Hausa+Kanuri+Archi,Hausa,alɸidʒir,Arabic,Kanuri,fadʒar,Arabic,dawn,0.7171583528601814
+Hausa+Kanuri+Archi,Hausa,abu,not a loan,Kanuri,awo,Hausa,thing,0.7590685467662691
+Hausa+Kanuri+Archi,Hausa,nasara,Arabic,Kanuri,kɨnasar,Arabic,victory,0.8989838287525358
+Hausa+Kanuri+Archi,Hausa,dʒamaʔaa,Arabic,Kanuri,dʒama,Arabic,people,0.9827808251990843
+Hausa+Kanuri+Archi,Hausa,alkʼalami,Arabic,Kanuri,algalam,Arabic,pen,0.9995451147965573
+Hausa+Kanuri+Archi,Hausa,bargo,Tubu,Kanuri,borko,not a loan,blanket,0.9971239233698177
+Hausa+Kanuri+Archi,Hausa,tumbi,not a loan,Kanuri,timbi,Hausa,stomach,0.9988497068111597
+Hausa+Kanuri+Archi,Hausa,tautau,Kanuri,Kanuri,tautau,not a loan,spider,0.9988595349561749
+Hausa+Kanuri+Archi,Hausa,sakani,Arabic,Kanuri,sakkan,Arabic,kettle,0.9988290316498126
+Hausa+Kanuri+Archi,Hausa,dalili,Arabic,Kanuri,dalil,Arabic,cause,0.999120723659855
+Hausa+Kanuri+Archi,Hausa,alkʼali,Arabic,Kanuri,lɨgali,Arabic,judge,0.9326052784238228
+Hausa+Kanuri+Archi,Hausa,sukari,Arabic,Kanuri,suwur,Arabic,sugar,0.9674584952737549
+Hausa+Kanuri+Archi,Hausa,ajaba,Nupe,Kanuri,ajawa,Hausa,banana,0.9954063874826645
+Hausa+Kanuri+Archi,Hausa,haradʒi,Arabic,Kanuri,aradʒi,Arabic,tax,0.9960571158806827
+Hausa+Kanuri+Archi,Hausa,aku,Kanuri,Kanuri,aku,Arabic,parrot,0.9798556906917876
+Hausa+Kanuri+Archi,Hausa,lokatʃi,Kanuri,Kanuri,loktu,Arabic,time,0.9562477173142576
+Hausa+Kanuri+Archi,Hausa,ganga,not a loan,Kanuri,gaŋa,not a loan,drum,0.7910186791371403
+Hausa+Kanuri+Archi,Hausa,barkono,Mande,Kanuri,barwuno,Hausa,chili pepper,0.9993938628700333
+Hausa+Kanuri+Archi,Hausa,inabi,Arabic,Kanuri,jinabi,Arabic,grape,0.9987934945856456
+Hausa+Kanuri+Archi,Hausa,ʃinkaɸa,Unidentified,Kanuri,ʃankawa,Unidentified,rice,0.9978434847415029
+Hausa+Kanuri+Archi,Hausa,ʃaʔir,Arabic,Kanuri,ʃair,Arabic,barley,0.9957313644461104
+Hausa+Kanuri+Archi,Hausa,garuu,Kanuri,Kanuri,garu,not a loan,wall,0.9923042669682466
+Hausa+Kanuri+Archi,Hausa,taba,Arabic,Kanuri,tawa,Hausa,tobacco,0.9926578725953835
+Hausa+Kanuri+Archi,Hausa,bebe,not a loan,Kanuri,bebe,not a loan,deaf,0.9984882725099732
+Hausa+Kanuri+Archi,Hausa,ʃaka,Arabic,Archi,tʃak,not a loan,doubt,0.7140947143126078
+Hausa+Kanuri+Archi,Hausa,sani,not a loan,Archi,sini,not a loan,to know,0.9336366010633714
+Hausa+Kanuri+Archi,Hausa,maraitʃe,not a loan,Archi,margətʃʼem,"loan, source not given",evening,0.9939944406056421
+Hausa+Kanuri+Archi,Hausa,talata,Arabic,Archi,dalatutiq,Arabic,Tuesday,0.8329038152140589
+Hausa+Kanuri+Archi,Hausa,dʒaki,Tamasheq,Archi,dogi,not a loan,donkey,0.8675683054588658
+Hausa+Kanuri+Archi,Hausa,komi,not a loan,Archi,qʼomo,not a loan,trough,0.9467315804794247
+Hausa+Kanuri+Archi,Hausa,baba,Kanuri,Archi,baba,not a loan,father's sister,0.9936960802266313
+Hausa+Kanuri+Archi,Hausa,babani,Kanuri,Archi,baba,not a loan,father's sister,0.9670964740905557
+Hausa+Kanuri+Archi,Hausa,kʷano,Yoruba,Archi,qʷan,not a loan,pan,0.8247422781172096
+Hausa+Kanuri+Archi,Hausa,alah,Arabic,Archi,allah,Avar,god,0.9837979014711138
+Hausa+Kanuri+Archi,Hausa,taruu,not a loan,Archi,tol,not a loan,fishnet,0.8148514243689606
+Hausa+Kanuri+Archi,Hausa,adini,Arabic,Archi,din,Arabic,religion,0.9822826989857628
+Hausa+Kanuri+Archi,Hausa,sabuli,Kanuri,Archi,supun,Kumyk,soap,0.9623890670880985
+Hausa+Kanuri+Archi,Hausa,sukari,Arabic,Archi,tʃekar,Persian,sugar,0.9389024582977853
+Hausa+Kanuri+Archi,Hausa,zina,Arabic,Archi,zina,Arabic,adultery,0.994374764534575
+Hausa+Kanuri+Archi,Hausa,duunija,Arabic,Archi,dunil,Arabic,world,0.8804089766814551
+Hausa+Kanuri+Archi,Kanuri,lannu,Arabic,Archi,rang,"loan, source not given",colour/color,0.8201405578133151
+Hausa+Kanuri+Archi,Kanuri,ada,Arabic,Archi,ʕadat,Arabic,custom,0.7133323755177743
+Hausa+Kanuri+Archi,Kanuri,bawa,not a loan,Archi,baba,not a loan,father's sister,0.9729810230060119
+Hausa+Kanuri+Archi,Kanuri,ala,Arabic,Archi,allah,Avar,god,0.8005607945050163
+Hausa+Kanuri+Archi,Kanuri,kore,not a loan,Archi,χara,not a loan,tree trunk,0.7179719233567622
+Hausa+Kanuri+Archi,Kanuri,adin,Hausa,Archi,din,Arabic,religion,0.9934193028503524
+Hausa+Kanuri+Archi,Kanuri,ʃila,not a loan,Archi,ʃʷitʼəla,not a loan,flute,0.8367290954708704
+Hausa+Kanuri+Archi,Kanuri,sakkan,Arabic,Archi,tʃejdan,Kumyk,kettle,0.8104854392429788
+Hausa+Swahili+Archi,Hausa,malami,Kanuri,Swahili,mwalimu,Arabic,teacher,0.9116739583900012
+Hausa+Swahili+Archi,Hausa,ʃaʔiri,Arabic,Swahili,mʃairi,not a loan,poet,0.9891549554710684
+Hausa+Swahili+Archi,Hausa,ʃariʔaa,Arabic,Swahili,ʃeria,Arabic,law,0.9917017065647112
+Hausa+Swahili+Archi,Hausa,naasiri,Arabic,Swahili,siri,Arabic,secret,0.9653237703272769
+Hausa+Swahili+Archi,Hausa,lemo,Arabic,Swahili,limau,Portuguese,citrus fruit,0.9349772364230075
+Hausa+Swahili+Archi,Hausa,ʃaida,Arabic,Swahili,ʃahiɗi,Arabic,witness,0.9280143076995272
+Hausa+Swahili+Archi,Hausa,zaituuni,Arabic,Swahili,zeituni,Arabic,olive,0.9993525180330641
+Hausa+Swahili+Archi,Hausa,siɸiri,Arabic,Swahili,sifuri,Arabic,zero,0.9993525180330641
+Hausa+Swahili+Archi,Hausa,ʃaka,Arabic,Swahili,ʃaka,Arabic,doubt,0.9899720757345583
+Hausa+Swahili+Archi,Hausa,biri,not a loan,Swahili,tuⁿbili,not a loan,monkey,0.8878580354938305
+Hausa+Swahili+Archi,Hausa,ɸasa,not a loan,Swahili,pasua,not a loan,to split,0.9447917558505795
+Hausa+Swahili+Archi,Hausa,baha,Arabic,Swahili,ɓahari,Arabic,sea,0.9290653189147267
+Hausa+Swahili+Archi,Hausa,bindiga,Kanuri,Swahili,ɓuⁿduki,Arabic,gun,0.7646483790355416
+Hausa+Swahili+Archi,Hausa,alharini,Arabic,Swahili,hariri,Arabic,silk,0.7590846632135748
+Hausa+Swahili+Archi,Hausa,abada,Arabic,Swahili,aɓaɗani,Arabic,never,0.9626060929963332
+Hausa+Swahili+Archi,Hausa,dʒumaʔa,Arabic,Swahili,idʒuma,Arabic,Friday,0.9356743088756111
+Hausa+Swahili+Archi,Hausa,alhamis,Arabic,Swahili,alhamisi,Arabic,Thursday,0.9987933561539653
+Hausa+Swahili+Archi,Hausa,ʃida,not a loan,Swahili,sita,Arabic,six,0.7781636319998949
+Hausa+Swahili+Archi,Hausa,aʃirin,Arabic,Swahili,iʃirini,Arabic,twenty,0.9933270073366797
+Hausa+Swahili+Archi,Hausa,kabari,Arabic,Swahili,kaɓuri,Arabic,grave,0.9976168193824304
+Hausa+Swahili+Archi,Hausa,haɗari,Arabic,Swahili,hatari,Arabic,danger,0.9790008314707196
+Hausa+Swahili+Archi,Hausa,dʒaraba,Arabic,Swahili,dʒariɓu,Arabic,to try,0.9949162453559943
+Hausa+Swahili+Archi,Hausa,tuhumta,Arabic,Swahili,tuhumu,Arabic,to suspect,0.9764873082407645
+Hausa+Swahili+Archi,Hausa,ʃaiɗan,Arabic,Swahili,ʃetani,Arabic,demon,0.7564311384365426
+Hausa+Swahili+Archi,Hausa,babani,Kanuri,Swahili,ɓaɓa,not a loan,father's brother,0.9244016366855103
+Hausa+Swahili+Archi,Hausa,araduu,Arabic,Swahili,raɗi,Arabic,bolt of lightning,0.7754888087029913
+Hausa+Swahili+Archi,Hausa,tauna,not a loan,Swahili,tafuna,not a loan,to chew,0.7773317521199268
+Hausa+Swahili+Archi,Hausa,almakaʃi,Arabic,Swahili,mkasi,Arabic,scissors or shears,0.8839034841480001
+Hausa+Swahili+Archi,Hausa,ɸiɸita,not a loan,Swahili,pepea,not a loan,to fan,0.8400715290767675
+Hausa+Swahili+Archi,Hausa,baha,Arabic,Swahili,ɓahari,Arabic,ocean,0.9302540647670785
+Hausa+Swahili+Archi,Hausa,adini,Arabic,Swahili,ɗini,Arabic,religion,0.9954429586628833
+Hausa+Swahili+Archi,Hausa,tadʒiri,Arabic,Swahili,tadʒiri,Arabic,rich,0.9974420349732199
+Hausa+Swahili+Archi,Hausa,alɸidʒir,Arabic,Swahili,alfadʒiri,Arabic,dawn,0.9964563866256695
+Hausa+Swahili+Archi,Hausa,alɸidʒir,Arabic,Swahili,weupewaalfadʒiri,not a loan,dawn,0.801912123838538
+Hausa+Swahili+Archi,Hausa,sabuli,Kanuri,Swahili,saɓuni,Arabic,soap,0.9993514824333863
+Hausa+Swahili+Archi,Hausa,alkʼalami,Arabic,Swahili,kalamu,Arabic,pen,0.9876028608904314
+Hausa+Swahili+Archi,Hausa,tumbi,not a loan,Swahili,tuⁿbo,not a loan,stomach,0.7225814677745185
+Hausa+Swahili+Archi,Hausa,sukari,Arabic,Swahili,sukari,Arabic,sugar,0.9993525180330641
+Hausa+Swahili+Archi,Hausa,wutandʒahanama,not a loan,Swahili,dʒahanamu,Arabic,hell,0.9849093701352551
+Hausa+Swahili+Archi,Hausa,zina,Arabic,Swahili,zina,Arabic,adultery,0.9888056978622821
+Hausa+Swahili+Archi,Hausa,ʃaʔir,Arabic,Swahili,ʃajiri,Arabic,barley,0.9389602943429426
+Hausa+Swahili+Archi,Hausa,litaɸi,Arabic,Swahili,kitaɓu,Arabic,book,0.7886537091910806
+Hausa+Swahili+Archi,Hausa,duunija,Arabic,Swahili,ɗunia,Arabic,world,0.9877857973653168
+Hausa+Swahili+Archi,Hausa,sani,not a loan,Archi,sini,not a loan,to know,0.8719243638811766
+Hausa+Swahili+Archi,Hausa,maraitʃe,not a loan,Archi,margətʃʼem,"loan, source not given",evening,0.9877250508417986
+Hausa+Swahili+Archi,Hausa,dʒaki,Tamasheq,Archi,dogi,not a loan,donkey,0.7261489817248372
+Hausa+Swahili+Archi,Hausa,komi,not a loan,Archi,qʼomo,not a loan,trough,0.8869437135984205
+Hausa+Swahili+Archi,Hausa,baba,Kanuri,Archi,baba,not a loan,father's sister,0.9867173436752659
+Hausa+Swahili+Archi,Hausa,babani,Kanuri,Archi,baba,not a loan,father's sister,0.932666080602146
+Hausa+Swahili+Archi,Hausa,alah,Arabic,Archi,allah,Avar,god,0.9669616538390333
+Hausa+Swahili+Archi,Hausa,adini,Arabic,Archi,din,Arabic,religion,0.959797249193568
+Hausa+Swahili+Archi,Hausa,sabuli,Kanuri,Archi,supun,Kumyk,soap,0.911948990192222
+Hausa+Swahili+Archi,Hausa,sukari,Arabic,Archi,tʃekar,Persian,sugar,0.8614974894884152
+Hausa+Swahili+Archi,Hausa,zina,Arabic,Archi,zina,Arabic,adultery,0.988297204471319
+Hausa+Swahili+Archi,Hausa,duunija,Arabic,Archi,dunil,Arabic,world,0.7765485175102226
+Hausa+Swahili+Archi,Swahili,kiɓeriti,Arabic,Archi,pilti,Persian,match,0.8878798814494056
+Hausa+Swahili+Archi,Swahili,kanisa,Arabic,Archi,kilisa,Avar,church,0.9884330551364755
+Hausa+Swahili+Archi,Swahili,tasa,Arabic,Archi,tʼas,Persian,bowl,0.9709767246859687
+Hausa+Swahili+Archi,Swahili,kahaɓa,Arabic,Archi,q’ˤahba,Arabic,prostitute,0.9838823178430861
+Hausa+Swahili+Archi,Swahili,raⁿgi,Hindi-Urdu,Archi,rang,"loan, source not given",colour/color,0.7941848866655564
+Hausa+Swahili+Archi,Swahili,maskini,Arabic,Archi,misgin,Arabic,poor,0.9861204217873811
+Hausa+Swahili+Archi,Swahili,hewa,Arabic,Archi,hawa,"loan, source not given",air,0.9540329843148279
+Hausa+Swahili+Archi,Swahili,ɗini,Arabic,Archi,din,Arabic,religion,0.9853273328769381
+Hausa+Swahili+Archi,Swahili,ɗuka,Arabic,Archi,tukan,Arabic,shop/store,0.8761746556053074
+Hausa+Swahili+Archi,Swahili,saɓuni,Arabic,Archi,supun,Kumyk,soap,0.9927824817944636
+Hausa+Swahili+Archi,Swahili,roho,Arabic,Archi,ruħ,Avar,soul or spirit,0.7851254994376674
+Hausa+Swahili+Archi,Swahili,kasisi,Arabic,Archi,kiʃiʃ,Avar,priest,0.9862436393349827
+Hausa+Swahili+Archi,Swahili,sukari,Arabic,Archi,tʃekar,Persian,sugar,0.8790292769455154
+Hausa+Swahili+Archi,Swahili,zina,Arabic,Archi,zina,Arabic,adultery,0.9873567482682565
+Hausa+Swahili+Archi,Swahili,ɗunia,Arabic,Archi,dunil,Arabic,world,0.8329340049402698
+Kanuri+Swahili+TarifiytBerber,Kanuri,malɨm,Arabic,Swahili,mwalimu,Arabic,teacher,0.935655867173071
+Kanuri+Swahili+TarifiytBerber,Kanuri,ʃara,Arabic,Swahili,ʃeria,Arabic,law,0.8859770162517887
+Kanuri+Swahili+TarifiytBerber,Kanuri,howum,Arabic,Swahili,hukumu,Arabic,judgment,0.9150536798332096
+Kanuri+Swahili+TarifiytBerber,Kanuri,asir,Arabic,Swahili,siri,Arabic,secret,0.786272985687764
+Kanuri+Swahili+TarifiytBerber,Kanuri,lemun,Arabic,Swahili,limau,Portuguese,citrus fruit,0.9018206194049206
+Kanuri+Swahili+TarifiytBerber,Kanuri,zaitun,Arabic,Swahili,zeituni,Arabic,olive,0.9991242187766997
+Kanuri+Swahili+TarifiytBerber,Kanuri,bawa,not a loan,Swahili,ɓaɓa,not a loan,father,0.937866381288874
+Kanuri+Swahili+TarifiytBerber,Kanuri,lorusa,Arabic,Swahili,arusi,Arabic,wedding,0.8544500519144942
+Kanuri+Swahili+TarifiytBerber,Kanuri,ʃame,Arabic,Swahili,mʃuma,Arabic,candle,0.8494586681226675
+Kanuri+Swahili+TarifiytBerber,Kanuri,dʒaawu,Arabic,Swahili,dʒiɓu,Arabic,to answer,0.8920121683511129
+Kanuri+Swahili+TarifiytBerber,Kanuri,sɨfɨri,Hausa,Swahili,sifuri,Arabic,zero,0.9992776701936101
+Kanuri+Swahili+TarifiytBerber,Kanuri,sa,Arabic,Swahili,sa,Arabic,hour,0.9260642645305905
+Kanuri+Swahili+TarifiytBerber,Kanuri,bahar,Arabic,Swahili,ɓahari,Arabic,sea,0.9951760414706773
+Kanuri+Swahili+TarifiytBerber,Kanuri,bunduge,Arabic,Swahili,ɓuⁿduki,Arabic,gun,0.9975753629288336
+Kanuri+Swahili+TarifiytBerber,Kanuri,maʃidi,Arabic,Swahili,msikiti,Arabic,mosque,0.7735390086151541
+Kanuri+Swahili+TarifiytBerber,Kanuri,kɨɲeri,not a loan,Swahili,kiɗiri,not a loan,squirrel,0.7340987751197762
+Kanuri+Swahili+TarifiytBerber,Kanuri,mija,Arabic,Swahili,mia,Arabic,a hundred,0.8620519072425382
+Kanuri+Swahili+TarifiytBerber,Kanuri,haril,Arabic,Swahili,hariri,Arabic,silk,0.9956437939322872
+Kanuri+Swahili+TarifiytBerber,Kanuri,abada,Arabic,Swahili,aɓaɗani,Arabic,never,0.9607198111168926
+Kanuri+Swahili+TarifiytBerber,Kanuri,dʒumma,Arabic,Swahili,idʒuma,Arabic,Friday,0.9833947286268825
+Kanuri+Swahili+TarifiytBerber,Kanuri,lamise,Arabic,Swahili,alhamisi,Arabic,Thursday,0.9924208717261641
+Kanuri+Swahili+TarifiytBerber,Kanuri,kɨmbɨlate,not a loan,Swahili,koⁿbelaⁿbeɠa,not a loan,shoulderblade,0.9777269935974757
+Kanuri+Swahili+TarifiytBerber,Kanuri,kawuri,Hausa,Swahili,kaɓuri,Arabic,grave,0.996996424708009
+Kanuri+Swahili+TarifiytBerber,Kanuri,bajil,Arabic,Swahili,ɓahili,Arabic,stingy,0.9839646819534679
+Kanuri+Swahili+TarifiytBerber,Kanuri,askɨr,Arabic,Swahili,askari,Arabic,soldier,0.9764381807703063
+Kanuri+Swahili+TarifiytBerber,Kanuri,ʃetan,Arabic,Swahili,ʃetani,Arabic,demon,0.9981923134725977
+Kanuri+Swahili+TarifiytBerber,Kanuri,rade,Arabic,Swahili,raɗi,Arabic,bolt of lightning,0.9509319902620716
+Kanuri+Swahili+TarifiytBerber,Kanuri,salitɨ,Arabic,Swahili,sali,Arabic,to pray,0.7549300388999338
+Kanuri+Swahili+TarifiytBerber,Kanuri,magasu,Hausa,Swahili,mkasi,Arabic,scissors or shears,0.8704894847900843
+Kanuri+Swahili+TarifiytBerber,Kanuri,musuwar,not a loan,Swahili,msumari,Arabic,nail,0.948721583820767
+Kanuri+Swahili+TarifiytBerber,Kanuri,nur,Arabic,Swahili,nuru,Arabic,light,0.8171473265219584
+Kanuri+Swahili+TarifiytBerber,Kanuri,bahar,Arabic,Swahili,ɓahari,Arabic,ocean,0.9956870369375093
+Kanuri+Swahili+TarifiytBerber,Kanuri,sum,not a loan,Swahili,sumu,Arabic,poison,0.9619560916174278
+Kanuri+Swahili+TarifiytBerber,Kanuri,adin,Hausa,Swahili,ɗini,Arabic,religion,0.9377672995360755
+Kanuri+Swahili+TarifiytBerber,Kanuri,tʃidijan,not a loan,Swahili,tʃinitʃini,not a loan,low,0.8265312114959411
+Kanuri+Swahili+TarifiytBerber,Kanuri,fadʒar,Arabic,Swahili,alfadʒiri,Arabic,dawn,0.8569614709258906
+Kanuri+Swahili+TarifiytBerber,Kanuri,marandʒibe,not a loan,Swahili,merikeɓu,Arabic,ship,0.9265589129781745
+Kanuri+Swahili+TarifiytBerber,Kanuri,algalam,Arabic,Swahili,kalamu,Arabic,pen,0.8297535824508115
+Kanuri+Swahili+TarifiytBerber,Kanuri,suwur,Arabic,Swahili,sukari,Arabic,sugar,0.897576483216526
+Kanuri+Swahili+TarifiytBerber,Kanuri,ʃair,Arabic,Swahili,ʃajiri,Arabic,barley,0.9746696218370333
+Kanuri+Swahili+TarifiytBerber,Kanuri,kitawu,Arabic,Swahili,kitaɓu,Arabic,book,0.9989666478022802
+Kanuri+Swahili+TarifiytBerber,Kanuri,malɨm,Arabic,TarifiytBerber,lmuʕəlim,Standard Arabic,teacher,0.9029722907690068
+Kanuri+Swahili+TarifiytBerber,Kanuri,lemun,Arabic,TarifiytBerber,laymun,Arabic (Moroccan),citrus fruit,0.9953983145382325
+Kanuri+Swahili+TarifiytBerber,Kanuri,dambaʃi,not a loan,TarifiytBerber,tˤaβəʃ,not a loan,bruise,0.7801128106236365
+Kanuri+Swahili+TarifiytBerber,Kanuri,zaitun,Arabic,TarifiytBerber,θazitunt,Arabic (Moroccan),olive,0.9760099236766151
+Kanuri+Swahili+TarifiytBerber,Kanuri,bawa,not a loan,TarifiytBerber,βaβa,not a loan,father,0.9607242495799795
+Kanuri+Swahili+TarifiytBerber,Kanuri,ʃawa,Malgwa,TarifiytBerber,ʃəwa,Arabic (Moroccan),beautiful,0.9580260704535686
+Kanuri+Swahili+TarifiytBerber,Kanuri,lamise,Arabic,TarifiytBerber,rəxmis,Arabic (Moroccan),Thursday,0.9256554568905326
+Kanuri+Swahili+TarifiytBerber,Kanuri,askɨr,Arabic,TarifiytBerber,aʕəskari,Arabic (Moroccan),soldier,0.8776331606706806
+Kanuri+Swahili+TarifiytBerber,Kanuri,sum,not a loan,TarifiytBerber,səm,Arabic (Moroccan),poison,0.8954116095863061
+Kanuri+Swahili+TarifiytBerber,Kanuri,taman,Arabic,TarifiytBerber,taman,Arabic (Moroccan),price,0.9960355219169676
+Kanuri+Swahili+TarifiytBerber,Kanuri,adin,Hausa,TarifiytBerber,din,Arabic (Moroccan),religion,0.9841534629097307
+Kanuri+Swahili+TarifiytBerber,Kanuri,kitawu,Arabic,TarifiytBerber,lkitaβ,Arabic (Moroccan),book,0.9906199689972409
+Kanuri+Swahili+TarifiytBerber,Kanuri,tawa,Hausa,TarifiytBerber,tˤaβa,Arabic (Moroccan),tobacco,0.9857105067838879
+Kanuri+Swahili+TarifiytBerber,Swahili,mwalimu,Arabic,TarifiytBerber,lmuʕəlim,Standard Arabic,teacher,0.9710244164989743
+Kanuri+Swahili+TarifiytBerber,Swahili,mʃairi,not a loan,TarifiytBerber,ʃaʕir,Standard Arabic,poet,0.9323096268604834
+Kanuri+Swahili+TarifiytBerber,Swahili,mahakama,Arabic,TarifiytBerber,rməħkama,Arabic (Moroccan),court,0.9898104324080992
+Kanuri+Swahili+TarifiytBerber,Swahili,uzani,Arabic,TarifiytBerber,wzən,Arabic (Moroccan),to weigh,0.8199251057269843
+Kanuri+Swahili+TarifiytBerber,Swahili,hotuɓa,Arabic,TarifiytBerber,lxutˤβa,Arabic (Moroccan),speech,0.9665731807381006
+Kanuri+Swahili+TarifiytBerber,Swahili,talaka,Arabic,TarifiytBerber,tˤalaq,Standard Arabic,divorce,0.9769514580152683
+Kanuri+Swahili+TarifiytBerber,Swahili,ʃahiɗi,Arabic,TarifiytBerber,ʃahəθ,Arabic (Moroccan),witness,0.8922868953670564
+Kanuri+Swahili+TarifiytBerber,Swahili,zeituni,Arabic,TarifiytBerber,θazitunt,Arabic (Moroccan),olive,0.9040565986493576
+Kanuri+Swahili+TarifiytBerber,Swahili,ɓaɓa,not a loan,TarifiytBerber,βaβa,not a loan,father,0.990526454447461
+Kanuri+Swahili+TarifiytBerber,Swahili,ɠari,Hindi-Urdu,TarifiytBerber,karu,Spanish,cart or wagon,0.738272317259561
+Kanuri+Swahili+TarifiytBerber,Swahili,ɓaɗiliʃa,not a loan,TarifiytBerber,βədər,Arabic (Moroccan),to change,0.8573545231784734
+Kanuri+Swahili+TarifiytBerber,Swahili,malkia,Arabic,TarifiytBerber,lmalika,Arabic (Moroccan),queen,0.8057462394871371
+Kanuri+Swahili+TarifiytBerber,Swahili,luɣa,Arabic,TarifiytBerber,luɣa,Standard Arabic,language,0.9077279046302202
+Kanuri+Swahili+TarifiytBerber,Swahili,ʃaka,Arabic,TarifiytBerber,ʃək,Arabic (Moroccan),doubt,0.8735173351270353
+Kanuri+Swahili+TarifiytBerber,Swahili,salama,Arabic,TarifiytBerber,salam,Standard Arabic,peace,0.9916386985323427
+Kanuri+Swahili+TarifiytBerber,Swahili,kanisa,Arabic,TarifiytBerber,lkanisa,Standard Arabic,church,0.9988564297145331
+Kanuri+Swahili+TarifiytBerber,Swahili,sauti,Arabic,TarifiytBerber,sˤsˤut,Arabic (Moroccan),voice,0.7883469842919933
+Kanuri+Swahili+TarifiytBerber,Swahili,ɗawa,Arabic,TarifiytBerber,dwa,Arabic (Moroccan),medicine,0.8776207499808003
+Kanuri+Swahili+TarifiytBerber,Swahili,hesaɓu,Arabic,TarifiytBerber,ħsəβ,Arabic (Moroccan),to count,0.9537607184066826
+Kanuri+Swahili+TarifiytBerber,Swahili,ɓila,Arabic,TarifiytBerber,βra,Arabic (Moroccan),without,0.709838136225695
+Kanuri+Swahili+TarifiytBerber,Swahili,samehe,Arabic,TarifiytBerber,sməħ,Arabic (Moroccan),to forgive,0.7506250189613427
+Kanuri+Swahili+TarifiytBerber,Swahili,fahamu,Arabic,TarifiytBerber,fhəm,Arabic (Moroccan),to understand,0.8965429816714593
+Kanuri+Swahili+TarifiytBerber,Swahili,kahaɓa,Arabic,TarifiytBerber,rqəħβa,Arabic (Moroccan),prostitute,0.9451746825030279
+Kanuri+Swahili+TarifiytBerber,Swahili,mia,Arabic,TarifiytBerber,mya,Arabic (Moroccan),a hundred,0.8396439730374092
+Kanuri+Swahili+TarifiytBerber,Swahili,huzuni,Arabic,TarifiytBerber,ħzən,Arabic (Moroccan),grief,0.8980537535575266
+Kanuri+Swahili+TarifiytBerber,Swahili,maskini,Arabic,TarifiytBerber,rməskin,Arabic (Moroccan),poor,0.9956039451565576
+Kanuri+Swahili+TarifiytBerber,Swahili,alhamisi,Arabic,TarifiytBerber,rəxmis,Arabic (Moroccan),Thursday,0.8208982603438136
+Kanuri+Swahili+TarifiytBerber,Swahili,sita,Arabic,TarifiytBerber,səta,Arabic (Moroccan),six,0.966249461279874
+Kanuri+Swahili+TarifiytBerber,Swahili,saɓa,Arabic,TarifiytBerber,səβʕa,Arabic (Moroccan),seven,0.9697845069760269
+Kanuri+Swahili+TarifiytBerber,Swahili,iʃirini,Arabic,TarifiytBerber,ʕiʃrin,Arabic (Moroccan),twenty,0.9833437672630387
+Kanuri+Swahili+TarifiytBerber,Swahili,kariɓia,not a loan,TarifiytBerber,qarəβ,Arabic (Moroccan),to approach,0.7762103665221974
+Kanuri+Swahili+TarifiytBerber,Swahili,hatari,Arabic,TarifiytBerber,lxatˤar,Arabic (Moroccan),danger,0.9356975865967158
+Kanuri+Swahili+TarifiytBerber,Swahili,hukumu,Arabic,TarifiytBerber,ħkəm,Arabic (Moroccan),to adjudicate,0.7231663713506306
+Kanuri+Swahili+TarifiytBerber,Swahili,ɗuɓu,Arabic,TarifiytBerber,dub,Standard Arabic,bear,0.9828640197415002
+Kanuri+Swahili+TarifiytBerber,Swahili,tuhumu,Arabic,TarifiytBerber,tahəm,Arabic (Moroccan),to suspect,0.9564358136131424
+Kanuri+Swahili+TarifiytBerber,Swahili,amini,Arabic,TarifiytBerber,amən,Arabic (Moroccan),to believe,0.8528458075862527
+Kanuri+Swahili+TarifiytBerber,Swahili,askari,Arabic,TarifiytBerber,aʕəskari,Arabic (Moroccan),soldier,0.9972275538214654
+Kanuri+Swahili+TarifiytBerber,Swahili,hewa,Arabic,TarifiytBerber,lhawa,Standard Arabic,air,0.9239644292703277
+Kanuri+Swahili+TarifiytBerber,Swahili,hutuɓu,Arabic,TarifiytBerber,xtˤəβ,Arabic (Moroccan),to preach,0.9203962319546796
+Kanuri+Swahili+TarifiytBerber,Swahili,mkasi,Arabic,TarifiytBerber,rəmqəs,Arabic (Moroccan),scissors or shears,0.7319601393950649
+Kanuri+Swahili+TarifiytBerber,Swahili,soko,Arabic,TarifiytBerber,suq,Arabic (Moroccan),market,0.8606031994662052
+Kanuri+Swahili+TarifiytBerber,Swahili,sumu,Arabic,TarifiytBerber,səm,Arabic (Moroccan),poison,0.7772075994692796
+Kanuri+Swahili+TarifiytBerber,Swahili,ɗini,Arabic,TarifiytBerber,din,Arabic (Moroccan),religion,0.984643335232395
+Kanuri+Swahili+TarifiytBerber,Swahili,rafu,Arabic,TarifiytBerber,rmaˤfəʕ,Arabic (Moroccan),shelf,0.8161477521360253
+Kanuri+Swahili+TarifiytBerber,Swahili,saɓuni,Arabic,TarifiytBerber,sˤsˤaβun,Arabic (Moroccan),soap,0.99921398876422
+Kanuri+Swahili+TarifiytBerber,Swahili,ɓuiɓui,not a loan,TarifiytBerber,βunif,Arabic (Moroccan),spider,0.7563035449192113
+Kanuri+Swahili+TarifiytBerber,Swahili,mraɓa,Arabic,TarifiytBerber,murˤəbəʕ,Standard Arabic,square,0.9853541492826665
+Kanuri+Swahili+TarifiytBerber,Swahili,saɓaɓu,Arabic,TarifiytBerber,rəsβaβ,Arabic (Moroccan),cause,0.9776563541976634
+Kanuri+Swahili+TarifiytBerber,Swahili,kaði,Arabic,TarifiytBerber,rqaðˤi,Arabic (Moroccan),judge,0.7841328373071219
+Kanuri+Swahili+TarifiytBerber,Swahili,dʒahanamu,Arabic,TarifiytBerber,ʒahanama,Arabic (Moroccan),hell,0.9908909580964068
+Kanuri+Swahili+TarifiytBerber,Swahili,zina,Arabic,TarifiytBerber,zina,Standard Arabic,adultery,0.9877012571027574
+Kanuri+Swahili+TarifiytBerber,Swahili,zaɓiɓu,Arabic,TarifiytBerber,zβiβ,Arabic (Moroccan),grape,0.9968838452176968
+Kanuri+Swahili+TarifiytBerber,Swahili,kitaɓu,Arabic,TarifiytBerber,lkitaβ,Arabic (Moroccan),book,0.9974769544277194
+Kanuri+Swahili+TarifiytBerber,Swahili,ɗunia,Arabic,TarifiytBerber,dənya,Arabic (Moroccan),world,0.9365884970947906
+Kanuri+Swahili+TarifiytBerber,Swahili,tuⁿbaku,Arabic,TarifiytBerber,tˤaβa,Arabic (Moroccan),tobacco,0.7497738032078718
+Kanuri+Swahili+Archi,Kanuri,malɨm,Arabic,Swahili,mwalimu,Arabic,teacher,0.9370016663733132
+Kanuri+Swahili+Archi,Kanuri,ʃara,Arabic,Swahili,ʃeria,Arabic,law,0.8882401473460195
+Kanuri+Swahili+Archi,Kanuri,howum,Arabic,Swahili,hukumu,Arabic,judgment,0.9167213760239996
+Kanuri+Swahili+Archi,Kanuri,asir,Arabic,Swahili,siri,Arabic,secret,0.7899747014966931
+Kanuri+Swahili+Archi,Kanuri,lemun,Arabic,Swahili,limau,Portuguese,citrus fruit,0.9038851160867439
+Kanuri+Swahili+Archi,Kanuri,zaitun,Arabic,Swahili,zeituni,Arabic,olive,0.9991242187766997
+Kanuri+Swahili+Archi,Kanuri,bawa,not a loan,Swahili,ɓaɓa,not a loan,father,0.9403082363237237
+Kanuri+Swahili+Archi,Kanuri,lorusa,Arabic,Swahili,arusi,Arabic,wedding,0.8545430926746029
+Kanuri+Swahili+Archi,Kanuri,ʃame,Arabic,Swahili,mʃuma,Arabic,candle,0.852548317166122
+Kanuri+Swahili+Archi,Kanuri,dʒaawu,Arabic,Swahili,dʒiɓu,Arabic,to answer,0.8758145061654404
+Kanuri+Swahili+Archi,Kanuri,sɨfɨri,Hausa,Swahili,sifuri,Arabic,zero,0.9992949678265697
+Kanuri+Swahili+Archi,Kanuri,sa,Arabic,Swahili,sa,Arabic,hour,0.9260642645305905
+Kanuri+Swahili+Archi,Kanuri,bahar,Arabic,Swahili,ɓahari,Arabic,sea,0.9954570202045896
+Kanuri+Swahili+Archi,Kanuri,bunduge,Arabic,Swahili,ɓuⁿduki,Arabic,gun,0.9973456192409453
+Kanuri+Swahili+Archi,Kanuri,maʃidi,Arabic,Swahili,msikiti,Arabic,mosque,0.7735390086151541
+Kanuri+Swahili+Archi,Kanuri,kɨɲeri,not a loan,Swahili,kiɗiri,not a loan,squirrel,0.7383833258927683
+Kanuri+Swahili+Archi,Kanuri,mija,Arabic,Swahili,mia,Arabic,a hundred,0.8646838258614955
+Kanuri+Swahili+Archi,Kanuri,haril,Arabic,Swahili,hariri,Arabic,silk,0.9956437939322872
+Kanuri+Swahili+Archi,Kanuri,abada,Arabic,Swahili,aɓaɗani,Arabic,never,0.9620447842897004
+Kanuri+Swahili+Archi,Kanuri,dʒumma,Arabic,Swahili,idʒuma,Arabic,Friday,0.9837592138659166
+Kanuri+Swahili+Archi,Kanuri,lamise,Arabic,Swahili,alhamisi,Arabic,Thursday,0.9925900961067401
+Kanuri+Swahili+Archi,Kanuri,kɨmbɨlate,not a loan,Swahili,koⁿbelaⁿbeɠa,not a loan,shoulderblade,0.978189034322185
+Kanuri+Swahili+Archi,Kanuri,kawuri,Hausa,Swahili,kaɓuri,Arabic,grave,0.9970606111918229
+Kanuri+Swahili+Archi,Kanuri,bajil,Arabic,Swahili,ɓahili,Arabic,stingy,0.9843021765397805
+Kanuri+Swahili+Archi,Kanuri,askɨr,Arabic,Swahili,askari,Arabic,soldier,0.9769697956424694
+Kanuri+Swahili+Archi,Kanuri,ʃetan,Arabic,Swahili,ʃetani,Arabic,demon,0.9982325627491256
+Kanuri+Swahili+Archi,Kanuri,rade,Arabic,Swahili,raɗi,Arabic,bolt of lightning,0.9509644813113054
+Kanuri+Swahili+Archi,Kanuri,salitɨ,Arabic,Swahili,sali,Arabic,to pray,0.7861192361464663
+Kanuri+Swahili+Archi,Kanuri,magasu,Hausa,Swahili,mkasi,Arabic,scissors or shears,0.86932951009205
+Kanuri+Swahili+Archi,Kanuri,musuwar,not a loan,Swahili,msumari,Arabic,nail,0.9577133501075817
+Kanuri+Swahili+Archi,Kanuri,nur,Arabic,Swahili,nuru,Arabic,light,0.8203121649755976
+Kanuri+Swahili+Archi,Kanuri,bahar,Arabic,Swahili,ɓahari,Arabic,ocean,0.9957858185367046
+Kanuri+Swahili+Archi,Kanuri,sum,not a loan,Swahili,sumu,Arabic,poison,0.959706389061959
+Kanuri+Swahili+Archi,Kanuri,adin,Hausa,Swahili,ɗini,Arabic,religion,0.9391696866356484
+Kanuri+Swahili+Archi,Kanuri,tʃidija,not a loan,Swahili,tʃini,not a loan,bottom,0.7042651866296079
+Kanuri+Swahili+Archi,Kanuri,tʃidijan,not a loan,Swahili,tʃinitʃini,not a loan,low,0.8273407161526343
+Kanuri+Swahili+Archi,Kanuri,fadʒar,Arabic,Swahili,alfadʒiri,Arabic,dawn,0.8618055793342819
+Kanuri+Swahili+Archi,Kanuri,marandʒibe,not a loan,Swahili,merikeɓu,Arabic,ship,0.9281341983259418
+Kanuri+Swahili+Archi,Kanuri,algalam,Arabic,Swahili,kalamu,Arabic,pen,0.8297535824508115
+Kanuri+Swahili+Archi,Kanuri,suwur,Arabic,Swahili,sukari,Arabic,sugar,0.897576483216526
+Kanuri+Swahili+Archi,Kanuri,ʃair,Arabic,Swahili,ʃajiri,Arabic,barley,0.9752172173943753
+Kanuri+Swahili+Archi,Kanuri,kitawu,Arabic,Swahili,kitaɓu,Arabic,book,0.9990318671212844
+Kanuri+Swahili+Archi,Kanuri,bawa,not a loan,Archi,baba,not a loan,father's sister,0.9543769253887502
+Kanuri+Swahili+Archi,Kanuri,adin,Hausa,Archi,din,Arabic,religion,0.9836637762525394
+Kanuri+Swahili+Archi,Swahili,kiɓeriti,Arabic,Archi,pilti,Persian,match,0.8878798814494056
+Kanuri+Swahili+Archi,Swahili,kanisa,Arabic,Archi,kilisa,Avar,church,0.9883192036156493
+Kanuri+Swahili+Archi,Swahili,tasa,Arabic,Archi,tʼas,Persian,bowl,0.9723426688265219
+Kanuri+Swahili+Archi,Swahili,kahaɓa,Arabic,Archi,q’ˤahba,Arabic,prostitute,0.9842230646671016
+Kanuri+Swahili+Archi,Swahili,raⁿgi,Hindi-Urdu,Archi,rang,"loan, source not given",colour/color,0.7925981543976491
+Kanuri+Swahili+Archi,Swahili,maskini,Arabic,Archi,misgin,Arabic,poor,0.985997488309233
+Kanuri+Swahili+Archi,Swahili,hewa,Arabic,Archi,hawa,"loan, source not given",air,0.953628189657353
+Kanuri+Swahili+Archi,Swahili,ɗini,Arabic,Archi,din,Arabic,religion,0.9841783122484269
+Kanuri+Swahili+Archi,Swahili,ɗuka,Arabic,Archi,tukan,Arabic,shop/store,0.8750881644620083
+Kanuri+Swahili+Archi,Swahili,saɓuni,Arabic,Archi,supun,Kumyk,soap,0.9927824817944636
+Kanuri+Swahili+Archi,Swahili,roho,Arabic,Archi,ruħ,Avar,soul or spirit,0.7792973481770176
+Kanuri+Swahili+Archi,Swahili,kasisi,Arabic,Archi,kiʃiʃ,Avar,priest,0.9861110508033499
+Kanuri+Swahili+Archi,Swahili,sukari,Arabic,Archi,tʃekar,Persian,sugar,0.8790292769455154
+Kanuri+Swahili+Archi,Swahili,zina,Arabic,Archi,zina,Arabic,adultery,0.9872443227521133
+Kanuri+Swahili+Archi,Swahili,ɗunia,Arabic,Archi,dunil,Arabic,world,0.8317130055954758
+Kanuri+TarifiytBerber+Archi,Kanuri,lemun,Arabic,TarifiytBerber,laymun,Arabic (Moroccan),citrus fruit,0.9824779784476667
+Kanuri+TarifiytBerber+Archi,Kanuri,zaitun,Arabic,TarifiytBerber,θazitunt,Arabic (Moroccan),olive,0.8989858548498598
+Kanuri+TarifiytBerber+Archi,Kanuri,bawa,not a loan,TarifiytBerber,βaβa,not a loan,father,0.8633285680095595
+Kanuri+TarifiytBerber+Archi,Kanuri,ʃawa,Malgwa,TarifiytBerber,ʃəwa,Arabic (Moroccan),beautiful,0.8492469943796338
+Kanuri+TarifiytBerber+Archi,Kanuri,lamise,Arabic,TarifiytBerber,rəxmis,Arabic (Moroccan),Thursday,0.7518936499576576
+Kanuri+TarifiytBerber+Archi,Kanuri,taman,Arabic,TarifiytBerber,taman,Arabic (Moroccan),price,0.9824911121065397
+Kanuri+TarifiytBerber+Archi,Kanuri,adin,Hausa,TarifiytBerber,din,Arabic (Moroccan),religion,0.9350244964959915
+Kanuri+TarifiytBerber+Archi,Kanuri,kitawu,Arabic,TarifiytBerber,lkitaβ,Arabic (Moroccan),book,0.9634301185198371
+Kanuri+TarifiytBerber+Archi,Kanuri,tawa,Hausa,TarifiytBerber,tˤaβa,Arabic (Moroccan),tobacco,0.9377943093818565
+Kanuri+TarifiytBerber+Archi,Kanuri,bawa,not a loan,Archi,baba,not a loan,father's sister,0.8337527409507267
+Kanuri+TarifiytBerber+Archi,Kanuri,adin,Hausa,Archi,din,Arabic,religion,0.9315881047749274
+Kanuri+TarifiytBerber+Archi,TarifiytBerber,lʕalama,Standard Arabic,Archi,ʕalamat,Avar,omen,0.793838439469647
+Kanuri+TarifiytBerber+Archi,TarifiytBerber,lfil,Standard Arabic,Archi,pil,Persian,elephant,0.8787253255383234
+Kanuri+TarifiytBerber+Archi,TarifiytBerber,lkanisa,Standard Arabic,Archi,kilisa,Avar,church,0.9165892631031112
+Kanuri+TarifiytBerber+Archi,TarifiytBerber,rqəħβa,Arabic (Moroccan),Archi,q’ˤahba,Arabic,prostitute,0.9283630708337365
+Kanuri+TarifiytBerber+Archi,TarifiytBerber,rməskin,Arabic (Moroccan),Archi,misgin,Arabic,poor,0.9694916529778448
+Kanuri+TarifiytBerber+Archi,TarifiytBerber,ʒib,Arabic (Moroccan),Archi,ʒip,"loan, source not given",pocket,0.8328158193072359
+Kanuri+TarifiytBerber+Archi,TarifiytBerber,lhawa,Standard Arabic,Archi,hawa,"loan, source not given",air,0.7719357038572542
+Kanuri+TarifiytBerber+Archi,TarifiytBerber,din,Arabic (Moroccan),Archi,din,Arabic,religion,0.9663222537662686
+Kanuri+TarifiytBerber+Archi,TarifiytBerber,sˤsˤaβun,Arabic (Moroccan),Archi,supun,Kumyk,soap,0.9833769954494199
+Kanuri+TarifiytBerber+Archi,TarifiytBerber,zina,Standard Arabic,Archi,zina,Arabic,adultery,0.9486352702820663
+Swahili+TarifiytBerber+Archi,Swahili,mwalimu,Arabic,TarifiytBerber,lmuʕəlim,Standard Arabic,teacher,0.9715486369079259
+Swahili+TarifiytBerber+Archi,Swahili,mʃairi,not a loan,TarifiytBerber,ʃaʕir,Standard Arabic,poet,0.9334781415618087
+Swahili+TarifiytBerber+Archi,Swahili,mahakama,Arabic,TarifiytBerber,rməħkama,Arabic (Moroccan),court,0.9895241652192537
+Swahili+TarifiytBerber+Archi,Swahili,uzani,Arabic,TarifiytBerber,wzən,Arabic (Moroccan),to weigh,0.8225791187474796
+Swahili+TarifiytBerber+Archi,Swahili,hotuɓa,Arabic,TarifiytBerber,lxutˤβa,Arabic (Moroccan),speech,0.9671530399689262
+Swahili+TarifiytBerber+Archi,Swahili,talaka,Arabic,TarifiytBerber,tˤalaq,Standard Arabic,divorce,0.9773548458087796
+Swahili+TarifiytBerber+Archi,Swahili,ʃahiɗi,Arabic,TarifiytBerber,ʃahəθ,Arabic (Moroccan),witness,0.8890689243243288
+Swahili+TarifiytBerber+Archi,Swahili,zeituni,Arabic,TarifiytBerber,θazitunt,Arabic (Moroccan),olive,0.9040565986493576
+Swahili+TarifiytBerber+Archi,Swahili,ɓaɓa,not a loan,TarifiytBerber,βaβa,not a loan,father,0.9906937220653934
+Swahili+TarifiytBerber+Archi,Swahili,ɠari,Hindi-Urdu,TarifiytBerber,karu,Spanish,cart or wagon,0.7584150237657931
+Swahili+TarifiytBerber+Archi,Swahili,ɓaɗiliʃa,not a loan,TarifiytBerber,βədər,Arabic (Moroccan),to change,0.8595718446740812
+Swahili+TarifiytBerber+Archi,Swahili,malkia,Arabic,TarifiytBerber,lmalika,Arabic (Moroccan),queen,0.7786143718031953
+Swahili+TarifiytBerber+Archi,Swahili,luɣa,Arabic,TarifiytBerber,luɣa,Standard Arabic,language,0.9091943564870038
+Swahili+TarifiytBerber+Archi,Swahili,ʃaka,Arabic,TarifiytBerber,ʃək,Arabic (Moroccan),doubt,0.8755775744116496
+Swahili+TarifiytBerber+Archi,Swahili,salama,Arabic,TarifiytBerber,salam,Standard Arabic,peace,0.9920541726384335
+Swahili+TarifiytBerber+Archi,Swahili,kanisa,Arabic,TarifiytBerber,lkanisa,Standard Arabic,church,0.9988793382515614
+Swahili+TarifiytBerber+Archi,Swahili,sauti,Arabic,TarifiytBerber,sˤsˤut,Arabic (Moroccan),voice,0.7913319757259121
+Swahili+TarifiytBerber+Archi,Swahili,ɗawa,Arabic,TarifiytBerber,dwa,Arabic (Moroccan),medicine,0.8796168310317694
+Swahili+TarifiytBerber+Archi,Swahili,hesaɓu,Arabic,TarifiytBerber,ħsəβ,Arabic (Moroccan),to count,0.9545454812303786
+Swahili+TarifiytBerber+Archi,Swahili,ɓila,Arabic,TarifiytBerber,βra,Arabic (Moroccan),without,0.7135004865499659
+Swahili+TarifiytBerber+Archi,Swahili,samehe,Arabic,TarifiytBerber,sməħ,Arabic (Moroccan),to forgive,0.7577075568003789
+Swahili+TarifiytBerber+Archi,Swahili,fahamu,Arabic,TarifiytBerber,fhəm,Arabic (Moroccan),to understand,0.8963356983635234
+Swahili+TarifiytBerber+Archi,Swahili,kahaɓa,Arabic,TarifiytBerber,rqəħβa,Arabic (Moroccan),prostitute,0.944542055810127
+Swahili+TarifiytBerber+Archi,Swahili,mia,Arabic,TarifiytBerber,mya,Arabic (Moroccan),a hundred,0.8382377140483882
+Swahili+TarifiytBerber+Archi,Swahili,huzuni,Arabic,TarifiytBerber,ħzən,Arabic (Moroccan),grief,0.8854276142041446
+Swahili+TarifiytBerber+Archi,Swahili,maskini,Arabic,TarifiytBerber,rməskin,Arabic (Moroccan),poor,0.9955424460997866
+Swahili+TarifiytBerber+Archi,Swahili,alhamisi,Arabic,TarifiytBerber,rəxmis,Arabic (Moroccan),Thursday,0.8236665479461838
+Swahili+TarifiytBerber+Archi,Swahili,sita,Arabic,TarifiytBerber,səta,Arabic (Moroccan),six,0.9668279111332062
+Swahili+TarifiytBerber+Archi,Swahili,saɓa,Arabic,TarifiytBerber,səβʕa,Arabic (Moroccan),seven,0.9703100683812841
+Swahili+TarifiytBerber+Archi,Swahili,iʃirini,Arabic,TarifiytBerber,ʕiʃrin,Arabic (Moroccan),twenty,0.9836343977066122
+Swahili+TarifiytBerber+Archi,Swahili,kariɓia,not a loan,TarifiytBerber,qarəβ,Arabic (Moroccan),to approach,0.7792551835860535
+Swahili+TarifiytBerber+Archi,Swahili,hatari,Arabic,TarifiytBerber,lxatˤar,Arabic (Moroccan),danger,0.9367789261163794
+Swahili+TarifiytBerber+Archi,Swahili,hukumu,Arabic,TarifiytBerber,ħkəm,Arabic (Moroccan),to adjudicate,0.7209471698516579
+Swahili+TarifiytBerber+Archi,Swahili,ɗuɓu,Arabic,TarifiytBerber,dub,Standard Arabic,bear,0.9837421236417861
+Swahili+TarifiytBerber+Archi,Swahili,tuhumu,Arabic,TarifiytBerber,tahəm,Arabic (Moroccan),to suspect,0.9501112374490924
+Swahili+TarifiytBerber+Archi,Swahili,amini,Arabic,TarifiytBerber,amən,Arabic (Moroccan),to believe,0.8579431411277075
+Swahili+TarifiytBerber+Archi,Swahili,askari,Arabic,TarifiytBerber,aʕəskari,Arabic (Moroccan),soldier,0.997475952342737
+Swahili+TarifiytBerber+Archi,Swahili,hewa,Arabic,TarifiytBerber,lhawa,Standard Arabic,air,0.9228159114561553
+Swahili+TarifiytBerber+Archi,Swahili,hutuɓu,Arabic,TarifiytBerber,xtˤəβ,Arabic (Moroccan),to preach,0.9217943437700133
+Swahili+TarifiytBerber+Archi,Swahili,mkasi,Arabic,TarifiytBerber,rəmqəs,Arabic (Moroccan),scissors or shears,0.7544213125888635
+Swahili+TarifiytBerber+Archi,Swahili,soko,Arabic,TarifiytBerber,suq,Arabic (Moroccan),market,0.8606031994662052
+Swahili+TarifiytBerber+Archi,Swahili,sumu,Arabic,TarifiytBerber,səm,Arabic (Moroccan),poison,0.7606840261097149
+Swahili+TarifiytBerber+Archi,Swahili,ɗini,Arabic,TarifiytBerber,din,Arabic (Moroccan),religion,0.9860621908923571
+Swahili+TarifiytBerber+Archi,Swahili,rafu,Arabic,TarifiytBerber,rmaˤfəʕ,Arabic (Moroccan),shelf,0.8355419745644592
+Swahili+TarifiytBerber+Archi,Swahili,saɓuni,Arabic,TarifiytBerber,sˤsˤaβun,Arabic (Moroccan),soap,0.99921398876422
+Swahili+TarifiytBerber+Archi,Swahili,ɓuiɓui,not a loan,TarifiytBerber,βunif,Arabic (Moroccan),spider,0.759651286836123
+Swahili+TarifiytBerber+Archi,Swahili,mraɓa,Arabic,TarifiytBerber,murˤəbəʕ,Standard Arabic,square,0.9830902714259975
+Swahili+TarifiytBerber+Archi,Swahili,saɓaɓu,Arabic,TarifiytBerber,rəsβaβ,Arabic (Moroccan),cause,0.9754638022315644
+Swahili+TarifiytBerber+Archi,Swahili,kaði,Arabic,TarifiytBerber,rqaðˤi,Arabic (Moroccan),judge,0.7872756356408102
+Swahili+TarifiytBerber+Archi,Swahili,dʒahanamu,Arabic,TarifiytBerber,ʒahanama,Arabic (Moroccan),hell,0.990741106889583
+Swahili+TarifiytBerber+Archi,Swahili,zina,Arabic,TarifiytBerber,zina,Standard Arabic,adultery,0.9879223442580695
+Swahili+TarifiytBerber+Archi,Swahili,zaɓiɓu,Arabic,TarifiytBerber,zβiβ,Arabic (Moroccan),grape,0.9969418923715571
+Swahili+TarifiytBerber+Archi,Swahili,kitaɓu,Arabic,TarifiytBerber,lkitaβ,Arabic (Moroccan),book,0.9976267620808653
+Swahili+TarifiytBerber+Archi,Swahili,ɗunia,Arabic,TarifiytBerber,dənya,Arabic (Moroccan),world,0.9376447856027839
+Swahili+TarifiytBerber+Archi,Swahili,tuⁿbaku,Arabic,TarifiytBerber,tˤaβa,Arabic (Moroccan),tobacco,0.7534829158326588
+Swahili+TarifiytBerber+Archi,Swahili,kiɓeriti,Arabic,Archi,pilti,Persian,match,0.8878798814494056
+Swahili+TarifiytBerber+Archi,Swahili,kanisa,Arabic,Archi,kilisa,Avar,church,0.9882720672650336
+Swahili+TarifiytBerber+Archi,Swahili,tasa,Arabic,Archi,tʼas,Persian,bowl,0.9726300066032216
+Swahili+TarifiytBerber+Archi,Swahili,kahaɓa,Arabic,Archi,q’ˤahba,Arabic,prostitute,0.9836776427209759
+Swahili+TarifiytBerber+Archi,Swahili,raⁿgi,Hindi-Urdu,Archi,rang,"loan, source not given",colour/color,0.8022160342819573
+Swahili+TarifiytBerber+Archi,Swahili,maskini,Arabic,Archi,misgin,Arabic,poor,0.9854923774608259
+Swahili+TarifiytBerber+Archi,Swahili,hewa,Arabic,Archi,hawa,"loan, source not given",air,0.9518802926151692
+Swahili+TarifiytBerber+Archi,Swahili,ɗini,Arabic,Archi,din,Arabic,religion,0.9852916604310532
+Swahili+TarifiytBerber+Archi,Swahili,ɗuka,Arabic,Archi,tukan,Arabic,shop/store,0.8772746760790231
+Swahili+TarifiytBerber+Archi,Swahili,saɓuni,Arabic,Archi,supun,Kumyk,soap,0.9927824817944636
+Swahili+TarifiytBerber+Archi,Swahili,roho,Arabic,Archi,ruħ,Avar,soul or spirit,0.7786729363934457
+Swahili+TarifiytBerber+Archi,Swahili,kasisi,Arabic,Archi,kiʃiʃ,Avar,priest,0.9869830471702009
+Swahili+TarifiytBerber+Archi,Swahili,sukari,Arabic,Archi,tʃekar,Persian,sugar,0.8790292769455154
+Swahili+TarifiytBerber+Archi,Swahili,zina,Arabic,Archi,zina,Arabic,adultery,0.9871977767034418
+Swahili+TarifiytBerber+Archi,Swahili,ɗunia,Arabic,Archi,dunil,Arabic,world,0.8312084574072535
+Swahili+TarifiytBerber+Archi,TarifiytBerber,lʕalama,Standard Arabic,Archi,ʕalamat,Avar,omen,0.939775091999505
+Swahili+TarifiytBerber+Archi,TarifiytBerber,lfil,Standard Arabic,Archi,pil,Persian,elephant,0.9706946002638773
+Swahili+TarifiytBerber+Archi,TarifiytBerber,ʃək,Arabic (Moroccan),Archi,tʃak,not a loan,doubt,0.7993435450879294
+Swahili+TarifiytBerber+Archi,TarifiytBerber,lkanisa,Standard Arabic,Archi,kilisa,Avar,church,0.9809839909620928
+Swahili+TarifiytBerber+Archi,TarifiytBerber,rqəħβa,Arabic (Moroccan),Archi,q’ˤahba,Arabic,prostitute,0.9811286750496103
+Swahili+TarifiytBerber+Archi,TarifiytBerber,rməskin,Arabic (Moroccan),Archi,misgin,Arabic,poor,0.9920979540259794
+Swahili+TarifiytBerber+Archi,TarifiytBerber,ʒib,Arabic (Moroccan),Archi,ʒip,"loan, source not given",pocket,0.9576621160568499
+Swahili+TarifiytBerber+Archi,TarifiytBerber,lhawa,Standard Arabic,Archi,hawa,"loan, source not given",air,0.931570447565466
+Swahili+TarifiytBerber+Archi,TarifiytBerber,lˤlˤah,Arabic (Moroccan),Archi,allah,Avar,god,0.8777300141142347
+Swahili+TarifiytBerber+Archi,TarifiytBerber,lħayawan,Arabic (Moroccan),Archi,ħawan,Arabic,animal,0.8920801455233558
+Swahili+TarifiytBerber+Archi,TarifiytBerber,din,Arabic (Moroccan),Archi,din,Arabic,religion,0.9927344040728728
+Swahili+TarifiytBerber+Archi,TarifiytBerber,sˤsˤaβun,Arabic (Moroccan),Archi,supun,Kumyk,soap,0.9963158730205415
+Swahili+TarifiytBerber+Archi,TarifiytBerber,aruħ,Arabic (Moroccan),Archi,ruħ,Avar,soul or spirit,0.866172203917828
+Swahili+TarifiytBerber+Archi,TarifiytBerber,səkʷa,Arabic (Moroccan),Archi,tʃekar,Persian,sugar,0.7393525924628385
+Swahili+TarifiytBerber+Archi,TarifiytBerber,zina,Standard Arabic,Archi,zina,Arabic,adultery,0.9873835794531554

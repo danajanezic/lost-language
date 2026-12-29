@@ -10,12 +10,15 @@ TESTS
  3 NEW ancient case: Chinese loans (mostly about 100 to 1000 CE) in Japanese, Vietnamese, White Hmong and Tai-Kadai languages: 19 sets of three.
    Chinese is left out of the learning (model learned from English, French, Spanish, Russian, Arabic). GOAL found in 80 percent or more.
    With 40 controls: two of these languages plus an outsider. GOAL 10 percent or fewer.
-python run_standins.py <ids cldf folder> <out prefix> <sets of run_confirm4> <sets of run_ancient>"""
+python run_standins.py <ids cldf folder> <out prefix> <sets of run_confirm4> <sets of run_ancient>
+RERUN after a loader fix, rules and goals unchanged: the survey writes some sounds as pairs ("ú/u"), and the first runs cut words there
+(nearly all Hausa and Kanuri words, 29 percent of White Hmong and 7 percent of Indonesian)."""
 import os,sys,itertools,collections; os.environ['OMP_NUM_THREADS']='1'
 _ids,_out,_p4,_pa=sys.argv[1:5]; sys.argv=['x',_ids,_out]
 import numpy as np,pandas as pd,multiprocessing as mp
 import run_ancient as A, run_confirm4 as Q, run_confirm as C, run_shared2 as R2, run_shared as R1
 from paths import EXT
+import realdata as D
 FA=A.FA; DROP=['Sanskrit','Pali','Spanish','Russian','Arabic','Chinese']; MODEL={'free':Q.TRAIN,'nochinese':['English','French','Spanish','Russian','Arabic']}; NPERM=40; N=39
 TK=['Central Thai','Zhuang-Longzhou','Sui','Southern Kam','Mulam','Maonan']; FA.update({**{l:'Tai-Kadai' for l in TK},'Japanese':'Japonic','Vietnamese':'Austroasiatic','WhiteHmong':'Hmong-Mien'})
 AREA={**{l:'S America' for l in ['Yagua','Chorote','Ese Ejja','Waorani','Aché','Yagán','Selknam','Qawasqar','Kunza','Gününa Küne','Lengua','Nivaclé','Maca','Araona','Chácobo','Panare',"De'kwana",'Sirionó','Trumai','Itonama','Cayuvava','Tehuelche','Muisca','Barí','Goajiro']},
@@ -29,7 +32,7 @@ def standins(ls,seed,areas=()):
 def words():
     F=A.words(); P=pd.read_csv(EXT+'wold/parameters.csv',dtype=str); modern=set(P[P.Semantic_field.str.contains('Modern',na=False)].Concepticon_ID.dropna()); P=P.set_index('ID'); W=pd.read_csv(EXT+'wold/forms.csv',dtype=str); o=[F]
     for l in ('Japanese','WhiteHmong'):
-        w=W[(W.Language_ID==l)&W.Segments.notna()]; o.append(pd.DataFrame(dict(l=l,con=w.Parameter_ID.map(P.Concepticon_ID),mean=w.Parameter_ID.map(P.Name).str.replace('^the ','',regex=True),Form=[''.join(x for x in s.split() if x not in '+_') for s in w.Segments])).dropna())
+        w=W[(W.Language_ID==l)&W.Segments.notna()]; o.append(pd.DataFrame(dict(l=l,con=w.Parameter_ID.map(P.Concepticon_ID),mean=w.Parameter_ID.map(P.Name).str.replace('^the ','',regex=True),Form=[''.join(D.segs(s)) for s in w.Segments])).dropna())
     F=pd.concat(o,ignore_index=True); return F[~F.con.isin(modern)]
 def pair(a):
     m,x,y=a; R2.LEAVE=[x,y,'Thai','Vietnamese']; one=lambda l:np.ones(len(C.lang(l)['L']),bool); p=R2.Pair(m,x,y,one(x),one(y),7,NPERM); s=lambda f,b: R2.stat(R2.lr(m,f,b),b) if len(b) else 0.

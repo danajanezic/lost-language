@@ -19,8 +19,8 @@ nochinese,Aché,Tlingit,1.1527325372605892
 nochinese,Aché,Tsakhur,-0.6124440179825954
 nochinese,Aché,Tsimshian,0.5411218923945403
 nochinese,Aché,Tsova-Tush,0.41206946218095375
-nochinese,Aché,Vietnamese,-0.44923569739411895
-nochinese,Aché,WhiteHmong,-0.07373005272261945
+nochinese,Aché,Vietnamese,-0.4494506028938532
+nochinese,Aché,WhiteHmong,-0.11151924838356408
 nochinese,Aché,Zhuang-Longzhou,0.11816027846484589
 nochinese,Aché,Zuni,0.21137732473480564
 nochinese,Aghul,Araona,0.29790895563623554
@@ -43,9 +43,9 @@ nochinese,Aghul,Tehuelche,0.13018072570369754
 nochinese,Aghul,Tlingit,0.5338157865939526
 nochinese,Aghul,Trumai,-0.05209888928077744
 nochinese,Aghul,Tsimshian,-0.7084529793802664
-nochinese,Aghul,Vietnamese,1.1657343722026825
+nochinese,Aghul,Vietnamese,1.1654295401106902
 nochinese,Aghul,Waorani,1.8161644947700366
-nochinese,Aghul,WhiteHmong,0.03777697300767979
+nochinese,Aghul,WhiteHmong,-0.01708853869942706
 nochinese,Aghul,Yagua,-0.1703152652978428
 nochinese,Aghul,Yagán,2.462106788009449
 nochinese,Aghul,Zhuang-Longzhou,0.30904499570083743
@@ -70,9 +70,9 @@ nochinese,Andi,Tehuelche,1.1734382152784157
 nochinese,Andi,Tlingit,0.7015595799378584
 nochinese,Andi,Trumai,0.45978479486896445
 nochinese,Andi,Tsimshian,-0.333972642404164
-nochinese,Andi,Vietnamese,-0.27363087232888805
+nochinese,Andi,Vietnamese,-0.2736697970337048
 nochinese,Andi,Waorani,2.96714958208567
-nochinese,Andi,WhiteHmong,-0.1668867540380985
+nochinese,Andi,WhiteHmong,-0.23235750268534083
 nochinese,Andi,Yagua,0.6384929739455458
 nochinese,Andi,Yagán,3.593207426820128
 nochinese,Andi,Zhuang-Longzhou,-0.5439477961764729
@@ -107,8 +107,8 @@ nochinese,Araona,Tlingit,0.6054181637025358
 nochinese,Araona,Tsakhur,2.025000057066462
 nochinese,Araona,Tsimshian,1.9191402781998046
 nochinese,Araona,Tsova-Tush,2.3898834406014373
-nochinese,Araona,Vietnamese,0.4662654469048766
-nochinese,Araona,WhiteHmong,0.3377524142407642
+nochinese,Araona,Vietnamese,0.46494841890611927
+nochinese,Araona,WhiteHmong,0.37116700246128254
 nochinese,Araona,Zhuang-Longzhou,-0.48988645365616357
 nochinese,Araona,Zuni,-0.2712658725672041
 nochinese,Bagvalal,Barí,0.15561322263723704
@@ -147,9 +147,9 @@ nochinese,Bagvalal,Tehuelche,0.8131493259163104
 nochinese,Bagvalal,Tlingit,-0.8304386696652926
 nochinese,Bagvalal,Trumai,0.09018100962997644
 nochinese,Bagvalal,Tsimshian,-0.19601886079717512
-nochinese,Bagvalal,Vietnamese,0.7713310588740989
+nochinese,Bagvalal,Vietnamese,0.7708961336046247
 nochinese,Bagvalal,Waorani,2.4621090922119
-nochinese,Bagvalal,WhiteHmong,0.15667910638346427
+nochinese,Bagvalal,WhiteHmong,0.13976697880279332
 nochinese,Bagvalal,Yagua,0.5837098515302438
 nochinese,Bagvalal,Yagán,2.2810488085202767
 nochinese,Bagvalal,Zhuang-Longzhou,-0.8183798675250338
@@ -173,8 +173,8 @@ nochinese,Barí,Tlingit,0.0333735830268993
 nochinese,Barí,Tsakhur,0.802879549361033
 nochinese,Barí,Tsimshian,0.20090297842814286
 nochinese,Barí,Tsova-Tush,-0.055301869772803935
-nochinese,Barí,Vietnamese,-0.1383055607514755
-nochinese,Barí,WhiteHmong,0.3712761370287676
+nochinese,Barí,Vietnamese,-0.13850155597970137
+nochinese,Barí,WhiteHmong,0.3664400590596015
 nochinese,Barí,Zhuang-Longzhou,-0.2394950755123333
 nochinese,Barí,Zuni,1.7997247624752828
 nochinese,Bella Coola,Botlikh,0.6552721117772459
@@ -219,9 +219,9 @@ nochinese,Bella Coola,Tindi,0.5663338782021856
 nochinese,Bella Coola,Trumai,-0.08424851848019588
 nochinese,Bella Coola,Tsakhur,0.5876539556691114
 nochinese,Bella Coola,Tsova-Tush,0.6237922757438645
-nochinese,Bella Coola,Vietnamese,-0.16520294005088787
+nochinese,Bella Coola,Vietnamese,-0.16512440284344887
 nochinese,Bella Coola,Waorani,-0.01531458075547154
-nochinese,Bella Coola,WhiteHmong,0.00699162881117954
+nochinese,Bella Coola,WhiteHmong,0.008152061836826152
 nochinese,Bella Coola,Yagua,1.3952722647082263
 nochinese,Bella Coola,Yagán,3.0399606717779903
 nochinese,Bella Coola,Zhuang-Longzhou,0.05601613107529024
@@ -243,9 +243,9 @@ nochinese,Botlikh,Tehuelche,1.4522230178385946
 nochinese,Botlikh,Tlingit,2.1874227658539165
 nochinese,Botlikh,Trumai,0.2271715245297008
 nochinese,Botlikh,Tsimshian,0.25635326277082093
-nochinese,Botlikh,Vietnamese,-0.053853047697874246
+nochinese,Botlikh,Vietnamese,-0.054026298060809275
 nochinese,Botlikh,Waorani,2.7396915015183976
-nochinese,Botlikh,WhiteHmong,-0.05833410209027856
+nochinese,Botlikh,WhiteHmong,-0.1041661173886812
 nochinese,Botlikh,Yagua,1.2210882323795782
 nochinese,Botlikh,Yagán,1.6191039287037825
 nochinese,Botlikh,Zhuang-Longzhou,1.1304995666023152
@@ -284,9 +284,9 @@ nochinese,Budukh,Tehuelche,1.951646699875657
 nochinese,Budukh,Tlingit,-0.11299501271480783
 nochinese,Budukh,Trumai,-0.2520274290851119
 nochinese,Budukh,Tsimshian,-0.7138436343194552
-nochinese,Budukh,Vietnamese,0.8421639637142344
+nochinese,Budukh,Vietnamese,0.8418526913619155
 nochinese,Budukh,Waorani,3.205237751334402
-nochinese,Budukh,WhiteHmong,0.07571037509051326
+nochinese,Budukh,WhiteHmong,0.49789015110570767
 nochinese,Budukh,Yagua,-0.4110649518342242
 nochinese,Budukh,Yagán,-0.18373285886666513
 nochinese,Budukh,Zhuang-Longzhou,1.3423169651808635
@@ -308,8 +308,8 @@ nochinese,Cayuvava,Tlingit,-0.40407782962281136
 nochinese,Cayuvava,Tsakhur,-0.15408599736890483
 nochinese,Cayuvava,Tsimshian,1.8357662252977036
 nochinese,Cayuvava,Tsova-Tush,0.5214758668078632
-nochinese,Cayuvava,Vietnamese,-0.03944188818399841
-nochinese,Cayuvava,WhiteHmong,-0.12121319394643137
+nochinese,Cayuvava,Vietnamese,-0.03972987111470028
+nochinese,Cayuvava,WhiteHmong,-0.17543419649790826
 nochinese,Cayuvava,Zhuang-Longzhou,-0.1742697886948945
 nochinese,Central Thai,Chamalal,4.666574656568249
 nochinese,Central Thai,Chorote,1.9692871615946574
@@ -350,9 +350,9 @@ nochinese,Central Thai,Trumai,0.41996808880497705
 nochinese,Central Thai,Tsakhur,0.550435047553758
 nochinese,Central Thai,Tsimshian,-0.16481046237879138
 nochinese,Central Thai,Tsova-Tush,3.178010152698089
-nochinese,Central Thai,Vietnamese,8.777740015190766
+nochinese,Central Thai,Vietnamese,8.773260978982004
 nochinese,Central Thai,Waorani,0.1889865493409988
-nochinese,Central Thai,WhiteHmong,0.45679409165681006
+nochinese,Central Thai,WhiteHmong,-0.003851137670788596
 nochinese,Central Thai,Yagua,0.4669237467449494
 nochinese,Central Thai,Yagán,-0.08880928262497001
 nochinese,Central Thai,Zuni,2.259009340462775
@@ -373,9 +373,9 @@ nochinese,Chamalal,Tehuelche,1.4686561832530294
 nochinese,Chamalal,Tlingit,1.0277431459534139
 nochinese,Chamalal,Trumai,0.31822198068926566
 nochinese,Chamalal,Tsimshian,-0.4072575344332623
-nochinese,Chamalal,Vietnamese,0.3879339965525661
+nochinese,Chamalal,Vietnamese,0.38745680887120404
 nochinese,Chamalal,Waorani,2.069995872888833
-nochinese,Chamalal,WhiteHmong,-0.04204799005082971
+nochinese,Chamalal,WhiteHmong,0.060377069108429104
 nochinese,Chamalal,Yagua,-0.637131754913291
 nochinese,Chamalal,Yagán,1.6153649175468203
 nochinese,Chamalal,Zhuang-Longzhou,-0.8990163703675892
@@ -395,8 +395,8 @@ nochinese,Chorote,Tlingit,-1.2881040958664354
 nochinese,Chorote,Tsakhur,1.4687518456371182
 nochinese,Chorote,Tsimshian,0.5071784018999994
 nochinese,Chorote,Tsova-Tush,-0.7612365568296046
-nochinese,Chorote,Vietnamese,0.22874864842407172
-nochinese,Chorote,WhiteHmong,-0.23240334112917682
+nochinese,Chorote,Vietnamese,0.22606669149478842
+nochinese,Chorote,WhiteHmong,-0.29376144394607695
 nochinese,Chorote,Zhuang-Longzhou,-0.7110781373529018
 nochinese,Chorote,Zuni,1.429961203575005
 nochinese,Chácobo,Godoberi,-0.21483108494146208
@@ -415,8 +415,8 @@ nochinese,Chácobo,Tlingit,1.1847206753472865
 nochinese,Chácobo,Tsakhur,-0.6674526758627184
 nochinese,Chácobo,Tsimshian,0.569509978356733
 nochinese,Chácobo,Tsova-Tush,1.2499064335771526
-nochinese,Chácobo,Vietnamese,-0.4189806474276858
-nochinese,Chácobo,WhiteHmong,-0.16613881381235474
+nochinese,Chácobo,Vietnamese,-0.41474340347723126
+nochinese,Chácobo,WhiteHmong,-0.22741780189818506
 nochinese,Chácobo,Zhuang-Longzhou,0.2964401424705587
 nochinese,Chácobo,Zuni,-0.006851271335358455
 nochinese,De'kwana,Godoberi,0.07031055084296672
@@ -443,8 +443,8 @@ nochinese,De'kwana,Tlingit,0.1844887211106533
 nochinese,De'kwana,Tsakhur,-0.19047244292688703
 nochinese,De'kwana,Tsimshian,-0.08356808466013255
 nochinese,De'kwana,Tsova-Tush,-0.08667479148985446
-nochinese,De'kwana,Vietnamese,0.018083238342445296
-nochinese,De'kwana,WhiteHmong,-0.11866957845509796
+nochinese,De'kwana,Vietnamese,0.01781535808386603
+nochinese,De'kwana,WhiteHmong,-0.11639672286116698
 nochinese,De'kwana,Zhuang-Longzhou,-0.16229123135042345
 nochinese,De'kwana,Zuni,0.4196588193712372
 nochinese,Ese Ejja,Godoberi,-0.5079123895902105
@@ -471,8 +471,8 @@ nochinese,Ese Ejja,Tlingit,0.3661755340388826
 nochinese,Ese Ejja,Tsakhur,0.417586290105057
 nochinese,Ese Ejja,Tsimshian,1.0086094918774218
 nochinese,Ese Ejja,Tsova-Tush,1.6802931258094294
-nochinese,Ese Ejja,Vietnamese,0.1407850659026466
-nochinese,Ese Ejja,WhiteHmong,0.007116411623637742
+nochinese,Ese Ejja,Vietnamese,0.13276256584692936
+nochinese,Ese Ejja,WhiteHmong,-0.07254964999747715
 nochinese,Ese Ejja,Zhuang-Longzhou,0.9210276313934009
 nochinese,Ese Ejja,Zuni,2.880579227984032
 nochinese,Goajiro,Godoberi,1.1686959451416699
@@ -499,8 +499,8 @@ nochinese,Goajiro,Tlingit,-0.4494991273149882
 nochinese,Goajiro,Tsakhur,2.9091530583529983
 nochinese,Goajiro,Tsimshian,-0.4805966646140184
 nochinese,Goajiro,Tsova-Tush,2.2846182533106143
-nochinese,Goajiro,Vietnamese,0.8010458963351419
-nochinese,Goajiro,WhiteHmong,0.5389068056534767
+nochinese,Goajiro,Vietnamese,0.8003910470053679
+nochinese,Goajiro,WhiteHmong,-0.0255235258264096
 nochinese,Goajiro,Zhuang-Longzhou,0.1942285323402555
 nochinese,Goajiro,Zuni,9.28696359501145
 nochinese,Godoberi,Gününa Küne,0.35807118851076836
@@ -530,9 +530,9 @@ nochinese,Godoberi,Tehuelche,1.2525525601670813
 nochinese,Godoberi,Tlingit,-0.011672978908986442
 nochinese,Godoberi,Trumai,0.21286504345742796
 nochinese,Godoberi,Tsimshian,-0.3089718345574386
-nochinese,Godoberi,Vietnamese,-0.41768518162573587
+nochinese,Godoberi,Vietnamese,-0.4172667732685471
 nochinese,Godoberi,Waorani,2.3713602478950317
-nochinese,Godoberi,WhiteHmong,0.04262591715593067
+nochinese,Godoberi,WhiteHmong,0.018945249936709097
 nochinese,Godoberi,Yagua,-0.6158850728060415
 nochinese,Godoberi,Yagán,1.5000605076935647
 nochinese,Godoberi,Zhuang-Longzhou,-0.11962141975593843
@@ -560,8 +560,8 @@ nochinese,Gününa Küne,Tlingit,0.08010155614144088
 nochinese,Gününa Küne,Tsakhur,-0.18931743598230444
 nochinese,Gününa Küne,Tsimshian,-0.3829779699892817
 nochinese,Gününa Küne,Tsova-Tush,0.25126848610692887
-nochinese,Gününa Küne,Vietnamese,0.6083738790111577
-nochinese,Gününa Küne,WhiteHmong,-0.006494137515640874
+nochinese,Gününa Küne,Vietnamese,0.6154082526286391
+nochinese,Gününa Küne,WhiteHmong,0.05093078840902843
 nochinese,Gününa Küne,Zhuang-Longzhou,-0.08566396432763779
 nochinese,Gününa Küne,Zuni,-0.41782428398287075
 nochinese,Hinuq,Itonama,0.2564765131274118
@@ -590,9 +590,9 @@ nochinese,Hinuq,Tehuelche,0.47914612709057103
 nochinese,Hinuq,Tlingit,1.6658066207430755
 nochinese,Hinuq,Trumai,0.9496075557248502
 nochinese,Hinuq,Tsimshian,0.7233903067464638
-nochinese,Hinuq,Vietnamese,0.061712186582613605
+nochinese,Hinuq,Vietnamese,0.06110518994124314
 nochinese,Hinuq,Waorani,1.6705794329838828
-nochinese,Hinuq,WhiteHmong,-0.11681155702268486
+nochinese,Hinuq,WhiteHmong,-0.2622704019736539
 nochinese,Hinuq,Yagua,0.5739286671519889
 nochinese,Hinuq,Yagán,2.7252424049198147
 nochinese,Hinuq,Zhuang-Longzhou,-0.4753941307661688
@@ -609,9 +609,9 @@ nochinese,Hunzib,Sui,-0.07639500258939957
 nochinese,Hunzib,Tehuelche,0.82236753298769
 nochinese,Hunzib,Trumai,-0.08412515511693752
 nochinese,Hunzib,Tsimshian,-0.2785663912592784
-nochinese,Hunzib,Vietnamese,0.3156998704825882
+nochinese,Hunzib,Vietnamese,0.3158018745806128
 nochinese,Hunzib,Waorani,1.3002116667839139
-nochinese,Hunzib,WhiteHmong,-0.07804423309979502
+nochinese,Hunzib,WhiteHmong,-0.03152475141137856
 nochinese,Hunzib,Yagua,-0.2957041198718085
 nochinese,Hunzib,Yagán,0.7628003909141072
 nochinese,Hunzib,Zhuang-Longzhou,-0.7801369618294917
@@ -630,8 +630,8 @@ nochinese,Itonama,Tlingit,0.1778896960082177
 nochinese,Itonama,Tsakhur,0.9736456380381329
 nochinese,Itonama,Tsimshian,-0.07516818806791759
 nochinese,Itonama,Tsova-Tush,1.383080002810432
-nochinese,Itonama,Vietnamese,0.527546162852699
-nochinese,Itonama,WhiteHmong,-0.16930857325696147
+nochinese,Itonama,Vietnamese,0.5274628401949559
+nochinese,Itonama,WhiteHmong,-0.1555392874674848
 nochinese,Itonama,Zhuang-Longzhou,0.06639713168656503
 nochinese,Itonama,Zuni,0.5144042711448668
 nochinese,Japanese,Karata,-0.2824983731314887
@@ -665,9 +665,9 @@ nochinese,Japanese,Trumai,0.25453655004567954
 nochinese,Japanese,Tsakhur,-0.9528528821644746
 nochinese,Japanese,Tsimshian,1.8771372838121088
 nochinese,Japanese,Tsova-Tush,0.4113504980513165
-nochinese,Japanese,Vietnamese,12.396394650954065
+nochinese,Japanese,Vietnamese,12.424258605320318
 nochinese,Japanese,Waorani,0.409360544720194
-nochinese,Japanese,WhiteHmong,-0.09127224088681052
+nochinese,Japanese,WhiteHmong,0.1703943559457588
 nochinese,Japanese,Yagua,0.3195921300137528
 nochinese,Japanese,Yagán,-0.5229019215234858
 nochinese,Japanese,Zhuang-Longzhou,7.492895543000195
@@ -696,9 +696,9 @@ nochinese,Karata,Tehuelche,1.1956351269836039
 nochinese,Karata,Tlingit,0.5516250749691246
 nochinese,Karata,Trumai,-0.44702108205082625
 nochinese,Karata,Tsimshian,-0.43895853162164955
-nochinese,Karata,Vietnamese,-0.8614604758734057
+nochinese,Karata,Vietnamese,-0.8610549499127669
 nochinese,Karata,Waorani,2.8760490302730584
-nochinese,Karata,WhiteHmong,0.07117445001050249
+nochinese,Karata,WhiteHmong,0.026662674698288535
 nochinese,Karata,Yagua,-0.5283250681165055
 nochinese,Karata,Yagán,1.58336600600745
 nochinese,Karata,Zhuang-Longzhou,-1.0887747931559688
@@ -717,9 +717,9 @@ nochinese,Karok,Tindi,1.826528961774498
 nochinese,Karok,Trumai,-0.13105344555909804
 nochinese,Karok,Tsakhur,1.5328274491031553
 nochinese,Karok,Tsova-Tush,-0.3719905484676218
-nochinese,Karok,Vietnamese,0.060787975361723756
+nochinese,Karok,Vietnamese,0.06076573176932243
 nochinese,Karok,Waorani,-0.3233629057236518
-nochinese,Karok,WhiteHmong,0.28077359652580425
+nochinese,Karok,WhiteHmong,0.06443457554072052
 nochinese,Karok,Yagua,0.49661464479885975
 nochinese,Karok,Yagán,0.7694987058339728
 nochinese,Karok,Zhuang-Longzhou,-0.27101920866745877
@@ -740,9 +740,9 @@ nochinese,Khanty,Trumai,-0.029180876979179704
 nochinese,Khanty,Tsakhur,18.524564280990997
 nochinese,Khanty,Tsimshian,0.07003620054019954
 nochinese,Khanty,Tsova-Tush,6.8976977535988295
-nochinese,Khanty,Vietnamese,-0.20089555222495648
+nochinese,Khanty,Vietnamese,-0.20123180437269905
 nochinese,Khanty,Waorani,0.13955853788783878
-nochinese,Khanty,WhiteHmong,-0.010545198994621918
+nochinese,Khanty,WhiteHmong,0.07299825653377034
 nochinese,Khanty,Yagua,3.828011135092436
 nochinese,Khanty,Yagán,0.5081897027229377
 nochinese,Khanty,Zhuang-Longzhou,0.5152427876705703
@@ -759,9 +759,9 @@ nochinese,Khinalug,Tehuelche,0.16174735803564144
 nochinese,Khinalug,Tlingit,0.16236703387702692
 nochinese,Khinalug,Trumai,-0.3771958122351802
 nochinese,Khinalug,Tsimshian,-0.4784252859353293
-nochinese,Khinalug,Vietnamese,0.5721660522164158
+nochinese,Khinalug,Vietnamese,0.572004830727435
 nochinese,Khinalug,Waorani,3.644580436190322
-nochinese,Khinalug,WhiteHmong,-0.03650724145129147
+nochinese,Khinalug,WhiteHmong,0.6106931993420441
 nochinese,Khinalug,Yagua,0.5838044921345993
 nochinese,Khinalug,Yagán,0.6942889996669148
 nochinese,Khinalug,Zhuang-Longzhou,-0.012035602325992522
@@ -787,9 +787,9 @@ nochinese,Kryz,Tehuelche,0.5612611302472805
 nochinese,Kryz,Tlingit,0.39773525261697973
 nochinese,Kryz,Trumai,-0.13505868675981425
 nochinese,Kryz,Tsimshian,-0.43013292798132374
-nochinese,Kryz,Vietnamese,-0.00193479101245142
+nochinese,Kryz,Vietnamese,-0.0016058915751009373
 nochinese,Kryz,Waorani,4.369824676754218
-nochinese,Kryz,WhiteHmong,-0.04421782628855664
+nochinese,Kryz,WhiteHmong,-0.044842611934288845
 nochinese,Kryz,Yagua,-0.40939113092541773
 nochinese,Kryz,Yagán,-0.024210679044970984
 nochinese,Kryz,Zhuang-Longzhou,2.872638634150644
@@ -805,8 +805,8 @@ nochinese,Kunza,Tlingit,0.43597948277821996
 nochinese,Kunza,Tsakhur,-0.1395049490174356
 nochinese,Kunza,Tsimshian,-0.29501168322090576
 nochinese,Kunza,Tsova-Tush,0.13734007749245114
-nochinese,Kunza,Vietnamese,-0.043441279332707694
-nochinese,Kunza,WhiteHmong,-0.22739608845176718
+nochinese,Kunza,Vietnamese,-0.04302322041379725
+nochinese,Kunza,WhiteHmong,0.037475037044852666
 nochinese,Kunza,Zhuang-Longzhou,-0.4515880136939634
 nochinese,Kunza,Zuni,-0.29081293062558977
 nochinese,Lengua,Mansi,0.5797828290516307
@@ -824,8 +824,8 @@ nochinese,Lengua,Tlingit,2.3498218559300685
 nochinese,Lengua,Tsakhur,0.6047290715407446
 nochinese,Lengua,Tsimshian,1.334885078960576
 nochinese,Lengua,Tsova-Tush,-0.09586658923174562
-nochinese,Lengua,Vietnamese,0.27945187970171625
-nochinese,Lengua,WhiteHmong,-0.190266014469342
+nochinese,Lengua,Vietnamese,0.2790221989114321
+nochinese,Lengua,WhiteHmong,-0.10452093434358556
 nochinese,Lengua,Zhuang-Longzhou,-0.23561479106078442
 nochinese,Lengua,Zuni,0.5335584254219864
 nochinese,Maca,Maonan,0.8569763815583473
@@ -837,8 +837,8 @@ nochinese,Maca,Tindi,-0.7803914935314036
 nochinese,Maca,Tsakhur,0.387762374361557
 nochinese,Maca,Tsimshian,0.9370777986882438
 nochinese,Maca,Tsova-Tush,0.011705188181907467
-nochinese,Maca,Vietnamese,0.47276753980213404
-nochinese,Maca,WhiteHmong,-0.1151512760276352
+nochinese,Maca,Vietnamese,0.46937832171507377
+nochinese,Maca,WhiteHmong,-0.09151348863524134
 nochinese,Maca,Zhuang-Longzhou,0.3262162348042068
 nochinese,Maca,Zuni,0.7135301123526019
 nochinese,Mansi,Maonan,-0.39249121111063223
@@ -856,9 +856,9 @@ nochinese,Mansi,Trumai,0.470038663459609
 nochinese,Mansi,Tsakhur,19.64441374260885
 nochinese,Mansi,Tsimshian,-0.46500299614162577
 nochinese,Mansi,Tsova-Tush,10.887708740511806
-nochinese,Mansi,Vietnamese,-0.16987133287770684
+nochinese,Mansi,Vietnamese,-0.17085570546339257
 nochinese,Mansi,Waorani,-0.36196418368913275
-nochinese,Mansi,WhiteHmong,0.24589392214391892
+nochinese,Mansi,WhiteHmong,0.17594121140187213
 nochinese,Mansi,Yagua,-0.026859091233468302
 nochinese,Mansi,Yagán,0.03784664925934633
 nochinese,Mansi,Zhuang-Longzhou,-0.10132293890046107
@@ -881,9 +881,9 @@ nochinese,Maonan,Trumai,-0.1253386262047178
 nochinese,Maonan,Tsakhur,0.6923876628940266
 nochinese,Maonan,Tsimshian,-0.000938347504416015
 nochinese,Maonan,Tsova-Tush,0.3692866491773925
-nochinese,Maonan,Vietnamese,27.226541358591845
+nochinese,Maonan,Vietnamese,27.211368409533296
 nochinese,Maonan,Waorani,-0.24622068698286448
-nochinese,Maonan,WhiteHmong,0.5521510085625695
+nochinese,Maonan,WhiteHmong,1.9024519061932592
 nochinese,Maonan,Yagua,-0.0656767363876658
 nochinese,Maonan,Yagán,0.21278928945299025
 nochinese,Maonan,Zuni,0.6323482810587371
@@ -900,8 +900,8 @@ nochinese,Muisca,Tlingit,0.21262096366982575
 nochinese,Muisca,Tsakhur,0.8950815593905814
 nochinese,Muisca,Tsimshian,0.039547003054281715
 nochinese,Muisca,Tsova-Tush,0.7710219788783308
-nochinese,Muisca,Vietnamese,-0.1879338430402273
-nochinese,Muisca,WhiteHmong,0.24044925799455386
+nochinese,Muisca,Vietnamese,-0.18805330766378447
+nochinese,Muisca,WhiteHmong,0.2495930138985234
 nochinese,Muisca,Zhuang-Longzhou,-0.03132949607459157
 nochinese,Muisca,Zuni,0.564852512672877
 nochinese,Mulam,Nenets,-0.3462813736638646
@@ -921,9 +921,9 @@ nochinese,Mulam,Trumai,1.2918567624907094
 nochinese,Mulam,Tsakhur,-0.1779596580087297
 nochinese,Mulam,Tsimshian,0.21560494255923324
 nochinese,Mulam,Tsova-Tush,0.52318154310941
-nochinese,Mulam,Vietnamese,41.00598729200661
+nochinese,Mulam,Vietnamese,40.97857489597749
 nochinese,Mulam,Waorani,-0.05739580032555924
-nochinese,Mulam,WhiteHmong,0.5475042890915554
+nochinese,Mulam,WhiteHmong,0.609521239633972
 nochinese,Mulam,Yagua,1.5474811771074317
 nochinese,Mulam,Yagán,-0.21457302432432845
 nochinese,Mulam,Zuni,0.2426164937188411
@@ -938,9 +938,9 @@ nochinese,Nenets,Trumai,1.43512361322153
 nochinese,Nenets,Tsakhur,11.292383091542645
 nochinese,Nenets,Tsimshian,0.018979514331113112
 nochinese,Nenets,Tsova-Tush,4.714318808269317
-nochinese,Nenets,Vietnamese,-0.04993319866685608
+nochinese,Nenets,Vietnamese,-0.0508477326397796
 nochinese,Nenets,Waorani,0.8144427024080405
-nochinese,Nenets,WhiteHmong,0.13061300438315704
+nochinese,Nenets,WhiteHmong,0.24932623712425472
 nochinese,Nenets,Yagua,1.3495809006840376
 nochinese,Nenets,Yagán,0.21649599761074045
 nochinese,Nenets,Zhuang-Longzhou,-0.8248824301480254
@@ -953,8 +953,8 @@ nochinese,Nivaclé,Tlingit,0.46736238755748166
 nochinese,Nivaclé,Tsakhur,-0.6116294313172697
 nochinese,Nivaclé,Tsimshian,-0.2724093363495128
 nochinese,Nivaclé,Tsova-Tush,-0.9778702550262702
-nochinese,Nivaclé,Vietnamese,0.36204234049861883
-nochinese,Nivaclé,WhiteHmong,0.03155610307656831
+nochinese,Nivaclé,Vietnamese,0.3591953953774696
+nochinese,Nivaclé,WhiteHmong,0.024708196757998735
 nochinese,Nivaclé,Zhuang-Longzhou,-1.0758922790627548
 nochinese,Nivaclé,Zuni,0.2598037103266737
 nochinese,Northern Haida,Panare,0.6048133584494146
@@ -970,9 +970,9 @@ nochinese,Northern Haida,Tindi,-0.049892387192120635
 nochinese,Northern Haida,Trumai,0.16651128521175207
 nochinese,Northern Haida,Tsakhur,-0.14929108433933003
 nochinese,Northern Haida,Tsova-Tush,1.2318592926079388
-nochinese,Northern Haida,Vietnamese,-0.1255908770071248
+nochinese,Northern Haida,Vietnamese,-0.1380184917950702
 nochinese,Northern Haida,Waorani,-0.30155990510258235
-nochinese,Northern Haida,WhiteHmong,0.13159198272168138
+nochinese,Northern Haida,WhiteHmong,0.1757014151114875
 nochinese,Northern Haida,Yagua,0.05142011953626957
 nochinese,Northern Haida,Yagán,0.9854417002043923
 nochinese,Northern Haida,Zhuang-Longzhou,-0.39178640877458815
@@ -985,9 +985,9 @@ nochinese,Nuu-chah-nulth,Tindi,0.2890126861494673
 nochinese,Nuu-chah-nulth,Trumai,0.14970959809886986
 nochinese,Nuu-chah-nulth,Tsakhur,0.3775532068208416
 nochinese,Nuu-chah-nulth,Tsova-Tush,-0.09542196511531231
-nochinese,Nuu-chah-nulth,Vietnamese,0.25191384940641925
+nochinese,Nuu-chah-nulth,Vietnamese,0.25513088048274035
 nochinese,Nuu-chah-nulth,Waorani,-0.03205936927339326
-nochinese,Nuu-chah-nulth,WhiteHmong,-0.03558482134951513
+nochinese,Nuu-chah-nulth,WhiteHmong,-0.005089996234929561
 nochinese,Nuu-chah-nulth,Yagua,0.8029069517566465
 nochinese,Nuu-chah-nulth,Yagán,-0.3702183163095396
 nochinese,Nuu-chah-nulth,Zhuang-Longzhou,0.2624846923065558
@@ -999,8 +999,8 @@ nochinese,Panare,Tlingit,0.4855951122479951
 nochinese,Panare,Tsakhur,1.4667820485932497
 nochinese,Panare,Tsimshian,-0.29109863488082155
 nochinese,Panare,Tsova-Tush,1.881374251361009
-nochinese,Panare,Vietnamese,-0.042734232484233026
-nochinese,Panare,WhiteHmong,-0.17982950533357434
+nochinese,Panare,Vietnamese,-0.04253904075285275
+nochinese,Panare,WhiteHmong,-0.14228182887500918
 nochinese,Panare,Zhuang-Longzhou,-0.4980790648848892
 nochinese,Panare,Zuni,3.3911860757041783
 nochinese,Qawasqar,Rutul,1.4935409284161032
@@ -1011,8 +1011,8 @@ nochinese,Qawasqar,Tlingit,-0.2821670577725055
 nochinese,Qawasqar,Tsakhur,1.8147570263836974
 nochinese,Qawasqar,Tsimshian,0.11719826627459806
 nochinese,Qawasqar,Tsova-Tush,2.06832871505339
-nochinese,Qawasqar,Vietnamese,-0.107019225843626
-nochinese,Qawasqar,WhiteHmong,0.10658343033800266
+nochinese,Qawasqar,Vietnamese,-0.10705503532810123
+nochinese,Qawasqar,WhiteHmong,-0.007315863672992751
 nochinese,Qawasqar,Zhuang-Longzhou,0.42837024478806685
 nochinese,Rutul,Selknam,0.817810174417553
 nochinese,Rutul,Selkup,14.879807994820084
@@ -1023,9 +1023,9 @@ nochinese,Rutul,Tehuelche,1.7580194968413614
 nochinese,Rutul,Tlingit,1.042020268469364
 nochinese,Rutul,Trumai,-0.03869204484276434
 nochinese,Rutul,Tsimshian,0.05303620026246647
-nochinese,Rutul,Vietnamese,0.34017913017135504
+nochinese,Rutul,Vietnamese,0.3399056356049375
 nochinese,Rutul,Waorani,2.6591811397264022
-nochinese,Rutul,WhiteHmong,0.24274025648587494
+nochinese,Rutul,WhiteHmong,0.10890467658158265
 nochinese,Rutul,Yagua,-0.3989526151849194
 nochinese,Rutul,Yagán,0.768320528041379
 nochinese,Rutul,Zhuang-Longzhou,1.0099231107384015
@@ -1038,8 +1038,8 @@ nochinese,Selknam,Tlingit,-0.08966395590509157
 nochinese,Selknam,Tsakhur,0.31317472759759213
 nochinese,Selknam,Tsimshian,0.0046924198330171585
 nochinese,Selknam,Tsova-Tush,0.6747475196059769
-nochinese,Selknam,Vietnamese,-0.25843222971495283
-nochinese,Selknam,WhiteHmong,-0.12196105776819566
+nochinese,Selknam,Vietnamese,-0.258438493505619
+nochinese,Selknam,WhiteHmong,-0.17149199036551033
 nochinese,Selknam,Zhuang-Longzhou,0.09956757127706206
 nochinese,Selknam,Zuni,-0.4988669684694985
 nochinese,Selkup,Southern Kam,-0.00482254007107441
@@ -1051,9 +1051,9 @@ nochinese,Selkup,Trumai,0.04355104077252536
 nochinese,Selkup,Tsakhur,7.747886118047222
 nochinese,Selkup,Tsimshian,0.4094657223239504
 nochinese,Selkup,Tsova-Tush,18.92176174540729
-nochinese,Selkup,Vietnamese,-0.0672060503184686
+nochinese,Selkup,Vietnamese,-0.0678052473969255
 nochinese,Selkup,Waorani,-0.17489272118917
-nochinese,Selkup,WhiteHmong,0.28441731562587413
+nochinese,Selkup,WhiteHmong,0.1948250371732818
 nochinese,Selkup,Yagua,0.841314821267861
 nochinese,Selkup,Yagán,3.8519049445020164
 nochinese,Selkup,Zhuang-Longzhou,-0.34247097696079143
@@ -1065,8 +1065,8 @@ nochinese,Sirionó,Tlingit,-0.3051259912537365
 nochinese,Sirionó,Tsakhur,0.11959010368050227
 nochinese,Sirionó,Tsimshian,-0.11923655902294872
 nochinese,Sirionó,Tsova-Tush,-0.43997786309146836
-nochinese,Sirionó,Vietnamese,1.39952291629148
-nochinese,Sirionó,WhiteHmong,-0.06070879225181858
+nochinese,Sirionó,Vietnamese,1.4009723392722133
+nochinese,Sirionó,WhiteHmong,-0.006836017185067655
 nochinese,Sirionó,Zhuang-Longzhou,-0.09775187009949127
 nochinese,Sirionó,Zuni,0.3217464647419539
 nochinese,Southern Kam,Tehuelche,-0.5141200632602887
@@ -1076,9 +1076,9 @@ nochinese,Southern Kam,Trumai,0.637959206197656
 nochinese,Southern Kam,Tsakhur,-0.2557044055736908
 nochinese,Southern Kam,Tsimshian,0.25160670250349115
 nochinese,Southern Kam,Tsova-Tush,1.930967403582258
-nochinese,Southern Kam,Vietnamese,53.05765744936707
+nochinese,Southern Kam,Vietnamese,53.035884089314855
 nochinese,Southern Kam,Waorani,-0.20130511802170048
-nochinese,Southern Kam,WhiteHmong,1.1103683948992584
+nochinese,Southern Kam,WhiteHmong,0.7997794837969069
 nochinese,Southern Kam,Yagua,1.2174003920559602
 nochinese,Southern Kam,Yagán,-0.2898409239503632
 nochinese,Southern Kam,Zuni,2.4474160064495054
@@ -1089,9 +1089,9 @@ nochinese,Sui,Trumai,-0.4708790142727952
 nochinese,Sui,Tsakhur,0.24119780218808762
 nochinese,Sui,Tsimshian,0.14095365907577762
 nochinese,Sui,Tsova-Tush,1.5332498876141836
-nochinese,Sui,Vietnamese,38.54366104862203
+nochinese,Sui,Vietnamese,38.524726863113244
 nochinese,Sui,Waorani,0.20002315368021995
-nochinese,Sui,WhiteHmong,2.2406935025131287
+nochinese,Sui,WhiteHmong,2.0068024513135474
 nochinese,Sui,Yagua,-0.30092354980621305
 nochinese,Sui,Yagán,0.5697376960477605
 nochinese,Sui,Zuni,0.5503661819379599
@@ -1100,16 +1100,16 @@ nochinese,Tehuelche,Tlingit,0.4513439807506521
 nochinese,Tehuelche,Tsakhur,0.4947226757680947
 nochinese,Tehuelche,Tsimshian,1.2221058772775077
 nochinese,Tehuelche,Tsova-Tush,0.05916634290306977
-nochinese,Tehuelche,Vietnamese,-0.013790883447994284
-nochinese,Tehuelche,WhiteHmong,-0.0073738364350594
+nochinese,Tehuelche,Vietnamese,-0.014011559995822376
+nochinese,Tehuelche,WhiteHmong,0.007749097019788653
 nochinese,Tehuelche,Zhuang-Longzhou,-0.57569523275839
 nochinese,Tehuelche,Zuni,-0.3964118806254382
 nochinese,Tindi,Tlingit,1.5586505324651303
 nochinese,Tindi,Trumai,0.012016414413026366
 nochinese,Tindi,Tsimshian,-0.18219615123210753
-nochinese,Tindi,Vietnamese,-0.4443505209232459
+nochinese,Tindi,Vietnamese,-0.4442191515226295
 nochinese,Tindi,Waorani,2.0608908988336148
-nochinese,Tindi,WhiteHmong,-0.021751014301083282
+nochinese,Tindi,WhiteHmong,0.12562730103438424
 nochinese,Tindi,Yagua,-0.1084138208305179
 nochinese,Tindi,Yagán,2.3400698765816523
 nochinese,Tindi,Zhuang-Longzhou,-0.8845085658442979
@@ -1117,54 +1117,54 @@ nochinese,Tindi,Zuni,-0.2626165851293407
 nochinese,Tlingit,Trumai,0.02128638285679285
 nochinese,Tlingit,Tsakhur,0.6203774706258067
 nochinese,Tlingit,Tsova-Tush,-1.0740690788721639
-nochinese,Tlingit,Vietnamese,-0.10362046226257515
+nochinese,Tlingit,Vietnamese,-0.10585914302841548
 nochinese,Tlingit,Waorani,0.3414297186584012
-nochinese,Tlingit,WhiteHmong,0.041771378255254454
+nochinese,Tlingit,WhiteHmong,0.08040213437606525
 nochinese,Tlingit,Yagua,-0.11719401703862653
 nochinese,Tlingit,Yagán,2.5050976900881405
 nochinese,Tlingit,Zhuang-Longzhou,-0.35767243692254747
 nochinese,Trumai,Tsakhur,-0.30593017307777737
 nochinese,Trumai,Tsimshian,-0.3065910467168903
 nochinese,Trumai,Tsova-Tush,-0.22030389102455628
-nochinese,Trumai,Vietnamese,-0.11318365598622115
-nochinese,Trumai,WhiteHmong,-0.07190237353161977
+nochinese,Trumai,Vietnamese,-0.11329326233966297
+nochinese,Trumai,WhiteHmong,-0.17010916306385004
 nochinese,Trumai,Zhuang-Longzhou,0.07624762149086073
 nochinese,Trumai,Zuni,0.4051105717250323
 nochinese,Tsakhur,Tsimshian,-0.22307830928024575
-nochinese,Tsakhur,Vietnamese,0.24342688384814526
+nochinese,Tsakhur,Vietnamese,0.23273473928071509
 nochinese,Tsakhur,Waorani,3.3070872928241037
-nochinese,Tsakhur,WhiteHmong,0.0028145543760458303
+nochinese,Tsakhur,WhiteHmong,-0.006957740852182148
 nochinese,Tsakhur,Yagua,-0.305257979361973
 nochinese,Tsakhur,Yagán,1.7019662104906277
 nochinese,Tsakhur,Zhuang-Longzhou,1.2557794572296692
 nochinese,Tsakhur,Zuni,0.22878832726543719
 nochinese,Tsimshian,Tsova-Tush,1.299805767403071
-nochinese,Tsimshian,Vietnamese,0.24092461079599792
+nochinese,Tsimshian,Vietnamese,0.24090990018708247
 nochinese,Tsimshian,Waorani,0.4976226006285913
-nochinese,Tsimshian,WhiteHmong,-0.03822519557518489
+nochinese,Tsimshian,WhiteHmong,-0.057725111914207705
 nochinese,Tsimshian,Yagua,0.6595874712435928
 nochinese,Tsimshian,Yagán,0.1594762842961921
 nochinese,Tsimshian,Zhuang-Longzhou,1.067551218733629
-nochinese,Tsova-Tush,Vietnamese,-0.3073563225866285
+nochinese,Tsova-Tush,Vietnamese,-0.30711199377922416
 nochinese,Tsova-Tush,Waorani,2.429725092628392
-nochinese,Tsova-Tush,WhiteHmong,-0.1253866287919323
+nochinese,Tsova-Tush,WhiteHmong,-0.18038995457199114
 nochinese,Tsova-Tush,Yagua,1.1633313201951667
 nochinese,Tsova-Tush,Yagán,1.8934613462400678
 nochinese,Tsova-Tush,Zhuang-Longzhou,-0.2364449154965614
 nochinese,Tsova-Tush,Zuni,-0.12550620474984187
-nochinese,Vietnamese,Waorani,-0.4876005747630492
-nochinese,Vietnamese,WhiteHmong,0.4287851673976739
-nochinese,Vietnamese,Yagua,0.8873272674123256
-nochinese,Vietnamese,Yagán,-0.27075005040483524
-nochinese,Vietnamese,Zhuang-Longzhou,78.41305598267915
-nochinese,Vietnamese,Zuni,0.03639155714328801
-nochinese,Waorani,WhiteHmong,0.051609074044814296
+nochinese,Vietnamese,Waorani,-0.4870528325898311
+nochinese,Vietnamese,WhiteHmong,0.2210566128692958
+nochinese,Vietnamese,Yagua,0.8882444973580879
+nochinese,Vietnamese,Yagán,-0.27171510132920496
+nochinese,Vietnamese,Zhuang-Longzhou,78.44578556989877
+nochinese,Vietnamese,Zuni,-0.019521433949022615
+nochinese,Waorani,WhiteHmong,0.1813451590452766
 nochinese,Waorani,Zhuang-Longzhou,-0.3358394807379437
 nochinese,Waorani,Zuni,1.324466311045007
-nochinese,WhiteHmong,Yagua,-0.21827593731676864
-nochinese,WhiteHmong,Yagán,-0.03578935821715534
-nochinese,WhiteHmong,Zhuang-Longzhou,0.8029719791353219
-nochinese,WhiteHmong,Zuni,-0.09457773591714924
+nochinese,WhiteHmong,Yagua,-0.24351366046813272
+nochinese,WhiteHmong,Yagán,0.02836879362249667
+nochinese,WhiteHmong,Zhuang-Longzhou,1.1024527027229856
+nochinese,WhiteHmong,Zuni,-0.0615926725180902
 nochinese,Yagua,Zhuang-Longzhou,0.20793701604129716
 nochinese,Yagua,Zuni,6.464835907540228
 nochinese,Yagán,Zhuang-Longzhou,-0.26934745000207694

@@ -7,7 +7,9 @@ The Tai-Kadai lists have no dates, so a newer loan there can still match an old 
 GOALS: the 19 sets of three found in 80 percent or more; 40 new sets of two of these languages plus an outsider, 10 percent or fewer; among reported links between
 Japanese, Vietnamese or Hmong and another language, 75 percent or more of the dated words carry the specialists' label 'Chinese' (labels used only for checking).
 Extra, no goal: six sets of four (Japanese, Vietnamese, Hmong and one Tai-Kadai language), found if at least three languages are supported.
-python run_dated.py <ids cldf folder> <out prefix> <sets of run_confirm4> <sets of run_ancient>"""
+python run_dated.py <ids cldf folder> <out prefix> <sets of run_confirm4> <sets of run_ancient>
+RERUN after a loader fix, rules and goals unchanged: the survey writes some sounds as pairs ("ú/u"), and the first runs cut words there
+(nearly all Hausa and Kanuri words, 29 percent of White Hmong and 7 percent of Indonesian)."""
 import sys; _a=sys.argv[1:]
 import run_standins as T, run_ancient as A, run_confirm4 as Q, run_confirm as C, run_shared2 as R2, run_shared as R1, known as K, realdata as D
 import itertools,numpy as np,pandas as pd,multiprocessing as mp
@@ -16,7 +18,7 @@ FA=T.FA; M='nochinese'; KEEP={'Japanese':{'Old Japanese','Late Old Japanese','Mi
 def words():
     F=T.words(); F=F[~F.l.isin(KEEP)]; P=pd.read_csv(EXT+'wold/parameters.csv',dtype=str); modern=set(P[P.Semantic_field.str.contains('Modern',na=False)].Concepticon_ID.dropna()); P=P.set_index('ID'); W=pd.read_csv(EXT+'wold/forms.csv',dtype=str); B=pd.read_csv(EXT+'wold/borrowings.csv',dtype=str); B=B[B.Source_relation=='immediate'].drop_duplicates('Target_Form_ID').set_index('Target_Form_ID').Source_languoid; o=[F]
     for l,k in KEEP.items():
-        w=W[(W.Language_ID==l)&W.Segments.notna()]; w=w[w.Age.isin(k)] if k else w[w.Age.notna()&(w.Age!='Modern Era')]; d=pd.DataFrame(dict(l=l,con=w.Parameter_ID.map(P.Concepticon_ID),mean=w.Parameter_ID.map(P.Name).str.replace('^the ','',regex=True),Form=[''.join(x for x in s.split() if x not in '+_') for s in w.Segments],don=w.ID.map(B).replace(D.MERGE),b=w.Borrowed.str[0])).dropna(subset=['con','mean','Form'])
+        w=W[(W.Language_ID==l)&W.Segments.notna()]; w=w[w.Age.isin(k)] if k else w[w.Age.notna()&(w.Age!='Modern Era')]; d=pd.DataFrame(dict(l=l,con=w.Parameter_ID.map(P.Concepticon_ID),mean=w.Parameter_ID.map(P.Name).str.replace('^the ','',regex=True),Form=[''.join(D.segs(s)) for s in w.Segments],don=w.ID.map(B).replace(D.MERGE),b=w.Borrowed.str[0])).dropna(subset=['con','mean','Form'])
         for r in d.itertuples(): TAG[l,C.clean(r.Form),r.con]=r.don if r.b in '12' and isinstance(r.don,str) else 'loan, source not given' if r.b in '12' else 'not a loan'
         o.append(d[['l','con','mean','Form']])
     F=pd.concat(o,ignore_index=True); return F[~F.con.isin(modern)]

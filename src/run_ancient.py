@@ -11,19 +11,22 @@ Rule: three languages, pooled evidence above 8.1 and every language above 14.7. 
 GOALS: A found in 80 percent or more of the 14 sets; B main set found; 10 percent or fewer of the controls of each; at least half of the reported links in found
 sets really go back to the hidden donor (checked by hand). Word lists: IDS; Indonesian from WOLD (loan labels not used); Sumerian from ePSD2 (single words
 attested 5 times or more whose gloss equals an IDS meaning). In the Aramaic list the sign used for the throat sound ayin is read as a glottal stop.
-python run_ancient.py <ids cldf folder> <out prefix>"""
+python run_ancient.py <ids cldf folder> <out prefix>
+RERUN after a loader fix, rules and goals unchanged: the survey writes some sounds as pairs ("ú/u"), and the first runs cut words there
+(nearly all Hausa and Kanuri words, 29 percent of White Hmong and 7 percent of Indonesian)."""
 import os,sys,json,re,itertools,collections; os.environ['OMP_NUM_THREADS']='1'
 _ids,_out=sys.argv[1:3]; sys.argv=['x',_ids,_out]
 import numpy as np,pandas as pd,multiprocessing as mp
 import run_confirm4 as Q, run_confirm as C, run_shared2 as R2, run_shared as R1, support as SU
 from paths import EXT
+import realdata as D
 TAI=['Central Thai','Shan','Tai Khün','Tai Lü','Khamuang (Chiang Mai variety)','Southern Tai (Songkhla variety)','Thai (Korat variety)']; MK=['Surin Khmer','Nyakur']; NOTAI=['Hlai (Baoting variety)','Lakkia','Southern Kam','Sui','Mulam','Maonan']; NOMK=['Bulang','Wa','Phong','Mang Ch','Cuoi','Hanoi Vn']; ISL=['Tongan','Maori','Rotuman','Rapa Nui','Marquesan','Tuamotuan']
 NE={'Sumerian':'Sumerian','Elamite':'Elamite','Hittite':'Indo-European','Ancient Aramaic':'Afroasiatic'}; WIDE={**NE,'Ancient Greek':'Indo-European','Armenian (Eastern variety)':'Indo-European','Avestan':'Indo-European'}
 FA=Q.FAMI; FA.update({**{l:'Tai-Kadai' for l in TAI+NOTAI},**{l:'Austroasiatic' for l in MK+NOMK},'Indonesian':'Austronesian',**WIDE}); INDIC=['Sanskrit','Pali','Spanish','Russian','Arabic']
 def words():
     P=pd.read_csv(EXT+'wold/parameters.csv',dtype=str); modern=set(P[P.Semantic_field.str.contains('Modern',na=False)].Concepticon_ID.dropna()); Q.reload_forms(); F=C.F[['l','con','mean','Form']].copy()
     F.loc[F.l=='Ancient Aramaic','Form']=F.Form[F.l=='Ancient Aramaic'].str.replace('ʁ','ʔ')
-    W=pd.read_csv(EXT+'wold/forms.csv',dtype=str); W=W[(W.Language_ID=='Indonesian')&W.Segments.notna()]; P=P.set_index('ID'); I=pd.DataFrame(dict(l='Indonesian',con=W.Parameter_ID.map(P.Concepticon_ID),mean=W.Parameter_ID.map(P.Name).str.replace('^the ','',regex=True),Form=[''.join(x for x in s.split() if x not in '+_') for s in W.Segments])).dropna()
+    W=pd.read_csv(EXT+'wold/forms.csv',dtype=str); W=W[(W.Language_ID=='Indonesian')&W.Segments.notna()]; P=P.set_index('ID'); I=pd.DataFrame(dict(l='Indonesian',con=W.Parameter_ID.map(P.Concepticon_ID),mean=W.Parameter_ID.map(P.Name).str.replace('^the ','',regex=True),Form=[''.join(D.segs(s)) for s in W.Segments])).dropna()
     g=lambda x: re.sub(r'\(.*?\)|^the |^to ','',str(x).lower()).strip(); M=collections.defaultdict(set)
     for r in C.P.itertuples():
         for p in re.split('[,/;]',str(r.Name).lower()):

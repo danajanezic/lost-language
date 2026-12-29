@@ -246,9 +246,11 @@ Two problems remained, so two things changed. Both were fixed before the run.
 
 ## 11. Ancient contact with a known answer
 
-**Partly works.** The method can now find old contact when each language keeps enough old words, but it missed its goal of 80% on the one case it had not seen before. It is not ready for a case with no known answer, such as the Indus Valley.
+**Partly works.** The method finds old contact when each language keeps enough old words. It missed its goal on the first case it had not seen (Chinese) and met it on the second (Arabic).
 
 Rules and goals were fixed in the scripts before each run. Words for things of the modern world were left out.
+
+> **Correction, 28 December 2026.** The first published numbers in this section came from a loader that cut words short. The survey writes some sounds as pairs ("ú/u"), and the loader stopped at the slash. This hit nearly all Hausa and Kanuri words, 29% of White Hmong and 7% of Indonesian. All tests were rerun with rules and goals unchanged. The changes: Chinese sets 14 to 15 of 19, dated Chinese sets 7 to 8 of 19, and the Arabic test below, which had not been published. The files from before the fix are not kept in this repository.
 
 ### First attempt: failed (`run_ancient.py`)
 
@@ -277,17 +279,17 @@ These words were widely shared through Akkadian. Some started in Sumerian and ot
 
 ### A rule that calibrates itself (`run_standins.py`)
 
-Instead of a fixed level, each language is now compared with 25 to 39 unrelated, far-away stand-ins. It counts as supported if at most one in twenty stand-ins fits the rest of the set as well as it does.
+Instead of a fixed level, each language is compared with 25 to 39 unrelated, far-away stand-ins. It counts as supported if at most one in twenty stand-ins fits the rest of the set as well as it does.
 
 | Test | Goal | Found |
 |---|---|---|
 | The two cases above (already seen, so not proof) | none | 15 of 16 sets |
-| Chinese loans in Japanese, Vietnamese, White Hmong and Tai-Kadai languages (new) | 80% | 14 of 19 (74%), **missed** |
+| Chinese loans in Japanese, Vietnamese, White Hmong and Tai-Kadai languages (new) | 80% | 15 of 19 (79%), **just missed** |
 | Two of those languages plus an outsider | 10% or fewer | 1 of 40 |
 | Modern far-apart sets | 10% or fewer | 1 of 40 |
 | Modern sets of two sharing languages plus an outsider | 10% or fewer | 0 of 40 |
 
-The learning left Chinese out. Claude judged a sample of 90 of the Chinese-case links: 61 are Chinese and 14 come from another shared source. But many are modern words built from Chinese parts, such as "divorce" and "army", so this was not a clean test of old contact.
+The learning left Chinese out. Before the loader fix, Claude judged a sample of 90 of the Chinese-case links: 61 were Chinese and 14 came from another shared source. Many are modern words built from Chinese parts, such as "divorce" and "army", so this was not a clean test of old contact.
 
 ### Old words only (`run_dated.py`)
 
@@ -295,23 +297,83 @@ The World Loanword Database dates its words. This test kept Japanese words from 
 
 | Test | Goal | Found |
 |---|---|---|
-| All 19 sets of three | 80% | 7 (37%), **missed** |
+| All 19 sets of three | 80% | 8 (42%), **missed** |
 | ... of these, the 6 without White Hmong | none | 6 |
-| ... the 13 with White Hmong | none | 1 |
-| Six sets of four languages | none | 6 |
+| ... the 13 with White Hmong | none | 2 |
+| Six sets of four languages, at least three supported | none | 6 |
+| ... the same six, all four supported | none | 0 |
 | Two languages plus an outsider | 10% or fewer | 2 of 40 |
-| Dated words in the links that specialists label Chinese or Old Chinese | 75% | 112 of 152 (74%), **just missed** |
+| Dated words in the links that specialists label Chinese or Old Chinese | 75% | 115 of 155 (74%), **just missed** |
 
-White Hmong has only 599 words that are old enough, against about 1,450 each for Japanese and Vietnamese, and its evidence never rose above that of the stand-ins except once.
+White Hmong has only 608 words that are old enough, against about 1,450 each for Japanese and Vietnamese. In every set of four, White Hmong is the one language without support, so adding a fourth language did not help it (issue #14). Counting each word once instead of each end of a link gives 75 of 104 (72%), and only 4 of those words are White Hmong.
+
+### A second dated case: Arabic before 1800 (`run_premodern.py`)
+
+Hausa, Kanuri, Swahili, Tarifiyt Berber and Archi each have at least 30 words that specialists label as Arabic loans from before the modern period. Words dated to the modern period were dropped. Arabic was left out of the learning.
+
+| Test | Goal | Found |
+|---|---|---|
+| The 7 sets of three from three families | 80% | 7, **met** |
+| Two of these languages plus an outsider | 10% or fewer | 1 of 40, **met** |
+| All five as one group, each against the others | all supported | 5 of 5, **met** |
+| 20 far-apart groups of five | 10% or fewer of 100 languages | 2, **met** |
+| Labelled words in the links that are Arabic loans | 75% | 459 of 830 (55%), **missed** |
+
+**The method found the contact but mixed in other sharing.** Of the 415 links, 156 are between Hausa and Kanuri, which are neighbours and trade words directly. Links include "market" (Swahili *soko*, Berber *suq*), "poor", "religion", "pen" and "soul". These languages were used in earlier tests of this project, so they are not new. The rule and the dating are.
+
+As an extra check that was not a goal, the nine languages of the Chinese case were tested as one group with the scores of the dated run. Eight were supported and White Hmong was not (p = .057).
 
 ### Limits
 
-- **A found set shows contact, not one source.** In the Southeast Asian sets, Indonesian does share Sanskrit words with Thai and Khmer, such as "person", "hell" and "witness". But most Thai and Khmer links are words those two exchanged, and some Indonesian links are later words such as "soap" and "paper". The goal that at least half of the links go back to the hidden donor was not checked in full there, and is probably not met.
+- **A found set shows contact, not one source.** In the Southeast Asian sets, Indonesian does share Sanskrit words with Thai and Khmer. But most Thai and Khmer links are words those two exchanged. The Arabic case shows the same thing in numbers.
 - **The Akkadian case is small.** By Claude's judgment 9 of its 17 links are real trade words. No specialist has checked them.
-- **Tai-Kadai lists have no dates,** so newer loans there can match old words elsewhere. The donor is the same, but the age of the contact is not shown.
-- **Rules changed after failures.** The self-calibrating rule was written after the first attempt failed, and the dated test after the Chinese links had been seen.
-- **What an unknown case would need:** at least three unrelated languages, dated or old word lists of well over 600 words each, and shared meanings. Indus Valley words do not come close to that yet.
+- **Tai-Kadai lists have no dates,** so newer loans there can match old words elsewhere.
+- **Rules changed after failures.** The self-calibrating rule was written after the first attempt failed, and the dated tests after the Chinese links had been seen.
+- **The pass mark moves with the number of stand-ins.** With 39 stand-ins one of them may tie; with fewer, none may (issue #14).
+
+## 12. South Asia: a first search (`run_southasia.py`, `southasia.py`)
+
+**Nothing that points to a lost language yet.** The method found the known sources. What is left after taking them out is mostly words that neighbours traded, plus known loans that the removal step missed. No link to Sumerian, Akkadian or Elamite rose above chance.
+
+Nine languages of four unrelated families were used: Dravidian (Tamil, Kota, Kurux, Brahui), Munda (Santali, Kharia, Gorum), Burushaski and Nihali. Word lists come from NorthEuraLex and the Jambu database. The stand-ins are 38 languages of the Americas and Oceania. Rules and goals were fixed before the run.
+
+A word counts as explained if a known source has a word of the same meaning that is more alike than chance allows (p of .05 or less).
+
+| Stage | What was removed | Languages supported, of 9 | Links | Both words explained by a known source |
+|---|---|---|---|---|
+| A | nothing | 6 | 547 | 72% |
+| B | words explained by old Indo-Aryan | 6 | 237 | 67% |
+| C | words explained by any known source | 7 | 52 | 0% by design |
+
+| Goal | Result |
+|---|---|
+| A: all nine supported | 6, **missed**. Tamil, Kota and Brahui were not |
+| A: at least half of the links explained by a known source | 72%, **met** |
+| B: at least half of the nine supported | 6, **met** |
+
+Kota and Brahui each had exactly one stand-in that fit as well (p = .051), which fails the rule as written. The Brahui list has only 381 words.
+
+**What is left in stage C is local.** Of its 52 links, 12 join Kurux and Kharia, 7 Kurux and Santali, and 8 Santali and Nihali. Kurux speakers live among Munda speakers, and Nihali is known to have taken many words from the Munda language Korku. Examples are "hunt" (Kurux *sendrā*, Santali *sɛndra*) and "star" (Santali *ipiːl*, Nihali *ipil*). Other leftovers are known loans that slipped through because the dictionaries gloss them differently: "custom" (*dastur*, Persian), "penalty" (*jurmana*, Persian), "church" (*girja*, Portuguese) and "dust" (Indo-Aryan). Tamil and Brahui share almost nothing with the other families at this stage.
+
+**Stage D, the west end of the Indus trade.** The stage C lists were compared with Sumerian, Akkadian and Elamite.
+
+| Language | Chance that a stand-in fits as well |
+|---|---|
+| Sumerian | .077 |
+| Akkadian | .205 |
+| Elamite | .769 |
+
+None passes. The strongest single pair is Akkadian and Burushaski, which is most likely Arabic loans in Burushaski that look like their Akkadian relatives.
+
+### Limits and next step
+
+- **The removal step is leaky.** It matches meanings exactly, so a known loan with a slightly different gloss stays in. It explained only 29% of Nihali words, where specialists put the borrowed share much higher.
+- **Removing Indo-Aryan can remove the target.** Sanskrit itself took words from older languages of the region. A word from a lost language that survives in Sanskrit is thrown out here as "explained".
+- **Modern lists are a long way from 2000 BCE.** Only old layers (Vedic, Proto-Dravidian) are close to the right age.
+- **Next:** treat early Sanskrit as a borrower, not as a known source. Take out its words that have relatives in Avestan, Greek, Latin or Hittite, and test the rest against Proto-Dravidian, Munda, Burushaski and Sumerian.
+
+The Jambu database gives no clear reuse license, so its words are not copied here. Only scripts, scores and a few example words are published.
 
 ## Sources
 
-Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series.
+Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

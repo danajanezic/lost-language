@@ -2,28 +2,28 @@ kind,langs,standins,supported,found,p,pairs
 Chinese,Japanese+Vietnamese+Central Thai,39,3,True,Japanese:0.025 Vietnamese:0.025 Central Thai:0.025,Japanese~Vietnamese:12.4 Japanese~Central Thai:3.9 Vietnamese~Central Thai:8.8
 Chinese,Japanese+Vietnamese+Zhuang-Longzhou,39,3,True,Japanese:0.025 Vietnamese:0.025 Zhuang-Longzhou:0.025,Japanese~Vietnamese:12.4 Japanese~Zhuang-Longzhou:7.5 Vietnamese~Zhuang-Longzhou:78.4
 Chinese,Japanese+Vietnamese+Sui,39,3,True,Japanese:0.025 Vietnamese:0.025 Sui:0.025,Japanese~Vietnamese:12.4 Japanese~Sui:19.3 Vietnamese~Sui:38.5
-Chinese,Japanese+Vietnamese+Southern Kam,39,3,True,Japanese:0.025 Vietnamese:0.025 Southern Kam:0.025,Japanese~Vietnamese:12.4 Japanese~Southern Kam:8.9 Vietnamese~Southern Kam:53.1
+Chinese,Japanese+Vietnamese+Southern Kam,39,3,True,Japanese:0.025 Vietnamese:0.025 Southern Kam:0.025,Japanese~Vietnamese:12.4 Japanese~Southern Kam:8.9 Vietnamese~Southern Kam:53.0
 Chinese,Japanese+Vietnamese+Mulam,39,3,True,Japanese:0.025 Vietnamese:0.025 Mulam:0.025,Japanese~Vietnamese:12.4 Japanese~Mulam:15.0 Vietnamese~Mulam:41.0
 Chinese,Japanese+Vietnamese+Maonan,39,3,True,Japanese:0.025 Vietnamese:0.025 Maonan:0.025,Japanese~Vietnamese:12.4 Japanese~Maonan:10.7 Vietnamese~Maonan:27.2
-Chinese,Japanese+WhiteHmong+Central Thai,39,1,False,Japanese:0.075 WhiteHmong:0.700 Central Thai:0.050,Japanese~WhiteHmong:-0.1 Japanese~Central Thai:3.9 WhiteHmong~Central Thai:0.5
-Chinese,Japanese+WhiteHmong+Zhuang-Longzhou,39,2,False,Japanese:0.025 WhiteHmong:0.375 Zhuang-Longzhou:0.025,Japanese~WhiteHmong:-0.1 Japanese~Zhuang-Longzhou:7.5 WhiteHmong~Zhuang-Longzhou:0.8
-Chinese,Japanese+WhiteHmong+Sui,39,2,False,Japanese:0.025 WhiteHmong:0.175 Sui:0.025,Japanese~WhiteHmong:-0.1 Japanese~Sui:19.3 WhiteHmong~Sui:2.2
-Chinese,Japanese+WhiteHmong+Southern Kam,39,2,False,Japanese:0.025 WhiteHmong:0.425 Southern Kam:0.025,Japanese~WhiteHmong:-0.1 Japanese~Southern Kam:8.9 WhiteHmong~Southern Kam:1.1
-Chinese,Japanese+WhiteHmong+Mulam,39,2,False,Japanese:0.025 WhiteHmong:0.375 Mulam:0.025,Japanese~WhiteHmong:-0.1 Japanese~Mulam:15.0 WhiteHmong~Mulam:0.5
-Chinese,Japanese+WhiteHmong+Maonan,39,2,False,Japanese:0.025 WhiteHmong:0.475 Maonan:0.025,Japanese~WhiteHmong:-0.1 Japanese~Maonan:10.7 WhiteHmong~Maonan:0.6
-Chinese,Vietnamese+WhiteHmong+Central Thai,39,2,False,Vietnamese:0.025 WhiteHmong:0.450 Central Thai:0.025,Vietnamese~WhiteHmong:0.4 Vietnamese~Central Thai:8.8 WhiteHmong~Central Thai:0.5
-Chinese,Vietnamese+WhiteHmong+Zhuang-Longzhou,39,2,False,Vietnamese:0.025 WhiteHmong:0.175 Zhuang-Longzhou:0.025,Vietnamese~WhiteHmong:0.4 Vietnamese~Zhuang-Longzhou:78.4 WhiteHmong~Zhuang-Longzhou:0.8
-Chinese,Vietnamese+WhiteHmong+Sui,39,3,True,Vietnamese:0.025 WhiteHmong:0.025 Sui:0.025,Vietnamese~WhiteHmong:0.4 Vietnamese~Sui:38.5 WhiteHmong~Sui:2.2
-Chinese,Vietnamese+WhiteHmong+Southern Kam,39,2,False,Vietnamese:0.025 WhiteHmong:0.125 Southern Kam:0.025,Vietnamese~WhiteHmong:0.4 Vietnamese~Southern Kam:53.1 WhiteHmong~Southern Kam:1.1
-Chinese,Vietnamese+WhiteHmong+Mulam,39,2,False,Vietnamese:0.025 WhiteHmong:0.100 Mulam:0.025,Vietnamese~WhiteHmong:0.4 Vietnamese~Mulam:41.0 WhiteHmong~Mulam:0.5
-Chinese,Vietnamese+WhiteHmong+Maonan,39,2,False,Vietnamese:0.025 WhiteHmong:0.150 Maonan:0.025,Vietnamese~WhiteHmong:0.4 Vietnamese~Maonan:27.2 WhiteHmong~Maonan:0.6
-Chinese,Japanese+Vietnamese+WhiteHmong,39,2,False,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.450,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:-0.1 Vietnamese~WhiteHmong:0.4
-"Chinese, four languages",Japanese+Vietnamese+WhiteHmong+Central Thai,39,3,True,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.575 Central Thai:0.025,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:-0.1 Japanese~Central Thai:3.9 Vietnamese~WhiteHmong:0.4 Vietnamese~Central Thai:8.8 WhiteHmong~Central Thai:0.5
-"Chinese, four languages",Japanese+Vietnamese+WhiteHmong+Zhuang-Longzhou,39,3,True,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.275 Zhuang-Longzhou:0.025,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:-0.1 Japanese~Zhuang-Longzhou:7.5 Vietnamese~WhiteHmong:0.4 Vietnamese~Zhuang-Longzhou:78.4 WhiteHmong~Zhuang-Longzhou:0.8
-"Chinese, four languages",Japanese+Vietnamese+WhiteHmong+Sui,39,3,True,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.175 Sui:0.025,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:-0.1 Japanese~Sui:19.3 Vietnamese~WhiteHmong:0.4 Vietnamese~Sui:38.5 WhiteHmong~Sui:2.2
-"Chinese, four languages",Japanese+Vietnamese+WhiteHmong+Southern Kam,39,3,True,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.325 Southern Kam:0.025,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:-0.1 Japanese~Southern Kam:8.9 Vietnamese~WhiteHmong:0.4 Vietnamese~Southern Kam:53.1 WhiteHmong~Southern Kam:1.1
-"Chinese, four languages",Japanese+Vietnamese+WhiteHmong+Mulam,39,3,True,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.325 Mulam:0.025,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:-0.1 Japanese~Mulam:15.0 Vietnamese~WhiteHmong:0.4 Vietnamese~Mulam:41.0 WhiteHmong~Mulam:0.5
-"Chinese, four languages",Japanese+Vietnamese+WhiteHmong+Maonan,39,3,True,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.425 Maonan:0.025,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:-0.1 Japanese~Maonan:10.7 Vietnamese~WhiteHmong:0.4 Vietnamese~Maonan:27.2 WhiteHmong~Maonan:0.6
+Chinese,Japanese+WhiteHmong+Central Thai,39,1,False,Japanese:0.075 WhiteHmong:0.750 Central Thai:0.050,Japanese~WhiteHmong:0.2 Japanese~Central Thai:3.9 WhiteHmong~Central Thai:-0.0
+Chinese,Japanese+WhiteHmong+Zhuang-Longzhou,39,2,False,Japanese:0.025 WhiteHmong:0.275 Zhuang-Longzhou:0.025,Japanese~WhiteHmong:0.2 Japanese~Zhuang-Longzhou:7.5 WhiteHmong~Zhuang-Longzhou:1.1
+Chinese,Japanese+WhiteHmong+Sui,39,2,False,Japanese:0.025 WhiteHmong:0.175 Sui:0.025,Japanese~WhiteHmong:0.2 Japanese~Sui:19.3 WhiteHmong~Sui:2.0
+Chinese,Japanese+WhiteHmong+Southern Kam,39,2,False,Japanese:0.025 WhiteHmong:0.425 Southern Kam:0.025,Japanese~WhiteHmong:0.2 Japanese~Southern Kam:8.9 WhiteHmong~Southern Kam:0.8
+Chinese,Japanese+WhiteHmong+Mulam,39,2,False,Japanese:0.025 WhiteHmong:0.325 Mulam:0.025,Japanese~WhiteHmong:0.2 Japanese~Mulam:15.0 WhiteHmong~Mulam:0.6
+Chinese,Japanese+WhiteHmong+Maonan,39,2,False,Japanese:0.025 WhiteHmong:0.125 Maonan:0.025,Japanese~WhiteHmong:0.2 Japanese~Maonan:10.7 WhiteHmong~Maonan:1.9
+Chinese,Vietnamese+WhiteHmong+Central Thai,39,2,False,Vietnamese:0.025 WhiteHmong:0.750 Central Thai:0.025,Vietnamese~WhiteHmong:0.2 Vietnamese~Central Thai:8.8 WhiteHmong~Central Thai:-0.0
+Chinese,Vietnamese+WhiteHmong+Zhuang-Longzhou,39,2,False,Vietnamese:0.025 WhiteHmong:0.125 Zhuang-Longzhou:0.025,Vietnamese~WhiteHmong:0.2 Vietnamese~Zhuang-Longzhou:78.4 WhiteHmong~Zhuang-Longzhou:1.1
+Chinese,Vietnamese+WhiteHmong+Sui,39,3,True,Vietnamese:0.025 WhiteHmong:0.050 Sui:0.025,Vietnamese~WhiteHmong:0.2 Vietnamese~Sui:38.5 WhiteHmong~Sui:2.0
+Chinese,Vietnamese+WhiteHmong+Southern Kam,39,2,False,Vietnamese:0.025 WhiteHmong:0.250 Southern Kam:0.025,Vietnamese~WhiteHmong:0.2 Vietnamese~Southern Kam:53.0 WhiteHmong~Southern Kam:0.8
+Chinese,Vietnamese+WhiteHmong+Mulam,39,2,False,Vietnamese:0.025 WhiteHmong:0.125 Mulam:0.025,Vietnamese~WhiteHmong:0.2 Vietnamese~Mulam:41.0 WhiteHmong~Mulam:0.6
+Chinese,Vietnamese+WhiteHmong+Maonan,39,3,True,Vietnamese:0.025 WhiteHmong:0.025 Maonan:0.025,Vietnamese~WhiteHmong:0.2 Vietnamese~Maonan:27.2 WhiteHmong~Maonan:1.9
+Chinese,Japanese+Vietnamese+WhiteHmong,39,2,False,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.450,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:0.2 Vietnamese~WhiteHmong:0.2
+"Chinese, four languages",Japanese+Vietnamese+WhiteHmong+Central Thai,39,3,True,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.650 Central Thai:0.025,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:0.2 Japanese~Central Thai:3.9 Vietnamese~WhiteHmong:0.2 Vietnamese~Central Thai:8.8 WhiteHmong~Central Thai:-0.0
+"Chinese, four languages",Japanese+Vietnamese+WhiteHmong+Zhuang-Longzhou,39,3,True,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.250 Zhuang-Longzhou:0.025,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:0.2 Japanese~Zhuang-Longzhou:7.5 Vietnamese~WhiteHmong:0.2 Vietnamese~Zhuang-Longzhou:78.4 WhiteHmong~Zhuang-Longzhou:1.1
+"Chinese, four languages",Japanese+Vietnamese+WhiteHmong+Sui,39,3,True,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.175 Sui:0.025,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:0.2 Japanese~Sui:19.3 Vietnamese~WhiteHmong:0.2 Vietnamese~Sui:38.5 WhiteHmong~Sui:2.0
+"Chinese, four languages",Japanese+Vietnamese+WhiteHmong+Southern Kam,39,3,True,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.325 Southern Kam:0.025,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:0.2 Japanese~Southern Kam:8.9 Vietnamese~WhiteHmong:0.2 Vietnamese~Southern Kam:53.0 WhiteHmong~Southern Kam:0.8
+"Chinese, four languages",Japanese+Vietnamese+WhiteHmong+Mulam,39,3,True,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.300 Mulam:0.025,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:0.2 Japanese~Mulam:15.0 Vietnamese~WhiteHmong:0.2 Vietnamese~Mulam:41.0 WhiteHmong~Mulam:0.6
+"Chinese, four languages",Japanese+Vietnamese+WhiteHmong+Maonan,39,3,True,Japanese:0.025 Vietnamese:0.025 WhiteHmong:0.150 Maonan:0.025,Japanese~Vietnamese:12.4 Japanese~WhiteHmong:0.2 Japanese~Maonan:10.7 Vietnamese~WhiteHmong:0.2 Vietnamese~Maonan:27.2 WhiteHmong~Maonan:1.9
 two plus outsider,Central Thai+Japanese+Karata,36,0,False,Central Thai:0.162 Japanese:0.135 Karata:0.730,Central Thai~Japanese:3.9 Central Thai~Karata:0.6 Japanese~Karata:-0.3
 two plus outsider,Central Thai+Vietnamese+Budukh,36,0,False,Central Thai:0.108 Vietnamese:0.108 Budukh:0.081,Central Thai~Vietnamese:8.8 Central Thai~Budukh:1.5 Vietnamese~Budukh:0.8
 two plus outsider,Central Thai+Vietnamese+Tsova-Tush,36,1,False,Central Thai:0.054 Vietnamese:0.081 Tsova-Tush:0.027,Central Thai~Vietnamese:8.8 Central Thai~Tsova-Tush:3.2 Vietnamese~Tsova-Tush:-0.3
@@ -36,31 +36,31 @@ two plus outsider,Japanese+Sui+Gününa Küne,27,2,False,Japanese:0.036 Sui:0.03
 two plus outsider,Japanese+Sui+Rutul,36,0,False,Japanese:0.081 Sui:0.081 Rutul:0.189,Japanese~Sui:19.3 Japanese~Rutul:2.4 Sui~Rutul:-0.1
 two plus outsider,Japanese+Vietnamese+De'kwana,27,2,False,Japanese:0.036 Vietnamese:0.036 De'kwana:0.750,Japanese~Vietnamese:12.4 Japanese~De'kwana:-0.1 Vietnamese~De'kwana:0.0
 two plus outsider,Japanese+Vietnamese+Tlingit,39,3,True,Japanese:0.025 Vietnamese:0.025 Tlingit:0.025,Japanese~Vietnamese:12.4 Japanese~Tlingit:3.6 Vietnamese~Tlingit:-0.1
-two plus outsider,Japanese+WhiteHmong+Trumai,27,0,False,Japanese:0.464 WhiteHmong:0.679 Trumai:0.571,Japanese~WhiteHmong:-0.1 Japanese~Trumai:0.3 WhiteHmong~Trumai:-0.1
+two plus outsider,Japanese+WhiteHmong+Trumai,27,0,False,Japanese:0.143 WhiteHmong:0.571 Trumai:0.571,Japanese~WhiteHmong:0.2 Japanese~Trumai:0.3 WhiteHmong~Trumai:-0.2
 two plus outsider,Japanese+Zhuang-Longzhou+Bella Coola,39,2,False,Japanese:0.025 Zhuang-Longzhou:0.025 Bella Coola:0.525,Japanese~Zhuang-Longzhou:7.5 Japanese~Bella Coola:0.0 Zhuang-Longzhou~Bella Coola:0.1
 two plus outsider,Japanese+Zhuang-Longzhou+Tsakhur,36,0,False,Japanese:0.135 Zhuang-Longzhou:0.108 Tsakhur:0.486,Japanese~Zhuang-Longzhou:7.5 Japanese~Tsakhur:-1.0 Zhuang-Longzhou~Tsakhur:1.3
 two plus outsider,Japanese+Zhuang-Longzhou+Tsimshian,39,3,True,Japanese:0.025 Zhuang-Longzhou:0.025 Tsimshian:0.050,Japanese~Zhuang-Longzhou:7.5 Japanese~Tsimshian:1.9 Zhuang-Longzhou~Tsimshian:1.1
-two plus outsider,Maonan+Vietnamese+Northern Haida,39,2,False,Maonan:0.025 Vietnamese:0.025 Northern Haida:0.625,Maonan~Vietnamese:27.2 Maonan~Northern Haida:0.0 Vietnamese~Northern Haida:-0.1
-two plus outsider,Maonan+WhiteHmong+Bagvalal,36,0,False,Maonan:0.676 WhiteHmong:0.378 Bagvalal:0.919,Maonan~WhiteHmong:0.6 Maonan~Bagvalal:-0.6 WhiteHmong~Bagvalal:0.2
-two plus outsider,Maonan+WhiteHmong+Goajiro,27,0,False,Maonan:0.571 WhiteHmong:0.536 Goajiro:0.179,Maonan~WhiteHmong:0.6 Maonan~Goajiro:0.1 WhiteHmong~Goajiro:0.5
-two plus outsider,Maonan+WhiteHmong+Hinuq,36,0,False,Maonan:0.351 WhiteHmong:0.568 Hinuq:0.297,Maonan~WhiteHmong:0.6 Maonan~Hinuq:0.4 WhiteHmong~Hinuq:-0.1
-two plus outsider,Maonan+WhiteHmong+Kryz,36,0,False,Maonan:0.432 WhiteHmong:0.541 Kryz:0.405,Maonan~WhiteHmong:0.6 Maonan~Kryz:0.1 WhiteHmong~Kryz:-0.0
-two plus outsider,Maonan+WhiteHmong+Tehuelche,27,0,False,Maonan:0.643 WhiteHmong:0.643 Tehuelche:0.821,Maonan~WhiteHmong:0.6 Maonan~Tehuelche:-0.2 WhiteHmong~Tehuelche:-0.0
+two plus outsider,Maonan+Vietnamese+Northern Haida,39,2,False,Maonan:0.025 Vietnamese:0.025 Northern Haida:0.650,Maonan~Vietnamese:27.2 Maonan~Northern Haida:0.0 Vietnamese~Northern Haida:-0.1
+two plus outsider,Maonan+WhiteHmong+Bagvalal,36,0,False,Maonan:0.270 WhiteHmong:0.270 Bagvalal:0.892,Maonan~WhiteHmong:1.9 Maonan~Bagvalal:-0.6 WhiteHmong~Bagvalal:0.1
+two plus outsider,Maonan+WhiteHmong+Goajiro,27,0,False,Maonan:0.286 WhiteHmong:0.429 Goajiro:0.536,Maonan~WhiteHmong:1.9 Maonan~Goajiro:0.1 WhiteHmong~Goajiro:-0.0
+two plus outsider,Maonan+WhiteHmong+Hinuq,36,0,False,Maonan:0.189 WhiteHmong:0.270 Hinuq:0.432,Maonan~WhiteHmong:1.9 Maonan~Hinuq:0.4 WhiteHmong~Hinuq:-0.3
+two plus outsider,Maonan+WhiteHmong+Kryz,36,0,False,Maonan:0.189 WhiteHmong:0.270 Kryz:0.459,Maonan~WhiteHmong:1.9 Maonan~Kryz:0.1 WhiteHmong~Kryz:-0.0
+two plus outsider,Maonan+WhiteHmong+Tehuelche,27,0,False,Maonan:0.107 WhiteHmong:0.107 Tehuelche:0.714,Maonan~WhiteHmong:1.9 Maonan~Tehuelche:-0.2 WhiteHmong~Tehuelche:0.0
 two plus outsider,Mulam+Vietnamese+Araona,27,2,False,Mulam:0.036 Vietnamese:0.036 Araona:0.393,Mulam~Vietnamese:41.0 Mulam~Araona:-0.4 Vietnamese~Araona:0.5
 two plus outsider,Mulam+Vietnamese+Muisca,27,2,False,Mulam:0.036 Vietnamese:0.036 Muisca:0.286,Mulam~Vietnamese:41.0 Mulam~Muisca:0.5 Vietnamese~Muisca:-0.2
-two plus outsider,Mulam+Vietnamese+Rutul,36,2,False,Mulam:0.027 Vietnamese:0.027 Rutul:0.622,Mulam~Vietnamese:41.0 Mulam~Rutul:-0.4 Vietnamese~Rutul:0.3
+two plus outsider,Mulam+Vietnamese+Rutul,36,2,False,Mulam:0.027 Vietnamese:0.027 Rutul:0.595,Mulam~Vietnamese:41.0 Mulam~Rutul:-0.4 Vietnamese~Rutul:0.3
 two plus outsider,Mulam+Vietnamese+Tindi,36,2,False,Mulam:0.027 Vietnamese:0.027 Tindi:0.946,Mulam~Vietnamese:41.0 Mulam~Tindi:-0.4 Vietnamese~Tindi:-0.4
 two plus outsider,Mulam+Vietnamese+Tsimshian,39,2,False,Mulam:0.025 Vietnamese:0.025 Tsimshian:0.200,Mulam~Vietnamese:41.0 Mulam~Tsimshian:0.2 Vietnamese~Tsimshian:0.2
 two plus outsider,Mulam+Vietnamese+Yagán,27,2,False,Mulam:0.036 Vietnamese:0.036 Yagán:0.714,Mulam~Vietnamese:41.0 Mulam~Yagán:-0.2 Vietnamese~Yagán:-0.3
-two plus outsider,Southern Kam+Vietnamese+Goajiro,27,2,False,Southern Kam:0.036 Vietnamese:0.036 Goajiro:0.179,Southern Kam~Vietnamese:53.1 Southern Kam~Goajiro:0.4 Vietnamese~Goajiro:0.8
-two plus outsider,Southern Kam+Vietnamese+Godoberi,36,2,False,Southern Kam:0.027 Vietnamese:0.027 Godoberi:0.811,Southern Kam~Vietnamese:53.1 Southern Kam~Godoberi:0.1 Vietnamese~Godoberi:-0.4
-two plus outsider,Southern Kam+Vietnamese+Selknam,27,2,False,Southern Kam:0.036 Vietnamese:0.036 Selknam:0.929,Southern Kam~Vietnamese:53.1 Southern Kam~Selknam:-0.2 Vietnamese~Selknam:-0.3
-two plus outsider,Southern Kam+WhiteHmong+Lengua,27,0,False,Southern Kam:0.179 WhiteHmong:0.393 Lengua:0.786,Southern Kam~WhiteHmong:1.1 Southern Kam~Lengua:0.0 WhiteHmong~Lengua:-0.2
-two plus outsider,Sui+Vietnamese+Yagua,27,2,False,Sui:0.036 Vietnamese:0.036 Yagua:0.321,Sui~Vietnamese:38.5 Sui~Yagua:-0.3 Vietnamese~Yagua:0.9
-two plus outsider,Sui+WhiteHmong+Tsakhur,36,0,False,Sui:0.189 WhiteHmong:0.243 Tsakhur:0.459,Sui~WhiteHmong:2.2 Sui~Tsakhur:0.2 WhiteHmong~Tsakhur:0.0
-two plus outsider,Sui+WhiteHmong+Waorani,27,0,False,Sui:0.357 WhiteHmong:0.321 Waorani:0.357,Sui~WhiteHmong:2.2 Sui~Waorani:0.2 WhiteHmong~Waorani:0.1
-two plus outsider,Sui+WhiteHmong+Yagán,27,0,False,Sui:0.143 WhiteHmong:0.214 Yagán:0.286,Sui~WhiteHmong:2.2 Sui~Yagán:0.6 WhiteHmong~Yagán:-0.0
-two plus outsider,Vietnamese+WhiteHmong+Bagvalal,36,0,False,Vietnamese:0.297 WhiteHmong:0.514 Bagvalal:0.081,Vietnamese~WhiteHmong:0.4 Vietnamese~Bagvalal:0.8 WhiteHmong~Bagvalal:0.2
-two plus outsider,Vietnamese+WhiteHmong+Gününa Küne,27,0,False,Vietnamese:0.107 WhiteHmong:0.357 Gününa Küne:0.143,Vietnamese~WhiteHmong:0.4 Vietnamese~Gününa Küne:0.6 WhiteHmong~Gününa Küne:-0.0
+two plus outsider,Southern Kam+Vietnamese+Goajiro,27,2,False,Southern Kam:0.036 Vietnamese:0.036 Goajiro:0.179,Southern Kam~Vietnamese:53.0 Southern Kam~Goajiro:0.4 Vietnamese~Goajiro:0.8
+two plus outsider,Southern Kam+Vietnamese+Godoberi,36,2,False,Southern Kam:0.027 Vietnamese:0.027 Godoberi:0.811,Southern Kam~Vietnamese:53.0 Southern Kam~Godoberi:0.1 Vietnamese~Godoberi:-0.4
+two plus outsider,Southern Kam+Vietnamese+Selknam,27,2,False,Southern Kam:0.036 Vietnamese:0.036 Selknam:0.929,Southern Kam~Vietnamese:53.0 Southern Kam~Selknam:-0.2 Vietnamese~Selknam:-0.3
+two plus outsider,Southern Kam+WhiteHmong+Lengua,27,0,False,Southern Kam:0.214 WhiteHmong:0.429 Lengua:0.714,Southern Kam~WhiteHmong:0.8 Southern Kam~Lengua:0.0 WhiteHmong~Lengua:-0.1
+two plus outsider,Sui+Vietnamese+Yagua,27,2,False,Sui:0.036 Vietnamese:0.036 Yagua:0.286,Sui~Vietnamese:38.5 Sui~Yagua:-0.3 Vietnamese~Yagua:0.9
+two plus outsider,Sui+WhiteHmong+Tsakhur,36,0,False,Sui:0.216 WhiteHmong:0.243 Tsakhur:0.432,Sui~WhiteHmong:2.0 Sui~Tsakhur:0.2 WhiteHmong~Tsakhur:-0.0
+two plus outsider,Sui+WhiteHmong+Waorani,27,0,False,Sui:0.429 WhiteHmong:0.357 Waorani:0.321,Sui~WhiteHmong:2.0 Sui~Waorani:0.2 WhiteHmong~Waorani:0.2
+two plus outsider,Sui+WhiteHmong+Yagán,27,0,False,Sui:0.179 WhiteHmong:0.286 Yagán:0.250,Sui~WhiteHmong:2.0 Sui~Yagán:0.6 WhiteHmong~Yagán:0.0
+two plus outsider,Vietnamese+WhiteHmong+Bagvalal,36,0,False,Vietnamese:0.297 WhiteHmong:0.568 Bagvalal:0.054,Vietnamese~WhiteHmong:0.2 Vietnamese~Bagvalal:0.8 WhiteHmong~Bagvalal:0.1
+two plus outsider,Vietnamese+WhiteHmong+Gününa Küne,27,0,False,Vietnamese:0.143 WhiteHmong:0.429 Gününa Küne:0.179,Vietnamese~WhiteHmong:0.2 Vietnamese~Gününa Küne:0.6 WhiteHmong~Gününa Küne:0.1
 two plus outsider,Vietnamese+Zhuang-Longzhou+Ese Ejja,27,2,False,Vietnamese:0.036 Zhuang-Longzhou:0.036 Ese Ejja:0.286,Vietnamese~Zhuang-Longzhou:78.4 Vietnamese~Ese Ejja:0.1 Zhuang-Longzhou~Ese Ejja:0.9
 two plus outsider,Vietnamese+Zhuang-Longzhou+Selknam,27,2,False,Vietnamese:0.036 Zhuang-Longzhou:0.036 Selknam:0.464,Vietnamese~Zhuang-Longzhou:78.4 Vietnamese~Selknam:-0.3 Zhuang-Longzhou~Selknam:0.1

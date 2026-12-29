@@ -86,8 +86,6 @@ Question: may two recipient words be paired as *possibly* going back to one sour
 
 **Rule 3.9 is needed because a loan translation copies a meaning, not sounds.** Two such words can share donor and concept and still say nothing about how sounds correspond. The condition is the same as in rule 2.6. It comes after the EXCLUDED rules, so a pair that lacks needed evidence is excluded and not sent to a person, and before rule 3.10, so no possible calque becomes weak evidence unreviewed. One flagged record is enough. A blank `calqued` passes, but blank means that nothing was recorded, not that calquing was ruled out. Such a pair carries the note `calque_not_recorded`.
 
-In the pinned WOLD files, `calqued` is blank for 57,568 of 64,289 words. Ten words are `1. clearly borrowed` and also probably or clearly calqued. All ten have `Segments`, six are `4. Clearly calqued`, and three of those six have an immediate row with `Source_certain` = `yes`. Every `Parameter_ID` in the pinned WOLD `forms.csv` matches exactly one `parameters.csv` row, so rule 3.5 matches nothing there. 459 words belong to the 355 concepts without a `Concepticon_ID`.
-
 A pair that passes must be stored with the label `weak`. Donors often have several words for one meaning, so a weak pair may join two different source words. It must also carry the note `recipient_relatedness_unchecked`, because the fetched WOLD files do not give language families, and related recipients may share an inherited word.
 
 ## Use 4: confirmed same etymon

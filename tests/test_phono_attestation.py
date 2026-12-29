@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 from phono_attestation import source_rows_valid as ok  # noqa: E402
 from phono_attestation import scalar_text_valid as sv  # noqa: E402
 from phono_attestation import record_id_valid as rv  # noqa: E402
+from phono_attestation import record_number_valid  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -228,6 +229,31 @@ class RecordIdInputIsLeftAlone(unittest.TestCase):
             rv(rec)
             self.assertEqual(rec, before)
             self.assertEqual(list(rec), list(before))
+
+
+class RecordNumberAllowed(unittest.TestCase):
+    def test_first_and_later_records(self):
+        for n in (1, 2, 17, 10**6, 2**70):
+            self.assertIs(record_number_valid(n), True, n)
+
+
+class RecordNumberRejected(unittest.TestCase):
+    def test_zero_and_negative(self):
+        for n in (0, -1, -17):
+            self.assertIs(record_number_valid(n), False, n)
+
+    def test_booleans(self):
+        self.assertIs(record_number_valid(True), False)
+        self.assertIs(record_number_valid(False), False)
+
+    def test_non_integers_are_not_coerced(self):
+        for v in (1.0, 2.5, float("nan"), float("inf"), "1", " 1", b"1", None, [1], (1,), {"n": 1}, 1 + 0j):
+            self.assertIs(record_number_valid(v), False, repr(v))
+
+    def test_subclass_of_int(self):
+        class Number(int):
+            pass
+        self.assertIs(record_number_valid(Number(3)), False)
 
 
 if __name__ == "__main__":

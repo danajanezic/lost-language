@@ -93,3 +93,12 @@ def record_id_valid(record):
     if record["dataset"] not in _DATASETS:
         return False
     return record["record_id"] == record["dataset"] + ":" + record["revision"] + ":" + record["form_row_id"]
+
+
+def record_number_valid(value):
+    """True if `value` is a logical data record number: a built-in int that is 1 or more.
+
+    Record numbers count the data records of a table from 1. Nothing is converted: a bool,
+    a float (even 1.0), a string of digits, None, zero and negative numbers all give False,
+    and so does an instance of a subclass of int. There is no upper bound."""
+    return type(value) is int and value >= 1

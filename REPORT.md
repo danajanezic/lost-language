@@ -531,6 +531,30 @@ The first start was stopped before any score was seen, because it would have run
 
 Section 17's limit on Sanskrit and Dravidian stands: five runs did not see that known contact, and the goal was dropped from this run for that reason.
 
+## 19. Does support rest on one partner? (issue #16)
+
+A check from saved pair scores, with the rule written before it was computed. A language keeps support only if it still beats all but one stand-in after any single partner is removed from its sum and from the stand-ins' sums. The scores are those of sections 11 and 12, with far-away stand-ins and one draw.
+
+**Arabic case, five languages.**
+
+| Version | Result |
+|---|---|
+| As run | all five keep support under every removal (p = .017), **goal met** |
+| Hausa and Kanuri, and Hausa and Swahili, not counted (neighbours that trade words directly) | Kanuri, Swahili, Berber and Archi keep support. Hausa cannot be tested: its only partner left is Archi, so a removal leaves nothing |
+
+So the Arabic finding does not hang on the neighbour pairs for four of the five languages. For Hausa it hangs on Archi alone (pair score 15.5).
+
+**South Asia, stage C (what is left after known sources).**
+
+| Language | Full group | Worst single removal | Keeps support |
+|---|---|---|---|
+| Kurux, Santali, Kharia, Gorum, Nihali | .026 | .026 | yes |
+| Kota | .026 | .051 without Nihali | yes, at the limit |
+| Burushaski | .026 | .077 without Kharia | **no** |
+| Tamil, Brahui | .231, .692 | | not supported to begin with |
+
+This agrees with the reviewer's check. Burushaski's place in the leftover group rests on Kharia alone, and section 12 already traced that pair to Persian words the filter missed. What holds up is the cluster of Kurux, the Munda languages and Nihali, which are neighbours.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

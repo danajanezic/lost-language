@@ -1,0 +1,20 @@
+case,language,p_full,worst_partner_removed,p_worst,keeps
+Arabic,Hausa,0.017,Kanuri,0.017,True
+Arabic,Kanuri,0.017,Hausa,0.017,True
+Arabic,Swahili,0.017,Hausa,0.017,True
+Arabic,TarifiytBerber,0.017,Kanuri,0.017,True
+Arabic,Archi,0.017,Hausa,0.017,True
+Arabic masked,Hausa,0.017,Archi,1.0,False
+Arabic masked,Kanuri,0.017,Swahili,0.017,True
+Arabic masked,Swahili,0.017,Kanuri,0.017,True
+Arabic masked,TarifiytBerber,0.017,Kanuri,0.017,True
+Arabic masked,Archi,0.017,Hausa,0.017,True
+South Asia C,Tamil,0.231,Burushaski,0.462,False
+South Asia C,Kota,0.026,Nihali,0.051,True
+South Asia C,Kurux,0.026,Santali,0.026,True
+South Asia C,Brahui,0.692,Kharia,0.872,False
+South Asia C,Santali,0.026,Tamil,0.026,True
+South Asia C,Kharia,0.026,Tamil,0.026,True
+South Asia C,Gorum,0.026,Tamil,0.026,True
+South Asia C,Burushaski,0.026,Kharia,0.077,False
+South Asia C,Nihali,0.026,Tamil,0.026,True

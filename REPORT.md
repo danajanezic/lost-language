@@ -850,6 +850,25 @@ The check passed: Turner's Dravidian words with Tamil (not filtered), 32.8.
 
 **The general lesson for the method.** Shared words beyond chance, even beyond a matched baseline, are not yet evidence of a lost source when a living language connects the two lists. A filter for the go-between has to be part of the test from the start, and the price is that true survivors carried by the go-between are lost with it. This is the same trade-off that hid the Dravidian loans in sections 13 to 18, seen from the other side.
 
+## 32. A finer filter for the go-between (`run_neighbours5.py`)
+
+**Still nothing: no neighbour passes.** Section 31's filter removed every neighbour's word that looks like a modern Indo-Aryan word, and with it any old word that Marathi or Hindi also kept. Here a word is removed only if it is at least as like the modern word as it is like any Old Indo-Aryan word of the same meaning. A word closer to the old form than to every modern form is kept, since it may have come in earlier or by another road. Fixed before the run.
+
+| Neighbour | Words kept by the finer rule | Vedic unknown-origin words | Matched baseline | Draws passed, of 5 |
+|---|---|---|---|---|
+| Kharia | 42 | 5.3 | -0.1 | 1 |
+| Nihali | 42 | 4.1 | -0.1 | 0 |
+| Mundari | 36 | 0.6 | -0.1 | 0 |
+| Burushaski | 65 | -0.1 | 0.0 | 0 |
+| Korku | 29 | 0.0 | 0.0 | 0 |
+| Santali | 25 | -0.1 | -0.1 | 0 |
+
+The check passed: Turner's Dravidian words with Tamil, 24.1.
+
+Kharia and Nihali keep some evidence, above their baseline in all five draws, but well under the level of 8.1. What is left is a few words: "stick" and "tail" in Kharia, "stick" and a tree name in Nihali. That is too little to call shared beyond chance.
+
+So three versions of the same question agree. Sanskrit's unexplained words reach the neighbours mostly as modern Indo-Aryan loans (section 31); the few that look older do not add up (this section); and the first, unfiltered signal (sections 29, 30) was that borrowing.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

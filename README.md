@@ -19,13 +19,13 @@ Tested with rules and goals fixed beforehand. The method was not told the hidden
 | Can it pick loans in a language it did not use? | 15.0 of its top 20 on average, against 4.7 from word meaning alone |
 | Does it work on older contact with a known answer? | Yes under the strictest rule reached (stand-ins from near and far, random outsiders, five draws): Arabic before about 1900, 5 of 5 languages; old Chinese, 8 of 9; Sanskrit in Southeast Asia, 5 of 5; outsiders 0 of 16 (sections 20, 23). Akkadian, 2,500 to 4,500 years old: 2 of 4 languages with the usual model, 4 of 4 by a thin margin with a model learned from older loans (section 25) |
 | Does it see known ancient contact in South Asia? | Yes. Given the Sanskrit words that Turner's dictionary derives from Dravidian, it links them to Tamil and Proto-Dravidian with strong evidence (29 and 32, level 8.1) and recovers textbook loans (section 27) |
-| Does it find a lost language in South Asia? | No. Nothing between the South Asian lists and Sumerian, Akkadian or Elamite in any version (sections 12 to 26). Sanskrit's unexplained words are shared with Nihali beyond a matched baseline, but that disappears once words shared with modern Indo-Aryan are set aside (sections 28 to 31) |
+| Does it find a lost language in South Asia? | No. Nothing between the South Asian lists and Sumerian, Akkadian or Elamite in any version (sections 12 to 26). Sanskrit's unexplained words are shared with Nihali beyond a matched baseline, but that disappears once words shared with modern Indo-Aryan are set aside (sections 28 to 32) |
 | How many shared words does the search need? | Twenty planted meanings were the smallest tested number that was always found; ten were not. This does not bound what survives in the real lists (section 22) |
 | What went wrong along the way? | A word-loader bug (section 11), a filter that depended on Python's hash order (section 21), stand-ins that were too easy to beat (sections 14, 20), and filters that removed the very loans being looked for (section 27). Each was found by a failed goal or by the independent reviews in the issues |
 
 Claude judged the links and picks, not a specialist. Earlier versions of this page said the method found 57 of 60 sets of three. That rule could also count sets where only two languages shared a source.
 
-Sections 9 to 31 of [REPORT.md](REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
+Sections 9 to 32 of [REPORT.md](REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
 
 ## One language at a time
 
@@ -85,7 +85,7 @@ A clean copy of this repo gave the same answers as the saved results in every ru
 | `src/run_southasia.py`, `southasia.py`, `run_sanskrit.py`, `run_sanskrit2.py`, `run_power.py`, `run_eurasia.py`, `run_power2.py`, `run_indus.py` | South Asian search (sections 12 to 14, 21, 22, 26) |
 | `src/run_robust.py`, `run_robust2.py`, `run_robust3.py`, `run_robust4.py`, `run_robust5.py` | Known cases under stricter rules (sections 15, 20, 23 and 25) |
 | `src/run_trade.py`, `run_trade2.py`, `run_trade3.py`, `run_trade4.py` | South Asia and Mesopotamia with trade goods (sections 16 to 18) |
-| `src/run_turner.py`, `run_neighbours.py`, `run_neighbours2.py`, `run_neighbours3.py`, `run_neighbours4.py` | Turner's foreign-marked Sanskrit words against Dravidian and the neighbours (sections 27 to 31) |
+| `src/run_turner.py`, `run_neighbours.py`, `run_neighbours2.py`, `run_neighbours3.py`, `run_neighbours4.py`, `run_neighbours5.py` | Turner's foreign-marked Sanskrit words against Dravidian and the neighbours (sections 27 to 32) |
 | `src/known.py`, `lostlang4.py` | Matching words to dictionaries of known languages; `lostlang4.py` is an unfinished attempt that was replaced by the shared-source method |
 | `src/blind.py` | The attempt without a native word list (section 4 of the report) |
 | `src/meaning.py` | How often each meaning is borrowed (section 6) |

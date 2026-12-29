@@ -18,3 +18,16 @@ The MIT license covers the code only. Files that contain words or glosses from t
 **Downloaded by `fetch_data.sh`, not included**
 
 lexibank/wold, lexibank/ids, lexibank/sabor, loanwordbank/gerstnerhungarian, ePSD2 data from uyumyuuy/hubur, Oracc glossaries from ckanchan/oraccjsonmirror, and WordNet 3.0 (Princeton University) from nltk/nltk_data. The script pins the GitHub sources to the exact versions used; WordNet is checked against a fingerprint instead.
+
+## South Asian inputs (sections 12 to 18)
+
+These files are read from local copies and are not redistributed here. SHA-256 of the copies used:
+
+| File | SHA-256 |
+|---|---|
+| `nel/forms.csv` (NorthEuraLex, CLDF) | `30601828761662c5bf8a3f1e4d8f07aa7de485a48ce2e165dd5e8f4017f21565` |
+| `nel/languages.csv` | `47f2b7190b3ebe5d978805474a65c7b63707190eb1a2ac400234a64cb7c20df0` |
+| `nel/parameters.csv` | `b32bacf932a08b511e762d0fb14093314cb43d791626737a53a90f8a7213206b` |
+| `jambu/forms_full.csv` (Jambu, moli-mandala/data) | `15191ed1fb6d43a53c877196a324f5bb60e54cc87d9a76cb7a3c32119dd0997d` |
+
+The Jambu repository was at commit `4e9cc2fec595946387a6e6e56691ba05ff15e159` when cloned. The exact download commands for these four files were not recorded when they were fetched and still have to be reconstructed and added to `fetch_data.sh` (asked for in issue #16). Until then sections 12 to 18 cannot be reproduced from this repository alone.

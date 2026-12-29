@@ -515,6 +515,22 @@ A pair passes if its evidence against shuffled meanings is above 8.1 in at least
 
 **Where this leaves the method.** Three things now limit it, in this order: words that shifted meaning between languages (oil and plant), very short words, and filters that cannot tell inherited Sanskrit words from borrowed ones outside the survey meanings. Sound comparison is not the bottleneck.
 
+## 18. Related meanings (`run_trade4.py`)
+
+**The sesame words now meet, and the pair ranks in the top 1.5%, far from the top 20.** Fixed before the run and written after section 17: a short gloss now gives a meaning for every noun in it, so "sesame oil" is filed under oil and under sesame, and spelling variants are kept.
+
+The first start was stopped before any score was seen, because it would have run for hours. For speed only, pairs inside South Asia were not scored and each list kept only words whose meaning occurs on the other side.
+
+| Goal or question | Result |
+|---|---|
+| Goal: Sumerian with Akkadian passes | yes (212), **met** |
+| Goal: Akkadian *ellu* and Tamil *eḷ* or *eṇ* among the 20 most likely links | rank 1,324 of 90,952, **missed** |
+| Question: any pair between Mesopotamia and South Asia passes | none of 8 (medians -1.2 to 2.8) |
+
+**Reading.** The pair that scholars have discussed lands in the top 1.5% of all links across the two sides, with a probability of about 1%. Words of two sounds cannot do better here: too many unrelated short words match as well. A specialist who reads a list of 1,300 candidates is not helped much. So for short trade words the method narrows the field and cannot pick the winner.
+
+Section 17's limit on Sanskrit and Dravidian stands: five runs did not see that known contact, and the goal was dropped from this run for that reason.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

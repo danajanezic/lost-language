@@ -76,8 +76,8 @@ A clean copy of this repo gave the same answers as the saved results in every ru
 | Path | What it is |
 |---|---|
 | `src/lostlang.py`, `lostlang2.py`, `lostlang3.py` | The method, versions 1 to 3. Version 2 fixed false alarms; version 3 handles vowel harmony. |
-| `src/shared2.py`, `run_shared2.py`, `run_confirm*.py` | The shared-source method and its tests (sections 9 and 10). |
-| `src/run_ancient.py`, `run_standins.py`, `run_dated.py`, `links_chinese.py` | Tests on ancient contact (section 11) `shared.py` and `run_shared.py` are version 1. |
+| `src/shared2.py`, `run_shared2.py`, `run_confirm*.py` | The shared-source method and its tests (sections 9 and 10). `shared.py` and `run_shared.py` are version 1. |
+| `src/run_ancient.py`, `run_standins.py`, `run_dated.py`, `links_chinese.py` | Tests on ancient contact (section 11) |
 | `src/known.py`, `lostlang4.py` | Matching words to dictionaries of known languages; `lostlang4.py` is an unfinished attempt that was replaced by the shared-source method |
 | `src/blind.py` | The attempt without a native word list (section 4 of the report) |
 | `src/meaning.py` | How often each meaning is borrowed (section 6) |

@@ -617,6 +617,33 @@ The loops are now sorted (`run_southasia.py`, `run_power.py`, `run_eurasia.py`).
 
 **Still open from the same review.** The planted runs reuse stand-in scores from the unplanted lists, and only 14 of the 133 planted meanings were already in all four lists, so planting also adds overlap. Both can make the search look more sensitive than it is. "About ten" in section 14 is not a bound on surviving ancient words. Sections 16 to 18 use the same filter and have not been rerun; their conclusions were all negative.
 
+## 22. Sensitivity, measured properly (`run_power2.py`)
+
+**About twenty shared words, not ten.** This redoes section 14 the way issue #19 asked, with rules and goals fixed before the run: mixed stand-ins scored again against every planted list, five draws of 80% of the meanings, and a control for every planted draw. In the control, the same meanings get the same number of inserted words, but each is the donor-language word of a different meaning. So the lists gain shared meanings without gaining related words.
+
+A list is supported if no stand-in fits the other three as well. A draw is found if at least three of the four lists are supported.
+
+| Meanings | Really related words: found | Control insertions: found |
+|---|---|---|
+| 0 | 0 of 5 | |
+| 3 | 0 of 5 | 0 of 5 |
+| 6 | 1 of 5 | 0 of 5 |
+| 10 | 1 of 5 | 0 of 5 |
+| 20 | 5 of 5 | 0 of 5 |
+
+| Goal | Result |
+|---|---|
+| Nothing planted: found in 0 of 5 | 0, **met** |
+| Control insertions: found in at most 1 of 20 | 0, **met** |
+
+**Reading.**
+
+- **No false alarms.** Neither the unplanted lists nor extra overlap in meanings produced a single detection. Section 14's "ten" came from reused stand-in scores and from the unstable filter.
+- **Twenty related meanings are enough, ten are not.** With 20, the Sanskrit rest, Proto-Dravidian and Burushaski were supported in every draw, and Sumerian in two of five.
+- **This is the best case.** The planted words are loans a few centuries old that kept their meaning. Section 20 shows that after 2,500 years or more only the strongest links stay visible.
+
+**For the Indus question.** The search on the real lists finds nothing. Under this measure that means fewer than about twenty words of the kind planted here are shared across the Sanskrit rest, Proto-Dravidian, Burushaski and Sumerian lists. Older, altered or meaning-shifted words in any number could still be there unseen.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

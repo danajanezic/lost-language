@@ -829,6 +829,27 @@ The baseline never passed. The check passed: Turner's Dravidian words with Tamil
 - Between South Asia and Mesopotamia it finds nothing (sections 12 to 26).
 - Inside South Asia it recovers the Dravidian loans in Sanskrit (section 27) and shows that Sanskrit's unexplained words are shared with Nihali beyond a matched baseline (sections 29, 30). That is the pattern a lost language would leave, and also the pattern of ordinary borrowing through Marathi.
 
+## 31. Modern Indo-Aryan is the go-between (`run_neighbours4.py`)
+
+**The Nihali lead of sections 29 and 30 is explained, and withdrawn.** Section 30 suspected that Nihali took the shared words from Marathi. This run tests that. Every neighbour's word that is explained by a modern Indo-Aryan word of the same meaning (Hindi, Marathi, Bengali and the others on hand) was removed before scoring. Old Indo-Aryan was not used for the removal, so a neighbour's word that is like the Sanskrit entry but unlike any modern form would stay in. Everything else as in section 30. Fixed before the run.
+
+| Neighbour | Share of its words removed | Vedic unknown-origin words: before, after | Matched baseline after | Still passes |
+|---|---|---|---|---|
+| Nihali | 25% | 16.7, 0.7 | -0.1 | **no** (0 of 5 draws) |
+| Kharia | 20% | 6.9, 2.9 | -0.1 | no |
+| Korku | 22% | 1.5, -0.1 | 0.0 | no |
+| Mundari | 17% | 2.8, 0.3 | -0.1 | no |
+| Santali | 13% | 0.7, -0.2 | 0.0 | no |
+| Burushaski | 11% | 1.5, -0.1 | -0.2 | no |
+
+The check passed: Turner's Dravidian words with Tamil (not filtered), 32.8.
+
+**Reading.** Once the words that Nihali shares with modern Indo-Aryan are set aside, nothing is left: one link above one half ("stick"), against twelve before. "Rice", "plough", "deer" and "white" all went, which means a modern Indo-Aryan word of the same meaning and shape was found for each. These words came into Nihali through its Indo-Aryan neighbours.
+
+**What this does not rule out.** A word from a lost language that survives in Sanskrit and in Marathi is removed here together with the ordinary loans. The test shows that the route through modern Indo-Aryan is enough to explain the Nihali result. It cannot show that no older route existed.
+
+**The general lesson for the method.** Shared words beyond chance, even beyond a matched baseline, are not yet evidence of a lost source when a living language connects the two lists. A filter for the go-between has to be part of the test from the start, and the price is that true survivors carried by the go-between are lost with it. This is the same trade-off that hid the Dravidian loans in sections 13 to 18, seen from the other side.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

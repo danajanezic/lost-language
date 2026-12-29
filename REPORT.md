@@ -755,6 +755,28 @@ One more change: Tamil was no longer filtered against Indo-Aryan. That filter re
 
 **Limits.** There are no stand-ins in this test, only the comparison with shuffled meanings, because no far-away list has glosses for these meanings. The two Turner lists were picked by patterns in the bracket text and not checked entry by entry. Tamil has borrowed back from Sanskrit, so some links may run the other way.
 
+## 28. Do Sanskrit words of unknown origin live on in the neighbours? (`run_neighbours.py`)
+
+**A lead, with an explanation that needs no lost language.** Turner's words of unknown, Munda or non-Aryan origin were compared with the unfiltered lists of six neighbours and of Tamil. As a baseline, a fixed sample of 706 inherited words (entries where Turner gives a Sanskrit root) was scored the same way. Every neighbour has taken many words from Indo-Aryan, so the baseline shows how much arrives by that road alone. Rule of section 18; fixed before the run.
+
+| Neighbour | Unknown-origin words | Inherited words (baseline) | Turner's Dravidian words | Unknown-origin passes and beats the baseline |
+|---|---|---|---|---|
+| Nihali | 12.3 | 1.6 | 2.4 | **yes** (4 of 5 draws pass) |
+| Kharia | 10.6 | 4.9 | 10.1 | **yes** (4 of 5) |
+| Korku | 6.2 | 0.5 | 4.5 | no (0 of 5) |
+| Burushaski | 5.9 | 1.1 | 10.0 | no (2 of 5) |
+| Mundari | 5.9 | -0.1 | -0.1 | no (1 of 5) |
+| Santali | 4.3 | -0.4 | -0.2 | no (0 of 5) |
+| Tamil, for comparison | 3.0 | 1.9 | 26.6 | no |
+
+The check passed: Turner's Dravidian words with Tamil, 26.6, in 5 of 5 draws.
+
+**What was linked.** With Nihali: "rice" (*taṇḍulá*, *tāndur*), "plough" (*lā́ṅgala*, *nāngar*), "rhinoceros" (*gaṇḍá*, *genḍa*), "boat" (*ḍōṅga*, *ḍong*), "tamarind", "stick", "white". With Kharia: "tail", "club", "crooked", "cap". Several of these, such as the words for rice and plough, are among those that scholars have long suspected of coming from a lost language of northern India.
+
+**Why this is not a detection.** In every neighbour the unknown-origin words score above the inherited ones. But the two lists are different kinds of words. The unknown-origin list is full of nouns for plants, animals and tools, which pass easily from Hindi or Marathi into a neighbour. The inherited list has many verbs and abstract words, which do not. The baseline is therefore too easy to beat. Nihali and Kharia are also the two lists with the most Indo-Aryan loans. And at least one word in the list, *hastín* "elephant", is there by a mistake of my pattern: it is an inherited word.
+
+**What would settle it.** A baseline of inherited nouns from the same fields (plants, animals, tools), and a check of whether the neighbour's form goes back to the Sanskrit shape or to an older one. *nāngar* against Sanskrit *lā́ṅgala* is the kind of pair a specialist would look at: the n- is also found in Munda and Dravidian words for the plough.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

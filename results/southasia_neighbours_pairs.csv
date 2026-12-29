@@ -1,0 +1,22 @@
+a,b,median,draws_passed,passed,each
+OIA-Drav,Burushaski,9.96,4,True,10.0 14.6 9.0 2.6 12.5
+OIA-Drav,Nihali,2.37,0,False,2.4 2.1 3.4 5.4 1.8
+OIA-Drav,Santali,-0.22,0,False,0.0 -0.2 -0.1 -0.6 -0.7
+OIA-Drav,Kharia,10.09,3,False,13.0 4.8 7.3 10.7 10.1
+OIA-Drav,Mundari,-0.11,0,False,-0.1 -0.2 -0.6 -0.1 0.0
+OIA-Drav,Korku,4.47,0,False,3.1 5.2 5.8 2.8 4.5
+OIA-Drav,Tamil,26.56,5,True,37.7 26.1 30.0 21.9 26.6
+OIA-other,Burushaski,5.87,2,False,5.2 9.2 3.4 10.0 5.9
+OIA-other,Nihali,12.33,4,True,12.3 7.5 14.4 11.8 16.3
+OIA-other,Santali,4.29,0,False,4.3 6.0 2.9 5.1 -0.2
+OIA-other,Kharia,10.6,4,True,11.8 5.9 10.6 10.0 12.9
+OIA-other,Mundari,5.93,1,False,8.7 3.7 4.9 8.1 5.9
+OIA-other,Korku,6.23,0,False,2.9 5.7 6.8 6.2 6.5
+OIA-other,Tamil,2.96,0,False,3.1 1.5 3.3 0.5 3.0
+OIA-root,Burushaski,1.13,0,False,0.7 1.3 0.8 1.7 1.1
+OIA-root,Nihali,1.59,0,False,1.6 -0.4 0.9 1.7 1.7
+OIA-root,Santali,-0.38,0,False,-0.5 -0.6 -0.4 -0.4 -0.2
+OIA-root,Kharia,4.93,0,False,4.4 4.9 6.3 5.7 4.2
+OIA-root,Mundari,-0.07,0,False,-0.1 -0.0 0.1 -0.3 -0.2
+OIA-root,Korku,0.5,0,False,0.5 0.3 0.3 0.5 0.6
+OIA-root,Tamil,1.92,0,False,1.3 1.9 1.6 2.1 2.1

@@ -1138,6 +1138,38 @@ The run also shows a second weakness. With every Greek word as a candidate, the 
 
 What would have to change for a blind search to have a chance: strip Latin and Greek words to their stems before comparing, so that derivatives collapse onto the word they come from; and learn the loan and inherited patterns well enough that "fits neither" is rare for ordinary words.
 
+## 44. Third blind test, simple words only: two of three checks met (`run_blind3.py`)
+
+Section 43 drowned in derived words. Two changes were made, neither of which tells the method which words belong to a lost language:
+
+- **Latin:** only simple words, meaning headwords that the Word Formation Latin database lists and does not derive from another word. 3,440 words.
+- **Greek:** only headwords with an etymology category of any kind in Wiktionary, inherited or not. This keeps common, mostly simple words. 2,510 words.
+
+The three checks are those of section 42, word for word. The script was committed and pushed (9cc2b91) before it ran.
+
+| Class | Latin words |
+|---|---|
+| Inherited | 100 |
+| Plain loan | 77 |
+| Residue | 77 |
+
+| Check | Result | Needed | Met |
+|---|---|---|---|
+| E1. Wigman's words with a Greek counterpart are over-represented in the residue | 4 of 44, against 73 of 3,396 other words; odds ratio 4.6, p = .016 | odds ratio 5, p below .01 | **no, narrowly** |
+| E2. His words without one are not | 1 of 34, p = .54 | p above .05 | yes |
+| E3. Residue pairs have Greek words of unknown origin more often than inherited pairs do | 49 of 75 against 44 of 98; odds ratio 2.3, p = .006 | p below .01 | yes |
+
+**This is the first blind run with a real signal.** Without being told which words are which, the method's leftover holds Greek words of unknown or substrate origin about twice as often as its "inherited" class does. Wigman's words are four to five times as common in the leftover as other Latin words, which falls just short of the bar set beforehand.
+
+It is still a weak instrument:
+
+- Of the four Wigman words in the leftover, two are paired correctly (*hirundo* with χελιδών, *lilium* with λείριον). *calpar* and *orca* are paired with the wrong Greek word.
+- The leftover holds plain inherited pairs that the cognate pattern failed to recognise: *stella* and ἀστήρ, *brevis* and βραχύς, *nosco* and γιγνώσκω, *imber* and ὄμβρος. A better model of inherited sound correspondences would remove them.
+- Pairs in the leftover that are neither of these and may deserve a look: *scintilla* and σπινθήρ, *pulpitum* and βαλβίς, *canaba* and καλύβη, *ensis* and ἔγχος, *soccus* and συγχίς, *bacillum* and βακτηρία, *cribrum* and γρῖπος.
+- 77 words is a list a specialist could read in an afternoon. That is the practical use: a short list to judge, not a finding.
+
+**Reading across sections 42 to 44:** the blind search went from nothing, to noise, to a leftover that is measurably enriched for what it is looking for. The step that made the difference was removing derived words, not a change to the scoring.
+
 ## Sources
 
-Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.
+Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

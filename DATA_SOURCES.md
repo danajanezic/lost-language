@@ -47,3 +47,7 @@ The Latin word list of section 35 is typed into `src/run_medit.py`. It follows c
 ## de Vaan's dictionary as linked data (section 41)
 
 `CIRCSE/EtymologicalDictionaryLatin` at commit `91fceb590f6b278609e41d3dc4da8350a2809b34`, file `data/BrillEDL.ttl`, passed as the fifth argument of `src/run_medit7.py`. License CC BY-NC-SA 4.0; the dictionary itself is copyrighted by Brill. Not redistributed here.
+
+## Word Formation Latin (section 44)
+
+`CIRCSE/WFL` at commit `4b860dd8b1ad0a28dff164eb96c74174ec4f9a3a`, file `derivational_db.sql`, passed as the sixth argument of `src/run_blind3.py`. Not redistributed here.

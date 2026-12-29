@@ -1,0 +1,255 @@
+latin,greek,meaning,prob,loan_fit,cognate_fit,cls,wigman,greek_tag
+acharne,ακορνα,fish,0.55,1.44,2.0,inherited,,unknown/substrate
+acisculus,κισθοσ,stone,0.76,-0.08,0.83,residue,,unknown/substrate
+aer,αηρ,air,0.72,1.78,2.34,inherited,,inherited
+aether,αιθηρ,ether,0.98,2.46,2.4,plain loan,,inherited
+aethra,αιθηρ,upper,0.73,2.1,2.23,plain loan,,inherited
+albus,αλιβασ,dead,0.79,2.82,1.12,plain loan,,unknown/substrate
+amen,αμην,truth,0.94,2.72,2.46,plain loan,,Semitic
+amicinum,αυχην,neck,0.54,0.85,2.05,inherited,,unknown/substrate
+ampelos,αμπελοσ,vine,0.62,2.31,1.78,plain loan,,unknown/substrate
+amphora,φαρια,vessel,0.53,0.97,1.24,inherited,,unknown/substrate
+amygdalites,αμυγδαλη,almond,0.95,2.09,1.84,plain loan,,Semitic
+angaria,αγγελοσ,messenger,0.84,0.77,1.27,inherited,,unknown/substrate
+arater,αροτρον,to plough/plow,0.66,1.41,1.93,inherited,,inherited
+arma,αρμα,war,0.78,2.7,2.54,plain loan,,inherited
+aro,αροω,to plough/plow,0.62,1.75,2.06,inherited,,inherited
+artolaganus,ατταραγοσ,bread,0.55,0.5,0.93,residue,,unknown/substrate
+asteria,σκυροσ,stone,0.63,-0.07,0.92,residue,,unknown/substrate
+atriplex,ατραφαξυσ,orach,0.98,1.11,1.64,inherited,,unknown/substrate
+atta,ατη,father,0.55,2.44,2.44,plain loan,,inherited
+aulax,αυλαξ,furrow,0.96,2.62,2.63,plain loan,,unknown/substrate
+baburrus,βεβροσ,"foolish, stupid",0.97,2.32,0.17,plain loan,,unknown/substrate
+bacillum,βακτηρια,wand,0.66,0.33,0.46,residue,,unknown/substrate
+batus,βατοσ,raspberry,0.94,3.07,0.94,plain loan,,unknown/substrate
+belua,πελωρ,monster,0.88,-0.42,1.38,inherited,,unknown/substrate
+bilanx,θωραξ,scale,0.5,-0.37,0.83,residue,,unknown/substrate
+biplex,διπλαξ,double,0.99,0.86,1.62,inherited,,inherited
+blachnon,βληχνον,fern,0.97,2.25,0.98,plain loan,,unknown/substrate
+blatio,φλεδων,prate,0.66,-0.2,1.61,inherited,,unknown/substrate
+brevis,βραχυσ,short,0.73,1.28,0.59,residue,,inherited
+bria,φαρια,vessel,0.74,0.63,1.91,inherited,,unknown/substrate
+brisa,βυρσα,skin,0.83,2.15,1.14,plain loan,,unknown/substrate
+brontea,βατισ,stone,0.66,1.24,0.13,residue,,unknown/substrate
+brutus,βριθυσ,heavy,0.91,1.83,1.27,inherited,,unknown/substrate
+bubo,βουβων,owl,0.98,2.97,-0.06,plain loan,,unknown/substrate
+caesaries,σαταρισ,head,0.77,0.56,1.79,inherited,,unknown/substrate
+calculus,χαλιξ,stone,0.69,1.1,1.77,inherited,,unknown/substrate
+calliblepharum,βλεφαρον,eyelid,0.98,1.29,0.86,residue,,unknown/substrate
+calpar,κερκουροσ,vessel,0.76,-0.51,0.12,residue,with Greek,unknown/substrate
+caltha,καλχη,flower,0.8,0.74,1.64,inherited,,unknown/substrate
+calx,χαλιξ,stone,0.98,2.47,2.35,plain loan,with Greek,unknown/substrate
+canaba,καλυβη,hut,0.77,1.22,0.92,residue,,unknown/substrate
+cantherius,κανθιαι,ass,0.76,1.52,1.54,inherited,with Greek,unknown/substrate
+capitulum,καλυπτρα,head,0.55,-0.28,1.05,residue,,unknown/substrate
+capto,σκωπτω,at,0.86,1.36,1.73,inherited,,unknown/substrate
+carabus,αρπη,sea,0.55,0.54,0.98,residue,,Semitic
+careo,κολουω,cut,0.86,0.15,0.78,residue,,unknown/substrate
+catinus,κωθων,vessel,0.9,1.45,1.43,inherited,,unknown/substrate
+caulis,καυλοσ,stem,0.66,2.69,2.75,plain loan,,inherited
+cephalote,κεφαλη,head,0.62,1.51,1.65,inherited,,inherited
+cera,κηροσ,wax,0.91,2.6,2.51,plain loan,,unknown/substrate
+ceria,τηλια,corn,0.58,-1.31,0.5,residue,,unknown/substrate
+cerno,κρινω,separate,0.71,2.45,2.42,plain loan,,inherited
+ceterus,εκηλοσ,remainder,0.77,-0.05,-0.01,residue,,unknown/substrate
+cieo,σειω,move,0.62,0.64,1.59,inherited,,inherited
+circen,κιρκοσ,circle,0.75,1.89,1.89,inherited,,inherited
+circus,κιρκοσ,circle,0.96,2.49,2.57,plain loan,,inherited
+clepo,κλεπτω,steal,0.96,1.81,2.24,inherited,,inherited
+clitellae,κανθηλια,saddle,0.68,1.1,1.18,residue,,unknown/substrate
+colon,κολλα,colon,0.67,2.01,1.37,inherited,,unknown/substrate
+compitum,γομφοσ,cross,0.64,0.45,0.8,residue,,inherited
+conchylium,κογχη,shell,0.61,0.61,0.61,residue,,unknown/substrate
+cortex,καλυξ,shell,0.75,-0.13,0.82,residue,,unknown/substrate
+cribrum,γριποσ,riddle,0.63,-0.2,0.43,residue,,unknown/substrate
+culus,κιλλοσ,posterior,0.75,1.99,2.63,inherited,,unknown/substrate
+cumulus,ομιλοσ,mass,0.84,0.84,1.28,inherited,,unknown/substrate
+curriculum,δολιχοσ,course,0.67,-1.59,0.5,residue,,inherited
+curro,κελλω,run,0.5,-0.11,0.86,residue,,inherited
+cyprus,κυπρινοσ,flower,0.8,2.09,1.13,plain loan,,unknown/substrate
+demum,τημοσ,then,0.56,0.58,1.78,inherited,,inherited
+denique,δολιχοσ,length,0.6,0.97,1.26,inherited,,inherited
+deus,διοσ,son,0.58,2.89,2.49,plain loan,,inherited
+dexter,δεξιτεροσ,right,1.0,2.61,2.16,plain loan,,inherited
+dextra,δεξιτεροσ,right,0.99,2.5,2.0,plain loan,,inherited
+diplangium,διπλασιοσ,double,0.97,1.37,2.29,inherited,,inherited
+domus,δομοσ,house,0.93,3.09,2.49,plain loan,,inherited
+dos,δοσισ,gift,0.87,2.59,2.05,plain loan,,inherited
+dromo,δρυτομοσ,cutter,0.52,1.65,1.86,inherited,,inherited
+duplus,διπλοοσ,double,0.95,1.61,2.44,inherited,,inherited
+efflo,φλυω,out,0.77,1.97,2.37,inherited,,inherited
+effugo,φευγω,flight,0.5,2.75,2.33,plain loan,,inherited
+ens,εγχοσ,sword,0.79,1.38,1.09,residue,,unknown/substrate
+ergo,αμεργω,out,0.7,1.11,1.82,inherited,,unknown/substrate
+fas,οσιοσ,law,0.65,-0.34,0.42,residue,,unknown/substrate
+fascis,πασχα,bundle,0.96,2.6,2.34,plain loan,,Semitic
+feriae,ιερεια,festival,0.73,0.75,0.95,residue,,inherited
+ferrum,ηρωσ,age,0.77,-0.14,0.34,residue,without,unknown/substrate
+flagro,φλεγω,blaze,0.88,1.91,1.58,inherited,,inherited
+flocces,κροκη,flock,0.62,-1.6,0.86,residue,,inherited
+fordus,πορτισ,cow,0.62,1.06,1.62,inherited,,inherited
+fremo,βρεμω,roaring,0.96,0.82,1.38,inherited,,unknown/substrate
+fusterna,υστερα,upper,0.98,1.23,1.4,inherited,,inherited
+gaulus,γαυλοσ,pail,0.8,3.02,3.01,plain loan,,Semitic
+geminus,γεινομαι,born,0.63,1.57,2.09,inherited,,inherited
+gena,γενυσ,cheek,0.58,2.13,2.36,plain loan,,inherited
+glaber,κρωβυλοσ,hair,0.92,-1.52,-0.18,residue,,unknown/substrate
+globus,αλιβασ,body,0.67,0.9,0.29,residue,,unknown/substrate
+glos,γνωτοσ,sister,0.72,0.58,1.05,residue,,inherited
+glutus,γνωτοσ,well,0.65,0.6,0.94,residue,,inherited
+hebdomas,εβδομοσ,seven,1.0,2.73,1.48,plain loan,,inherited
+heroicus,ηρωσ,hero,0.87,1.6,1.99,inherited,,unknown/substrate
+hibernus,χειμερινοσ,winter,0.73,0.68,0.61,residue,,inherited
+hirundo,χελιδων,swallow,0.54,0.14,0.23,residue,with Greek,unknown/substrate
+hora,ωρα,care,0.91,3.14,3.1,plain loan,,inherited
+hymnio,υμνοσ,hymn,0.62,2.41,1.16,plain loan,,unknown/substrate
+iambicinus,ιαμβοσ,iambic,0.5,1.27,0.81,residue,,unknown/substrate
+ignis,λιγνυσ,fire,0.75,0.97,1.38,inherited,,unknown/substrate
+ilex,σμιλαξ,oak,0.69,0.64,1.75,inherited,,unknown/substrate
+imber,ομβροσ,rain,0.77,1.61,0.95,residue,,unknown/substrate
+immolo,μολυνω,sprinkle,0.9,1.57,1.77,inherited,,unknown/substrate
+lacca,λακκοσ,tank,0.88,2.66,2.8,plain loan,,inherited
+laevus,λαιοσ,left (side),0.53,2.36,2.3,plain loan,,inherited
+lancea,λογχη,spear,0.85,1.37,2.02,inherited,,Semitic
+lapio,ρεπω,turn,0.7,-0.04,0.73,residue,,unknown/substrate
+laridum,λαρινοσ,fat,0.76,1.67,2.36,inherited,,unknown/substrate
+lema,λημη,rheum,0.86,2.96,2.54,plain loan,,unknown/substrate
+lepra,λεπρα,leprosy,0.98,2.77,2.63,plain loan,,unknown/substrate
+liber,ελευθεροσ,free,0.59,0.9,1.58,inherited,,inherited
+lilium,λειριον,lily,0.84,0.53,0.96,residue,with Greek,unknown/substrate
+lotus,λουτρον,washing,0.74,0.42,0.91,residue,,inherited
+magnus,μεγασ,"large, big",0.67,2.41,1.82,plain loan,,inherited
+malo,μελω,object,0.68,2.53,2.19,plain loan,,unknown/substrate
+malva,μαλακοσ,mallow,0.59,1.35,1.64,inherited,with Greek,inherited
+maneo,μενω,stay,0.7,2.05,1.84,plain loan,,inherited
+mater,μητηρ,mother,0.98,2.36,2.14,plain loan,,inherited
+medius,μετα,midst,0.55,0.32,1.3,inherited,,inherited
+mel,μελι,honey,0.7,2.58,1.98,plain loan,,inherited
+mens,μενοσ,"soul, spirit",0.57,2.43,1.84,plain loan,,inherited
+mimiambi,ιαμβοσ,iambic,0.56,0.91,0.94,residue,,unknown/substrate
+mitto,πυθω,cause,0.51,-0.31,1.01,residue,,inherited
+moechus,μοιχοσ,fornicator,0.96,2.55,2.27,plain loan,,unknown/substrate
+moera,μοιρα,"part, piece",0.93,2.57,2.28,plain loan,,inherited
+mola,μωλυ,soft,0.66,1.96,2.27,inherited,,unknown/substrate
+monosolis,μοναχοσ,single,0.53,0.8,0.34,residue,,inherited
+mulgeo,αμελγω,milk (noun),0.67,1.98,2.29,inherited,,inherited
+narcissus,ναρκισσοσ,narcissus,1.0,2.54,2.53,plain loan,,unknown/substrate
+nebula,νεφελη,fog,0.96,1.55,2.38,inherited,,inherited
+nenia,νηνια,lamentation,0.96,2.62,2.47,plain loan,,unknown/substrate
+neopum,νετωπον,oil,0.84,1.61,2.08,inherited,,unknown/substrate
+niger,αιγειροσ,black,0.61,2.09,1.87,plain loan,,unknown/substrate
+nonaginta,ενενηκοντα,ninety,0.95,1.35,1.41,inherited,,inherited
+nosco,γιγνωσκω,come,0.98,0.15,0.85,residue,,inherited
+nox,νυξ,night,0.72,2.13,1.99,plain loan,,inherited
+nubes,νεφοσ,cloud,0.55,0.72,2.38,inherited,,inherited
+nubilo,νεφελη,cloud,0.83,1.26,1.66,inherited,,inherited
+obryzum,οβρυζα,gold,0.99,3.62,-0.49,plain loan,,unknown/substrate
+octo,οκτω,eight,0.95,2.42,2.28,plain loan,,inherited
+octoginta,ογδοηκοντα,eighty,0.93,-0.25,1.26,inherited,,inherited
+orca,μοργοσ,vessel,0.7,-0.25,0.54,residue,with Greek,unknown/substrate
+orobus,οροβοσ,vetch,0.99,2.87,1.08,plain loan,,unknown/substrate
+orphanus,ορφανοσ,orphan,0.97,2.57,2.59,plain loan,,inherited
+palpebra,βλεφαρον,eyes,0.64,0.45,0.69,residue,,unknown/substrate
+pango,σφιγγω,fast,0.81,1.91,2.24,inherited,,unknown/substrate
+pario,φορεω,bear,0.78,1.37,1.85,inherited,,inherited
+pasceolus,φασκωλοσ,bag,0.99,2.3,2.4,plain loan,,unknown/substrate
+pascha,πασχα,paschal_lamb,0.98,2.6,2.64,plain loan,,Semitic
+pater,πατηρ,father,0.99,2.59,2.56,plain loan,,inherited
+patina,πατανη,dish,0.95,1.78,2.19,inherited,,unknown/substrate
+paulus,παυροσ,"little (quantity), few",0.54,0.35,1.28,inherited,,inherited
+pegris,φαγροσ,sea,0.7,2.11,2.55,plain loan,,unknown/substrate
+pello,βαλλω,to strike or hit or beat,0.8,0.0,1.04,residue,,inherited
+perna,πτερνη,bone,0.61,1.68,2.15,inherited,,inherited
+peto,πιπτω,fall,0.78,1.31,1.24,inherited,,inherited
+petronius,πετρα,rock,0.93,1.75,1.33,inherited,,unknown/substrate
+philus,φιλοσ,beloved,0.97,2.71,2.81,plain loan,,inherited
+phthir,φθειρ,louse,0.95,2.37,2.12,plain loan,,unknown/substrate
+physica,φυσισ,natural,0.6,1.78,1.16,residue,,inherited
+picus,βροχοσ,bird,0.54,-2.13,0.4,residue,,unknown/substrate
+pix,πισοσ,pitch,0.72,1.42,1.9,inherited,,unknown/substrate
+plaga,πληγη,stroke,0.98,2.65,2.78,plain loan,,inherited
+plautus,πλατυσ,"wide, broad",0.74,1.77,2.73,inherited,,inherited
+plecto,πλεκω,the plait/braid,0.95,1.77,2.18,inherited,,inherited
+poculum,κοτυλη,vessel,0.66,0.56,1.11,residue,,unknown/substrate
+polliceor,πωλεω,offer,0.81,1.04,1.29,inherited,,unknown/substrate
+polluo,φορυνω,defile,0.79,0.56,1.0,residue,,unknown/substrate
+porceo,οχεω,keep,0.51,0.85,0.46,residue,,inherited
+porto,φορεω,bear,0.69,1.79,2.09,inherited,,inherited
+poto,ποτοσ,drink,0.75,2.19,1.55,plain loan,,inherited
+prinus,πρινοσ,oak,0.97,2.63,2.68,plain loan,,unknown/substrate
+pro,προ,before,0.78,2.58,2.53,plain loan,,inherited
+protestor,ιστωρ,witness,0.76,0.67,0.53,residue,,inherited
+pullicenus,πελεκασ,bird,0.82,1.64,1.73,inherited,,unknown/substrate
+pulpitum,βαλβισ,platform,0.84,-1.46,0.45,residue,,unknown/substrate
+pumex,κλωμαξ,stone,0.53,-0.28,0.51,residue,,unknown/substrate
+purpura,πορφυρα,purple,0.98,2.08,2.67,plain loan,,unknown/substrate
+puteus,πατηρ,pit,0.54,-0.2,1.42,inherited,,inherited
+quinquaginta,πεντηκοντα,fifty,0.54,0.21,1.01,residue,,inherited
+resina,ρητινη,resin,0.97,1.81,2.23,inherited,,unknown/substrate
+rhoncho,ρεγκω,snore,0.97,2.6,2.0,plain loan,,unknown/substrate
+rhythmoides,ρυθμοσ,rhythm,0.54,1.53,0.73,residue,,inherited
+ros,δροσοσ,dew,0.6,0.28,1.8,inherited,,unknown/substrate
+runcina,ρυκανη,plane,0.51,1.7,1.86,inherited,,unknown/substrate
+salor,χλωροσ,green,0.69,1.36,1.32,inherited,,inherited
+sanguis,τεγγω,shed,0.64,1.14,1.99,inherited,,inherited
+sarculum,κερκουροσ,light,0.91,0.56,0.69,residue,,unknown/substrate
+saxum,σηραγξ,stone,0.74,0.62,0.91,residue,,unknown/substrate
+scabellum,σφελασ,footstool,0.71,0.87,1.62,inherited,,unknown/substrate
+scalpellum,αρβηλοσ,knife,0.77,-0.54,0.49,residue,,unknown/substrate
+scateo,ασκηθησ,"well, health",0.53,1.47,1.35,inherited,,unknown/substrate
+schistos,σχιστοσ,split,0.95,2.15,1.62,plain loan,,inherited
+scintilla,σπινθηρ,spark,0.99,-0.11,0.71,residue,,unknown/substrate
+scirros,σκιρον,tumor,0.82,2.06,1.59,plain loan,,unknown/substrate
+scopulus,σκυροσ,rock,0.56,0.06,0.04,residue,,unknown/substrate
+scribo,στυφω,draw,0.56,-0.56,1.2,residue,,unknown/substrate
+scrupus,σκυροσ,stone,0.78,0.73,1.41,inherited,,unknown/substrate
+septuaginta,εβδομηκοντα,seventy,0.63,-0.8,1.24,inherited,,inherited
+seris,σερισ,endive,0.76,2.35,1.85,plain loan,,unknown/substrate
+sexaginta,εξηκοντα,sixty,0.97,1.34,1.88,inherited,,inherited
+sido,ψηχω,down,0.65,-0.34,0.25,residue,,unknown/substrate
+silex,σηραγξ,stone,0.88,0.11,0.69,residue,,unknown/substrate
+sillybus,σιλλυβον,thistle,0.99,3.11,0.74,plain loan,,unknown/substrate
+simplex,πλαξ,"plain, field",0.9,1.15,1.71,inherited,,inherited
+sion,σινων,parsley,0.94,1.95,1.76,inherited,,unknown/substrate
+sittace,ψιττακοσ,parrot,0.96,1.61,1.62,inherited,,unknown/substrate
+soccus,συγχισ,"stocking, sock",0.68,1.39,0.78,residue,,unknown/substrate
+socio,οχεω,hold,0.77,1.9,1.64,inherited,,inherited
+sparus,σπαροσ,bream,0.96,2.61,2.64,plain loan,,unknown/substrate
+spolium,πολιοσ,skin,0.89,2.32,2.19,plain loan,,inherited
+spongio,σπογγοσ,sponge,0.98,2.17,1.89,plain loan,,unknown/substrate
+stella,αστηρ,star,0.95,0.03,0.68,residue,,inherited
+sterilis,στειρα,barren,0.95,1.54,1.15,residue,,inherited
+sterno,στορνυμι,spread,0.9,0.96,1.66,inherited,,inherited
+sternuo,στελλω,out,0.87,0.6,0.97,residue,,inherited
+sticula,σταφυλη,grape,0.85,0.75,1.23,inherited,,unknown/substrate
+stlata,οστρακον,vessel,0.91,-1.0,0.46,residue,,unknown/substrate
+strigilis,στλεγγισ,scraper,0.95,0.63,0.25,residue,,unknown/substrate
+struppus,τροποσ,thong,0.8,1.6,2.12,inherited,,inherited
+struthopus,στρουθοσ,sparrow,0.98,1.94,1.09,residue,,unknown/substrate
+super,σφυρα,step,0.8,1.31,2.28,inherited,,unknown/substrate
+sybotes,συβωτησ,swineherd,0.98,3.01,0.59,plain loan,,inherited
+taceo,οχεω,hold,0.65,0.78,1.47,inherited,,inherited
+taxoninus,ξενιοσ,belonging,0.8,1.42,1.19,residue,,inherited
+tela,βελοσ,missile,0.53,0.27,2.02,inherited,,inherited
+temetum,μεθυ,the wine,0.74,1.06,1.74,inherited,,inherited
+terreo,τρεω,fear,0.79,2.07,1.95,plain loan,,inherited
+tertio,ηθεω,out,0.69,0.63,0.94,residue,,inherited
+testor,ιστωρ,witness,0.98,1.58,1.9,inherited,,inherited
+tingo,τεγγω,wet,0.94,2.56,2.4,plain loan,,inherited
+topazos,τοπαζοσ,chrysolite,0.98,2.55,0.91,plain loan,,unknown/substrate
+tot,τοσοσ,so,0.7,0.12,1.66,inherited,,inherited
+tradux,σπαδιξ,branch,0.87,0.59,1.52,inherited,,Semitic
+tremo,τρεμω,quake,1.0,2.63,2.25,plain loan,,inherited
+tricessis,τριακοντα,thirty,0.55,0.7,1.48,inherited,,inherited
+triginta,τριακοντα,thirty,0.96,0.95,1.68,inherited,,inherited
+trivium,τριαινα,fork,0.51,1.66,1.65,inherited,,unknown/substrate
+trux,τραχυσ,rough,0.51,1.15,2.16,inherited,,inherited
+turgeo,κορεω,out,0.51,-0.89,0.6,residue,,unknown/substrate
+tutulus,κοθορνοσ,high,0.54,-1.94,0.07,residue,,unknown/substrate
+ulna,ωλενη,arm,0.53,1.53,1.76,inherited,,inherited
+undecentum,ενενηκοντα,ninety,0.92,1.32,1.9,inherited,,inherited
+undenonaginta,ογδοηκοντα,eighty,0.57,0.33,1.22,residue,,inherited
+veho,εχω,bear,0.58,0.95,0.52,residue,,inherited
+vesper,εσπεροσ,evening,0.9,2.65,2.21,plain loan,,inherited
+vesperatus,εσπεροσ,evening,0.74,1.65,1.67,inherited,,inherited
+zeta,δελτα,letter,0.57,-1.2,0.19,residue,,Semitic

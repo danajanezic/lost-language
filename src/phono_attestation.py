@@ -1,7 +1,9 @@
 """Checks on one attestation record (docs/phono/attestation.md). Standard library only.
 
-Only the combination of `source_rows_state` and `source_rows` is checked here (ticket #21).
-Entry contents, scalar fields and provenance are not checked."""
+Two separate checks, each on one part of a record:
+  source_rows_valid   the combination of `source_rows_state` and `source_rows` (ticket #21)
+  scalar_text_valid   one optional text field and its `<name>_state` (ticket #24)
+Entry contents, joins, provenance and whole records are not checked."""
 from collections.abc import Mapping
 
 _MATCHED = "matched"
@@ -33,4 +35,35 @@ def source_rows_valid(record):
         return type(rows) is list and len(rows) == 0
     if state == _MATCHED:
         return type(rows) is list and len(rows) > 0 and all(isinstance(e, Mapping) for e in rows)
+    return False
+
+
+_MISSING_STATES = frozenset(("blank", "column_absent", "not_fetched", "join_failed"))
+
+
+def scalar_text_valid(record, name):
+    """True if the text field `name` and its companion `name + "_state"` fit the scalar rules:
+
+    present                                          a string that is not empty and not only ordinary spaces
+    blank, column_absent, not_fetched, join_failed   None
+
+    Anything else gives False: a record that is not a mapping, a name that is not a non-empty
+    string, either key missing, an unknown or non-string state, or a value of the wrong type.
+    This check is for scalar text only: for the name "source_rows" it always gives False,
+    because that field has its own rules (source_rows_valid). Nothing is changed."""
+    if not isinstance(record, Mapping):
+        return False
+    if not isinstance(name, str) or name == "" or name == "source_rows":
+        return False
+    state_key = name + "_state"
+    if name not in record or state_key not in record:
+        return False
+    state = record[state_key]
+    value = record[name]
+    if not isinstance(state, str):
+        return False
+    if state == "present":
+        return isinstance(value, str) and value.strip(" ") != ""
+    if state in _MISSING_STATES:
+        return value is None
     return False

@@ -2,9 +2,9 @@
 
 *Written with Claude, an AI model. Where the report describes a judgment or a sorting of words, Claude made it, not a specialist.*
 
-**Bottom line.** Comparing several unrelated languages works on modern loans; studying one language alone does not. In the strictest tests, every language in a set of three, and at least half in a set of eight, had to show support of its own. On new sets of languages, the method found the hidden source in 19 of 20 sets of eight languages with few loans each, and in 20 of 20 qualifying sets of three, all from the Russian sphere. It raised no false alarms in 40 control sets of eight and 80 of three. It was not told the hidden language or which words were loans. It has not been tested on ancient languages, so it is not yet ready for the Indus Valley or for the words older than Sumerian.
+**Bottom line.** Comparing several unrelated languages works on modern loans; studying one language alone does not. In the strictest tests, every language in a set of three, and at least half in a set of eight, had to show support of its own. On new sets of languages, the method found the hidden source in 19 of 20 sets of eight languages with few loans each, and in 20 of 20 qualifying sets of three, all from the Russian sphere. It raised no false alarms in 40 control sets of eight and 80 of three. It was not told the hidden language or which words were loans. On ancient contact it works only partly (section 11), so it is not yet ready for the Indus Valley or for the words older than Sumerian.
 
-Sections 1 to 7 cover the earlier approach, one language at a time. Section 8 explains why that approach has a ceiling. Section 9 covers the shared-source method, and section 10 the stricter tests of it.
+Sections 1 to 7 cover the earlier approach, one language at a time. Section 8 explains why that approach has a ceiling. Section 9 covers the shared-source method, section 10 the stricter tests of it, and section 11 ancient contact.
 
 **One language at a time.** The vowel problem is fixed for single donors. Known loans can often be ranked usefully when they make up about 20% or more of a list and a list of native words is available, though Greek needed 40% or more. The method can say that words look borrowed, but it cannot reliably separate one source language from another. The method is not ready to look for unknown words in Sumerian: at a 5% share it is close to guessing, and without a trusted native list it does no better than chance on real languages.
 
@@ -236,17 +236,82 @@ Two problems remained, so two things changed. Both were fixed before the run.
 
 ### Limits
 
-- **Judging.** Claude judged the words and links. In the first stricter test the method's picks and the meaning-only picks were shuffled together without labels. In the follow-up only nine of the method's picks were new. A few judgments the other way would put goal 4 below its line.
+- **Judging.** Claude judged the words and links. In the first stricter test the method's picks and the meaning-only picks were shuffled together without labels. In the follow-up only nine of the method's picks were new. One changed judgment would put goal 4 below its line.
 - **Northern Saami scores 0 of 20** in goal 4. Its international words came through Scandinavian and Finnish, not Russian, so none count. Without it the average is 15.5.
 - **Repeated languages.** The sets reuse the same languages, so they are not independent, and a specific percentage should not be read as precise.
 - **"Few loans" means 5 to 25 words that closely resemble the Spanish word** for the same meaning. The dictionary check misses many real loans, so the true number is higher.
 - **Shared source is still broader than one language**, as in section 9. In the Russian sphere most languages also share Persian, Arabic and Turkic words.
-- **All of this is modern contact.** Nothing here has been tested on ancient languages.
+- **Eight-language sets show support from a subset.** Only 2 of the 20 found sets have support from all eight languages, and 26 languages fill the 160 places ([issue #10](https://github.com/danajanezic/lost-language/issues/10)).
+- **All of this is modern contact.** Section 11 covers ancient contact.
 
-## What this means for lost languages
+## 11. Ancient contact with a known answer
 
-The approach needs several unrelated languages that borrowed from the same lost one, and word lists with shared meanings. Using eight languages at once makes up for having few loans in each. The next step is a test on ancient contact with a known answer.
+**Partly works.** The method can now find old contact when each language keeps enough old words, but it missed its goal of 80% on the one case it had not seen before. It is not ready for a case with no known answer, such as the Indus Valley.
+
+Rules and goals were fixed in the scripts before each run. Words for things of the modern world were left out.
+
+### First attempt: failed (`run_ancient.py`)
+
+The method of section 10 was used unchanged.
+
+| Hidden donor | Languages | Found |
+|---|---|---|
+| Sanskrit and Pali | A Tai language, Khmer or Nyakur, and Indonesian | 0 of 14 sets |
+| Akkadian | Sumerian, Elamite, Hittite, Ancient Aramaic | not found |
+| Akkadian, wider set | The same four with Ancient Greek, Armenian and Avestan | not found |
+| Controls for both | Languages without that contact | 0 of 80 false alarms |
+
+**The cause was the cut-off, not a lack of evidence.** The level each language must reach (14.7) was set on modern languages with many loans. Every one of the four Near Eastern languages scored between 4.3 and 11.9. In the 40 control sets, the weakest language never passed 1.7.
+
+The 17 word links in the Akkadian set include well-known words of ancient trade:
+
+| Meaning | Forms linked |
+|---|---|
+| carpenter | Sumerian *nagar*, Aramaic *naggārā* |
+| table | Sumerian *banšur*, Aramaic *paššūrā* |
+| ax | Sumerian *hazin*, Aramaic *ḥaṣṣīnā* |
+| basket | Sumerian *gabil*, Aramaic *zabbīlā* |
+| nail | Elamite *sikti*, Aramaic *sekktā* |
+
+These words were widely shared through Akkadian. Some started in Sumerian and others elsewhere, so they show contact through Akkadian rather than one original source.
+
+### A rule that calibrates itself (`run_standins.py`)
+
+Instead of a fixed level, each language is now compared with 25 to 39 unrelated, far-away stand-ins. It counts as supported if at most one in twenty stand-ins fits the rest of the set as well as it does.
+
+| Test | Goal | Found |
+|---|---|---|
+| The two cases above (already seen, so not proof) | none | 15 of 16 sets |
+| Chinese loans in Japanese, Vietnamese, White Hmong and Tai-Kadai languages (new) | 80% | 14 of 19 (74%), **missed** |
+| Two of those languages plus an outsider | 10% or fewer | 1 of 40 |
+| Modern far-apart sets | 10% or fewer | 1 of 40 |
+| Modern sets of two sharing languages plus an outsider | 10% or fewer | 0 of 40 |
+
+The learning left Chinese out. Claude judged a sample of 90 of the Chinese-case links: 61 are Chinese and 14 come from another shared source. But many are modern words built from Chinese parts, such as "divorce" and "army", so this was not a clean test of old contact.
+
+### Old words only (`run_dated.py`)
+
+The World Loanword Database dates its words. This test kept Japanese words from before about 1600, Vietnamese words from before the modern era, and White Hmong words from before the move to Southeast Asia.
+
+| Test | Goal | Found |
+|---|---|---|
+| All 19 sets of three | 80% | 7 (37%), **missed** |
+| ... of these, the 6 without White Hmong | none | 6 |
+| ... the 13 with White Hmong | none | 1 |
+| Six sets of four languages | none | 6 |
+| Two languages plus an outsider | 10% or fewer | 2 of 40 |
+| Dated words in the links that specialists label Chinese or Old Chinese | 75% | 112 of 152 (74%), **just missed** |
+
+White Hmong has only 599 words that are old enough, against about 1,450 each for Japanese and Vietnamese, and its evidence never rose above that of the stand-ins except once.
+
+### Limits
+
+- **A found set shows contact, not one source.** In the Southeast Asian sets, Indonesian does share Sanskrit words with Thai and Khmer, such as "person", "hell" and "witness". But most Thai and Khmer links are words those two exchanged, and some Indonesian links are later words such as "soap" and "paper". The goal that at least half of the links go back to the hidden donor was not checked in full there, and is probably not met.
+- **The Akkadian case is small.** By Claude's judgment 9 of its 17 links are real trade words. No specialist has checked them.
+- **Tai-Kadai lists have no dates,** so newer loans there can match old words elsewhere. The donor is the same, but the age of the contact is not shown.
+- **Rules changed after failures.** The self-calibrating rule was written after the first attempt failed, and the dated test after the Chinese links had been seen.
+- **What an unknown case would need:** at least three unrelated languages, dated or old word lists of well over 600 words each, and shared meanings. Indus Valley words do not come close to that yet.
 
 ## Sources
 
-Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data.
+Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series.

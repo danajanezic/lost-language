@@ -1,0 +1,91 @@
+langs,a,word_a,b,word_b,meaning,prob,judged
+Japanese+Vietnamese+Southern Kam,Japanese,himeioagerɯ,Southern Kam,hem.31 wiu.53 wiu.53,to shriek,0.833259352353833,unrelated or unclear
+Japanese+Vietnamese+Southern Kam,Japanese,buki,Southern Kam,wu.31 ći.35,weapons,0.81793523953362,Chinese
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,tenki,Zhuang-Longzhou,ti:n.1 hi.5,weather,0.9319992126338084,Chinese
+Japanese+Vietnamese+Mulam,Japanese,kinɕi,Mulam,ćin.4 ci.3,to forbid,0.9365234382486838,Chinese
+Japanese+Vietnamese+Southern Kam,Japanese,senrihin,Southern Kam,ćan.55 lji.55 pjin.31,booty,0.9501943893600344,Chinese
+Vietnamese+WhiteHmong+Zhuang-Longzhou,WhiteHmong,ŋai⁵⁵,Zhuang-Longzhou,ŋa:i.6,easy,0.8826207575928295,other shared source
+Japanese+Vietnamese+Maonan,Japanese,kizaɕi,Maonan,ki.2 za:u.5,omen,0.7532611632793942,unrelated or unclear
+Japanese+Vietnamese+Sui,Japanese,niʑɯː,Sui,ńi.6 sup.8,twenty,0.7933724256715267,Chinese
+Japanese+Vietnamese+Sui,Japanese,sen,Sui,śen.1,a thousand,0.9416294476407038,Chinese
+Japanese+Vietnamese+Southern Kam,Vietnamese,liềm,Southern Kam,ljim.31,"sickle, scythe",0.8995339560442288,Chinese
+Vietnamese+WhiteHmong+Central Thai,WhiteHmong,si²¹³,Central Thai,si:.5,paint,0.7109828400287017,other shared source
+Japanese+WhiteHmong+Sui,WhiteHmong,qai⁵⁵,Sui,qa:i.5,chicken,0.726072209928761,other shared source
+Japanese+WhiteHmong+Southern Kam,WhiteHmong,jeŋ⁵³,Southern Kam,jiŋ.212,victory,0.7354010789327549,Chinese
+Japanese+WhiteHmong+Sui,WhiteHmong,lau³³qai⁵⁵,Sui,hai.3 qa:i.5,cock/rooster,0.7477953132555748,other shared source
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,tatakaɯ,Zhuang-Longzhou,to.2 tiak.8,to fight,0.7361983910600787,unrelated or unclear
+Japanese+Vietnamese+Sui,Vietnamese,ly hôn,Sui,li.4 fən.3,divorce,0.7697050923697741,Chinese
+Japanese+Vietnamese+Mulam,Japanese,rikon,Mulam,li.2 kwan.1,divorce,0.7548205709516072,Chinese
+Japanese+Vietnamese+Central Thai,Japanese,sen,Central Thai,sen.3,line,0.9638744898678228,Chinese
+Japanese+Vietnamese+Sui,Vietnamese,mèo,Sui,meu.4,cat,0.8678506357270677,unrelated or unclear
+Vietnamese+WhiteHmong+Central Thai,WhiteHmong,si²¹³,Central Thai,si:.5,colour/color,0.7188960209992115,other shared source
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,ʑikan,Zhuang-Longzhou,śi.2 ka:n.1,time,0.9689692962818968,Chinese
+Japanese+Vietnamese+Sui,Japanese,saidan,Sui,śi.3 tən.3,altar,0.8240749179997793,Chinese
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,genin,Zhuang-Longzhou,je:n.2 jin.1,cause,0.7676867509259125,Chinese
+Japanese+Vietnamese+Mulam,Vietnamese,liềm,Mulam,ljem.4,"sickle, scythe",0.9219894176486182,Chinese
+Japanese+Vietnamese+Mulam,Vietnamese,su' tu'ʔ,Mulam,si.5 tu.3,lion,0.9336359613918734,Chinese
+Vietnamese+WhiteHmong+Central Thai,WhiteHmong,ka⁵⁵tai⁵³,Central Thai,kra.2-ta:j.2,rabbit,0.8813718357307315,other shared source
+Japanese+Vietnamese+Central Thai,Japanese,rakuda,Vietnamese,lạc d̄à,camel,0.9436247733708758,Chinese
+Japanese+Vietnamese+Central Thai,Japanese,ɯma,Central Thai,ma:.4,horse,0.8627124073914985,Chinese
+Japanese+Vietnamese+Sui,Japanese,ɕiɕi,Sui,sɨ.3 cɨ.6,lion,0.951703638655716,Chinese
+Japanese+Vietnamese+Central Thai,Japanese,namida,Central Thai,nam.4 ta:.1,tear,0.8179525633805896,unrelated or unclear
+Japanese+Vietnamese+Maonan,Vietnamese,ly hôn,Maonan,li.2 hun.4,divorce,0.9009056235471572,Chinese
+Japanese+Vietnamese+Southern Kam,Vietnamese,haʔi âu,Southern Kam,həi.31 ŋəu.33,seagull,0.7804712404128187,Chinese
+Japanese+Vietnamese+Maonan,Japanese,nenrei,Maonan,ńen.6 ći.3,age,0.8926751811865877,Chinese
+Japanese+WhiteHmong+Central Thai,WhiteHmong,tʰoŋ²¹³tʰau⁵⁵,Central Thai,tuŋ.5 ta:w.4,sock or stocking,0.9553997205468212,other shared source
+Japanese+Vietnamese+Southern Kam,Japanese,namida,Southern Kam,nâm.31 ta.55,tear,0.7817818332567805,unrelated or unclear
+Japanese+Vietnamese+Maonan,Vietnamese,mèo,Maonan,mɛu.4,cat,0.8406172600253821,unrelated or unclear
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,ketɕi,Zhuang-Longzhou,ke:t.8,stingy,0.8484956164274592,unrelated or unclear
+Japanese+WhiteHmong+Southern Kam,WhiteHmong,hɯ⁵³tso⁵⁵,Southern Kam,hu.212 siu.55,pepper,0.7969753059889413,Chinese
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,hâu tế,Zhuang-Longzhou,hau.6 ta:i.6,descendants,0.9267706128850846,Chinese
+Vietnamese+WhiteHmong+Sui,WhiteHmong,tʃɯ³⁴ji²¹³,Sui,cu.6 ji.1,idea,0.7015296187891746,Chinese
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,sen,Zhuang-Longzhou,śi:n.1,a thousand,0.740265310716212,Chinese
+Japanese+Vietnamese+Maonan,Japanese,niʑɯː,Maonan,ńi.6 zəp.8,twenty,0.7656284157357939,Chinese
+Japanese+WhiteHmong+Southern Kam,WhiteHmong,jau²¹³ʂi⁵³,Southern Kam,jo.212 śi.212,key,0.8510005160624113,Chinese
+Japanese+Vietnamese+Southern Kam,Japanese,ɯma,Southern Kam,ma.31,horse,0.7837803379447584,Chinese
+Japanese+WhiteHmong+Southern Kam,WhiteHmong,tsʰaɯ⁵³ʂi,Southern Kam,sâu.212 səm.55,anxiety,0.7545902131223243,Chinese
+Vietnamese+WhiteHmong+Central Thai,WhiteHmong,ŋai⁵⁵,Central Thai,ŋa:j.3,easy,0.8253871873215718,other shared source
+Japanese+WhiteHmong+Mulam,WhiteHmong,joŋ⁵³ji²¹³,Mulam,juŋ.2 ji.6,easy,0.8117696038218438,Chinese
+Japanese+Vietnamese+Central Thai,Japanese,sɯːpɯ,Central Thai,sup.4,soup,0.9777768652892804,other shared source
+Japanese+Vietnamese+Central Thai,Japanese,sao,Vietnamese,sào,post or pole,0.8689064699392066,unrelated or unclear
+Japanese+Vietnamese+Mulam,Japanese,noːmin,Mulam,nuŋ.2 min.2,farmer,0.9684863947791674,Chinese
+Vietnamese+WhiteHmong+Central Thai,WhiteHmong,su¹¹ⁿpu¹¹,Central Thai,sa.2-bu:.2,soap,0.8596376956594962,other shared source
+Japanese+Vietnamese+Sui,Japanese,kinɕi,Sui,ćin.2 cɨ.6,to forbid,0.9378348803800988,Chinese
+Japanese+Vietnamese+Southern Kam,Vietnamese,mèo,Southern Kam,meu.31,cat,0.8566236662003474,unrelated or unclear
+Japanese+WhiteHmong+Central Thai,WhiteHmong,ⁿbi,Central Thai,bia.1,beer,0.787558531755248,other shared source
+Japanese+Vietnamese+Mulam,Japanese,sensei,Mulam,śian.1 sɛŋ.1,teacher,0.8632073030293743,Chinese
+Japanese+Vietnamese+Central Thai,Japanese,bubun,Vietnamese,bộ fận,part,0.8468614822055639,Chinese
+Japanese+Vietnamese+Sui,Japanese,miʑukɯ,Sui,mi.4 sok.8,unripe,0.8720179440054193,Chinese
+Japanese+Vietnamese+Mulam,Japanese,ɯma,Mulam,ma.4,horse,0.7160967010905284,Chinese
+Japanese+WhiteHmong+Zhuang-Longzhou,WhiteHmong,pʰoŋ⁵³jɯ³¹,Zhuang-Longzhou,paŋ.2 jauʔ.4,friend,0.7999135919218989,Chinese
+Japanese+WhiteHmong+Southern Kam,WhiteHmong,tʃɯ³⁴ji²¹³,Southern Kam,ću.33 ji.53,idea,0.7758601196933443,Chinese
+Japanese+Vietnamese+Sui,Vietnamese,liềm,Sui,ljem.4,"sickle, scythe",0.9375163457108492,Chinese
+Japanese+Vietnamese+Central Thai,Japanese,rikon,Vietnamese,ly hôn,divorce,0.8298392666494121,Chinese
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,teki,Zhuang-Longzhou,tik.8 kɨn.2,enemy,0.7839757412098153,Chinese
+Vietnamese+WhiteHmong+Central Thai,WhiteHmong,ko⁵⁵,Central Thai,kɔʔ.2,island,0.7722943461721218,other shared source
+Japanese+Vietnamese+Central Thai,Japanese,hanketsɯ,Central Thai,ka:n.1 tat.2-sin.5,judgment,0.7615213191966199,Chinese
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,nen,Zhuang-Longzhou,ni:n.2,year,0.856591430614519,Chinese
+Japanese+Vietnamese+Southern Kam,Japanese,miʑukɯ,Southern Kam,məi.31 śok.31,unripe,0.765597153666912,Chinese
+Japanese+WhiteHmong+Sui,WhiteHmong,nit³⁴te¹¹soŋ³³,Sui,ni.4 toŋ.1,thumb,0.7899238012856395,unrelated or unclear
+Japanese+Vietnamese+Mulam,Japanese,sekken,Mulam,ja:ŋ.2 kjɛn.3,soap,0.713635860269239,Chinese
+Japanese+Vietnamese+Central Thai,Japanese,toːsekiki,Central Thai,naŋ.5 sa.1-tik.4,sling,0.7918379578488174,unrelated or unclear
+Japanese+Vietnamese+Sui,Japanese,daini,Sui,ti.6 ńi.6,second,0.738127172662251,Chinese
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,tiền công,Zhuang-Longzhou,cen.2 ko:ŋ.1,wages,0.857931413160309,Chinese
+Japanese+Vietnamese+Maonan,Japanese,guntai,Maonan,cün.5 təi.4,army,0.9106485144582348,Chinese
+Japanese+Vietnamese+Southern Kam,Japanese,sensei,Southern Kam,śon.33 si.33,oath,0.8520382385335709,Chinese
+Japanese+Vietnamese+Maonan,Vietnamese,liềm,Maonan,ljem.4,"sickle, scythe",0.923211081321389,Chinese
+Japanese+Vietnamese+Maonan,Japanese,tenki,Maonan,tian.5 xi.4,weather,0.8386314166079343,Chinese
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,ɕinseki,Zhuang-Longzhou,śan.1 śik.7,relatives,0.9769076547795784,Chinese
+Japanese+WhiteHmong+Southern Kam,WhiteHmong,paɯ³¹neŋ³¹,Southern Kam,tâu.31 ńən.212,crowd,0.7629443021030168,unrelated or unclear
+Japanese+Vietnamese+Sui,Japanese,sekai,Sui,si.1 kaj.1,world,0.8827554085849122,Chinese
+Japanese+WhiteHmong+Central Thai,WhiteHmong,ta⁵³la⁵³,Central Thai,ta.1-la:t.2,market,0.7924009712791061,other shared source
+Japanese+Vietnamese+Central Thai,Japanese,gainen,Vietnamese,xái niệm,idea,0.9288380466880422,Chinese
+Japanese+Vietnamese+Central Thai,Vietnamese,su' tu'ʔ,Central Thai,siŋ.5-to:.1,lion,0.8776904613205615,unrelated or unclear
+Japanese+Vietnamese+Sui,Japanese,ɯma,Sui,ma.4,horse,0.7990663506612702,Chinese
+Japanese+Vietnamese+Central Thai,Japanese,daiben,Vietnamese,d̄ại tiện,to shit,0.74993124444608,Chinese
+Japanese+Vietnamese+Southern Kam,Japanese,bakkin,Southern Kam,fa.212 kon.31,fine,0.9092689250005088,Chinese
+Japanese+Vietnamese+Sui,Japanese,bakkin,Sui,fa.2 śen.2,fine,0.7693331065185041,Chinese
+Japanese+Vietnamese+Southern Kam,Japanese,meuma,Southern Kam,mâi.31 ma.31,mare,0.8092471734109953,Chinese
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,mèo,Zhuang-Longzhou,me:u.5,cat,0.8776545305985866,unrelated or unclear
+Japanese+WhiteHmong+Sui,WhiteHmong,jaɯ³¹lau³¹,Sui,ʔai.3 la:u.4,old man,0.8953419852019688,Chinese
+Japanese+WhiteHmong+Central Thai,WhiteHmong,hoŋ⁵⁵,Central Thai,hɔ:ŋ.3,room,0.8674631595499981,other shared source

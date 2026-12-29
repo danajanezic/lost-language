@@ -1,0 +1,283 @@
+langs,a,word_a,label_a,b,word_b,label_b,meaning,prob
+Japanese+Vietnamese+Central Thai,Japanese,rakuda,Chinese,Vietnamese,laːk²¹²ɗaː²¹,Chinese,camel,0.9768021197287141
+Japanese+Vietnamese+Central Thai,Japanese,kontɕɯː,Chinese,Vietnamese,koŋ³³ʈuŋm²¹,Chinese,insect,0.9400868310437132
+Japanese+Vietnamese+Central Thai,Japanese,taijoː,Chinese,Vietnamese,ɗaːi̯²¹²jɨːŋ³³,Chinese,ocean,0.7519952382688555
+Japanese+Vietnamese+Central Thai,Japanese,bubun,Chinese,Vietnamese,ɓoː²¹²fəŋ²¹²,Chinese,part,0.7678435469174171
+Japanese+Vietnamese+Central Thai,Japanese,buki,Chinese,Vietnamese,vu²¹⁴xi⁴⁵,Chinese,weapons,0.8300525476914213
+Japanese+Vietnamese+Central Thai,Japanese,noːmin,Chinese,Vietnamese,nɔŋm³³jəŋ³³,Chinese,farmer,0.9197513049008825
+Japanese+Vietnamese+Central Thai,Japanese,sen,Chinese,Central Thai,sen.3,,line,0.952159157890242
+Japanese+Vietnamese+Central Thai,Japanese,hanketsɯ,Chinese,Central Thai,ka:n.1 tat.2-sin.5,,judgment,0.7866365125054086
+Japanese+Vietnamese+Central Thai,Japanese,namida,not a loan,Central Thai,nam.4 ta:.1,,tear,0.7661570001559022
+Japanese+Vietnamese+Central Thai,Japanese,ɯma,Chinese,Central Thai,ma:.4,,horse,0.8252052161576887
+Japanese+Vietnamese+Central Thai,Vietnamese,mɛːu̯²¹,not a loan,Central Thai,mɛ:w.1,,cat,0.8214227717651845
+Japanese+Vietnamese+Central Thai,Vietnamese,mɛː²¹²,not a loan,Central Thai,mɛ:.3,,mother,0.8257635866770728
+Japanese+Vietnamese+Central Thai,Vietnamese,kan²¹,not a loan,Central Thai,ka:n.3,,branch,0.7854982267320474
+Japanese+Vietnamese+Central Thai,Vietnamese,ɓoː⁴⁵mɛː²¹²,not a loan,Central Thai,fɔ:.3-mɛ:.3,,parents,0.8881228905369261
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,rakuda,Chinese,Vietnamese,laːk²¹²ɗaː²¹,Chinese,camel,0.9887484046819626
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,kontɕɯː,Chinese,Vietnamese,koŋ³³ʈuŋm²¹,Chinese,insect,0.9703937837812766
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,taijoː,Chinese,Vietnamese,ɗaːi̯²¹²jɨːŋ³³,Chinese,ocean,0.8636912424517108
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,daiben,Chinese,Vietnamese,ɗaːi̯²¹²tiːŋ²¹²,Chinese,to shit,0.7691632770644099
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,bubun,Chinese,Vietnamese,ɓoː²¹²fəŋ²¹²,Chinese,part,0.8713615386692991
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,buki,Chinese,Vietnamese,vu²¹⁴xi⁴⁵,Chinese,weapons,0.9094663378534746
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,noːmin,Chinese,Vietnamese,nɔŋm³³jəŋ³³,Chinese,farmer,0.9597106073802563
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,teki,Chinese,Zhuang-Longzhou,tik.8 kɨn.2,,enemy,0.8525088770375007
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,tatakaɯ,not a loan,Zhuang-Longzhou,to.2 tiak.8,,to fight,0.8105856144840016
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,ɕinseki,Chinese,Zhuang-Longzhou,śan.1 śik.7,,relatives,0.9842824875790973
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,sen,Chinese,Zhuang-Longzhou,śi:n.1,,a thousand,0.8286217544705408
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,jɯːkan,Chinese,Zhuang-Longzhou,juŋʔ.4 ka:m.3,,brave,0.7423549783686109
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,ɯma,Chinese,Zhuang-Longzhou,maʔ.4,,horse,0.7683215114359828
+Japanese+Vietnamese+Zhuang-Longzhou,Japanese,tenki,Chinese,Zhuang-Longzhou,ti:n.1 hi.5,,weather,0.9530356176898083
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,tiːŋ²¹kɔŋm³³,Chinese,Zhuang-Longzhou,cen.2 ko:ŋ.1,,wages,0.9855068243255479
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,tʰɔː²¹⁴,Chinese,Zhuang-Longzhou,to.5,,rabbit,0.8263980233973407
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,mɛːu̯²¹,not a loan,Zhuang-Longzhou,me:u.5,,cat,0.9682815326430703
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,sɛː³³,Old Chinese,Zhuang-Longzhou,śe.1,,cart or wagon,0.9578368367217589
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,fɔŋm²¹,Chinese,Zhuang-Longzhou,fu:ŋ.2,,room,0.8889239422049422
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,jəu̯²¹,Old Chinese,Zhuang-Longzhou,jiu.2,,oil,0.7132801229441047
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,ɡɨːm³³,Old Chinese,Zhuang-Longzhou,ki:m.5,,sword,0.714533558909091
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,tʰiːŋ³³ɗɨːŋ²¹,Chinese,Zhuang-Longzhou,ti:n.1 ta:ŋ.2,,heaven,0.9077318502690629
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,naːm³³,Chinese,Zhuang-Longzhou,na:m.2,,south,0.7245250176351434
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,tʰaːp⁴⁵,Chinese,Zhuang-Longzhou,ta:p.7,,tower,0.9653270142107451
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,toː⁴⁵kaːu̯⁴⁵,Chinese,Zhuang-Longzhou,to.2 kaiu.5,,to accuse,0.979637948601605
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,tʰɔŋm⁴⁵ʈi²¹²,Chinese,Zhuang-Longzhou,tuŋ.3 ci.6,,to rule or govern,0.8891065308195514
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,lɨə²¹,Old Chinese,Zhuang-Longzhou,lɨ.2,,donkey,0.7993254895987237
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,ɓuːk²¹²,Old Chinese,Zhuang-Longzhou,fuk.7,,to tie,0.7981516895147267
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,məːn²¹²ləːn²¹²,Chinese,Zhuang-Longzhou,miŋ.6 liŋ.6,,to command or order,0.946450002598017
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,ʔəm³³mɨu̯³³,Chinese,Zhuang-Longzhou,jam.1 mau.2,,plot,0.9244155534787895
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,ɗoːi̯²¹,not a loan,Zhuang-Longzhou,ʔdo:i.3,,mountain or hill,0.8159704779705911
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,liːm²¹,Old Chinese,Zhuang-Longzhou,li:m.2,,sickle or scythe,0.9454916174354241
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,liːm²¹,Old Chinese,Zhuang-Longzhou,li:m.2 xȫ.1,,sickle or scythe,0.7460468756033599
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,xak⁴⁵,Chinese,Zhuang-Longzhou,xak.7,,to carve,0.8647467317869997
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,kɛːu̯⁴⁵,not a loan,Zhuang-Longzhou,ke:u.2,,scissors or shears,0.9145365686871074
+Japanese+Vietnamese+Zhuang-Longzhou,Vietnamese,lɔː²¹,Old Chinese,Zhuang-Longzhou,lu.2,,stove,0.7625864789333763
+Japanese+Vietnamese+Sui,Japanese,rakuda,Chinese,Vietnamese,laːk²¹²ɗaː²¹,Chinese,camel,0.9887484046819626
+Japanese+Vietnamese+Sui,Japanese,kontɕɯː,Chinese,Vietnamese,koŋ³³ʈuŋm²¹,Chinese,insect,0.9705089441488224
+Japanese+Vietnamese+Sui,Japanese,taijoː,Chinese,Vietnamese,ɗaːi̯²¹²jɨːŋ³³,Chinese,ocean,0.8641636836419511
+Japanese+Vietnamese+Sui,Japanese,daiben,Chinese,Vietnamese,ɗaːi̯²¹²tiːŋ²¹²,Chinese,to shit,0.7698475642508031
+Japanese+Vietnamese+Sui,Japanese,bubun,Chinese,Vietnamese,ɓoː²¹²fəŋ²¹²,Chinese,part,0.8717941383967333
+Japanese+Vietnamese+Sui,Japanese,buki,Chinese,Vietnamese,vu²¹⁴xi⁴⁵,Chinese,weapons,0.9097867132262482
+Japanese+Vietnamese+Sui,Japanese,noːmin,Chinese,Vietnamese,nɔŋm³³jəŋ³³,Chinese,farmer,0.9598640996231254
+Japanese+Vietnamese+Sui,Japanese,daini,Chinese,Sui,ti.6 ńi.6,,second,0.8108768861759932
+Japanese+Vietnamese+Sui,Japanese,ɕiɕi,Chinese,Sui,sɨ.3 cɨ.6,,lion,0.968623843554081
+Japanese+Vietnamese+Sui,Japanese,namida,not a loan,Sui,nam.3 nda.1,,tear,0.7786059239558817
+Japanese+Vietnamese+Sui,Japanese,niʑɯː,Chinese,Sui,ńi.6 sup.8,,twenty,0.8540419717202714
+Japanese+Vietnamese+Sui,Japanese,matsɯ,not a loan,Sui,mai.4 so.3,,pine,0.7778058826640335
+Japanese+Vietnamese+Sui,Japanese,sen,Chinese,Sui,śen.1,,a thousand,0.962725752475345
+Japanese+Vietnamese+Sui,Japanese,bakkin,Chinese,Sui,fa.2 śen.2,,fine,0.8651476507892102
+Japanese+Vietnamese+Sui,Japanese,jɯːkan,Chinese,Sui,juŋ.6 ka:n.6,,brave,0.96903980360844
+Japanese+Vietnamese+Sui,Japanese,ɯma,Chinese,Sui,ma.4,,horse,0.8627661247946842
+Japanese+Vietnamese+Sui,Japanese,dono,not a loan,Sui,to.2 nhu.1,,which?,0.7866639037942793
+Japanese+Vietnamese+Sui,Japanese,kinɕi,Chinese,Sui,ćin.2 cɨ.6,,to forbid,0.9575030860880233
+Japanese+Vietnamese+Sui,Japanese,sekai,Chinese,Sui,si.1 kaj.1,,world,0.9196275318503171
+Japanese+Vietnamese+Sui,Vietnamese,ɓɔː²¹ɗɨk²¹²,Proto-Tai,Sui,po.4 tak.8,,bull,0.9298600420739696
+Japanese+Vietnamese+Sui,Vietnamese,faːp⁴⁵viːŋ²¹²,Chinese,Sui,fa.2 wjen.1,,court,0.8030502131329539
+Japanese+Vietnamese+Sui,Vietnamese,vi²¹,Chinese,Sui,wi.6,,because,0.7460395595567847
+Japanese+Vietnamese+Sui,Vietnamese,ŋaːŋ³³,not a loan,Sui,ŋa:n.6,,goose,0.8444321608866504
+Japanese+Vietnamese+Sui,Vietnamese,mɛːu̯²¹,not a loan,Sui,meu.4,,cat,0.9652719661751774
+Japanese+Vietnamese+Sui,Vietnamese,hʷaː²¹ɓɨn²¹,Chinese,Sui,ho.4 pjeŋ.2,,peace,0.7050042286405878
+Japanese+Vietnamese+Sui,Vietnamese,sɨ³³tɨ²¹⁴,Chinese,Sui,sɨ.3 cɨ.6,,lion,0.9635238451566229
+Japanese+Vietnamese+Sui,Vietnamese,jəu̯²¹,Old Chinese,Sui,jau.4,,oil,0.8141519188861714
+Japanese+Vietnamese+Sui,Vietnamese,ɲuːm²¹²,not a loan,Sui,ńum.4,,to dye,0.9315134606270964
+Japanese+Vietnamese+Sui,Vietnamese,tʰaːi̯⁴⁵jɨːŋ³³,Chinese,Sui,ta:i.1 ja:ŋ.4 ćin.3,,temples,0.8954720165391402
+Japanese+Vietnamese+Sui,Vietnamese,ɗəu̯²¹haːŋ²¹,Chinese,Sui,tau.4 śa:ŋ.4,,to surrender,0.8986842829067527
+Japanese+Vietnamese+Sui,Vietnamese,ɗuŋm⁴⁵,not a loan,Sui,ndum.2,,right(2),0.8958185663090384
+Japanese+Vietnamese+Sui,Vietnamese,məːn²¹²ləːn²¹²,Chinese,Sui,min.2 lin.1,,to command or order,0.982645321574656
+Japanese+Vietnamese+Sui,Vietnamese,nɔːŋ⁴⁵,not a loan,Sui,ńon.4,,hat or cap,0.9555255579350834
+Japanese+Vietnamese+Sui,Vietnamese,liːm²¹,Old Chinese,Sui,ljem.4,,sickle or scythe,0.9060474611291629
+Japanese+Vietnamese+Sui,Vietnamese,kap⁴⁵,not a loan,Sui,qap.7,,to carry under the arm,0.8011148275309276
+Japanese+Vietnamese+Sui,Vietnamese,lɔː²¹,Old Chinese,Sui,lu.4,,stove,0.7201119145781906
+Japanese+Vietnamese+Sui,Vietnamese,vu²¹⁴xi⁴⁵,Chinese,Sui,wu.6 ćhi.1,,weapons,0.7988740766682018
+Japanese+Vietnamese+Southern Kam,Japanese,rakuda,Chinese,Vietnamese,laːk²¹²ɗaː²¹,Chinese,camel,0.9887484046819626
+Japanese+Vietnamese+Southern Kam,Japanese,kontɕɯː,Chinese,Vietnamese,koŋ³³ʈuŋm²¹,Chinese,insect,0.9698291451376274
+Japanese+Vietnamese+Southern Kam,Japanese,taijoː,Chinese,Vietnamese,ɗaːi̯²¹²jɨːŋ³³,Chinese,ocean,0.8613806745595208
+Japanese+Vietnamese+Southern Kam,Japanese,daiben,Chinese,Vietnamese,ɗaːi̯²¹²tiːŋ²¹²,Chinese,to shit,0.7658233717854155
+Japanese+Vietnamese+Southern Kam,Japanese,bubun,Chinese,Vietnamese,ɓoː²¹²fəŋ²¹²,Chinese,part,0.8692451936952237
+Japanese+Vietnamese+Southern Kam,Japanese,buki,Chinese,Vietnamese,vu²¹⁴xi⁴⁵,Chinese,weapons,0.9078976797149607
+Japanese+Vietnamese+Southern Kam,Japanese,noːmin,Chinese,Vietnamese,nɔŋm³³jəŋ³³,Chinese,farmer,0.9589582083438186
+Japanese+Vietnamese+Southern Kam,Japanese,ni,Chinese,Southern Kam,ńi.33,,two,0.7621771730127634
+Japanese+Vietnamese+Southern Kam,Japanese,namida,not a loan,Southern Kam,nâm.31 ta.55,,tear,0.8414570412364428
+Japanese+Vietnamese+Southern Kam,Japanese,nenrei,Chinese,Southern Kam,ńin.212 ći.33,,age,0.7585081527375891
+Japanese+Vietnamese+Southern Kam,Japanese,bakkin,Chinese,Southern Kam,fa.212 kon.31,,fine,0.940730671493387
+Japanese+Vietnamese+Southern Kam,Japanese,ɯma,Chinese,Southern Kam,ma.31,,horse,0.8519402087573533
+Japanese+Vietnamese+Southern Kam,Japanese,meuma,not a loan,Southern Kam,mâi.31 ma.31,,mare,0.8663425422095421
+Japanese+Vietnamese+Southern Kam,Japanese,buki,Chinese,Southern Kam,wu.31 ći.35,,weapons,0.87331341358157
+Japanese+Vietnamese+Southern Kam,Vietnamese,ciːŋ⁴⁵ləːi̯²¹²fəm²¹⁴,Chinese,Southern Kam,ćan.55 lji.55 pjin.31,,booty,0.8967879038016161
+Japanese+Vietnamese+Southern Kam,Vietnamese,kɔŋm³³jəŋ³³,Chinese,Southern Kam,.koŋ.33 mjən.212,,citizen,0.9880264840943208
+Japanese+Vietnamese+Southern Kam,Vietnamese,mɔː⁴⁵,Old Chinese,Southern Kam,mo.55,,to feel,0.7388016963073871
+Japanese+Vietnamese+Southern Kam,Vietnamese,mɛːu̯²¹,not a loan,Southern Kam,meu.31,,cat,0.961807791565524
+Japanese+Vietnamese+Southern Kam,Vietnamese,hʷaː²¹ɓɨn²¹,Chinese,Southern Kam,ho.212 pjən.212,,peace,0.8942979105131195
+Japanese+Vietnamese+Southern Kam,Vietnamese,ɗəu̯²¹haːŋ²¹,Chinese,Southern Kam,tâu.212 śaŋ.212,,to surrender,0.8526794742876201
+Japanese+Vietnamese+Southern Kam,Vietnamese,ɓɔːk²¹²,not a loan,Southern Kam,puk.31,,foam,0.7426310814920524
+Japanese+Vietnamese+Southern Kam,Vietnamese,tʰɔŋm⁴⁵ʈi²¹²,Chinese,Southern Kam,toŋ.31 ći.33,,to rule or govern,0.9372126162319018
+Japanese+Vietnamese+Southern Kam,Vietnamese,xiːu̯²¹⁴vu²¹⁴,Chinese,Southern Kam,pjiu.55 wu.31,,to dance,0.7841445322990162
+Japanese+Vietnamese+Southern Kam,Vietnamese,haː²¹²kan⁴⁵,not a loan,Southern Kam,ćha.453 ćân.55,,to land,0.9247048743913916
+Japanese+Vietnamese+Southern Kam,Vietnamese,məːn²¹²ləːn²¹²,Chinese,Southern Kam,mjən.33 ljin.33,,to command or order,0.9345536831945457
+Japanese+Vietnamese+Southern Kam,Vietnamese,mɨːŋ³³,Proto-Tai,Southern Kam,miŋ.55,,ditch,0.9221824246911071
+Japanese+Vietnamese+Southern Kam,Vietnamese,liːm²¹,Old Chinese,Southern Kam,ljim.31,,sickle or scythe,0.95725336715403
+Japanese+Vietnamese+Southern Kam,Vietnamese,cɛːŋ⁴⁵,Old Chinese,Southern Kam,ćen.323,,cup,0.7088187560652568
+Japanese+Vietnamese+Southern Kam,Vietnamese,sɛːu̯²¹²,not a loan,Southern Kam,siu.323,,scar,0.7639160398468304
+Japanese+Vietnamese+Southern Kam,Vietnamese,hoː²¹,Chinese,Southern Kam,hu.212,,lake,0.7084654845862379
+Japanese+Vietnamese+Southern Kam,Vietnamese,toŋ³³jaːu̯⁴⁵,Chinese,Southern Kam,ćoŋ.33 ćau.55,,religion,0.7570943606184568
+Japanese+Vietnamese+Southern Kam,Vietnamese,səːm⁴⁵,not a loan,Southern Kam,sâm.55,,early,0.7651932583706553
+Japanese+Vietnamese+Southern Kam,Vietnamese,təŋ⁴⁵kɔŋm³³,Chinese,Southern Kam,ćən.55 koŋ.33,,attack,0.9155946703507557
+Japanese+Vietnamese+Mulam,Japanese,rakuda,Chinese,Vietnamese,laːk²¹²ɗaː²¹,Chinese,camel,0.9887484046819626
+Japanese+Vietnamese+Mulam,Japanese,kontɕɯː,Chinese,Vietnamese,koŋ³³ʈuŋm²¹,Chinese,insect,0.9705564630069732
+Japanese+Vietnamese+Mulam,Japanese,taijoː,Chinese,Vietnamese,ɗaːi̯²¹²jɨːŋ³³,Chinese,ocean,0.8643587459791602
+Japanese+Vietnamese+Mulam,Japanese,daiben,Chinese,Vietnamese,ɗaːi̯²¹²tiːŋ²¹²,Chinese,to shit,0.7701302306534915
+Japanese+Vietnamese+Mulam,Japanese,bubun,Chinese,Vietnamese,ɓoː²¹²fəŋ²¹²,Chinese,part,0.8719727381752213
+Japanese+Vietnamese+Mulam,Japanese,buki,Chinese,Vietnamese,vu²¹⁴xi⁴⁵,Chinese,weapons,0.9099189539936821
+Japanese+Vietnamese+Mulam,Japanese,noːmin,Chinese,Vietnamese,nɔŋm³³jəŋ³³,Chinese,farmer,0.9599274391327967
+Japanese+Vietnamese+Mulam,Japanese,sensei,Chinese,Mulam,śian.1 sɛŋ.1,,teacher,0.9175992423144689
+Japanese+Vietnamese+Mulam,Japanese,daini,Chinese,Mulam,ti.6 ńi.6,,second,0.7703278546557923
+Japanese+Vietnamese+Mulam,Japanese,namida,not a loan,Mulam,nam.4 la.1,,tear,0.7668552388120049
+Japanese+Vietnamese+Mulam,Japanese,rokɯ,Chinese,Mulam,lɔk.8,,six,0.7505805987151486
+Japanese+Vietnamese+Mulam,Japanese,nenrei,Chinese,Mulam,njen.2 ći.3,,age,0.9503443250174692
+Japanese+Vietnamese+Mulam,Japanese,iɕa,not a loan,Mulam,i.1 sɛŋ.1,,physician,0.7785883829547599
+Japanese+Vietnamese+Mulam,Japanese,ɯma,Chinese,Mulam,ma.4,,horse,0.8007765362216485
+Japanese+Vietnamese+Mulam,Japanese,kinɕi,Chinese,Mulam,ćin.4 ci.3,,to forbid,0.9564498691094355
+Japanese+Vietnamese+Mulam,Japanese,noːmin,Chinese,Mulam,nuŋ.2 min.2,,farmer,0.9787257656097256
+Japanese+Vietnamese+Mulam,Vietnamese,ŋaːŋ³³,not a loan,Mulam,ŋan.6,,goose,0.7110578270219201
+Japanese+Vietnamese+Mulam,Vietnamese,tʰɔŋm³³mɨn³³,Chinese,Mulam,tuŋ.1 mɛŋ.2,,clever,0.9588829187696709
+Japanese+Vietnamese+Mulam,Vietnamese,sɨ³³tɨ²¹⁴,Chinese,Mulam,si.5 tu.3,,lion,0.9781701178953703
+Japanese+Vietnamese+Mulam,Vietnamese,jəu̯²¹,Old Chinese,Mulam,jau.2,,oil,0.7820144137491594
+Japanese+Vietnamese+Mulam,Vietnamese,məːn²¹²ləːn²¹²,Chinese,Mulam,min.4 lin.4,,to command or order,0.9773309494738988
+Japanese+Vietnamese+Mulam,Vietnamese,liːm²¹,Old Chinese,Mulam,ljem.4,,sickle or scythe,0.9307456301952743
+Japanese+Vietnamese+Mulam,Vietnamese,xak⁴⁵,Chinese,Mulam,xak.7,,to carve,0.8223553171265717
+Japanese+Vietnamese+Mulam,Vietnamese,kɛːp²¹²,not a loan,Mulam,kjap.8,,tongs,0.7037103613142508
+Japanese+Vietnamese+Mulam,Vietnamese,kok²¹²ʈu²¹²,not a loan,Mulam,ʧɔk.7 tjau.2,,post or pole,0.8423955278902773
+Japanese+Vietnamese+Mulam,Vietnamese,tʰiːk⁴⁵,Chinese,Mulam,tek.7,,tin or tinplate,0.9180580659367534
+Japanese+Vietnamese+Mulam,Vietnamese,lɔː²¹,Old Chinese,Mulam,lu.2,,stove,0.7063870763556147
+Japanese+Vietnamese+Mulam,Vietnamese,nɔŋm³³jəŋ³³,Chinese,Mulam,nuŋ.2 min.2,,farmer,0.9734026203077425
+Japanese+Vietnamese+Maonan,Japanese,rakuda,Chinese,Vietnamese,laːk²¹²ɗaː²¹,Chinese,camel,0.9887484046819626
+Japanese+Vietnamese+Maonan,Japanese,kontɕɯː,Chinese,Vietnamese,koŋ³³ʈuŋm²¹,Chinese,insect,0.970449174003855
+Japanese+Vietnamese+Maonan,Japanese,taijoː,Chinese,Vietnamese,ɗaːi̯²¹²jɨːŋ³³,Chinese,ocean,0.8639184283116215
+Japanese+Vietnamese+Maonan,Japanese,daiben,Chinese,Vietnamese,ɗaːi̯²¹²tiːŋ²¹²,Chinese,to shit,0.769492276193318
+Japanese+Vietnamese+Maonan,Japanese,bubun,Chinese,Vietnamese,ɓoː²¹²fəŋ²¹²,Chinese,part,0.8715695711614135
+Japanese+Vietnamese+Maonan,Japanese,buki,Chinese,Vietnamese,vu²¹⁴xi⁴⁵,Chinese,weapons,0.9096204144045932
+Japanese+Vietnamese+Maonan,Japanese,noːmin,Chinese,Vietnamese,nɔŋm³³jəŋ³³,Chinese,farmer,0.9597844330168658
+Japanese+Vietnamese+Maonan,Japanese,kizaɕi,not a loan,Maonan,ki.2 za:u.5,,omen,0.8288313713905139
+Japanese+Vietnamese+Maonan,Japanese,ken,Chinese,Maonan,cen.4,,sword,0.7178495736459073
+Japanese+Vietnamese+Maonan,Japanese,niʑɯː,Chinese,Maonan,ńi.6 zəp.8,,twenty,0.832954363163829
+Japanese+Vietnamese+Maonan,Japanese,nenrei,Chinese,Maonan,ńen.6 ći.3,,age,0.9589699376347373
+Japanese+Vietnamese+Maonan,Japanese,batsɯ,Chinese,Maonan,wa:t.8,,penalty or punishment,0.8574595604738853
+Japanese+Vietnamese+Maonan,Japanese,iɕa,not a loan,Maonan,i.5 sən.5,,physician,0.7278881335506809
+Japanese+Vietnamese+Maonan,Japanese,tenki,Chinese,Maonan,tian.5 xi.4,,weather,0.8881188870564517
+Japanese+Vietnamese+Maonan,Vietnamese,lɔː²¹,Old Chinese,Maonan,lu.3,,oven,0.8287472071309586
+Japanese+Vietnamese+Maonan,Vietnamese,ŋaːŋ³³,not a loan,Maonan,ŋa:n.6,,goose,0.7144182356897417
+Japanese+Vietnamese+Maonan,Vietnamese,mɛːu̯²¹,not a loan,Maonan,mɛu.4,,cat,0.9560689525598468
+Japanese+Vietnamese+Maonan,Vietnamese,tʰɔŋm³³mɨn³³,Chinese,Maonan,ʧɔŋ.1 miŋ.2,,clever,0.9475379850504817
+Japanese+Vietnamese+Maonan,Vietnamese,hʷaːŋ²¹ɗeː⁴⁵,Chinese,Maonan,hwa:ŋ.6 ti.4,,king,0.8937442530506812
+Japanese+Vietnamese+Maonan,Vietnamese,kiːu̯³³ŋaːu̯²¹²,Chinese,Maonan,kja:u.5 ŋa:u.4,,proud,0.9606812251428241
+Japanese+Vietnamese+Maonan,Vietnamese,tʰɔŋm³³,Chinese,Maonan,toŋ.3 mai.4,,fir,0.7711542277663742
+Japanese+Vietnamese+Maonan,Vietnamese,məːn²¹²ləːn²¹²,Chinese,Maonan,min.4 lin.4,,to command or order,0.9778618111840135
+Japanese+Vietnamese+Maonan,Vietnamese,liːm²¹,Old Chinese,Maonan,ljem.4,,sickle or scythe,0.8514734519576082
+Japanese+WhiteHmong+Central Thai,Japanese,sen,Chinese,Central Thai,sen.3,,line,0.871734681031664
+Japanese+WhiteHmong+Zhuang-Longzhou,Japanese,ɕinseki,Chinese,Zhuang-Longzhou,śan.1 śik.7,,relatives,0.9099355839719683
+Japanese+WhiteHmong+Zhuang-Longzhou,Japanese,tenki,Chinese,Zhuang-Longzhou,ti:n.1 hi.5,,weather,0.7673545355553668
+Japanese+WhiteHmong+Sui,Japanese,daini,Chinese,Sui,ti.6 ńi.6,,second,0.7023163832785135
+Japanese+WhiteHmong+Sui,Japanese,ɕiɕi,Chinese,Sui,sɨ.3 cɨ.6,,lion,0.9366788625424326
+Japanese+WhiteHmong+Sui,Japanese,niʑɯː,Chinese,Sui,ńi.6 sup.8,,twenty,0.7626636731726123
+Japanese+WhiteHmong+Sui,Japanese,sen,Chinese,Sui,śen.1,,a thousand,0.929484073684978
+Japanese+WhiteHmong+Sui,Japanese,bakkin,Chinese,Sui,fa.2 śen.2,,fine,0.7755612834233826
+Japanese+WhiteHmong+Sui,Japanese,jɯːkan,Chinese,Sui,juŋ.6 ka:n.6,,brave,0.9459306618307158
+Japanese+WhiteHmong+Sui,Japanese,ɯma,Chinese,Sui,ma.4,,horse,0.7651568172112712
+Japanese+WhiteHmong+Sui,Japanese,kinɕi,Chinese,Sui,ćin.2 cɨ.6,,to forbid,0.926861581124856
+Japanese+WhiteHmong+Sui,Japanese,sekai,Chinese,Sui,si.1 kaj.1,,world,0.8652484696069405
+Japanese+WhiteHmong+Sui,WhiteHmong,lau³³qai⁵⁵,not a loan,Sui,hai.3 qa:i.5,,cock/rooster,0.8624127193844697
+Japanese+WhiteHmong+Southern Kam,Japanese,bakkin,Chinese,Southern Kam,fa.212 kon.31,,fine,0.7157524165586118
+Japanese+WhiteHmong+Mulam,Japanese,sensei,Chinese,Mulam,śian.1 sɛŋ.1,,teacher,0.8434790910590846
+Japanese+WhiteHmong+Mulam,Japanese,nenrei,Chinese,Mulam,njen.2 ći.3,,age,0.9099922494035769
+Japanese+WhiteHmong+Mulam,Japanese,kinɕi,Chinese,Mulam,ćin.4 ci.3,,to forbid,0.9255047428985057
+Japanese+WhiteHmong+Mulam,Japanese,noːmin,Chinese,Mulam,nuŋ.2 min.2,,farmer,0.9617155063030928
+Japanese+WhiteHmong+Maonan,Japanese,nenrei,Chinese,Maonan,ńen.6 ći.3,,age,0.7850210567778237
+Vietnamese+WhiteHmong+Central Thai,Vietnamese,ɓoː⁴⁵mɛː²¹²,not a loan,Central Thai,fɔ:.3-mɛ:.3,,parents,0.7150908388158317
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,tiːŋ²¹kɔŋm³³,Chinese,Zhuang-Longzhou,cen.2 ko:ŋ.1,,wages,0.9869077349708704
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,tʰɔː²¹⁴,Chinese,Zhuang-Longzhou,to.5,,rabbit,0.8299711734387162
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,mɛːu̯²¹,not a loan,Zhuang-Longzhou,me:u.5,,cat,0.970069523364305
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,sɛː³³,Old Chinese,Zhuang-Longzhou,śe.1,,cart or wagon,0.9578368367217589
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,fɔŋm²¹,Chinese,Zhuang-Longzhou,fu:ŋ.2,,room,0.8847091957962906
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,jəu̯²¹,Old Chinese,Zhuang-Longzhou,jiu.2,,oil,0.7359893026905258
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,ɡɨːm³³,Old Chinese,Zhuang-Longzhou,ki:m.5,,sword,0.7166878692092216
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,tʰiːŋ³³ɗɨːŋ²¹,Chinese,Zhuang-Longzhou,ti:n.1 ta:ŋ.2,,heaven,0.9142865735767909
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,naːm³³,Chinese,Zhuang-Longzhou,na:m.2,,south,0.7360279112008307
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,toː²¹⁴tiːŋ³³,Chinese,Zhuang-Longzhou,co.3 cuŋ.1,,ancestors,0.7041185615960408
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,tʰaːp⁴⁵,Chinese,Zhuang-Longzhou,ta:p.7,,tower,0.969614367050748
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,toː⁴⁵kaːu̯⁴⁵,Chinese,Zhuang-Longzhou,to.2 kaiu.5,,to accuse,0.9794533366295887
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,tʰɔŋm⁴⁵ʈi²¹²,Chinese,Zhuang-Longzhou,tuŋ.3 ci.6,,to rule or govern,0.8948748562203153
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,lɨə²¹,Old Chinese,Zhuang-Longzhou,lɨ.2,,donkey,0.8061930014969478
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,ɓuːk²¹²,Old Chinese,Zhuang-Longzhou,fuk.7,,to tie,0.8054459707637928
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,məːn²¹²ləːn²¹²,Chinese,Zhuang-Longzhou,miŋ.6 liŋ.6,,to command or order,0.9507013726010698
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,ʔəm³³mɨu̯³³,Chinese,Zhuang-Longzhou,jam.1 mau.2,,plot,0.9258512397214758
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,ɗoːi̯²¹,not a loan,Zhuang-Longzhou,ʔdo:i.3,,mountain or hill,0.824611578858413
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,liːm²¹,Old Chinese,Zhuang-Longzhou,li:m.2,,sickle or scythe,0.9485429987453358
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,liːm²¹,Old Chinese,Zhuang-Longzhou,li:m.2 xȫ.1,,sickle or scythe,0.757398397889012
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,xak⁴⁵,Chinese,Zhuang-Longzhou,xak.7,,to carve,0.8429551622082774
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,kɛːu̯⁴⁵,not a loan,Zhuang-Longzhou,ke:u.2,,scissors or shears,0.9166194220120304
+Vietnamese+WhiteHmong+Zhuang-Longzhou,Vietnamese,lɔː²¹,Old Chinese,Zhuang-Longzhou,lu.2,,stove,0.7953610698747295
+Vietnamese+WhiteHmong+Zhuang-Longzhou,WhiteHmong,tai¹¹,not a loan,Zhuang-Longzhou,tui.3,,bowl,0.7254884040256564
+Vietnamese+WhiteHmong+Sui,Vietnamese,ɓɔː²¹ɗɨk²¹²,Proto-Tai,Sui,po.4 tak.8,,bull,0.9337093632025429
+Vietnamese+WhiteHmong+Sui,Vietnamese,faːp⁴⁵viːŋ²¹²,Chinese,Sui,fa.2 wjen.1,,court,0.8193437119201908
+Vietnamese+WhiteHmong+Sui,Vietnamese,lɔː²¹,Old Chinese,Sui,lu.4,,oven,0.7100951824087365
+Vietnamese+WhiteHmong+Sui,Vietnamese,vi²¹,Chinese,Sui,wi.6,,because,0.7527620161591821
+Vietnamese+WhiteHmong+Sui,Vietnamese,ŋaːŋ³³,not a loan,Sui,ŋa:n.6,,goose,0.8524161732863159
+Vietnamese+WhiteHmong+Sui,Vietnamese,mɛːu̯²¹,not a loan,Sui,meu.4,,cat,0.9672765805270872
+Vietnamese+WhiteHmong+Sui,Vietnamese,hʷaː²¹ɓɨn²¹,Chinese,Sui,ho.4 pjeŋ.2,,peace,0.7175587416713408
+Vietnamese+WhiteHmong+Sui,Vietnamese,sɨ³³tɨ²¹⁴,Chinese,Sui,sɨ.3 cɨ.6,,lion,0.9635238451566229
+Vietnamese+WhiteHmong+Sui,Vietnamese,jəu̯²¹,Old Chinese,Sui,jau.4,,oil,0.8310116278165235
+Vietnamese+WhiteHmong+Sui,Vietnamese,ɲuːm²¹²,not a loan,Sui,ńum.4,,to dye,0.9337073553154644
+Vietnamese+WhiteHmong+Sui,Vietnamese,tʰaːi̯⁴⁵jɨːŋ³³,Chinese,Sui,ta:i.1 ja:ŋ.4 ćin.3,,temples,0.8988944208066673
+Vietnamese+WhiteHmong+Sui,Vietnamese,ɗəu̯²¹haːŋ²¹,Chinese,Sui,tau.4 śa:ŋ.4,,to surrender,0.8825380833401859
+Vietnamese+WhiteHmong+Sui,Vietnamese,ɗuŋm⁴⁵,not a loan,Sui,ndum.2,,right(2),0.8925511794623088
+Vietnamese+WhiteHmong+Sui,Vietnamese,məːn²¹²ləːn²¹²,Chinese,Sui,min.2 lin.1,,to command or order,0.9840975475214514
+Vietnamese+WhiteHmong+Sui,Vietnamese,nɔːŋ⁴⁵,not a loan,Sui,ńon.4,,hat or cap,0.9593816564018002
+Vietnamese+WhiteHmong+Sui,Vietnamese,liːm²¹,Old Chinese,Sui,ljem.4,,sickle or scythe,0.9112365649020236
+Vietnamese+WhiteHmong+Sui,Vietnamese,saːu̯²¹,Cantonese,Sui,sa:u.3,,to roast or fry,0.7078491898513974
+Vietnamese+WhiteHmong+Sui,Vietnamese,kap⁴⁵,not a loan,Sui,qap.7,,to carry under the arm,0.8069350323467944
+Vietnamese+WhiteHmong+Sui,Vietnamese,lɔː²¹,Old Chinese,Sui,lu.4,,stove,0.757202872646113
+Vietnamese+WhiteHmong+Sui,Vietnamese,vu²¹⁴xi⁴⁵,Chinese,Sui,wu.6 ćhi.1,,weapons,0.8121045144224556
+Vietnamese+WhiteHmong+Sui,WhiteHmong,qai⁵⁵,Chinese,Sui,qa:i.5,,chicken,0.7808934901347395
+Vietnamese+WhiteHmong+Sui,WhiteHmong,lau³³qai⁵⁵,not a loan,Sui,hai.3 qa:i.5,,cock/rooster,0.9245594710803462
+Vietnamese+WhiteHmong+Sui,WhiteHmong,tai¹¹,not a loan,Sui,tui.4,,bowl,0.7622908494039955
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,ciːŋ⁴⁵ləːi̯²¹²fəm²¹⁴,Chinese,Southern Kam,ćan.55 lji.55 pjin.31,,booty,0.899114277182868
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,kɔŋm³³jəŋ³³,Chinese,Southern Kam,.koŋ.33 mjən.212,,citizen,0.9887277757432062
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,mɔː⁴⁵,Old Chinese,Southern Kam,mo.55,,to feel,0.7501364649012671
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,mɛːu̯²¹,not a loan,Southern Kam,meu.31,,cat,0.9639904085868268
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,hʷaː²¹ɓɨn²¹,Chinese,Southern Kam,ho.212 pjən.212,,peace,0.8999031843008465
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,ɗəu̯²¹haːŋ²¹,Chinese,Southern Kam,tâu.212 śaŋ.212,,to surrender,0.8305442112711999
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,ɓɔːk²¹²,not a loan,Southern Kam,puk.31,,foam,0.7539239294585351
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,tʰɔŋm⁴⁵ʈi²¹²,Chinese,Southern Kam,toŋ.31 ći.33,,to rule or govern,0.9407152069168666
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,xiːu̯²¹⁴vu²¹⁴,Chinese,Southern Kam,pjiu.55 wu.31,,to dance,0.7738996282458244
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,haː²¹²kan⁴⁵,not a loan,Southern Kam,ćha.453 ćân.55,,to land,0.9304280330195264
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,məːn²¹²ləːn²¹²,Chinese,Southern Kam,mjən.33 ljin.33,,to command or order,0.939758915496226
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,mɨːŋ³³,Proto-Tai,Southern Kam,miŋ.55,,ditch,0.924123949601176
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,liːm²¹,Old Chinese,Southern Kam,ljim.31,,sickle or scythe,0.959722675550519
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,cɛːŋ⁴⁵,Old Chinese,Southern Kam,ćen.323,,cup,0.7198613963507925
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,sɛːu̯²¹²,not a loan,Southern Kam,siu.323,,scar,0.7747125781706137
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,hoː²¹,Chinese,Southern Kam,hu.212,,lake,0.7208296908380517
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,toŋ³³jaːu̯⁴⁵,Chinese,Southern Kam,ćoŋ.33 ćau.55,,religion,0.7572862044783936
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,səːm⁴⁵,not a loan,Southern Kam,sâm.55,,early,0.7287992267369647
+Vietnamese+WhiteHmong+Southern Kam,Vietnamese,təŋ⁴⁵kɔŋm³³,Chinese,Southern Kam,ćən.55 koŋ.33,,attack,0.9225802126316723
+Vietnamese+WhiteHmong+Southern Kam,WhiteHmong,qai⁵⁵,Chinese,Southern Kam,qai.53,,chicken,0.7307179956709697
+Vietnamese+WhiteHmong+Mulam,Vietnamese,ŋaːŋ³³,not a loan,Mulam,ŋan.6,,goose,0.7242982672539663
+Vietnamese+WhiteHmong+Mulam,Vietnamese,tʰɔŋm³³mɨn³³,Chinese,Mulam,tuŋ.1 mɛŋ.2,,clever,0.961324523398105
+Vietnamese+WhiteHmong+Mulam,Vietnamese,sɨ³³tɨ²¹⁴,Chinese,Mulam,si.5 tu.3,,lion,0.9781701178953703
+Vietnamese+WhiteHmong+Mulam,Vietnamese,jəu̯²¹,Old Chinese,Mulam,jau.2,,oil,0.8016093781632755
+Vietnamese+WhiteHmong+Mulam,Vietnamese,məːn²¹²ləːn²¹²,Chinese,Mulam,min.4 lin.4,,to command or order,0.9792839800040029
+Vietnamese+WhiteHmong+Mulam,Vietnamese,liːm²¹,Old Chinese,Mulam,ljem.4,,sickle or scythe,0.9348692621665877
+Vietnamese+WhiteHmong+Mulam,Vietnamese,xak⁴⁵,Chinese,Mulam,xak.7,,to carve,0.7961235448680861
+Vietnamese+WhiteHmong+Mulam,Vietnamese,kɛːp²¹²,not a loan,Mulam,kjap.8,,tongs,0.7434734542322881
+Vietnamese+WhiteHmong+Mulam,Vietnamese,kok²¹²ʈu²¹²,not a loan,Mulam,ʧɔk.7 tjau.2,,post or pole,0.850797371935483
+Vietnamese+WhiteHmong+Mulam,Vietnamese,tʰiːk⁴⁵,Chinese,Mulam,tek.7,,tin or tinplate,0.9180580659367534
+Vietnamese+WhiteHmong+Mulam,Vietnamese,lɔː²¹,Old Chinese,Mulam,lu.2,,stove,0.7452868051127375
+Vietnamese+WhiteHmong+Mulam,Vietnamese,nɔŋm³³jəŋ³³,Chinese,Mulam,nuŋ.2 min.2,,farmer,0.9750433491850153
+Vietnamese+WhiteHmong+Maonan,Vietnamese,lɔː²¹,Old Chinese,Maonan,lu.3,,oven,0.8516219202491543
+Vietnamese+WhiteHmong+Maonan,Vietnamese,ŋaːŋ³³,not a loan,Maonan,ŋa:n.6,,goose,0.7286022381813761
+Vietnamese+WhiteHmong+Maonan,Vietnamese,mɛːu̯²¹,not a loan,Maonan,mɛu.4,,cat,0.9589152993100463
+Vietnamese+WhiteHmong+Maonan,Vietnamese,tʰɔŋm³³mɨn³³,Chinese,Maonan,ʧɔŋ.1 miŋ.2,,clever,0.9508583486945773
+Vietnamese+WhiteHmong+Maonan,Vietnamese,hʷaːŋ²¹ɗeː⁴⁵,Chinese,Maonan,hwa:ŋ.6 ti.4,,king,0.9002680605978242
+Vietnamese+WhiteHmong+Maonan,Vietnamese,kiːu̯³³ŋaːu̯²¹²,Chinese,Maonan,kja:u.5 ŋa:u.4,,proud,0.9656259999120189
+Vietnamese+WhiteHmong+Maonan,Vietnamese,tʰɔŋm³³,Chinese,Maonan,toŋ.3 mai.4,,fir,0.7747981329872864
+Vietnamese+WhiteHmong+Maonan,Vietnamese,məːn²¹²ləːn²¹²,Chinese,Maonan,min.4 lin.4,,to command or order,0.979872582442517
+Vietnamese+WhiteHmong+Maonan,Vietnamese,liːm²¹,Old Chinese,Maonan,ljem.4,,sickle or scythe,0.8602414258779743
+Japanese+Vietnamese+WhiteHmong,Japanese,rakuda,Chinese,Vietnamese,laːk²¹²ɗaː²¹,Chinese,camel,0.9246659956304663
+Japanese+Vietnamese+WhiteHmong,Japanese,kontɕɯː,Chinese,Vietnamese,koŋ³³ʈuŋm²¹,Chinese,insect,0.8397883000393365
+Japanese+Vietnamese+WhiteHmong,Japanese,noːmin,Chinese,Vietnamese,nɔŋm³³jəŋ³³,Chinese,farmer,0.7870622035700379

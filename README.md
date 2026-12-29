@@ -18,6 +18,7 @@ Tested with rules and goals fixed beforehand. The method was not told the hidden
 | Are the word links right? | 84% of a sample of 210 |
 | Can it pick loans in a language it did not use? | 15.0 of its top 20 on average, against 4.7 from word meaning alone |
 | Does it work on ancient contact? | Partly. With words dated before the modern era, it found old Chinese loans in 8 of 19 sets (all 6 without White Hmong, 2 of 13 with it) and Arabic loans from before 1800 in 7 of 7 |
+| Does it see known ancient contact in South Asia? | Yes. Given the Sanskrit words that Turner's dictionary derives from Dravidian, it links them to Tamil and Proto-Dravidian with strong evidence (29 and 32, level 8.1) and recovers textbook loans (section 27) |
 | Does it find a lost language in South Asia? | No. The search finds nothing between the South Asian lists and Sumerian, Akkadian or Elamite (sections 12 to 24). Twenty planted meanings were the smallest tested number that was always found, which does not bound what survives |
 | Do the dated cases hold under stricter rules? | Yes. Arabic 5 of 5 languages, old Chinese 8 of 9, outsiders 0 of 6 (section 15) |
 
@@ -83,6 +84,7 @@ A clean copy of this repo gave the same answers as the saved results in every ru
 | `src/run_southasia.py`, `southasia.py`, `run_sanskrit.py`, `run_sanskrit2.py`, `run_power.py`, `run_eurasia.py`, `run_power2.py`, `run_indus.py` | South Asian search (sections 12 to 14, 21, 22, 26) |
 | `src/run_robust.py`, `run_robust2.py`, `run_robust3.py`, `run_robust4.py`, `run_robust5.py` | Known cases under stricter rules (sections 15, 20, 23 and 25) |
 | `src/run_trade.py`, `run_trade2.py`, `run_trade3.py`, `run_trade4.py` | South Asia and Mesopotamia with trade goods (sections 16 to 18) |
+| `src/run_turner.py` | Turner's foreign-marked Sanskrit words against Dravidian and others (section 27) |
 | `src/known.py`, `lostlang4.py` | Matching words to dictionaries of known languages; `lostlang4.py` is an unfinished attempt that was replaced by the shared-source method |
 | `src/blind.py` | The attempt without a native word list (section 4 of the report) |
 | `src/meaning.py` | How often each meaning is borrowed (section 6) |

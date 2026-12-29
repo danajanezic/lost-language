@@ -729,6 +729,32 @@ Each language is scored twice: against the languages of the other side only (acr
 
 **What this does and does not say.** With these word lists and this method there is no detectable shared source between the South Asian languages and Sumerian, Akkadian or Elamite. The method does find old contact where it is known and dense enough (sections 20, 23, 25). It cannot say that no words were shared: a handful of trade words, short words, or words whose meaning moved would not show (sections 17, 18, 22). The lists are also the wrong ones in part. They cover everyday meanings from general dictionaries, not the goods that moved between the Indus and Mesopotamia, and the South Asian side is filtered against known sources by a rule that also removes real survivors.
 
+## 27. Words that Turner's dictionary marks as foreign (`run_turner.py`)
+
+**The first clear positive in South Asia, on a known answer.** Every earlier Sanskrit list came from a filter of my own. Turner's comparative dictionary gives a specialist's judgment in the bracket of each entry. Two lists were taken from it, from all periods of Old Indo-Aryan: 353 words that Turner derives from Dravidian, and 249 that he calls Munda, non-Aryan, foreign or of unknown origin. Rule of section 18; fixed before the run.
+
+One more change: Tamil was no longer filtered against Indo-Aryan. That filter removed any Tamil word like a Sanskrit word of the same meaning, which is exactly what a Dravidian loan in Sanskrit looks like.
+
+| Goal or question | Evidence (median) | Draws passed, of 5 | |
+|---|---|---|---|
+| Goal: Turner's Dravidian words with Proto-Dravidian | 31.6 | 5 | **met** |
+| Goal: the same with Tamil | 28.9 | 5 | **met** |
+| Turner's other foreign words with Tamil | 5.9 | 0 | below the level of 8.1 |
+| ... with Proto-Dravidian | 2.9 | 0 | no |
+| ... with Burushaski | -0.3 | 0 | no |
+| Either list with Sumerian | -0.1, -0.2 | 0 | no |
+| Either list with Akkadian | 0.3, -0.2 | 0 | no |
+
+**What the method recovered.** Given only the Sanskrit words and the Dravidian lists, and not told which belong together, it linked 114 pairs with Tamil and 64 with Proto-Dravidian at a probability of one half or more. Among them are textbook cases: *mīna* "fish", *kuṭī* "hut", *kuṭhāra* "axe", *śṛṅgavera* "ginger", *pravāḍa* "coral", *vallī* "creeper", *gōṇī* "sack". These loans are two thousand years old or more.
+
+**Why five earlier runs missed this contact.** The lists were wrong, not the scoring. My filters threw out Sanskrit words with any Indo-European look-alike and Dravidian words with any Sanskrit look-alike, and kept at most two words per meaning. Section 17 drew the wrong lesson when it listed this as a limit of the method.
+
+**Candidates among the words of unknown origin.** Turner's other foreign words do not pass with Dravidian, but seven pairs with Tamil reach one half or more: *tuṇḍa* "beak, trunk", *ḍaṇṭa* "stem", *ciñcā* "tamarind", *kōlika* "weaver". Whether these are Dravidian loans that Turner left unmarked, or words that both took from a third language, is a question for a specialist. This is the kind of list the method can produce for further work.
+
+**Mesopotamia.** Neither of Turner's lists shares anything with Sumerian or Akkadian (evidence at most 0.3, no link above one third).
+
+**Limits.** There are no stand-ins in this test, only the comparison with shuffled meanings, because no far-away list has glosses for these meanings. The two Turner lists were picked by patterns in the bracket text and not checked entry by entry. Tamil has borrowed back from Sanskrit, so some links may run the other way.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

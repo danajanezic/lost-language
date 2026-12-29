@@ -1,0 +1,18 @@
+a,b,median,draws_passed,passed,each
+OIA-Drav,Proto-Dravidian,31.55,5,True,31.5 30.6 28.5 43.5 36.6
+OIA-Drav,Tamil,28.87,5,True,28.9 23.7 29.7 29.8 22.7
+OIA-Drav,Burushaski,-0.46,0,False,-0.5 -0.6 -0.1 -0.5 -0.4
+OIA-Drav,Sumerian,-0.14,0,False,-0.3 -0.4 -0.0 -0.1 -0.1
+OIA-Drav,Akkadian,0.34,0,False,-0.0 0.3 0.5 0.1 0.5
+OIA-other,Proto-Dravidian,2.89,0,False,2.9 3.3 3.0 1.3 1.9
+OIA-other,Tamil,5.94,0,False,6.3 6.4 4.6 5.9 5.0
+OIA-other,Burushaski,-0.27,0,False,-0.3 -0.5 -0.5 -0.3 0.0
+OIA-other,Sumerian,-0.16,0,False,-0.2 -0.2 -0.0 -0.1 -0.2
+OIA-other,Akkadian,-0.21,0,False,-0.2 -0.2 -0.3 -0.2 -0.3
+Proto-Dravidian,Sumerian,2.24,0,False,2.0 2.5 2.5 1.9 2.2
+Proto-Dravidian,Akkadian,-0.67,0,False,0.1 -0.8 -0.7 0.3 -0.9
+Tamil,Sumerian,-0.12,0,False,0.2 -0.7 -0.1 -0.2 0.0
+Tamil,Akkadian,0.47,0,False,0.2 0.0 1.8 0.5 0.6
+Burushaski,Sumerian,0.58,0,False,1.2 0.6 -0.0 -0.3 1.2
+Burushaski,Akkadian,0.45,0,False,1.3 0.4 0.5 0.2 1.4
+Sumerian,Akkadian,249.0,5,True,244.8 269.9 282.5 249.0 162.1

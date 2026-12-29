@@ -80,7 +80,7 @@ A clean copy of this repo gave the same answers as the saved results in every ru
 | `src/lostlang.py`, `lostlang2.py`, `lostlang3.py` | The method, versions 1 to 3. Version 2 fixed false alarms; version 3 handles vowel harmony. |
 | `src/shared2.py`, `run_shared2.py`, `run_confirm*.py` | The shared-source method and its tests (sections 9 and 10). `shared.py` and `run_shared.py` are version 1. |
 | `src/run_ancient.py`, `run_standins.py`, `run_dated.py`, `run_premodern.py`, `links_chinese.py` | Tests on ancient contact (section 11) |
-| `src/run_southasia.py`, `southasia.py`, `run_sanskrit.py`, `run_sanskrit2.py`, `run_power.py`, `run_eurasia.py`, `run_power2.py` | South Asian search (sections 12 to 14, 21, 22) |
+| `src/run_southasia.py`, `southasia.py`, `run_sanskrit.py`, `run_sanskrit2.py`, `run_power.py`, `run_eurasia.py`, `run_power2.py`, `run_indus.py` | South Asian search (sections 12 to 14, 21, 22, 26) |
 | `src/run_robust.py`, `run_robust2.py`, `run_robust3.py`, `run_robust4.py`, `run_robust5.py` | Known cases under stricter rules (sections 15, 20, 23 and 25) |
 | `src/run_trade.py`, `run_trade2.py`, `run_trade3.py`, `run_trade4.py` | South Asia and Mesopotamia with trade goods (sections 16 to 18) |
 | `src/known.py`, `lostlang4.py` | Matching words to dictionaries of known languages; `lostlang4.py` is an unfinished attempt that was replaced by the shared-source method |

@@ -1,0 +1,221 @@
+model,draw,language,outsider,partners,evidence,best_standin,supported
+free,0,Sanskrit,False,across,1.9,2.99,False
+free,0,Sanskrit,False,within,1.59,7.61,False
+free,0,Proto-Dravidian,False,across,-0.01,2.99,False
+free,0,Proto-Dravidian,False,within,3.3,6.55,False
+free,0,Burushaski,False,across,1.03,2.99,False
+free,0,Burushaski,False,within,0.04,4.3,False
+free,0,Santali,False,across,-0.52,2.99,False
+free,0,Santali,False,within,-0.77,7.1,False
+free,0,Sumerian,False,across,-0.55,7.24,False
+free,0,Sumerian,False,within,83.94,3.22,True
+free,0,Akkadian,False,across,3.37,7.24,False
+free,0,Akkadian,False,within,88.16,2.15,True
+free,0,Elamite,False,across,-0.42,7.24,False
+free,0,Elamite,False,within,4.13,3.15,True
+free,0,Qau Kelao,True,across east,1.38,7.24,False
+free,0,Qau Kelao,True,across west,-0.27,2.99,False
+free,0,Godoberi,True,across east,1.92,7.24,False
+free,0,Godoberi,True,across west,0.74,2.99,False
+free,0,Muisca,True,across east,2.12,7.24,False
+free,0,Muisca,True,across west,1.28,2.99,False
+free,0,Selknam,True,across east,0.89,7.24,False
+free,0,Selknam,True,across west,-0.55,2.99,False
+free,1,Sanskrit,False,across,-0.36,3.24,False
+free,1,Sanskrit,False,within,1.49,6.87,False
+free,1,Proto-Dravidian,False,across,1.12,3.24,False
+free,1,Proto-Dravidian,False,within,3.27,6.51,False
+free,1,Burushaski,False,across,0.22,3.24,False
+free,1,Burushaski,False,within,1.26,4.16,False
+free,1,Santali,False,across,-0.24,3.24,False
+free,1,Santali,False,within,-0.36,6.77,False
+free,1,Sumerian,False,across,0.39,6.92,False
+free,1,Sumerian,False,within,92.27,3.14,True
+free,1,Akkadian,False,across,0.8,6.92,False
+free,1,Akkadian,False,within,96.52,2.23,True
+free,1,Elamite,False,across,-0.44,6.92,False
+free,1,Elamite,False,within,4.83,3.62,True
+free,1,Qau Kelao,True,across east,0.39,6.92,False
+free,1,Qau Kelao,True,across west,-0.55,3.24,False
+free,1,Godoberi,True,across east,1.97,6.92,False
+free,1,Godoberi,True,across west,0.38,3.24,False
+free,1,Muisca,True,across east,1.53,6.92,False
+free,1,Muisca,True,across west,1.17,3.24,False
+free,1,Selknam,True,across east,0.33,6.92,False
+free,1,Selknam,True,across west,-0.54,3.24,False
+free,2,Sanskrit,False,across,1.71,2.48,False
+free,2,Sanskrit,False,within,1.28,5.07,False
+free,2,Proto-Dravidian,False,across,0.66,2.48,False
+free,2,Proto-Dravidian,False,within,3.04,4.98,False
+free,2,Burushaski,False,across,0.03,2.48,False
+free,2,Burushaski,False,within,0.51,3.58,False
+free,2,Santali,False,across,-0.58,2.48,False
+free,2,Santali,False,within,0.12,6.01,False
+free,2,Sumerian,False,across,0.52,5.56,False
+free,2,Sumerian,False,within,99.89,2.39,True
+free,2,Akkadian,False,across,1.89,5.56,False
+free,2,Akkadian,False,within,103.55,2.11,True
+free,2,Elamite,False,across,-0.59,5.56,False
+free,2,Elamite,False,within,4.51,2.65,True
+free,2,Qau Kelao,True,across east,1.37,5.56,False
+free,2,Qau Kelao,True,across west,-0.35,2.48,False
+free,2,Godoberi,True,across east,-0.23,5.56,False
+free,2,Godoberi,True,across west,0.35,2.48,False
+free,2,Muisca,True,across east,2.24,5.56,False
+free,2,Muisca,True,across west,0.21,2.48,False
+free,2,Selknam,True,across east,0.98,5.56,False
+free,2,Selknam,True,across west,-0.42,2.48,False
+free,3,Sanskrit,False,across,0.01,3.71,False
+free,3,Sanskrit,False,within,0.78,4.85,False
+free,3,Proto-Dravidian,False,across,0.4,3.71,False
+free,3,Proto-Dravidian,False,within,3.9,3.86,True
+free,3,Burushaski,False,across,0.89,3.71,False
+free,3,Burushaski,False,within,1.9,3.65,False
+free,3,Santali,False,across,-0.4,3.71,False
+free,3,Santali,False,within,0.14,5.03,False
+free,3,Sumerian,False,across,0.01,5.03,False
+free,3,Sumerian,False,within,68.71,2.98,True
+free,3,Akkadian,False,across,1.08,5.03,False
+free,3,Akkadian,False,within,73.12,2.21,True
+free,3,Elamite,False,across,-0.19,5.03,False
+free,3,Elamite,False,within,4.96,4.13,True
+free,3,Qau Kelao,True,across east,1.3,5.03,False
+free,3,Qau Kelao,True,across west,-0.54,3.71,False
+free,3,Godoberi,True,across east,2.0,5.03,False
+free,3,Godoberi,True,across west,0.85,3.71,False
+free,3,Muisca,True,across east,2.16,5.03,False
+free,3,Muisca,True,across west,1.31,3.71,False
+free,3,Selknam,True,across east,0.79,5.03,False
+free,3,Selknam,True,across west,-0.32,3.71,False
+free,4,Sanskrit,False,across,1.8,3.0,False
+free,4,Sanskrit,False,within,1.49,8.0,False
+free,4,Proto-Dravidian,False,across,0.04,3.0,False
+free,4,Proto-Dravidian,False,within,3.9,6.72,False
+free,4,Burushaski,False,across,0.67,3.0,False
+free,4,Burushaski,False,within,1.11,4.3,False
+free,4,Santali,False,across,-0.13,3.0,False
+free,4,Santali,False,within,0.47,7.79,False
+free,4,Sumerian,False,across,-0.28,7.93,False
+free,4,Sumerian,False,within,85.45,2.71,True
+free,4,Akkadian,False,across,3.02,7.93,False
+free,4,Akkadian,False,within,91.03,2.12,True
+free,4,Elamite,False,across,-0.36,7.93,False
+free,4,Elamite,False,within,5.76,3.46,True
+free,4,Qau Kelao,True,across east,1.0,7.93,False
+free,4,Qau Kelao,True,across west,-0.07,3.0,False
+free,4,Godoberi,True,across east,3.56,7.93,False
+free,4,Godoberi,True,across west,0.42,3.0,False
+free,4,Muisca,True,across east,2.05,7.93,False
+free,4,Muisca,True,across west,1.05,3.0,False
+free,4,Selknam,True,across east,0.56,7.93,False
+free,4,Selknam,True,across west,-0.55,3.0,False
+old,0,Sanskrit,False,across,4.6,6.6,False
+old,0,Sanskrit,False,within,2.97,11.08,False
+old,0,Proto-Dravidian,False,across,-1.15,6.6,False
+old,0,Proto-Dravidian,False,within,5.89,8.35,False
+old,0,Burushaski,False,across,-0.53,6.6,False
+old,0,Burushaski,False,within,1.75,4.32,False
+old,0,Santali,False,across,-0.94,6.6,False
+old,0,Santali,False,within,-1.55,11.82,False
+old,0,Sumerian,False,across,1.51,11.81,False
+old,0,Sumerian,False,within,50.36,6.13,True
+old,0,Akkadian,False,across,2.93,11.81,False
+old,0,Akkadian,False,within,53.99,3.52,True
+old,0,Elamite,False,across,-2.46,11.81,False
+old,0,Elamite,False,within,3.1,7.1,False
+old,0,Qau Kelao,True,across east,2.01,11.81,False
+old,0,Qau Kelao,True,across west,-0.74,6.6,False
+old,0,Godoberi,True,across east,4.1,11.81,False
+old,0,Godoberi,True,across west,-0.23,6.6,False
+old,0,Muisca,True,across east,1.4,11.81,False
+old,0,Muisca,True,across west,2.28,6.6,False
+old,0,Selknam,True,across east,1.25,11.81,False
+old,0,Selknam,True,across west,-0.06,6.6,False
+old,1,Sanskrit,False,across,-0.37,8.89,False
+old,1,Sanskrit,False,within,2.12,8.9,False
+old,1,Proto-Dravidian,False,across,1.48,8.89,False
+old,1,Proto-Dravidian,False,within,5.64,8.8,False
+old,1,Burushaski,False,across,-1.41,8.89,False
+old,1,Burushaski,False,within,2.43,4.1,False
+old,1,Santali,False,across,-0.0,8.89,False
+old,1,Santali,False,within,-0.98,8.68,False
+old,1,Sumerian,False,across,1.75,8.94,False
+old,1,Sumerian,False,within,65.58,4.81,True
+old,1,Akkadian,False,across,0.21,8.94,False
+old,1,Akkadian,False,within,67.89,4.99,True
+old,1,Elamite,False,across,-2.27,8.94,False
+old,1,Elamite,False,within,2.6,9.07,False
+old,1,Qau Kelao,True,across east,1.23,8.94,False
+old,1,Qau Kelao,True,across west,-0.19,8.89,False
+old,1,Godoberi,True,across east,4.71,8.94,False
+old,1,Godoberi,True,across west,-0.12,8.89,False
+old,1,Muisca,True,across east,1.17,8.94,False
+old,1,Muisca,True,across west,1.56,8.89,False
+old,1,Selknam,True,across east,1.14,8.94,False
+old,1,Selknam,True,across west,0.62,8.89,False
+old,2,Sanskrit,False,across,0.98,3.82,False
+old,2,Sanskrit,False,within,1.31,10.75,False
+old,2,Proto-Dravidian,False,across,1.38,3.82,False
+old,2,Proto-Dravidian,False,within,2.6,7.26,False
+old,2,Burushaski,False,across,-1.05,3.82,False
+old,2,Burushaski,False,within,0.1,6.59,False
+old,2,Santali,False,across,-0.07,3.82,False
+old,2,Santali,False,within,-1.17,10.62,False
+old,2,Sumerian,False,across,1.74,10.47,False
+old,2,Sumerian,False,within,86.46,4.04,True
+old,2,Akkadian,False,across,1.29,10.47,False
+old,2,Akkadian,False,within,88.51,3.22,True
+old,2,Elamite,False,across,-1.79,10.47,False
+old,2,Elamite,False,within,3.49,4.52,False
+old,2,Qau Kelao,True,across east,2.13,10.47,False
+old,2,Qau Kelao,True,across west,-0.49,3.82,False
+old,2,Godoberi,True,across east,-0.27,10.47,False
+old,2,Godoberi,True,across west,-0.72,3.82,False
+old,2,Muisca,True,across east,1.38,10.47,False
+old,2,Muisca,True,across west,1.2,3.82,False
+old,2,Selknam,True,across east,3.42,10.47,False
+old,2,Selknam,True,across west,-0.62,3.82,False
+old,3,Sanskrit,False,across,-0.05,9.39,False
+old,3,Sanskrit,False,within,0.37,9.87,False
+old,3,Proto-Dravidian,False,across,0.24,9.39,False
+old,3,Proto-Dravidian,False,within,5.79,6.69,False
+old,3,Burushaski,False,across,-0.38,9.39,False
+old,3,Burushaski,False,within,2.86,5.87,False
+old,3,Santali,False,across,-0.42,9.39,False
+old,3,Santali,False,within,-0.8,9.94,False
+old,3,Sumerian,False,across,0.3,9.64,False
+old,3,Sumerian,False,within,40.94,6.58,True
+old,3,Akkadian,False,across,0.75,9.64,False
+old,3,Akkadian,False,within,43.85,4.7,True
+old,3,Elamite,False,across,-1.65,9.64,False
+old,3,Elamite,False,within,2.88,9.58,False
+old,3,Qau Kelao,True,across east,1.78,9.64,False
+old,3,Qau Kelao,True,across west,-0.63,9.39,False
+old,3,Godoberi,True,across east,2.81,9.64,False
+old,3,Godoberi,True,across west,-0.33,9.39,False
+old,3,Muisca,True,across east,1.52,9.64,False
+old,3,Muisca,True,across west,2.42,9.39,False
+old,3,Selknam,True,across east,1.52,9.64,False
+old,3,Selknam,True,across west,0.42,9.39,False
+old,4,Sanskrit,False,across,1.83,6.84,False
+old,4,Sanskrit,False,within,1.89,11.17,False
+old,4,Proto-Dravidian,False,across,0.74,6.84,False
+old,4,Proto-Dravidian,False,within,6.12,9.85,False
+old,4,Burushaski,False,across,-1.07,6.84,False
+old,4,Burushaski,False,within,1.85,6.16,False
+old,4,Santali,False,across,0.57,6.84,False
+old,4,Santali,False,within,-0.07,11.1,False
+old,4,Sumerian,False,across,0.51,12.38,False
+old,4,Sumerian,False,within,78.72,4.79,True
+old,4,Akkadian,False,across,3.56,12.38,False
+old,4,Akkadian,False,within,83.32,3.34,True
+old,4,Elamite,False,across,-2.0,12.38,False
+old,4,Elamite,False,within,4.06,7.32,False
+old,4,Qau Kelao,True,across east,1.36,12.38,False
+old,4,Qau Kelao,True,across west,0.39,6.84,False
+old,4,Godoberi,True,across east,6.95,12.38,False
+old,4,Godoberi,True,across west,-0.52,6.84,False
+old,4,Muisca,True,across east,1.12,12.38,False
+old,4,Muisca,True,across west,1.92,6.84,False
+old,4,Selknam,True,across east,1.26,12.38,False
+old,4,Selknam,True,across west,-0.24,6.84,False

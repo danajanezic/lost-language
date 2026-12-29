@@ -703,6 +703,32 @@ Sanskrit *dīpa* and Akkadian *dipāru* "lamp" is still the first candidate in a
 
 **Reading.** The older-loan model gives more evidence to every real member of the Akkadian group and none to the outsiders. Hittite passes in four draws instead of three, which is what turns the goal from missed to met. That is one draw. On these same draws the usual model also did better than in section 20 (Elamite 4 instead of 3), so part of the difference between runs is the luck of the draw. The case was seen before; only the model is new. It is a reason to use the older-loan model for old contact, not proof that it sees 4,000 years back.
 
+## 26. South Asia and Mesopotamia with the older-loan model (`run_indus.py`)
+
+**The clearest "nothing" so far.** This is the Indus question put to the best set-up reached: the older-loan model of section 25, the mixed stand-ins of section 20, four random outsiders and five draws. Lists are those of section 13 with the fixed filter. Fixed before the run.
+
+Each language is scored twice: against the languages of the other side only (across), which is the Indus question, and against its own side only (within), as a check.
+
+| Check | Result |
+|---|---|
+| Within: Sumerian and Akkadian both supported | 5 of 5 draws each (evidence 66 and 68, best stand-in 4 to 5), **met** |
+| Outsiders: at most 1 of 4 supported | 0 of 4, **met** |
+
+| Across the two sides | Draws supported, of 5 | Evidence (median) | Best stand-in |
+|---|---|---|---|
+| Vedic Sanskrit rest | 0 | 1.0 | 6.8 |
+| Proto-Dravidian | 0 | 0.7 | 6.8 |
+| Burushaski | 0 | -1.1 | 6.8 |
+| Santali | 0 | -0.1 | 6.8 |
+| Sumerian | 0 | 1.5 | 10.5 |
+| Akkadian | 0 | 1.3 | 10.5 |
+| Elamite | 0 | -2.0 | 10.5 |
+| Outsiders (Qau Kelao, Godoberi, Muisca, Selknam), against either side | 0 | -0.5 to 4.1 | 6.8 to 10.5 |
+
+**Reading.** No language comes near its stand-ins, in any draw, with either model. The real languages score no higher across the two sides than the unrelated outsiders do: Godoberi, a language of the Caucasus, reaches 4.1 against the South Asian side, above every real Mesopotamian list. Inside South Asia nothing is supported either; Proto-Dravidian is closest (5.8 against a best stand-in of 8.4).
+
+**What this does and does not say.** With these word lists and this method there is no detectable shared source between the South Asian languages and Sumerian, Akkadian or Elamite. The method does find old contact where it is known and dense enough (sections 20, 23, 25). It cannot say that no words were shared: a handful of trade words, short words, or words whose meaning moved would not show (sections 17, 18, 22). The lists are also the wrong ones in part. They cover everyday meanings from general dictionaries, not the goods that moved between the Indus and Mesopotamia, and the South Asian side is filtered against known sources by a rule that also removes real survivors.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

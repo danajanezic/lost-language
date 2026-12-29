@@ -1,0 +1,15 @@
+a,b,across,median,draws_passed,passed,each
+Sanskrit,Proto-Dravidian,False,2.09,0,False,1.3 3.3 2.7 2.0 2.1
+Sanskrit,Tamil,False,-0.6,0,False,-0.7 -0.4 -0.6 -0.2 -1.0
+Sanskrit,Burushaski,False,-1.49,0,False,-1.5 -1.7 -1.5 -0.9 -1.2
+Sanskrit,Sumerian,True,-0.78,0,False,-0.7 -0.8 -0.7 -0.9 -0.8
+Sanskrit,Akkadian,True,2.8,0,False,2.8 0.3 -0.0 2.9 3.7
+Proto-Dravidian,Burushaski,False,-0.0,0,False,-0.0 -0.4 -0.2 0.2 0.4
+Proto-Dravidian,Sumerian,True,0.73,0,False,1.4 1.1 0.7 0.7 0.5
+Proto-Dravidian,Akkadian,True,-0.94,0,False,-1.3 -0.9 -0.9 -1.1 -0.6
+Tamil,Burushaski,False,0.6,0,False,1.3 -0.2 0.6 0.8 0.2
+Tamil,Sumerian,True,-0.42,0,False,-0.2 -0.7 -0.4 -0.4 -0.4
+Tamil,Akkadian,True,1.27,0,False,0.8 0.8 1.3 1.8 1.5
+Burushaski,Sumerian,True,-0.93,0,False,-0.9 -0.3 -0.7 -1.4 -1.2
+Burushaski,Akkadian,True,2.34,0,False,2.7 2.1 3.1 2.3 1.5
+Sumerian,Akkadian,False,192.51,5,True,192.5 227.9 156.4 187.3 221.9

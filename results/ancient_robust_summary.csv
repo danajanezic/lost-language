@@ -1,0 +1,21 @@
+case,outsider,language,draws_supported,evidence,best_standin,supported
+Arabic,False,Hausa,5,490.76,9.74,True
+Arabic,False,Kanuri,5,480.66,10.67,True
+Arabic,False,Swahili,5,312.11,9.16,True
+Arabic,False,TarifiytBerber,5,150.84,9.74,True
+Arabic,False,Archi,5,49.2,7.78,True
+Arabic,True,Zuni,0,-0.12,11.88,False
+Arabic,True,Yagua,3,12.37,11.88,False
+Arabic,True,Maori,1,9.04,11.88,False
+Chinese,False,Japanese,5,66.33,6.22,True
+Chinese,False,Vietnamese,5,196.87,6.56,True
+Chinese,False,WhiteHmong,0,4.7,6.47,False
+Chinese,False,Central Thai,5,8.45,2.68,True
+Chinese,False,Zhuang-Longzhou,5,70.75,2.68,True
+Chinese,False,Sui,5,46.46,2.68,True
+Chinese,False,Southern Kam,5,49.13,2.68,True
+Chinese,False,Mulam,5,46.06,2.68,True
+Chinese,False,Maonan,5,32.81,2.68,True
+Chinese,True,Zuni,1,5.34,6.3,False
+Chinese,True,Yagua,0,3.3,6.3,False
+Chinese,True,Maori,0,-1.67,6.3,False

@@ -374,6 +374,147 @@ None passes. The strongest single pair is Akkadian and Burushaski, which is most
 
 The Jambu database gives no clear reuse license, so its words are not copied here. Only scripts, scores and a few example words are published.
 
+## 13. Early Sanskrit as a borrower (`run_sanskrit.py`)
+
+**No lead to a lost language.** This run follows the next step named in section 12. Rules and goals were fixed before it.
+
+Sanskrit words with a likely relative in eleven other old Indo-European languages were taken out. The 1,493 words left, the "Sanskrit rest", were compared with Proto-Dravidian, Burushaski, Santali, Sumerian, Akkadian and Elamite, against 38 stand-ins.
+
+| Goal or question | Result |
+|---|---|
+| Goal: the filter explains at least 25% of Sanskrit words | 24.5%, **just missed** |
+| Goal: it explains at most 8% of stand-in words | 6.0%, **met** |
+| Goal: the Sanskrit rest and Proto-Dravidian fit each other (p of .052 or less) | p = .051 both ways, **met, barely** |
+| Question: does Sumerian fit the Sanskrit rest and Proto-Dravidian? | no, p = .385 |
+| Question: does Akkadian? | no, p = .128 |
+| Question: does Elamite? | no, p = .795 |
+
+- **Sanskrit and Dravidian.** Their contact is well known, yet the evidence here is thin (1.8, where the best stand-in reached 3.9 against Sanskrit and 2.7 against Proto-Dravidian). No link between them passed the level for reporting.
+- **Sumerian and Akkadian.** The run did find this known ancient contact, with strong evidence (129) and 15 links, among them "merchant" (*damgar*, *tamkāru*), "plow" (*apin*, *epinnu*), "table" (*banšur*, *paššūru*) and "boat" (*magid*, *makkītu*). The two were in direct contact, so this is not a hidden source.
+- **One link from India to the west:** Sanskrit *dīpa* and Akkadian *dipāru*, both "lamp, torch". One link among this many tries is what chance gives.
+
+**Why this is weak.** The lists share few meanings, because the Proto-Dravidian and Sanskrit glosses were matched to survey meanings by exact wording. The Sanskrit list is the classical language, not the oldest layer. And the filter leaves in many inherited words whose relatives changed shape too much to be seen.
+
+### Second version: the Vedic layer (`run_sanskrit2.py`)
+
+Written after the first run was seen. Two changes: Sanskrit is now the 1,645 words that Turner's dictionary marks as Vedic, and dictionary glosses are matched over eight senses instead of three. Goals and questions are the same.
+
+| Goal or question | First run | Second run |
+|---|---|---|
+| Goal: filter explains at least 25% of Sanskrit words | 24.5% | 18.0%, **missed** |
+| Goal: Sanskrit rest fits Proto-Dravidian (p of .052 or less) | .051 | .077, **missed** |
+| Goal: Proto-Dravidian fits the Sanskrit rest | .051 | .026, **met** |
+| Question: Sanskrit rest supported in the whole group | no (.282) | yes (.026) |
+| Question: Burushaski fits the Sanskrit rest and Proto-Dravidian | no (.154) | yes (.026) |
+| Question: Akkadian fits them | no (.128) | no (.051, one stand-in as good) |
+| Question: Sumerian, Elamite | no | no (.744, .487) |
+
+**One link is a known proposal.** The run linked Vedic *síndhu* and Burushaski *sínda*, both "river". Scholars have long discussed whether the name of the Indus came into Sanskrit from a local language of the northwest. The method did not know this. But Burushaski may also have taken the word from a neighbouring Indo-Aryan language, and one word is far too little to count as a find. The *dīpa* and *dipāru* link came up again.
+
+**Status of the Indus question:** the method can now run on the right kind of data and it produced one candidate worth a specialist's look. It has not shown a lost language. Scores for Burushaski changed from no to yes between two versions, which is a warning that these small effects are not stable.
+
+## 14. How few shared words can the method see? (`run_power.py`)
+
+**Very few: about ten.** Real loans were planted in the lists of section 13 to measure how sensitive the search is. Rules and goals were fixed before the run.
+
+The planted words are Arabic loans in the shapes that Swahili, Hausa, Kanuri and Tarifiyt Berber gave them, so the sound changes are those of real borrowing. They went into the Sanskrit rest, Proto-Dravidian, Burushaski and Sumerian. A draw counts as found if at least three of the four lists are supported.
+
+| Meanings planted | Draws found | Lists supported, average of 4 |
+|---|---|---|
+| 0 | 1 of 1 | 3 |
+| 10 | 10 of 10 | 3.9 |
+| 20 | 10 of 10 | 4 |
+| 40 | 10 of 10 | 4 |
+| 80 | 10 of 10 | 4 |
+
+| Goal | Result |
+|---|---|
+| With nothing planted: not found | found, **missed** |
+| With 80 meanings planted: found in at least 8 of 10 draws | 10 of 10, **met** |
+
+**What this means for the Indus question.**
+
+- **The search is sensitive enough.** Ten planted meanings were enough for Sumerian to gain support in 9 of 10 draws. Unplanted, Sumerian has none (p = .872). So these lists hold fewer than about ten such shared words between Sumerian and the South Asian side, or the words changed more than recent loans do, or changed meaning.
+- **The three South Asian lists already fit each other.** With nothing planted, the Sanskrit rest, Proto-Dravidian and Burushaski each beat all 38 stand-ins. The pair scores are small (1.6 to 1.8) but consistent. The only links are *síndhu* and *sínda* "river", Sanskrit *tuṇḍa* and Proto-Dravidian *\*toṇḍ-* "beak", and two weaker ones.
+- **That signal did not survive a check (`run_eurasia.py`).** The same lists were tested against 35 stand-ins from the Caucasus, Siberia and Southeast Asia. None of the four was supported (Sanskrit rest p = .639, Proto-Dravidian .806, Burushaski .444, Sumerian .972). The pair scores themselves also moved, from 1.7 to -0.4 for Sanskrit and Proto-Dravidian, only because a different random choice was made among variant words of one meaning. So the three-way fit, and the "yes" for Burushaski in section 13, were noise. The goal "nothing planted: not found" is met with Eurasian stand-ins.
+- **Two lessons for the rule.** Stand-ins must come from the same broad part of the world as the languages tested. And a score has to hold up across different draws of variant words before it counts.
+
+**Limits.** The planted loans are a few centuries old and keep their meaning. Words from four thousand years ago would be harder to see, so "about ten" is the best case.
+
+## 15. The dated cases under stricter rules (`run_robust.py`)
+
+**All three goals met.** After section 14, the two dated cases of section 11 were run again under two stricter rules, fixed before the run.
+
+- **Stand-ins from the same continent,** outside the contact area: the Caucasus and Siberia for the Chinese case (20 languages), Siberia and Southeast Asia for the Arabic case (19).
+- **Five draws,** each keeping a random 80% of the meanings. A language is supported in a draw only if no stand-in fits the rest of the group as well. It counts overall if that holds in at least four draws.
+
+Each group also got three outsiders as extra members (Zuni, Yagua, Maori), which must not be supported.
+
+| Goal | Result |
+|---|---|
+| Arabic before 1800: all five languages supported | 5 of 5, each in all five draws, **met** |
+| Old Chinese loans: at least seven of nine supported | 8 of 9, **met** |
+| Outsiders: none of six supported | 0 of 6, **met** |
+
+| Case | Language | Draws supported, of 5 | Evidence (median) | Best stand-in (median) |
+|---|---|---|---|---|
+| Arabic | Hausa | 5 | 491 | 9.7 |
+| Arabic | Kanuri | 5 | 481 | 10.7 |
+| Arabic | Swahili | 5 | 312 | 9.2 |
+| Arabic | Tarifiyt Berber | 5 | 151 | 9.7 |
+| Arabic | Archi | 5 | 49 | 7.8 |
+| Chinese | Japanese | 5 | 66 | 6.2 |
+| Chinese | Vietnamese | 5 | 197 | 6.6 |
+| Chinese | White Hmong | 0 | 4.7 | 6.5 |
+| Chinese | six Tai-Kadai languages | 5 each | 8.5 to 71 | 2.7 |
+
+**Limits.**
+
+- **One outsider came close.** Yagua beat every stand-in in three of five Arabic draws, one short of counting. Its evidence (12) is tiny beside the real members (49 to 491), so a minimum size of evidence may be needed as well.
+- **White Hmong is still not found,** as in section 11.
+- **Much of the Arabic evidence is direct sharing** between Hausa and Kanuri (section 11), not Arabic.
+- **These languages were seen before.** The rules are new; the cases are not. And "ancient" here means a few centuries to about 1,500 years, not the 4,000 of the Indus.
+
+**Where this leaves the Indus question.** The detector passes on dated contact with real answers, and section 14 shows it can see about ten shared words in the South Asian lists. Run on those lists, it finds nothing. The honest reading is that the lists on hand do not hold enough surviving shared words, not that the method cannot work.
+
+## 16. Trade goods included (`run_trade.py`)
+
+**Still nothing between South Asia and Mesopotamia.** Earlier runs could only compare the 1,300 meanings of the survey, which has no "sesame" or "carnelian". Here any short dictionary gloss became a meaning of its own, so lists grew to between 3,000 and 8,100 words and each pair shares 720 to 1,240 meanings. Rules and goals were fixed before the run.
+
+A pair passes if its evidence against shuffled meanings is above 8.1 in at least four of five draws of 80% of the meanings.
+
+| Goal or question | Median evidence | Result |
+|---|---|---|
+| Goal: Sumerian with Akkadian | 248 | passed in 5 of 5, **met** |
+| Goal: Vedic rest with Proto-Dravidian | 2.5 | passed in 0 of 5, **missed** |
+| Question: the six pairs across the two sides | -0.9 to 2.5 | none passed in any draw |
+
+**The candidate list is not convincing.** The most likely links across the two sides are Sanskrit *dīpa* and Akkadian *dipāru* "lamp" again, then pairs such as Burushaski *dimāg* and Sumerian *dimma* "thought", where the Burushaski word is a late loan from Arabic that the filter missed.
+
+**Goods that scholars have discussed.** No link came up for sesame, elephant, peacock, cotton, carnelian or lapis lazuli. One reason is visible in the lists: Akkadian *ellu* "sesame" is there, but the Dravidian word often compared with it is filed under a botanical gloss and was not matched to "sesame". Gloss matching is still the weak point.
+
+**Limits.** The filter for inherited Sanskrit words only works on survey meanings, so it removed just 5% here. The known Sanskrit and Dravidian contact was not seen, which means this set-up can miss real contact of that size.
+
+## 17. Trade goods, matched by sense (`run_trade2.py`, `run_trade3.py`)
+
+**Same answer, and one known proposal could not be recovered.** Two more versions followed section 16, each fixed before its run and written after the one before was seen.
+
+- **Second version:** glosses outside the survey are matched through WordNet, so "sesame" and "Sesamum indicum" are one meaning. Tamil was added beside Proto-Dravidian. Pairs now share 880 to 2,760 meanings.
+- **Third version:** up to six words per meaning are kept instead of two.
+
+| Goal or question | Second | Third |
+|---|---|---|
+| Goal: Sumerian with Akkadian passes | yes (193) | yes (223) |
+| Goal: Vedic rest with Proto-Dravidian or Tamil passes | no (2.1, -0.6) | no (1.7, -0.5) |
+| Goal: Akkadian *ellu* and Tamil *eḷ* "sesame" among the 20 most likely links | no | no |
+| Question: any pair between Mesopotamia and South Asia passes | none of 8 | none of 8 |
+
+**Why the sesame check failed.** The two words never met. Tamil *eḷ* was dropped as a variant of *eṇ*, which the dictionary lists beside it. Akkadian *ellu* is glossed as sesame oil, and its main noun is "oil", so it was filed under a different meaning from the plant. Even if they had met, both words are two sounds long, and the method gives little weight to matches that short.
+
+**What the candidate lists show.** Sanskrit *dīpa* and Akkadian *dipāru* "lamp" stayed first in all three versions. Tamil *uraikal* and Akkadian *urigallu* "touchstone" came second in the last two, but the Tamil word is a plain compound of "rub" and "stone", so it is most likely chance. No specialist has looked at either.
+
+**Where this leaves the method.** Three things now limit it, in this order: words that shifted meaning between languages (oil and plant), very short words, and filters that cannot tell inherited Sanskrit words from borrowed ones outside the survey meanings. Sound comparison is not the bottleneck.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

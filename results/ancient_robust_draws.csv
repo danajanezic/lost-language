@@ -1,0 +1,101 @@
+case,draw,language,outsider,evidence,best_standin,supported
+Arabic,0,Hausa,False,481.44,7.47,True
+Arabic,0,Kanuri,False,453.63,9.08,True
+Arabic,0,Swahili,False,338.32,7.39,True
+Arabic,0,TarifiytBerber,False,154.09,7.47,True
+Arabic,0,Archi,False,49.2,7.68,True
+Arabic,0,Zuni,True,-0.48,8.79,False
+Arabic,0,Yagua,True,11.71,8.79,True
+Arabic,0,Maori,True,8.05,8.79,False
+Arabic,1,Hausa,False,490.76,12.2,True
+Arabic,1,Kanuri,False,480.66,15.09,True
+Arabic,1,Swahili,False,270.35,13.61,True
+Arabic,1,TarifiytBerber,False,124.28,12.2,True
+Arabic,1,Archi,False,57.93,8.12,True
+Arabic,1,Zuni,True,-0.31,16.2,False
+Arabic,1,Yagua,True,9.99,16.2,False
+Arabic,1,Maori,True,9.26,16.2,False
+Arabic,2,Hausa,False,510.66,12.56,True
+Arabic,2,Kanuri,False,495.05,14.75,True
+Arabic,2,Swahili,False,312.11,13.25,True
+Arabic,2,TarifiytBerber,False,156.09,12.56,True
+Arabic,2,Archi,False,61.78,7.82,True
+Arabic,2,Zuni,True,0.88,15.94,False
+Arabic,2,Yagua,True,12.98,15.94,False
+Arabic,2,Maori,True,8.6,15.94,False
+Arabic,3,Hausa,False,378.97,9.74,True
+Arabic,3,Kanuri,False,390.42,10.67,True
+Arabic,3,Swahili,False,288.86,9.16,True
+Arabic,3,TarifiytBerber,False,141.24,9.74,True
+Arabic,3,Archi,False,46.94,7.78,True
+Arabic,3,Zuni,True,-0.12,11.88,False
+Arabic,3,Yagua,True,13.14,11.88,True
+Arabic,3,Maori,True,9.1,11.88,False
+Arabic,4,Hausa,False,569.95,7.56,True
+Arabic,4,Kanuri,False,559.44,8.34,True
+Arabic,4,Swahili,False,327.84,6.43,True
+Arabic,4,TarifiytBerber,False,150.84,7.56,True
+Arabic,4,Archi,False,47.77,7.3,True
+Arabic,4,Zuni,True,0.65,8.35,False
+Arabic,4,Yagua,True,12.37,8.35,True
+Arabic,4,Maori,True,9.04,8.35,True
+Chinese,0,Japanese,False,68.5,6.86,True
+Chinese,0,Vietnamese,False,196.87,7.21,True
+Chinese,0,WhiteHmong,False,6.13,7.28,False
+Chinese,0,Central Thai,False,4.7,2.6,True
+Chinese,0,Zhuang-Longzhou,False,67.13,2.6,True
+Chinese,0,Sui,False,46.46,2.6,True
+Chinese,0,Southern Kam,False,51.56,2.6,True
+Chinese,0,Mulam,False,47.53,2.6,True
+Chinese,0,Maonan,False,34.15,2.6,True
+Chinese,0,Zuni,True,2.87,7.09,False
+Chinese,0,Yagua,True,2.16,7.09,False
+Chinese,0,Maori,True,-2.27,7.09,False
+Chinese,1,Japanese,False,70.83,6.22,True
+Chinese,1,Vietnamese,False,210.36,6.56,True
+Chinese,1,WhiteHmong,False,4.87,6.47,False
+Chinese,1,Central Thai,False,10.05,2.78,True
+Chinese,1,Zhuang-Longzhou,False,77.22,2.78,True
+Chinese,1,Sui,False,49.22,2.78,True
+Chinese,1,Southern Kam,False,45.05,2.78,True
+Chinese,1,Mulam,False,46.06,2.78,True
+Chinese,1,Maonan,False,34.93,2.78,True
+Chinese,1,Zuni,True,6.23,6.3,False
+Chinese,1,Yagua,True,2.1,6.3,False
+Chinese,1,Maori,True,0.36,6.3,False
+Chinese,2,Japanese,False,63.66,5.75,True
+Chinese,2,Vietnamese,False,187.04,5.16,True
+Chinese,2,WhiteHmong,False,4.7,5.14,False
+Chinese,2,Central Thai,False,10.45,2.68,True
+Chinese,2,Zhuang-Longzhou,False,62.54,2.68,True
+Chinese,2,Sui,False,44.12,2.68,True
+Chinese,2,Southern Kam,False,39.97,2.68,True
+Chinese,2,Mulam,False,43.61,2.68,True
+Chinese,2,Maonan,False,32.81,2.68,True
+Chinese,2,Zuni,True,5.62,5.06,True
+Chinese,2,Yagua,True,3.9,5.06,False
+Chinese,2,Maori,True,-0.05,5.06,False
+Chinese,3,Japanese,False,53.35,4.91,True
+Chinese,3,Vietnamese,False,185.03,5.46,True
+Chinese,3,WhiteHmong,False,3.87,5.27,False
+Chinese,3,Central Thai,False,8.45,2.06,True
+Chinese,3,Zhuang-Longzhou,False,70.75,2.06,True
+Chinese,3,Sui,False,42.46,2.06,True
+Chinese,3,Southern Kam,False,49.13,2.06,True
+Chinese,3,Mulam,False,37.28,2.06,True
+Chinese,3,Maonan,False,22.07,2.06,True
+Chinese,3,Zuni,True,3.76,5.13,False
+Chinese,3,Yagua,True,4.67,5.13,False
+Chinese,3,Maori,True,-1.67,5.13,False
+Chinese,4,Japanese,False,66.33,6.52,True
+Chinese,4,Vietnamese,False,212.21,6.76,True
+Chinese,4,WhiteHmong,False,3.62,6.7,False
+Chinese,4,Central Thai,False,8.34,3.01,True
+Chinese,4,Zhuang-Longzhou,False,74.88,3.01,True
+Chinese,4,Sui,False,48.53,3.01,True
+Chinese,4,Southern Kam,False,50.49,3.01,True
+Chinese,4,Mulam,False,47.72,3.01,True
+Chinese,4,Maonan,False,28.87,3.01,True
+Chinese,4,Zuni,True,5.34,6.55,False
+Chinese,4,Yagua,True,3.3,6.55,False
+Chinese,4,Maori,True,-1.71,6.55,False

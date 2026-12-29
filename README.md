@@ -25,7 +25,7 @@ Tested with rules and goals fixed beforehand. The method was not told the hidden
 
 Claude judged the links and picks, not a specialist. Earlier versions of this page said the method found 57 of 60 sets of three. That rule could also count sets where only two languages shared a source.
 
-Sections 9 to 32 of [REPORT.md](REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
+Sections 9 to 33 of [REPORT.md](REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
 
 ## One language at a time
 

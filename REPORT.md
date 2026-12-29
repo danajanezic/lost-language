@@ -869,6 +869,28 @@ Kharia and Nihali keep some evidence, above their baseline in all five draws, bu
 
 So three versions of the same question agree. Sanskrit's unexplained words reach the neighbours mostly as modern Indo-Aryan loans (section 31); the few that look older do not add up (this section); and the first, unfiltered signal (sections 29, 30) was that borrowing.
 
+## 33. The goods of the Meluhha trade, one by one (exploratory)
+
+**Nothing beyond chance, and section 18's reading of the sesame pair was too kind.** Twelve goods were fixed before computing: sesame, elephant, ivory, peacock, carnelian, lapis lazuli, monkey, ebony, tin, cotton, cat and asafoetida. For each, all word links between the two sides in the rerun of section 18 were collected, and the best one was compared with what the best of that many random links would reach. This is a look at saved results, not a new frozen test, and the goods were chosen knowing the literature.
+
+| Good | Links | Best link | Rank of the best, as a share of all 90,808 links | Chance of a rank that good among so many links |
+|---|---|---|---|---|
+| Sesame | 20 | Tamil *eṇ*, Akkadian *ellu* | 1.4% | .25 |
+| Elephant | 33 | Sanskrit *dantín*, Sumerian *amsi* | 1.5% | .40 |
+| Cat | 48 | Tamil *puṟuku*, Akkadian *murašû* | 1.5% | .52 |
+| Ivory | 12 | none of note | 7.9% | .63 |
+| Monkey | 11 | none of note | 10% | .70 |
+| Lapis lazuli | 4 | none of note | 37% | .85 |
+| Ebony | 5 | none of note | 34% | .88 |
+| Peacock | 15 | none of note | 27% | .99 |
+| Carnelian, tin, cotton, asafoetida | 0 | the lists share no word for them | | |
+
+Taken together the eight goods with links give a combined chance value of .95: no sign of anything.
+
+**Correction to section 18.** That section said the sesame pair "lands in the top 1.5%" and that the method "narrows the field". With 20 pairs of words for sesame across the two sides, the best of them would rank that high one time in four by chance alone. The rank says nothing in favour of the pair.
+
+**Four of the twelve goods could not be compared at all,** because the dictionaries on hand gloss them differently or lack them on one side. For the trade that this project started from, the word lists are simply too thin.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

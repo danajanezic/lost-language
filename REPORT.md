@@ -619,7 +619,7 @@ The loops are now sorted (`run_southasia.py`, `run_power.py`, `run_eurasia.py`).
 
 ## 22. Sensitivity, measured properly (`run_power2.py`)
 
-**About twenty shared words, not ten.** This redoes section 14 the way issue #19 asked, with rules and goals fixed before the run: mixed stand-ins scored again against every planted list, five draws of 80% of the meanings, and a control for every planted draw. In the control, the same meanings get the same number of inserted words, but each is the donor-language word of a different meaning. So the lists gain shared meanings without gaining related words.
+**Twenty planted meanings were the smallest tested number that was always found.** This redoes section 14 the way issue #19 asked, with rules and goals fixed before the run: mixed stand-ins scored again against every planted list, five draws of 80% of the meanings, and a control for every planted draw. In the control, the same meanings get the same number of inserted words, but each is the donor-language word of a different meaning. So the lists gain shared meanings without gaining related words.
 
 A list is supported if no stand-in fits the other three as well. A draw is found if at least three of the four lists are supported.
 
@@ -642,7 +642,13 @@ A list is supported if no stand-in fits the other three as well. A draw is found
 - **Twenty related meanings are enough, ten are not.** With 20, the Sanskrit rest, Proto-Dravidian and Burushaski were supported in every draw, and Sumerian in two of five.
 - **This is the best case.** The planted words are loans a few centuries old that kept their meaning. Section 20 shows that after 2,500 years or more only the strongest links stay visible.
 
-**For the Indus question.** The search on the real lists finds nothing. Under this measure that means fewer than about twenty words of the kind planted here are shared across the Sanskrit rest, Proto-Dravidian, Burushaski and Sumerian lists. Older, altered or meaning-shifted words in any number could still be there unseen.
+**What this does not show (issue #25).** It does not bound how many shared words survive in the real lists, and the earlier wording that fewer than twenty survive is withdrawn.
+
+- A "meaning" here is not one shared word in all four lists. Of the 133 meanings, 82 have a loan in only three of the four source languages. In the five draws with 20 meanings, only 4, 12, 3, 9 and 8 had a word for all four lists, and a few fell outside the 80% of meanings kept.
+- Five of five is a small sample. The true detection rate at 20 could be as low as about one half.
+- Several things changed at once from section 14, so the drop from "ten" cannot be put down to one of them.
+
+The honest statement is: 20 was the smallest tested dose that met the criterion in this simulation, and the search on the real lists finds nothing.
 
 ## 23. The Arabic case with dated words only (`run_robust4.py`, issue #16)
 
@@ -676,6 +682,26 @@ Section 21 left the four trade-goods runs unchecked. They were run again with th
 | Section 18 | 212, now 223 | 0 of 8, now 0 of 8 | not scored | 1,324 of 90,952, now 1,302 of 90,808 |
 
 Sanskrit *dīpa* and Akkadian *dipāru* "lamp" is still the first candidate in all four. The files in `results/` for these runs are now the rerun ones.
+
+## 25. A model learned from older loans (`run_robust5.py`)
+
+**All three goals met, by a thin margin.** Every earlier test scored words with a sound table and link model learned from English, French and Chinese loans, most of them recent. Here a second model was learned only from Arabic and Chinese loans, the two older-contact donors with labels. Both models scored the same draws, stand-ins and outsiders on the two cases that neither was trained on. Rule of section 20; fixed before the run.
+
+| Goal for the older-loan model | Result |
+|---|---|
+| Akkadian: all four supported | 4 of 4, **met** |
+| Sanskrit and Pali: Indonesian, and at least four of five | 5 of 5, **met** |
+| Outsiders: at most 1 of 8 | 0 of 8, **met** |
+
+| Akkadian case | Usual model: draws, evidence | Older-loan model: draws, evidence |
+|---|---|---|
+| Sumerian | 5, 17 | 5, 24 |
+| Ancient Aramaic | 5, 15 | 5, 22 |
+| Elamite | 4, 8.7 | 4, 9.8 |
+| Hittite | 3, 6.0 | 4, 7.6 |
+| Best stand-in | 5 to 8 | 6 to 9 |
+
+**Reading.** The older-loan model gives more evidence to every real member of the Akkadian group and none to the outsiders. Hittite passes in four draws instead of three, which is what turns the goal from missed to met. That is one draw. On these same draws the usual model also did better than in section 20 (Elamite 4 instead of 3), so part of the difference between runs is the luck of the draw. The case was seen before; only the model is new. It is a reason to use the older-loan model for old contact, not proof that it sees 4,000 years back.
 
 ## Sources
 

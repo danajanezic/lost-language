@@ -1,0 +1,35 @@
+model,case,outsider,language,draws_supported,evidence,best_standin,supported
+free,Akkadian,False,Sumerian,5,16.98,7.14,True
+free,Akkadian,False,Elamite,4,8.74,7.71,True
+free,Akkadian,False,Hittite,3,6.04,5.05,False
+free,Akkadian,False,Ancient Aramaic,5,14.9,4.91,True
+free,Akkadian,True,Mlabri,0,2.86,8.09,False
+free,Akkadian,True,Hlai (Baoting variety),0,-0.2,8.09,False
+free,Akkadian,True,Trumai,0,-0.38,8.09,False
+free,Akkadian,True,Aché,0,0.76,8.09,False
+free,Sanskrit,False,Central Thai,5,1128.13,75.09,True
+free,Sanskrit,False,Shan,5,278.51,75.09,True
+free,Sanskrit,False,Surin Khmer,5,414.23,74.88,True
+free,Sanskrit,False,Nyakur,5,1008.43,74.88,True
+free,Sanskrit,False,Indonesian,5,17.34,9.96,True
+free,Sanskrit,True,Bagvalal,0,31.47,79.42,False
+free,Sanskrit,True,Hunzib,0,36.36,79.42,False
+free,Sanskrit,True,Northern Haida,0,0.38,79.42,False
+free,Sanskrit,True,Chorote,0,2.71,79.42,False
+old,Akkadian,False,Sumerian,5,24.26,8.85,True
+old,Akkadian,False,Elamite,4,9.78,7.94,True
+old,Akkadian,False,Hittite,4,7.57,5.9,True
+old,Akkadian,False,Ancient Aramaic,5,21.56,7.92,True
+old,Akkadian,True,Mlabri,0,0.21,9.38,False
+old,Akkadian,True,Hlai (Baoting variety),0,0.13,9.38,False
+old,Akkadian,True,Trumai,0,-1.8,9.38,False
+old,Akkadian,True,Aché,0,1.7,9.38,False
+old,Sanskrit,False,Central Thai,5,413.35,81.27,True
+old,Sanskrit,False,Shan,5,144.39,81.27,True
+old,Sanskrit,False,Surin Khmer,5,271.05,80.71,True
+old,Sanskrit,False,Nyakur,5,297.56,80.71,True
+old,Sanskrit,False,Indonesian,5,17.07,9.97,True
+old,Sanskrit,True,Bagvalal,0,28.25,81.71,False
+old,Sanskrit,True,Hunzib,0,40.1,81.71,False
+old,Sanskrit,True,Northern Haida,0,2.85,81.71,False
+old,Sanskrit,True,Chorote,0,1.09,81.71,False

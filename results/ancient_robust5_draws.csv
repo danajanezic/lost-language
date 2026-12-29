@@ -1,0 +1,171 @@
+model,case,draw,language,outsider,evidence,best_standin,supported
+free,Akkadian,0,Sumerian,False,21.92,6.94,True
+free,Akkadian,0,Elamite,False,10.7,8.18,True
+free,Akkadian,0,Hittite,False,0.47,6.01,False
+free,Akkadian,0,Ancient Aramaic,False,19.24,4.76,True
+free,Akkadian,0,Mlabri,True,2.37,8.44,False
+free,Akkadian,0,Hlai (Baoting variety),True,0.04,8.44,False
+free,Akkadian,0,Trumai,True,-0.11,8.44,False
+free,Akkadian,0,Aché,True,0.76,8.44,False
+free,Akkadian,1,Sumerian,False,13.04,5.57,True
+free,Akkadian,1,Elamite,False,7.76,6.38,True
+free,Akkadian,1,Hittite,False,7.1,4.42,True
+free,Akkadian,1,Ancient Aramaic,False,13.71,5.05,True
+free,Akkadian,1,Mlabri,True,2.95,6.99,False
+free,Akkadian,1,Hlai (Baoting variety),True,-0.2,6.99,False
+free,Akkadian,1,Trumai,True,-0.95,6.99,False
+free,Akkadian,1,Aché,True,0.59,6.99,False
+free,Akkadian,2,Sumerian,False,18.77,7.48,True
+free,Akkadian,2,Elamite,False,9.66,6.52,True
+free,Akkadian,2,Hittite,False,6.47,4.86,True
+free,Akkadian,2,Ancient Aramaic,False,14.9,4.91,True
+free,Akkadian,2,Mlabri,True,2.08,7.53,False
+free,Akkadian,2,Hlai (Baoting variety),True,-0.2,7.53,False
+free,Akkadian,2,Trumai,True,-0.38,7.53,False
+free,Akkadian,2,Aché,True,1.23,7.53,False
+free,Akkadian,3,Sumerian,False,16.98,7.14,True
+free,Akkadian,3,Elamite,False,8.74,7.71,True
+free,Akkadian,3,Hittite,False,6.04,5.05,True
+free,Akkadian,3,Ancient Aramaic,False,15.84,4.55,True
+free,Akkadian,3,Mlabri,True,2.86,8.09,False
+free,Akkadian,3,Hlai (Baoting variety),True,-0.44,8.09,False
+free,Akkadian,3,Trumai,True,-0.56,8.09,False
+free,Akkadian,3,Aché,True,0.61,8.09,False
+free,Akkadian,4,Sumerian,False,15.52,8.22,True
+free,Akkadian,4,Elamite,False,8.46,9.4,False
+free,Akkadian,4,Hittite,False,5.28,6.59,False
+free,Akkadian,4,Ancient Aramaic,False,8.99,5.02,True
+free,Akkadian,4,Mlabri,True,3.36,9.57,False
+free,Akkadian,4,Hlai (Baoting variety),True,-0.15,9.57,False
+free,Akkadian,4,Trumai,True,0.01,9.57,False
+free,Akkadian,4,Aché,True,1.17,9.57,False
+free,Sanskrit,0,Central Thai,False,950.57,70.29,True
+free,Sanskrit,0,Shan,False,232.94,70.29,True
+free,Sanskrit,0,Surin Khmer,False,414.23,69.93,True
+free,Sanskrit,0,Nyakur,False,764.49,69.93,True
+free,Sanskrit,0,Indonesian,False,21.23,10.57,True
+free,Sanskrit,0,Bagvalal,True,26.85,71.39,False
+free,Sanskrit,0,Hunzib,True,29.64,71.39,False
+free,Sanskrit,0,Northern Haida,True,0.51,71.39,False
+free,Sanskrit,0,Chorote,True,2.07,71.39,False
+free,Sanskrit,1,Central Thai,False,1204.88,88.44,True
+free,Sanskrit,1,Shan,False,277.18,88.44,True
+free,Sanskrit,1,Surin Khmer,False,432.85,89.26,True
+free,Sanskrit,1,Nyakur,False,1049.38,89.26,True
+free,Sanskrit,1,Indonesian,False,18.04,9.96,True
+free,Sanskrit,1,Bagvalal,True,36.62,93.83,False
+free,Sanskrit,1,Hunzib,True,36.36,93.83,False
+free,Sanskrit,1,Northern Haida,True,0.38,93.83,False
+free,Sanskrit,1,Chorote,True,2.77,93.83,False
+free,Sanskrit,2,Central Thai,False,1128.13,84.61,True
+free,Sanskrit,2,Shan,False,291.79,84.61,True
+free,Sanskrit,2,Surin Khmer,False,413.62,85.81,True
+free,Sanskrit,2,Nyakur,False,1008.43,85.81,True
+free,Sanskrit,2,Indonesian,False,15.78,7.98,True
+free,Sanskrit,2,Bagvalal,True,29.52,89.18,False
+free,Sanskrit,2,Hunzib,True,39.55,89.18,False
+free,Sanskrit,2,Northern Haida,True,0.94,89.18,False
+free,Sanskrit,2,Chorote,True,1.16,89.18,False
+free,Sanskrit,3,Central Thai,False,818.42,74.26,True
+free,Sanskrit,3,Shan,False,278.51,74.26,True
+free,Sanskrit,3,Surin Khmer,False,387.49,72.51,True
+free,Sanskrit,3,Nyakur,False,707.19,72.51,True
+free,Sanskrit,3,Indonesian,False,17.34,10.35,True
+free,Sanskrit,3,Bagvalal,True,35.35,77.05,False
+free,Sanskrit,3,Hunzib,True,33.27,77.05,False
+free,Sanskrit,3,Northern Haida,True,0.03,77.05,False
+free,Sanskrit,3,Chorote,True,2.71,77.05,False
+free,Sanskrit,4,Central Thai,False,1239.57,75.09,True
+free,Sanskrit,4,Shan,False,295.62,75.09,True
+free,Sanskrit,4,Surin Khmer,False,458.61,74.88,True
+free,Sanskrit,4,Nyakur,False,1080.15,74.88,True
+free,Sanskrit,4,Indonesian,False,14.91,8.86,True
+free,Sanskrit,4,Bagvalal,True,31.47,79.42,False
+free,Sanskrit,4,Hunzib,True,49.09,79.42,False
+free,Sanskrit,4,Northern Haida,True,-0.49,79.42,False
+free,Sanskrit,4,Chorote,True,4.06,79.42,False
+old,Akkadian,0,Sumerian,False,33.46,8.15,True
+old,Akkadian,0,Elamite,False,8.76,7.94,True
+old,Akkadian,0,Hittite,False,2.1,6.64,False
+old,Akkadian,0,Ancient Aramaic,False,32.66,7.16,True
+old,Akkadian,0,Mlabri,True,-0.76,7.9,False
+old,Akkadian,0,Hlai (Baoting variety),True,0.13,7.9,False
+old,Akkadian,0,Trumai,True,-1.8,7.9,False
+old,Akkadian,0,Aché,True,1.7,7.9,False
+old,Akkadian,1,Sumerian,False,16.24,11.44,True
+old,Akkadian,1,Elamite,False,9.78,5.83,True
+old,Akkadian,1,Hittite,False,8.91,8.19,True
+old,Akkadian,1,Ancient Aramaic,False,16.12,11.81,True
+old,Akkadian,1,Mlabri,True,0.23,12.35,False
+old,Akkadian,1,Hlai (Baoting variety),True,-0.43,12.35,False
+old,Akkadian,1,Trumai,True,-2.09,12.35,False
+old,Akkadian,1,Aché,True,1.35,12.35,False
+old,Akkadian,2,Sumerian,False,27.71,8.8,True
+old,Akkadian,2,Elamite,False,12.79,7.16,True
+old,Akkadian,2,Hittite,False,9.67,5.62,True
+old,Akkadian,2,Ancient Aramaic,False,22.96,7.92,True
+old,Akkadian,2,Mlabri,True,-0.66,8.33,False
+old,Akkadian,2,Hlai (Baoting variety),True,0.17,8.33,False
+old,Akkadian,2,Trumai,True,-1.44,8.33,False
+old,Akkadian,2,Aché,True,2.0,8.33,False
+old,Akkadian,3,Sumerian,False,24.26,8.85,True
+old,Akkadian,3,Elamite,False,12.34,8.68,True
+old,Akkadian,3,Hittite,False,6.85,5.9,True
+old,Akkadian,3,Ancient Aramaic,False,21.56,7.99,True
+old,Akkadian,3,Mlabri,True,0.26,9.38,False
+old,Akkadian,3,Hlai (Baoting variety),True,0.58,9.38,False
+old,Akkadian,3,Trumai,True,-1.91,9.38,False
+old,Akkadian,3,Aché,True,0.73,9.38,False
+old,Akkadian,4,Sumerian,False,16.44,11.95,True
+old,Akkadian,4,Elamite,False,8.47,10.94,False
+old,Akkadian,4,Hittite,False,7.57,4.54,True
+old,Akkadian,4,Ancient Aramaic,False,11.69,6.89,True
+old,Akkadian,4,Mlabri,True,0.21,11.44,False
+old,Akkadian,4,Hlai (Baoting variety),True,0.13,11.44,False
+old,Akkadian,4,Trumai,True,-1.56,11.44,False
+old,Akkadian,4,Aché,True,1.8,11.44,False
+old,Sanskrit,0,Central Thai,False,413.35,71.61,True
+old,Sanskrit,0,Shan,False,140.63,71.61,True
+old,Sanskrit,0,Surin Khmer,False,255.17,71.04,True
+old,Sanskrit,0,Nyakur,False,297.56,71.04,True
+old,Sanskrit,0,Indonesian,False,17.07,12.65,True
+old,Sanskrit,0,Bagvalal,True,30.63,71.53,False
+old,Sanskrit,0,Hunzib,True,44.13,71.53,False
+old,Sanskrit,0,Northern Haida,True,1.35,71.53,False
+old,Sanskrit,0,Chorote,True,0.83,71.53,False
+old,Sanskrit,1,Central Thai,False,410.48,87.37,True
+old,Sanskrit,1,Shan,False,144.39,87.37,True
+old,Sanskrit,1,Surin Khmer,False,271.05,87.19,True
+old,Sanskrit,1,Nyakur,False,291.5,87.19,True
+old,Sanskrit,1,Indonesian,False,16.16,9.47,True
+old,Sanskrit,1,Bagvalal,True,30.71,92.02,False
+old,Sanskrit,1,Hunzib,True,40.1,92.02,False
+old,Sanskrit,1,Northern Haida,True,2.91,92.02,False
+old,Sanskrit,1,Chorote,True,2.29,92.02,False
+old,Sanskrit,2,Central Thai,False,459.08,81.92,True
+old,Sanskrit,2,Shan,False,151.7,81.92,True
+old,Sanskrit,2,Surin Khmer,False,290.96,81.92,True
+old,Sanskrit,2,Nyakur,False,329.18,81.92,True
+old,Sanskrit,2,Indonesian,False,22.16,9.66,True
+old,Sanskrit,2,Bagvalal,True,26.3,81.71,False
+old,Sanskrit,2,Hunzib,True,26.97,81.71,False
+old,Sanskrit,2,Northern Haida,True,3.88,81.71,False
+old,Sanskrit,2,Chorote,True,-0.13,81.71,False
+old,Sanskrit,3,Central Thai,False,392.02,81.27,True
+old,Sanskrit,3,Shan,False,114.52,81.27,True
+old,Sanskrit,3,Surin Khmer,False,270.11,80.71,True
+old,Sanskrit,3,Nyakur,False,242.52,80.71,True
+old,Sanskrit,3,Indonesian,False,13.01,9.97,True
+old,Sanskrit,3,Bagvalal,True,28.25,84.28,False
+old,Sanskrit,3,Hunzib,True,50.4,84.28,False
+old,Sanskrit,3,Northern Haida,True,2.82,84.28,False
+old,Sanskrit,3,Chorote,True,1.09,84.28,False
+old,Sanskrit,4,Central Thai,False,529.18,69.7,True
+old,Sanskrit,4,Shan,False,159.49,69.7,True
+old,Sanskrit,4,Surin Khmer,False,357.34,71.33,True
+old,Sanskrit,4,Nyakur,False,339.55,71.33,True
+old,Sanskrit,4,Indonesian,False,20.06,11.07,True
+old,Sanskrit,4,Bagvalal,True,25.89,74.31,False
+old,Sanskrit,4,Hunzib,True,37.71,74.31,False
+old,Sanskrit,4,Northern Haida,True,2.85,74.31,False
+old,Sanskrit,4,Chorote,True,1.5,74.31,False

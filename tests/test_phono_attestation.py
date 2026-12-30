@@ -19,6 +19,7 @@ from phono_attestation import language_id_valid as lv  # noqa: E402
 from phono_attestation import form_text_fields_valid as ft  # noqa: E402
 from phono_attestation import annotation_fields_valid as af  # noqa: E402
 from phono_attestation import parameter_text_fields_valid as pt  # noqa: E402
+from phono_attestation import source_row_collection_valid as sc  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -802,6 +803,103 @@ class ParameterTextFieldsTogether(unittest.TestCase):
         for change in ({}, {"parameter_name": ""}, {"concepticon_id_state": "blank"}, {"parameter_id": KeyError}):
             record = _params(**change)
             self.assertIs(pt(record), all(sv(record, n) for n in self.FIELDS))
+
+
+def _coll(state="matched", rows=KeyError, **extra):
+    if rows is KeyError:
+        rows = [_entry(source_row_id="9001", source_row_number=15003),
+                _entry(source_row_id="9002", source_row_number=15010)]
+    record = {"source_rows_state": state, "source_rows": rows}
+    record.update(extra)
+    return record
+
+
+class SourceRowCollection(unittest.TestCase):
+    def test_the_three_states(self):
+        self.assertIs(sc(_coll("table_not_fetched", None)), True)
+        self.assertIs(sc(_coll("lookup_empty", [])), True)
+        self.assertIs(sc(_coll()), True)
+        self.assertIs(sc(_coll(rows=[_entry()])), True)
+        self.assertIs(sc(_coll(rows=[_entry(source_row_number=n) for n in (2, 3, 40, 41)])), True)
+
+    def test_state_and_container_must_fit(self):
+        one = [_entry()]
+        for state, rows in (("table_not_fetched", []), ("table_not_fetched", one), ("lookup_empty", None),
+                            ("lookup_empty", one), ("matched", None), ("matched", []),
+                            ("matched", tuple(one)), ("matched", {"0": _entry()}), ("matched", "rows"),
+                            ("lookup_empty", ()), ("table_not_fetched", False), ("table_not_fetched", 0)):
+            with self.subTest(state=state, rows=repr(rows)[:30]):
+                self.assertIs(sc(_coll(state, rows)), False)
+
+    def test_invalid_states_and_records(self):
+        for state in ("", "Matched", "present", "blank", "join_failed", None, 1, ["matched"]):
+            with self.subTest(state=repr(state)):
+                self.assertIs(sc(_coll(state)), False)
+                self.assertIs(sc(_coll(state, None)), False)
+        for record in (None, [], "matched", 3, {}, {"source_rows_state": "matched"}, {"source_rows": []},
+                       (("source_rows_state", "lookup_empty"), ("source_rows", []))):
+            with self.subTest(record=repr(record)[:40]):
+                self.assertIs(sc(record), False)
+
+    def test_order_failing_alone(self):
+        good = lambda n: _entry(source_row_number=n)
+        for numbers in ((5, 5), (7, 3), (2, 9, 9), (2, 9, 4), (10, 2, 30)):
+            with self.subTest(numbers=numbers):
+                rows = [good(n) for n in numbers]
+                self.assertTrue(all(ev(e) for e in rows))
+                self.assertIs(sc(_coll(rows=rows)), False)
+
+    def test_entry_failing_alone(self):
+        bad = ({"source_row_id": ""}, {"source_row_id": "   "}, {"source_row_id": 9001},
+               {"relation": "", "relation_state": "present"}, {"source_word": None, "source_word_state": "present"},
+               {"certain": "no", "certain_state": "blank"}, {"languoid_state": "unknown"},
+               {"row_comment": 5, "row_comment_state": "present"})
+        for change in bad:
+            for position in (0, 1, 2):
+                with self.subTest(change=repr(change), position=position):
+                    rows = [_entry(source_row_number=n) for n in (11, 12, 13)]
+                    rows[position] = _entry(source_row_number=11 + position, **change)
+                    self.assertIs(fo(rows), True)
+                    self.assertIs(sc(_coll(rows=rows)), False)
+        for missing in ("source_row_id", "relation", "relation_state", "source_meaning_state"):
+            with self.subTest(missing=missing):
+                e = _entry(source_row_number=12)
+                e.pop(missing)
+                rows = [_entry(source_row_number=11), e]
+                self.assertIs(fo(rows), True)
+                self.assertIs(sc(_coll(rows=rows)), False)
+
+    def test_entries_that_are_not_mappings_or_lack_a_number(self):
+        for rows in ([_entry(), None], [_entry(), "row"], [[("source_row_number", 3)]],
+                     [_entry(source_row_number=0)], [_entry(source_row_number=True)],
+                     [_entry(source_row_number="15003")], [_entry(source_row_number=2.0)]):
+            with self.subTest(rows=repr(rows)[:40]):
+                self.assertIs(sc(_coll(rows=rows)), False)
+        e = _entry()
+        e.pop("source_row_number")
+        self.assertIs(sc(_coll(rows=[e])), False)
+
+    def test_unrelated_fields_are_ignored(self):
+        self.assertIs(sc(_coll(form="", form_state="nonsense", parameter_join=None, extra=object())), True)
+        self.assertIs(sc(_coll("lookup_empty", [], record_id=5)), True)
+        self.assertIs(sc(_coll(rows=[_entry(note=3, extra=[1])])), True)
+
+    def test_nothing_is_changed_or_sorted(self):
+        for record in (_coll(), _coll(rows=[_entry(source_row_number=n) for n in (9, 2)]),
+                       _coll("lookup_empty", []), _coll("matched", None)):
+            before = copy.deepcopy(record)
+            sc(record)
+            self.assertEqual(record, before)
+
+    def test_agrees_with_the_three_helpers(self):
+        cases = (_coll(), _coll("lookup_empty", []), _coll("table_not_fetched", None), _coll("matched", []),
+                 _coll(rows=[_entry(source_row_number=n) for n in (4, 4)]),
+                 _coll(rows=[_entry(), _entry(source_row_number=20000, source_word="")]))
+        for record in cases:
+            rows = record["source_rows"]
+            want = ok(record) and (record["source_rows_state"] != "matched"
+                                   or (fo(rows) and all(ev(e) for e in rows)))
+            self.assertIs(sc(record), want)
 
 
 if __name__ == "__main__":

@@ -66,7 +66,16 @@ import sys; _a=sys.argv[1:]; _o=_a[1]
 import run_standins as T
 from run_standins import C,R2
 import collections,numpy as np,pandas as pd,shared2 as S2, adapt as AD
-M='free'; cd=lambda w: S2.code(list(C.clean(str(w)))); okc=lambda c: len(c)>=2 and any(not S2.ISV[t] for t in c)
+import re as _re
+CYR_FIX=True   # read the palochka as a mark, not as the vowel i, and read the extra letters of Azerbaijani Cyrillic (section 176)
+_AZ={'ә':'æ','Ә':'æ','ү':'ü','Ү':'ü','ҹ':'ʤ','Ҹ':'ʤ','һ':'h','Һ':'h','ғ':'ɣ','Ғ':'ɣ','ө':'ö','Ө':'ö','ҝ':'ɟ','Ҝ':'ɟ','ј':'j','Ј':'j'}
+def prep(w):
+    """Before the shared cleaning: in a word written in Cyrillic, the palochka (typed as Ӏ, ӏ, the Cyrillic letter І or a Latin capital I)
+    marks the consonant before it and is no sound of its own; and seven letters of Azerbaijani Cyrillic get their sounds."""
+    w=str(w)
+    if not CYR_FIX or not _re.search('[\u0400-\u04ff]',w): return w
+    return ''.join(_AZ.get(c,c) for c in _re.sub('[\u04c0\u04cf\u0406I]','',w))
+M='free'; cd=lambda w: S2.code(list(C.clean(prep(w)))); okc=lambda c: len(c)>=2 and any(not S2.ISV[t] for t in c)
 def load(path):
     d=pd.read_csv(path,dtype=str).dropna(subset=['form','meaning']); k=[cd(f)[:16] for f in d.form]; keep=[okc(x) for x in k]; d=d[keep].reset_index(drop=True); k=[x for x,q in zip(k,keep) if q]; A=np.zeros((len(k),16),np.int64); la=np.array([len(x) for x in k])
     for n,x in enumerate(k): A[n,:len(x)]=x

@@ -1,0 +1,11 @@
+recipient,witness,withheld,known,words,set_aside,target_set_aside,listed,listed_target,share,plain_listed,plain_share,L1,L2
+Swahili,Kanuri,Arabic,English+Portuguese,1805,158,35,15,14,0.933,35,0.657,True,True
+Swahili,Archi,Arabic,English+Portuguese,1805,158,35,0,0,0.0,4,0.5,False,False
+Hausa,TarifiytBerber,Arabic,English+French,1664,148,7,1,1,1.0,20,0.5,False,True
+Hausa,Archi,Arabic,English+French,1664,148,7,0,0,0.0,1,0.0,False,False
+Kanuri,Swahili,Arabic,English+French+Hausa,1583,248,62,9,7,0.778,49,0.469,False,False
+TarifiytBerber,Hausa,Arabic,Spanish+French+Latin,1670,104,45,0,0,0.0,3,0.667,False,False
+TarifiytBerber,Archi,Arabic,Spanish+French+Latin,1670,104,45,13,13,1.0,22,0.909,True,True
+Archi,Hausa,Arabic,Russian,1251,111,5,0,0,0.0,1,0.0,False,False
+KildinSaami,Archi,Russian,Finnish+Estonian+Swedish+Danish,1464,323,45,8,7,0.875,31,0.871,False,True
+KildinSaami,Ket,Russian,Finnish+Estonian+Swedish+Danish,1464,323,45,3,3,1.0,6,1.0,False,True

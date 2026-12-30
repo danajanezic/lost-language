@@ -1792,6 +1792,32 @@ Two of the five lists that fell under 80 percent are Hup against Otomi and again
 - The words it finds are those both languages kept close to the source: mostly recent layers. Sections 61 to 64 stand: old, reshaped layers yield only long uncertain candidate lists.
 - "Carries a loan label" is the database's judgement, and unlabelled words counted as errors.
 
+## 66. Joining the two steps, "borrowed" and "not from a known source": the lists become clean but short; two goals missed (`run_unknown.py`, `run_unknown2.py`)
+
+Section 65 finds borrowed words without saying from where; section 58 sets aside what known sources explain. Joined, they are the search a lost-language study needs: the ranked language's vocabulary, one other borrower as witness, and word lists of the sources already known. The donor to be found is withheld everywhere. Languages that themselves borrowed heavily from the withheld donor (Persian, Avar and others) were not given as known sources; that was decided before running.
+
+**First run (rules committed first, 6a7ee6b). Goal 7 of 10 runs with 10 words or more at 80 percent from the withheld donor: missed, 3 of 10.** The set-aside step barely changed the lists. Swahili against Hausa stayed at 56 percent Arabic, and the words spoiling it were *reɗio*, *ɓenki*, *televišeni*: English, with English given as a known source.
+
+**Why, checked afterwards.** The survey lists used for known sources hold none of the database's 58 "Modern world" meanings and only 40 to 60 percent of several other fields. Those words were never compared with English at all. "Not explained" was being read where the truth was "not checked".
+
+**Second run, with that repaired (committed first, db099d0):** a word is searched only if its meaning is present in at least one known-source list. Same ranked languages and known sources, each against a witness not used with it before. The goal was put in the form section 65 argued for: of the runs that list 10 words or more, 80 percent are 80 percent from the withheld donor (J1), and at least 4 of the 10 runs give such a list (J2).
+
+| Ranked against (withheld; known sources given) | List | From the withheld donor | Without the set-aside step, not counted |
+|---|---|---|---|
+| Swahili, Kanuri (Arabic; English, Portuguese) | 15 | 14 | 35 at 66% |
+| Tarifiyt Berber, Archi (Arabic; Spanish, French, Latin) | 13 | 13 | 22 at 91% |
+| Kanuri, Swahili (Arabic; English, French, Hausa) | 9 | 7 | 49 at 47% |
+| Kildin Saami, Archi (Russian; Finnish, Estonian, Swedish, Danish) | 8 | 7 | 31 at 87% |
+| Kildin Saami, Ket | 3 | 3 | 6 |
+| Hausa, Tarifiyt Berber (Arabic; English, French) | 1 | 1 | 20 at 50% |
+| four further runs | 0 | | 1 to 4 words |
+
+**J1 met (2 of 2), J2 missed (2 lists of 10 or more, 4 needed). Goal missed.**
+
+- **The joined search does what it was built for.** Pooled over the ten runs it lists 49 words, and 45 are from the withheld donor (92 percent); only 2 carry another source's label. Without the set-aside step the same runs gave lists that were 47 to 91 percent from the donor. Swahili against Kanuri went from 66 to 93 percent, Kanuri against Swahili from 47 to 78.
+- **The price is length.** Borrowed words cluster in exactly the meanings the known-source lists lack (recent loans name recent things), so requiring a check removes most of what could be listed. Kildin Saami against Archi fell from 31 words to 8.
+- The limit here is the reference lists, not the scoring: with known-source vocabularies that cover the same meanings as the ranked language, the check would not cost these words. No such lists are available in this environment for Spanish, French, Russian or Portuguese.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

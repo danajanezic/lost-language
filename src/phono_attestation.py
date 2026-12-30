@@ -130,3 +130,24 @@ def source_row_entry_valid(entry):
     if not record_number_valid(entry["source_row_number"]):
         return False
     return all(scalar_text_valid(entry, name) for name in _ENTRY_TEXT)
+
+
+def source_rows_in_file_order(rows):
+    """True if `rows` is a list of source-row mappings in file order: every entry is a mapping
+    with a valid `source_row_number` (record_number_valid), and the numbers rise strictly from
+    one entry to the next. Gaps are allowed. An empty list and a list of one entry are in order.
+
+    Anything else gives False: a container that is not a list, an entry that is not a mapping,
+    a missing or invalid number, two equal numbers, or a number lower than the one before.
+    Other fields of the entries are ignored. Nothing is sorted or changed."""
+    if type(rows) is not list:
+        return False
+    last = 0
+    for entry in rows:
+        if not isinstance(entry, Mapping) or "source_row_number" not in entry:
+            return False
+        number = entry["source_row_number"]
+        if not record_number_valid(number) or number <= last:
+            return False
+        last = number
+    return True

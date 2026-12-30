@@ -285,3 +285,25 @@ def parameter_text_fields_valid(record):
     if not isinstance(record, Mapping):
         return False
     return all(scalar_text_valid(record, name) for name in _PARAMETER_TEXT_FIELDS)
+
+
+def source_row_collection_valid(record):
+    """True if the source-row collection of one `record` is valid as a whole, combining
+    source_rows_valid, source_rows_in_file_order and source_row_entry_valid:
+
+    table_not_fetched  `source_rows` is None
+    lookup_empty       `source_rows` is an empty list
+    matched            `source_rows` is a list with one entry or more, the entries' record
+                       numbers rise strictly (file order), and every entry is well formed
+
+    Anything else gives False: a record that is not a mapping, a missing key, an unknown or
+    non-string state, a container that does not fit the state, entries out of order or with
+    equal numbers, or any single bad entry. Order and entry checks are independent: either
+    failing alone is enough. Other fields of the record are ignored. Nothing is sorted,
+    normalized or changed, and no dataset rule is applied."""
+    if not source_rows_valid(record):
+        return False
+    rows = record["source_rows"]
+    if record["source_rows_state"] != _MATCHED:
+        return True
+    return source_rows_in_file_order(rows) and all(source_row_entry_valid(e) for e in rows)

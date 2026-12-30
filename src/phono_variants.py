@@ -4,6 +4,7 @@
                           linked to that record (ticket #94)
   record_state            step 3 for ONE record: its state from that set (ticket #97)
   members_of_etymon       step 4 for ONE etymon: the records resolved to it alone (ticket #99)
+  confirmed_groups        step 4 for ALL etyma: every nonempty confirmed group (ticket #101)
 Forming all groups at once and deciding what is confirmed are not done here."""
 
 
@@ -58,3 +59,28 @@ def members_of_etymon(etymon_id, etymon_ids_by_record):
         for record_id, etymon_ids in etymon_ids_by_record.items()
         if record_state(etymon_ids) == "resolved" and etymon_id in etymon_ids
     )
+
+
+def confirmed_groups(etymon_ids_by_record):
+    """Step 4 of docs/phono/variant_groups.md for every etymon at once. `etymon_ids_by_record`
+    is the mapping that `members_of_etymon` takes: each distinct record ID to the frozenset of
+    its confirmed etymon IDs. Returns a new dict from each etymon ID that has at least one
+    resolved record to the frozenset of the record IDs resolved to it (`members_of_etymon`).
+
+    Only resolved records (`record_state`) are placed, each in exactly one group, so the groups
+    are disjoint. Unassigned and conflicting records are in no group, and an etymon that only
+    conflicting records name gets no entry: no group is ever empty. A group of one record is
+    kept. IDs are opaque: compared for equality only, never trimmed, case-folded, parsed or
+    changed. The order of the mapping does not matter. Inputs are assumed well formed and are
+    not modified; raw links are not consumed, no pending list is built, nothing is scored and
+    no file is read."""
+    resolved_etyma = {
+        etymon_id
+        for etymon_ids in etymon_ids_by_record.values()
+        if record_state(etymon_ids) == "resolved"
+        for etymon_id in etymon_ids
+    }
+    return {
+        etymon_id: members_of_etymon(etymon_id, etymon_ids_by_record)
+        for etymon_id in resolved_etyma
+    }

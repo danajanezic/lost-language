@@ -3126,6 +3126,25 @@ The rule proposed in section 130: a family-level layer is detected only if secti
 
 Family-level detection with this rule is safe (0 of 10 here; it would also have cleared section 116's seven) and sees the layers the tool already sees. It does not reach the old one.
 
+## 132. The Germanic layer of Finnic on fuller word lists: detected at 29 and 33 standard deviations, 197 candidates against 9 in the controls. Goal met (`run_finnic_ids.py`)
+
+Sections 92 to 131 looked for this layer in UraLex's 313 basic meanings and found one to three words in a hundred. Basic vocabulary is where loans are fewest and most worn, and the words every handbook cites for this layer (king, gold, rye, needle, kettle) are not in it. The Intercontinental Dictionary Series has Finnish and Estonian lists of some 1,700 words, never used here. They were run, with the tool as published, against the reconstructed Proto-Germanic list of section 102 (entries for 978 meanings), with four Uralic languages of Siberia as controls. Rules committed first (8396d9f).
+
+| Kind | Ranked | Words with a counterpart | Deviations over the shuffles | Detected | Strict list | Candidates |
+|---|---|---|---|---|---|---|
+| case | Finnish | 1,306 | **29.3** | yes | 47 | **71** |
+| case | Estonian | 1,262 | **33.3** | yes | 90 | **126** |
+| control | Nenets | 1,028 | 1.2 | no | 0 | 0 |
+| control | Selkup | 977 | 0.7 | no | 0 | 2 |
+| control | Khanty | 1,105 | 4.8 | no | 0 | 6 |
+| control | Mansi | 1,155 | 3.5 | no | 0 | 1 |
+
+**Goal met**: both detected, no control detected, 197 candidates against 9.
+
+What is on the lists (`results/finnic_ids_candidates.csv`). The lists carry no loan labels, so this is a reading by eye and no count is offered. The Finnish list opens *kuningas* with \*kuningaz, *kattila* with \*katilaz, *tasku*, *ankkuri*, *sakset* with \*sahsa, *saippua* with \*saipō, and goes on through *ruis* with \*rugiz, *kaunis* with \*skauniz, *viikko* with \*wikō, *neula* with \*nēθlō, *viisas* with \*wīsaz, *kulta* with \*gulθa, *airo* with \*airō, *mitata* with \*metana, *juusto* with \*justaz, *lukko*, *luvata*, *suru*, and *maha* with \*magô, the "belly" from "stomach" that section 96 named as out of reach. The Estonian list adds *rõngas*'s relative *ring* with \*hringaz, *rikas* with \*rīkijaz, *taigen* with \*daigaz, *laenama*, *ike* with \*juka. Old loans of the kind the handbooks date to Proto-Germanic or early Norse times stand beside later ones from Swedish and Low German (*tuoli*, *lasi*, *piippu*, *viini*; Estonian *haamer*, *klaas*, *kleit*), which a reconstructed Germanic list fits just as well; the tool does not tell the two ages apart. The few control candidates are the old pan-Eurasian look-alikes (*nimi* and its kin with \*namô) and chance.
+
+What this changes. The verdict of sections 92 to 131, that this layer cannot be listed, was a verdict on a 313-meaning basic list. Given a word list of ordinary size and a reconstruction of the donor with meanings attached through its descendants, the unchanged tool detects the layer far beyond any doubt and lists it by the hundred, with controls nearly empty. The condition stated in section 97 holds here too: the words listed are those whose source stands on the other list under the same meaning; there were simply too few of them among 313 basic meanings to see. What remains unmeasured is the share of the candidates that are loans, and of the old ones among them, for want of labels on these lists.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

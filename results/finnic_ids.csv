@@ -1,0 +1,7 @@
+kind,ranked,words,with_counterpart,detected,z,strict_list,candidates
+case,Finnish,1719,1306,True,29.3,47,71
+case,Estonian,1677,1262,True,33.3,90,126
+control,Nenets,1290,1028,False,1.2,0,0
+control,Selkup,1220,977,False,0.7,0,2
+control,Khanty,1395,1105,False,4.8,0,6
+control,Mansi,1458,1155,False,3.5,0,1

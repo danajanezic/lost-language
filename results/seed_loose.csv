@@ -1,0 +1,113 @@
+set,ranked,witness,off_z,off_candidates,off_claimed,on_z,on_candidates,on_claimed
+A,Northern Haida,Avar (East Gergebil dialect),0.1,0,False,0.1,0,False
+A,Tuamotuan,Avar (Khunzakh dialect),-0.9,0,False,-0.9,0,False
+A,Nahuatl (Sierra de Zacapoaxtla variety),Tsova-Tush,3.5,0,False,3.5,2,False
+A,Movima,Dargwa (Kubachi dialect),-1.7,0,False,-1.7,0,False
+A,Cayuvava,Hinuq,1.5,0,False,1.5,0,False
+A,Wayampi,Dargwa,-0.0,0,False,-0.0,0,False
+A,Araona,Tsez (Sagada dialect),0.6,3,False,0.6,3,False
+A,Ayoreo,Dargwa (Itsari dialect),-2.2,0,False,-2.2,0,False
+A,Tacana,Lak (Arakul dialect),3.5,1,False,3.5,14,False
+A,Kaingáng,Kumyk (Ter Bragun dialect),3.1,1,False,3.1,11,False
+A,Mocoví,Selkup,0.1,0,False,0.1,0,False
+A,Tongan,Avar (Andalal dialect),1.2,0,False,1.2,0,False
+A,Chiriguano,Mari,-0.9,0,False,-0.9,0,False
+A,Waurá,Akhvakh (Northern dialect),-0.5,0,False,-0.5,0,False
+A,Hawaiian,Avar,0.1,0,False,0.1,2,False
+A,Nivaclé,Nenets,2.5,0,False,2.5,2,False
+A,Maca,Lak,0.9,1,False,0.9,1,False
+A,Yaruro,Aghul,1.3,0,False,1.3,12,False
+A,Wapishana,Kumyk (Karabudakhkent dialect),-0.5,0,False,-0.5,0,False
+A,Rapa Nui,Dargwa (Kadar dialect),0.8,0,False,0.8,0,False
+A,Puinave,Udi,1.4,0,False,1.4,8,False
+A,Colorado,Khanty,-0.2,0,False,-0.2,0,False
+A,Yagua,Bezhta,-0.7,0,False,-0.7,1,False
+A,Ignaciano,Dargwa (Gubden dialect),-0.4,0,False,-0.4,0,False
+A,Aguaruna,Dargwa (Urakhi dialect),2.4,0,False,2.4,3,False
+A,Catuquina,Kumyk,-0.9,0,False,-0.9,0,False
+A,Chácobo,Ingush,0.2,0,False,0.2,0,False
+A,Pilagá,Dargwa (Sirkhi dialect),-1.2,0,False,-1.2,0,False
+A,Cavineña,Khwarshi (Inkhokvari dialect),0.4,1,False,0.4,1,False
+A,Epena,Erzya Mordvin,-0.6,0,False,-0.6,0,False
+A,Shipibo-Conibo,Avar (Batlukh dialect),3.9,0,False,3.9,2,False
+A,Mosetén,Karata (Tokitin dialect),3.5,0,False,3.5,7,False
+A,Chorote,Avar (Karakh dialect),1.8,0,False,1.8,8,False
+A,Aymara,Avar (Antsukh dialect),6.2,0,False,6.2,11,True
+A,Seri,Dargwa (Megeb dialect),2.1,0,False,2.1,4,False
+A,Páez,"Bezhta (Tlyadal dialect, Karauzek subdialect)",1.6,0,False,1.6,0,False
+A,Tlingit,Dargwa (Khajdak dialect),-0.3,0,False,-0.3,0,False
+A,Sanapaná (Angaité dialect),Rutul,-0.9,0,False,-0.9,0,False
+A,Negerhollands,Aghul (Koshan dialect),-0.9,1,False,-0.9,2,False
+A,Siona,Lezgi (Mikrakh dialect),0.6,0,False,0.6,0,False
+A,Cayapa,Komi,2.8,1,False,2.8,5,False
+A,Tuyuca,Estonian,-1.1,0,False,-1.1,0,False
+A,Cofán,Kumyk (Dorgeli dialect),-1.0,0,False,-1.0,5,False
+A,Marquesan,"Dargwa (Tsudakhar dialect, Tanty subdialect)",0.9,0,False,0.9,0,False
+A,Jamaican Creole (Limonese Creole dialect),Andi (Muni dialect),0.3,0,False,0.3,0,False
+A,Rotuman,Avar (Araderikh dialect),-0.2,0,False,-0.2,0,False
+A,Mapudungun,Khwarshi (Kwantlada dialect),-0.3,0,False,-0.3,0,False
+A,Chipaya,Rutul (Borchino Khnow dialect),-0.7,0,False,-0.7,0,False
+A,Wichí,Rutul (Ikhrek dialect),0.8,0,False,0.8,2,False
+A,Guaraní,Avar (Kusur dialect),0.4,1,False,0.4,8,False
+A,Chatino (Zacatepec variety),Dargwa (Mugi dialect),-0.3,0,False,-0.3,0,False
+A,Maori,Nogai,-0.1,0,False,-0.1,3,False
+A,Wai Wai,Archi (variety 1),1.7,0,False,1.7,0,False
+A,Yaminahua,Budukh,2.8,0,False,2.8,0,False
+A,Panare,Dargwa (Muiri dialect),0.3,0,False,0.3,0,False
+A,Toba,Avar (Ansalta dialect),0.0,0,False,0.0,0,False
+A,Lengua,Tabasaran (Southern dialect),0.6,0,False,0.6,0,False
+A,Sirionó,Andi,0.9,0,False,0.9,0,False
+A,Waorani,Hunzib,0.7,0,False,0.7,0,False
+A,Sanapaná (Enlhet dialect),Dargwa (Tsudakhar dialect),2.1,0,False,2.1,4,False
+B,Swahili,Yaqui,0.2,1,False,0.2,1,False
+B,Swahili,ImbaburaQuechua,2.9,0,False,2.9,6,False
+B,Swahili,Mapudungun,-0.4,0,False,-0.4,3,False
+B,Swahili,ZinacantanTzotzil,2.7,0,False,2.7,3,False
+B,Kanuri,Yaqui,5.1,1,False,5.1,3,False
+B,Kanuri,ImbaburaQuechua,4.6,4,False,4.6,6,False
+B,Kanuri,Mapudungun,1.4,1,False,1.4,4,False
+B,Kanuri,ZinacantanTzotzil,2.5,0,False,2.5,2,False
+B,Archi,Yaqui,-1.1,0,False,-1.1,0,False
+B,Archi,ImbaburaQuechua,-1.7,0,False,-1.7,0,False
+B,Archi,Mapudungun,-0.4,2,False,-0.4,4,False
+B,Archi,ZinacantanTzotzil,3.2,0,False,3.2,2,False
+B,Japanese,Yaqui,1.3,1,False,1.3,0,False
+B,Japanese,ImbaburaQuechua,1.6,1,False,1.6,5,False
+B,Japanese,Mapudungun,0.0,0,False,0.0,0,False
+B,Japanese,ZinacantanTzotzil,0.2,0,False,0.2,1,False
+B,Vietnamese,Yaqui,-0.2,0,False,-0.2,2,False
+B,Vietnamese,ImbaburaQuechua,0.3,1,False,0.3,1,False
+B,Vietnamese,Mapudungun,1.7,0,False,1.7,4,False
+B,Vietnamese,ZinacantanTzotzil,1.2,2,False,1.2,4,False
+B,WhiteHmong,Yaqui,0.6,0,False,0.6,1,False
+B,WhiteHmong,ImbaburaQuechua,0.4,0,False,0.4,4,False
+B,WhiteHmong,Mapudungun,-1.1,0,False,-1.1,0,False
+B,WhiteHmong,ZinacantanTzotzil,0.3,0,False,0.3,0,False
+B,Oroqen,Yaqui,2.8,3,False,2.8,6,False
+B,Oroqen,ImbaburaQuechua,1.7,2,False,1.7,7,False
+B,Oroqen,Mapudungun,-0.4,0,False,-0.4,0,False
+B,Oroqen,ZinacantanTzotzil,2.6,0,False,2.6,0,False
+B,Hawaiian,Yaqui,1.5,0,False,1.5,0,False
+B,Hawaiian,ImbaburaQuechua,0.6,0,False,0.6,0,False
+B,Hawaiian,Mapudungun,4.4,0,False,4.4,9,True
+B,Hawaiian,ZinacantanTzotzil,-0.5,0,False,-0.5,0,False
+B,Hausa,Yaqui,2.1,2,False,2.1,3,False
+B,Hausa,ImbaburaQuechua,2.3,3,False,2.3,3,False
+B,Hausa,Mapudungun,-1.3,0,False,-1.3,0,False
+B,Hausa,ZinacantanTzotzil,2.3,1,False,2.3,9,False
+B,Sakha,Yaqui,-0.5,0,False,-0.5,1,False
+B,Sakha,ImbaburaQuechua,0.7,0,False,0.7,0,False
+B,Sakha,Mapudungun,-0.6,0,False,-0.6,3,False
+B,Sakha,ZinacantanTzotzil,0.0,0,False,0.0,0,False
+B,KildinSaami,Yaqui,3.8,2,False,3.8,2,False
+B,KildinSaami,ImbaburaQuechua,1.6,2,False,1.6,2,False
+B,KildinSaami,Mapudungun,1.6,0,False,1.6,0,False
+B,KildinSaami,ZinacantanTzotzil,1.2,0,False,1.2,2,False
+B,Ket,Yaqui,1.1,0,False,1.1,0,False
+B,Ket,ImbaburaQuechua,-0.5,0,False,-0.5,0,False
+B,Ket,Mapudungun,3.2,4,False,3.2,7,False
+B,Ket,ZinacantanTzotzil,1.2,0,False,1.2,0,False
+B,Bezhta,Yaqui,1.6,1,False,1.6,1,False
+B,Bezhta,ImbaburaQuechua,2.6,0,False,2.6,4,False
+B,Bezhta,Mapudungun,0.6,0,False,0.6,0,False
+B,Bezhta,ZinacantanTzotzil,3.6,0,False,3.6,7,False

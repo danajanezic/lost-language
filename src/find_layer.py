@@ -88,7 +88,7 @@ def load(path):
     for n,c in enumerate(d.meaning): o[c].append(n)
     return d,A,la,o
 ROUNDS=1
-SEED_LOOSE=False   # development switch (dev_seed_loose.py): let the learning step start from the words at chance value .01 or less when the strict list is under ten
+SEED_LOOSE=False   # UNSAFE, kept for the record only (section 204): starting the learning step from the words at chance value .01 or less made it claim 2 of 112 control pairs and lengthened control lists from 4 words to 14. Do not turn on.
 CLAIM_Z=4.; CLAIM_N=7   # a layer is claimed at more than CLAIM_Z deviations and CLAIM_N candidates or more (section 185; before: detected, i.e. more than 5 and above every shuffle, and ten: section 136, kept as claimed_strict)
 def _claim(z,Cd): return bool(z==z and z>CLAIM_Z and len(Cd)>=CLAIM_N)
 ENDS=.6      # cost of an unmatched sound at a word's end, as a share of its cost inside the word (development setting; see dev_ends.py)

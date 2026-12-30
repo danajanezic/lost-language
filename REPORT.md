@@ -4625,6 +4625,24 @@ What the run adds:
 
 **Where the conditional claim stands.** Lists with a large layer of a common source, source withheld, one of up to four other borrowers claiming: Russian 4 of 4 and 7 of 7 (sections 194, 201) and Spanish 6 of 6 (section 200), those three counted after the fact in section 201; Spanish 7 of 7 tested (section 202); and here, with cases by labels, Arabic 3 of 3, English 5 of 5, Russian 5 of 5, Chinese 1 of 4. Five sources, two collections; every source but Chinese without a miss among lists with large layers. No list pair without a common source has been claimed in any of these tests.
 
+## 204. A looser start for the learning step finds the Chinese layer but is unsafe. Goal missed; not offered (`dev_seed_loose.py`, `run_seed_loose.py`)
+
+Section 203 left Chinese at 1 of 4: the copies in Japanese, Vietnamese, Hmong and Oroqen have drifted too far for the general sound table. The learning step (`--more`) exists for this, learning a pair's own correspondences, but it starts from a strict list of ten words, and these pairs give three at most.
+
+**Development.** A switch lets it start from all words with a chance value of .01 or less when the strict list is short. On the twelve ordered pairs among the four lists: Japanese against Vietnamese goes from 4 candidates to 18 and is claimed; Vietnamese against Japanese from 13 to 25; White Hmong against Oroqen from 0 to 7 and is claimed. Three of the four lists found instead of one. In twelve controls nothing was claimed, but their candidate lists grew to as many as seven words, held back only by the deviation, which the switch does not change.
+
+**The safety test.** Controls only, at scale, every pair with `--more`, switch off and on: 60 pairs of the series drawn as in section 185 with a new seed, and the 13 case lists of section 203 other than Seychelles Creole against four lists with large Spanish layers, 52 pairs. (The script's header says 16 lists and 64 pairs; it counted lists that stand in two groups twice. The run and this table have 13 and 52.) Rules committed and pushed first, the push checked (c7ae248); no restart.
+
+| | Switch off | Switch on |
+|---|---|---|
+| pairs claimed, of 112 | 0 | **2** (needed 0): Aymara with an Avar dialect (6.2 deviations, 11 candidates), Hawaiian with Mapudungun (4.4, 9) |
+| longest candidate list | 4 | 14 |
+| pairs with seven candidates or more | 0 | 13 |
+
+**Goal missed.** The risk named in development is real: started from chance pairs, the learning step learns their accidents and finds more of the same, and the candidate list, which is the tool's cleaner mark (section 197), fills with them. Wherever the deviation happens to pass four, as it does by chance in a few pairs per hundred, a layer is claimed between lists that share nothing. The switch is not offered; it stays in the code marked unsafe, so that the runs can be repeated.
+
+So the Chinese result stands as it was in section 203, 1 of 4, and the gain seen in development is not usable. What it shows is only that the words are there to be found by a method that could learn a pair's correspondences safely; this one cannot start without a seed of sure pairs, and reshaped layers do not give it one.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

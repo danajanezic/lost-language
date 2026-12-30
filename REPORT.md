@@ -3145,6 +3145,30 @@ What is on the lists (`results/finnic_ids_candidates.csv`). The lists carry no l
 
 What this changes. The verdict of sections 92 to 131, that this layer cannot be listed, was a verdict on a 313-meaning basic list. Given a word list of ordinary size and a reconstruction of the donor with meanings attached through its descendants, the unchanged tool detects the layer far beyond any doubt and lists it by the hundred, with controls nearly empty. The condition stated in section 97 holds here too: the words listed are those whose source stands on the other list under the same meaning; there were simply too few of them among 313 basic meanings to see. What remains unmeasured is the share of the candidates that are loans, and of the old ones among them, for want of labels on these lists.
 
+## 133. Other old layers on fuller word lists: seven of seven detected, one control too, and most of what is listed is modern. Goal missed (`run_old_layers_ids.py`)
+
+Section 132's design on other old layers of Uralic languages, with living witnesses, rules committed first (aadcedf).
+
+| Kind | Ranked, witness | Deviations | Detected | Candidates |
+|---|---|---|---|---|
+| case | Finnish, Lithuanian | 17.7 | yes | 63 |
+| case | Estonian, Latvian | 47.0 | yes | 134 |
+| case | Erzya Mordvin, Lithuanian | 14.6 | yes | 43 |
+| case | Northern Saami, Proto-Germanic | 17.3 | yes | 70 |
+| case | Udmurt, Ossetic | 19.7 | yes | 56 |
+| case | Komi, Ossetic | 8.4 | yes | 52 |
+| case | Hungarian, Ossetic | 12.6 | yes | 47 |
+| control | Khanty, Lithuanian | 8.1 | **yes** | 2 |
+| control | five others | 0.9 to 4.6 | no | 21 in all |
+
+**Goal missed**: seven of seven cases (needed four), but one of six controls detected (needed none).
+
+Reading the lists (by eye; no labels) explains both halves. What is shared is in the first place modern: *krokodil*, *laguuni*, *bambu*, *armeija* in Finnish and Lithuanian; *okean*, *skulʸptor*, *soldat*, *kolbasa* in Udmurt and Ossetic, both of which took them from Russian. Khanty and Lithuanian share Russian words too (*tarakan*, *lampa*), which is the false alarm: a shared layer is there, only not the one the test was built for. These runs gave no known source, and two languages of the same modern world always share one.
+
+Under the modern words the old layers are there to see. Finnish with Lithuanian lists *kirves* with kir̃vis (axe), *seinä* with síena (wall), *olut* with alùs (beer), *laiva* with laĩvas, *porsas* with par̃šas, *villa* with vìlna, *silta* with tìltas (bridge), *ratas* with rãtas (wheel), *papu* with pupà, textbook Baltic loans. Hungarian with Ossetic lists *híd* with хид (bridge), *méreg* with марг (poison), *ezüst* with æвзист (silver), *kard* with кард (sword), *üveg* with авг (glass), *gazdag* with хъæздыг (rich), *részeg* with расыг (drunk), the Alanic loans of Hungarian.
+
+This also qualifies section 132: its lists mix old Germanic loans with later ones, and here the later, shared-modern part is the larger. The proper run sets the modern sources aside first, which is what the tool's known-source option is for; that is the next section.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

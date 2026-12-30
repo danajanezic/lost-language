@@ -4,7 +4,7 @@ Can a language that left no records be detected from the words other languages b
 
 This project hides the origins of known loanwords and asks statistical methods to find them again from the sounds and meanings of words. No large language model is part of the methods.
 
-**Where it stands (sections 58 to 132 of the report; every figure from a test whose rules were committed before it ran, unless marked).**
+**Where it stands (sections 58 to 133 of the report; every figure from a test whose rules were committed before it ran, unless marked).**
 
 What it does:
 

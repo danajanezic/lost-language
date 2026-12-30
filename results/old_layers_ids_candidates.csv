@@ -1,0 +1,489 @@
+ranked,witness,form,meaning,counterpart,chance_value
+Finnish,Lithuanian,kattila,KETTLE,kãtilas,0.0001120201835406176
+Finnish,Lithuanian,laguuni,LAGOON,lagūnà,0.00011989647044319263
+Finnish,Lithuanian,bambu,BAMBOO,bambùkas,0.00012336348577779432
+Finnish,Lithuanian,poncho,PONCHO,pònčo,0.00013071856950952476
+Finnish,Lithuanian,skor̃pioni,SCORPION,skorpiònas,0.0001726369707431008
+Finnish,Lithuanian,kookospæhkinæ,COCONUT,kòkosas,0.0001728556570376183
+Finnish,Lithuanian,pippur̃i,PEPPER,pipìrai,0.00021153119480976645
+Finnish,Lithuanian,palmu,PALM TREE,pálmė,0.0002485732420194342
+Finnish,Lithuanian,idea,IDEA,idé̇ja,0.00025652314986979174
+Finnish,Lithuanian,papukaiya,PARROT,papūgà,0.0002658243234062718
+Finnish,Lithuanian,luola,CAVE,olà,0.0002901922538997015
+Finnish,Lithuanian,oliiwi,OLIVE,alyvà,0.0003005231531948427
+Finnish,Lithuanian,ar̃meiya,ARMY,ármija,0.00036395858429616457
+Finnish,Lithuanian,linya,LINE,lìnija,0.00036406811522526894
+Finnish,Lithuanian,delfiini,DOLPHIN,delfìnas,0.0004102504563956444
+Finnish,Lithuanian,tapiokasuur̃imot,CASSAVA,tapiokà,0.00042644517151724237
+Finnish,Lithuanian,lamppu,TORCH OR LAMP,lémpa,0.0005153886278872477
+Finnish,Lithuanian,kir̃wes,AXE,kir̃vis,0.0005397450673717552
+Finnish,Lithuanian,seinæ,WALL (OF HOUSE),síena,0.0006685983151849539
+Finnish,Lithuanian,kr̃okotiili,CROCODILE,krokodìlas,0.000674809526511333
+Finnish,Lithuanian,sielu,SOUL,síela,0.0007096412178373424
+Finnish,Lithuanian,sisar̃enpoika,NEPHEW,seseré̇nas,0.0007121205589730728
+Finnish,Lithuanian,olut,BEER,alùs,0.0007574821625327965
+Finnish,Lithuanian,paper̃i,PAPER,põpierius,0.0007733245955763302
+Finnish,Lithuanian,pur̃ye,SAILCLOTH,bùrė,0.0007907163351889013
+Finnish,Lithuanian,tupakka,TOBACCO,tabãkas,0.0007919125970186069
+Finnish,Lithuanian,alttar̃i,ALTAR,altõrius,0.0009183693538620252
+Finnish,Lithuanian,laiwa,SHIP,laĩvas,0.0010229448413117126
+Finnish,Lithuanian,papu,BEAN,pupà,0.0011159211269300418
+Finnish,Lithuanian,sitr̃uskaswi,CITRUS FRUIT,cìtrusai,0.0011263589265907425
+Finnish,Lithuanian,demoni,DEMON,dèmonas,0.001151277762128311
+Finnish,Lithuanian,kumppani,FRIEND,kompaniònas,0.0011589222930906695
+Finnish,Lithuanian,por̃sas,PIG,par̃šas,0.0013540601266606167
+Finnish,Lithuanian,lankku,BOARD,lentà,0.0015298657767292
+Finnish,Lithuanian,r̃epo,FOX,lãpė,0.0016359043116747074
+Finnish,Lithuanian,willa,WOOL,vìlna,0.0016606507614265187
+Finnish,Lithuanian,me,WE,mẽs,0.0019313159792402335
+Finnish,Lithuanian,silta,BRIDGE,tìltas,0.001985559855539054
+Finnish,Lithuanian,r̃atas,WHEEL,rãtas,0.002099048597733244
+Finnish,Lithuanian,par̃i,PAIR,porà,0.002143148883375745
+Finnish,Lithuanian,banaanipuu,BANANA TREE,banãnų mẽdis,0.002186676167906243
+Finnish,Lithuanian,silkki,SILK,šil̃kas,0.0024067048676754688
+Finnish,Lithuanian,oinas,RAM,ãvinas,0.002651013423294879
+Finnish,Lithuanian,aika,TIME,laĩkas,0.002778348956771426
+Finnish,Lithuanian,wako,FURROW,vagà,0.002815114712591882
+Finnish,Lithuanian,sisko,SISTER,sesuõ,0.0028183866555026027
+Finnish,Lithuanian,saar̃i,ISLAND,salà,0.002821412593567718
+Finnish,Lithuanian,piippu,PIPE,pýpkė,0.002909368469209972
+Finnish,Lithuanian,hæmæhækinwer̃kko,SPIDER WEB,vorãtinklis,0.0033289996534418
+Finnish,Lithuanian,tor̃akka,COCKROACH,tarakõnas,0.0033361427009314104
+Finnish,Lithuanian,r̃euna,EDGE,briaunà,0.0033754862128386742
+Finnish,Lithuanian,lapio,SHOVEL,lópeta,0.003455007454614467
+Finnish,Lithuanian,kuusi,SIX,šešì,0.0034991740719849673
+Finnish,Lithuanian,taltta,CHISEL,káltas,0.003733197370802799
+Finnish,Lithuanian,sisar̃,SISTER,sesuõ,0.0037895898973396847
+Finnish,Lithuanian,sisar̃entütær̃,NIECE,seseré̇čia,0.0037920742665207285
+Finnish,Lithuanian,pr̃onssi,BRONZE OR COPPER,brònza,0.004018878946198345
+Finnish,Lithuanian,luuta,BROOM,šlúota,0.004079823840687391
+Finnish,Lithuanian,maa,LAND,žẽmė,0.004343487785705258
+Finnish,Lithuanian,pæiwællinen,DINNER (SUPPER),vakariẽnė,0.0043996271032937795
+Finnish,Lithuanian,palkka,WAGES,algà,0.0044504546028639735
+Finnish,Lithuanian,mitata,MEASURE,matúoti,0.004674388020519005
+Finnish,Lithuanian,nenæliina,RAG,nósinė,0.005020178211906368
+Estonian,Latvian,bambus,BAMBOO,bambuss,8.708479089736265e-06
+Estonian,Latvian,r̃eligioon,RELIGION,reliǧija,1.4741726805933553e-05
+Estonian,Latvian,skor̃pion,SCORPION,skorpions,3.320862255629109e-05
+Estonian,Latvian,ookean,OCEAN,okeāns,3.5216368026169675e-05
+Estonian,Latvian,kr̃okodill,CROCODILE,krokodils,3.6037210486949967e-05
+Estonian,Latvian,alligaator̃,CROCODILE,aligators,3.880729743765965e-05
+Estonian,Latvian,opossum,OPOSSUM,oposums,4.174859792061003e-05
+Estonian,Latvian,laguun,LAGOON,lagūna,4.5743304097456416e-05
+Estonian,Latvian,naba,NAVEL,naba,6.90455066328921e-05
+Estonian,Latvian,lamp,TORCH OR LAMP,lampa,8.199462633751153e-05
+Estonian,Latvian,ling,SLING,linga,0.0001302167729280157
+Estonian,Latvian,kiiwer̃,HELMET,k̩ivere,0.0001334162512415249
+Estonian,Latvian,delfiin,DOLPHIN,delfīns,0.0001460899190053322
+Estonian,Latvian,pr̃ostituut,PROSTITUTE,prostitūta,0.00014857759145148197
+Estonian,Latvian,piip,PIPE,pīpe,0.00015376234472130879
+Estonian,Latvian,ankur̃,ANCHOR,enkurs,0.00015662003011485126
+Estonian,Latvian,papagoi,PARROT,papagailis,0.00018652018838172246
+Estonian,Latvian,skulptor̃,SCULPTOR,skulptors,0.0001950571285262992
+Estonian,Latvian,altar̃,ALTAR,altāris,0.00022061491142910672
+Estonian,Latvian,palm,PALM TREE,palma,0.00026662516167808015
+Estonian,Latvian,pr̃ussakas,COCKROACH,prusaks,0.00027184482054676273
+Estonian,Latvian,pipar̃,PEPPER,pipari,0.0002751759511019358
+Estonian,Latvian,tapiokk,CASSAVA,tapioka,0.00027565317272770784
+Estonian,Latvian,ar̃ter,BLOOD VESSEL,artērija,0.0003234659293430697
+Estonian,Latvian,oliiw,OLIVE,olīve,0.00034119516919473014
+Estonian,Latvian,wagun,CART,vagons,0.0003441685548836171
+Estonian,Latvian,tund,HOUR,stunda,0.00037835066938141093
+Estonian,Latvian,pontšo,PONCHO,pončo,0.00038112134049295143
+Estonian,Latvian,tor̃n,TOWER,tornis,0.00040266980474679137
+Estonian,Latvian,kleit,DRESS,kleita,0.0004070742971800101
+Estonian,Latvian,seen,MUSHROOM,sēne,0.0004648590980848022
+Estonian,Latvian,r̃ibi,RIB,riba,0.00046813473109985626
+Estonian,Latvian,nædal,WEEK,nedēl̩a,0.00047256186142430323
+Estonian,Latvian,liim,GLUE,līme,0.0004929083005920099
+Estonian,Latvian,moskiito,MOSQUITO,moskīts,0.0005115631205714344
+Estonian,Latvian,banaanipuu,BANANA TREE,banāns,0.0005220799756230354
+Estonian,Latvian,wagu,FURROW,vaga,0.0005237342698363179
+Estonian,Latvian,tsitr̃uswili,CITRUS FRUIT,citrusauglis,0.0005680559257547069
+Estonian,Latvian,wəi,OR,vai,0.000595697850935939
+Estonian,Latvian,pann,PAN,panna,0.0006135289774776842
+Estonian,Latvian,kamin,FIREPLACE,kamīns,0.0006269032281663867
+Estonian,Latvian,kəblas,HOE,kaplis,0.0006790845231272602
+Estonian,Latvian,pr̃eester̃,PRIEST,priesteris,0.000691472560820916
+Estonian,Latvian,r̃aamat,BOOK,grāmata,0.0007425138044069302
+Estonian,Latvian,kir̃wes,AXE,cirvis,0.0007763585276886475
+Estonian,Latvian,aer̃utama,ROW,airēt,0.0007928361437342657
+Estonian,Latvian,kes,WHO,kas,0.0007928704584029278
+Estonian,Latvian,sein,WALL (OF HOUSE),siena,0.0008110793380605719
+Estonian,Latvian,yamss,YAM,jamss,0.0008298336320312627
+Estonian,Latvian,tšiili pipar̃,CHILI PEPPER,sarkanie pipari,0.00083664778842929
+Estonian,Latvian,suhkur̃,SUGAR,cukurs,0.0008426930473820482
+Estonian,Latvian,r̃iis,RICE,rīss,0.0008529382519587569
+Estonian,Latvian,neer̃,KIDNEY,niere,0.0008746099159725462
+Estonian,Latvian,bataat,SWEET POTATO,batāte,0.0008800736217094984
+Estonian,Latvian,sir̃p,SICKLE OR SCYTHE,sirpis,0.0009259234117278137
+Estonian,Latvian,kor̃sten,CHIMNEY,skurstenis,0.0009415619684230991
+Estonian,Latvian,tubakas,TOBACCO,tabaka,0.0009509172862106618
+Estonian,Latvian,kaamel,CAMEL,kamielis,0.0009532000828684772
+Estonian,Latvian,kamm,COMB,k̩emme,0.001006740735250089
+Estonian,Latvian,ar̃st,PHYSICIAN,ārsts,0.0010701201521360337
+Estonian,Latvian,tætoweer̃ing,TATTOO,tetovējums,0.0012640648197028703
+Estonian,Latvian,mets,FOREST,mežs,0.0012698661855558013
+Estonian,Latvian,ar̃mee,ARMY,armija,0.0012829769403301938
+Estonian,Latvian,ta,HE OR SHE OR IT,tā,0.0013377878646548824
+Estonian,Latvian,tur̃g,MARKET,tirgus,0.0014279268933837796
+Estonian,Latvian,paber̃,PAPER,papīrs,0.001480254705308992
+Estonian,Latvian,maya,HOUSE,māja,0.0015105374609368782
+Estonian,Latvian,tempel,TEMPLE,templis,0.0015303855390448318
+Estonian,Latvian,ur̃ineer̃ima,PISS,urinēt,0.0016700973645007444
+Estonian,Latvian,laulatus,MARRIAGE OR WEDDING,laulības,0.0016751283588596344
+Estonian,Latvian,kookospæhkel,COCONUT,kokosrieksts,0.0018340135697535453
+Estonian,Latvian,lina,FLAX OR LINEN,lini,0.0018622554865527219
+Estonian,Latvian,maksma,PAY,maksāt,0.0019150894650692418
+Estonian,Latvian,münt,COIN,monēta,0.0020944533465223625
+Estonian,Latvian,ween,BLOOD VESSEL,vēna,0.00209572921813006
+Estonian,Latvian,wəlw,ARCH,velve,0.00220479929619688
+Estonian,Latvian,muul,MULE,mūlis,0.0022469332057676317
+Estonian,Latvian,səyakir̃wes,BATTLE-AXE,kaujas cirvis,0.002267087680492441
+Estonian,Latvian,ass,AXLE,ass,0.0022762655305873514
+Estonian,Latvian,wiigimar̃i,FIG,vīǧe,0.0023170863033792344
+Estonian,Latvian,saar̃,ISLAND,sala,0.0023678424798572184
+Estonian,Latvian,mər̃d,FISH TRAP,murds,0.0024067029189502875
+Estonian,Latvian,mast,MAST,masts,0.002428009289037858
+Estonian,Latvian,supp,SOUP,zupa,0.002430041816267825
+Estonian,Latvian,kangastelyed,LOOM,stelles,0.0024518324989011298
+Estonian,Latvian,flööt,FLUTE,flauta,0.0024846700328240434
+Estonian,Latvian,əlu,BEER,alus,0.002521967569295458
+Estonian,Latvian,üles wətma,PICK UP,uzlasīt,0.0025847808268858463
+Estonian,Latvian,kər̃wits,PUMPKIN,k̩irbis,0.0026341872114624687
+Estonian,Latvian,uba,BEAN,pupa,0.002720504664215806
+Estonian,Latvian,will,WOOL,vilna,0.002750898210048369
+Estonian,Latvian,pulyong,SOUP,buljons,0.0029103889559546348
+Estonian,Latvian,maks,TAX,maksa,0.002955239858601577
+Estonian,Latvian,telk,TENT,telts,0.003047357664774153
+Estonian,Latvian,r̃ing,CIRCLE,rin̩k̩is,0.003170239510243089
+Estonian,Latvian,kool,SCHOOL,skola,0.0033486420135571127
+Estonian,Latvian,tüür̃,RUDDER,stūre,0.0034356794185573802
+Estonian,Latvian,tuba,ROOM,istaba,0.003444757910423202
+Estonian,Latvian,oinas,RAM,auns,0.003452905431731601
+Estonian,Latvian,me,WE,mēs,0.003491683941728718
+Estonian,Latvian,kar̃tul,POTATO,kartupelis,0.003538595471136885
+Estonian,Latvian,siid,SILK,zīds,0.003638536122783309
+Estonian,Latvian,sool,SALT,sāls,0.003742780500667897
+Estonian,Latvian,helmes,BEAD,krelles,0.0038312103893852756
+Estonian,Latvian,aer̃,OAR,airis,0.004084141156261656
+Estonian,Latvian,eesel,DONKEY,ēzelis,0.004277204768065701
+Estonian,Latvian,saabas,BOOT,zābaks,0.004789078927249224
+Estonian,Latvian,püksid,TROUSERS,bikses,0.004882285191603386
+Estonian,Latvian,paar̃,PAIR,pāris,0.004923486133664001
+Estonian,Latvian,taewas,SKY,debess,0.004954655181563683
+Estonian,Latvian,tass,CUP,tase,0.004986034455404131
+Estonian,Latvian,pull,BULL,bullis,0.005004414341659991
+Estonian,Latvian,hai,SHARK,haizivs,0.005153952610020607
+Estonian,Latvian,poiss,BOY,puisis,0.0053256530361189824
+Estonian,Latvian,pisar̃,TEAR (OF EYE),asara,0.00538603721039288
+Estonian,Latvian,wiinamar̃yapəəsas,GRAPEVINE,vīnogulājs,0.005463368811962632
+Estonian,Latvian,haamer̃,HAMMER,āmurs,0.005691786375635832
+Estonian,Latvian,kett,CHAIN,k̩ēde,0.0060026763042243525
+Estonian,Latvian,ləwi,LION,lauva,0.006753375795020444
+Estonian,Latvian,tume,DARK,tumšs,0.006767248683562932
+Estonian,Latvian,tühi,EMPTY,tukšs,0.007160443971572006
+Estonian,Latvian,yah,YES,jā,0.007189103962607635
+Estonian,Latvian,nael,NAIL (TOOL),nagla,0.007453523942597573
+Estonian,Latvian,kr̃aaw,DITCH,grāvis,0.007512046330768407
+Estonian,Latvian,hææl,VOICE,balss,0.0075511742307023955
+Estonian,Latvian,pudelkər̃wits,GOURD,k̩irbis,0.007891131068651025
+Estonian,Latvian,saag,SAW,zāǧis,0.007985045818985737
+Estonian,Latvian,maa,LAND,zeme,0.008350880727664989
+Estonian,Latvian,pur̃i,SAILCLOTH,buras,0.008489260812055477
+Estonian,Latvian,piim,MILK,piens,0.00859497973451162
+Estonian,Latvian,istutama,PLANT (SOMETHING),dēstīt,0.008792022491055596
+Estonian,Latvian,sild,BRIDGE,tilts,0.00897786177915405
+Estonian,Latvian,kübar̃,HEADGEAR,cepure,0.009078390915295165
+Estonian,Latvian,wilt,FELT,filcs,0.009349238498027268
+Erzya Mordvin,Lithuanian,kukur̃uza,MAIZE,kukurũ̄zas,2.7438377873445496e-05
+Erzya Mordvin,Lithuanian,laguna,LAGOON,lagūnà,3.30204066635309e-05
+Erzya Mordvin,Lithuanian,flʸeyta,FLUTE,fleità,5.593522991953481e-05
+Erzya Mordvin,Lithuanian,kr̃okodil,CROCODILE,krokodìlas,5.6263602003503443e-05
+Erzya Mordvin,Lithuanian,skor̃pion,SCORPION,skorpiònas,5.8612883251596415e-05
+Erzya Mordvin,Lithuanian,kinʸiga,BOOK,knygà,5.9090452268373284e-05
+Erzya Mordvin,Lithuanian,pipka,PIPE,pýpkė,6.480764668992389e-05
+Erzya Mordvin,Lithuanian,bambuk,BAMBOO,bambùkas,6.540705786917123e-05
+Erzya Mordvin,Lithuanian,tar̃akan,COCKROACH,tarakõnas,7.151130066218592e-05
+Erzya Mordvin,Lithuanian,popugay,PARROT,papūgà,7.284062614854037e-05
+Erzya Mordvin,Lithuanian,okean,OCEAN,okeãnas,0.00013022096830728191
+Erzya Mordvin,Lithuanian,gr̃ablʸat,RAKE,grėblỹs,0.00019640169040591182
+Erzya Mordvin,Lithuanian,ar̃miya,ARMY,ármija,0.00020486412973919066
+Erzya Mordvin,Lithuanian,kanoe,CANOE,kanojà,0.00022082460794237146
+Erzya Mordvin,Lithuanian,r̃osa,DEW,rasà,0.0002219486830401518
+Erzya Mordvin,Lithuanian,delʸfin,DOLPHIN,delfìnas,0.000290375678476229
+Erzya Mordvin,Lithuanian,skulʸptor̃,SCULPTOR,skùlptorius,0.00030133544239330234
+Erzya Mordvin,Lithuanian,palʸma,PALM TREE,pálmė,0.00037980001933246577
+Erzya Mordvin,Lithuanian,c̷itr̃us,CITRUS FRUIT,cìtrusai,0.0004003782872441519
+Erzya Mordvin,Lithuanian,ton,THOU,tù,0.00043387506732361913
+Erzya Mordvin,Lithuanian,tabak,TOBACCO,tabãkas,0.00053295074258497
+Erzya Mordvin,Lithuanian,lampa,TORCH OR LAMP,lémpa,0.0005369220371227446
+Erzya Mordvin,Lithuanian,vinogr̃ad,GRAPE,výnuogė,0.0005920268912181781
+Erzya Mordvin,Lithuanian,r̃if,REEF,rìfas,0.0006336626574772186
+Erzya Mordvin,Lithuanian,kokos,COCONUT,kòkosas,0.0008111282512791584
+Erzya Mordvin,Lithuanian,medʸ,HONEY,medùs,0.0011265903462058802
+Erzya Mordvin,Lithuanian,peyelʸ,KNIFE (FOR EATING),peĩlis,0.0012079664920705557
+Erzya Mordvin,Lithuanian,peyelʸ,KNIFE,peĩlis,0.0012079664920705557
+Erzya Mordvin,Lithuanian,nulʸ,NOTHING OR ZERO,nùlis,0.001357629057552323
+Erzya Mordvin,Lithuanian,buk,BEECH,bùkas,0.0014736893361412262
+Erzya Mordvin,Lithuanian,stolʸ,TABLE,stãlas,0.0016142231010026764
+Erzya Mordvin,Lithuanian,altar̃ʸ,ALTAR,altõrius,0.002549410406534891
+Erzya Mordvin,Lithuanian,bananonʸ čuvto,BANANA TREE,banãnų mẽdis,0.002549443285614572
+Erzya Mordvin,Lithuanian,stʸena,WALL (OF HOUSE),síena,0.002767822742030357
+Erzya Mordvin,Lithuanian,kotʸol,KETTLE,kãtilas,0.00302829817316963
+Erzya Mordvin,Lithuanian,bobka,BEAN,pupà,0.0030770344519177595
+Erzya Mordvin,Lithuanian,obezʸgan,MONKEY,beždžiõnė,0.00309208054634591
+Erzya Mordvin,Lithuanian,medʸ,MEAD,midùs,0.0031559849396247674
+Erzya Mordvin,Lithuanian,vina,WINE,vỹnas,0.0033117727825745513
+Erzya Mordvin,Lithuanian,bota,BOOT,bãtas,0.0035815185213399214
+Erzya Mordvin,Lithuanian,puzɨr̃ʸ,BLISTER,pūslẽ̇,0.0037639094689303487
+Erzya Mordvin,Lithuanian,ur̃o,AWL,ýla,0.003796957234574183
+Erzya Mordvin,Lithuanian,sʸemiya,FAMILY,šeimýna,0.004037990715874629
+Northern Saami,Proto-Germanic,skalǰu,SHELL,skaljō,0.0003047733253647156
+Northern Saami,Proto-Germanic,daigi,DOUGH,daigaz,0.00035495994683509835
+Northern Saami,Proto-Germanic,nɑmmɑ,NAME,namô,0.00036718992156126173
+Northern Saami,Proto-Germanic,saibu,SOAP,saipō,0.0005103846160098291
+Northern Saami,Proto-Germanic,aŋkor̃,ANCHOR,ankurô,0.0005199962788166035
+Northern Saami,Proto-Germanic,teɑlta,TENT,telda,0.0005284725459361317
+Northern Saami,Proto-Germanic,duvva,DOVE,dūbō,0.0006222283933060568
+Northern Saami,Proto-Germanic,airu,OAR,airō,0.0007018574513947273
+Northern Saami,Proto-Germanic,liɲa,LINE,līna,0.0007728451614671394
+Northern Saami,Proto-Germanic,salti,SALT,salta,0.0008223473226324218
+Northern Saami,Proto-Germanic,diŋgɑ,THING,θinga,0.00087935797540728
+Northern Saami,Proto-Germanic,salttis,SALTY,saltaz,0.0009183969511973311
+Northern Saami,Proto-Germanic,silbɑ,SILVER,silubra,0.000954214828342459
+Northern Saami,Proto-Germanic,haigir̃,HERON,hraigrô,0.0009852613190727277
+Northern Saami,Proto-Germanic,mannu,MOON,manō,0.0010517211678480187
+Northern Saami,Proto-Germanic,nallu,NEEDLE (FOR SEWING),nēθlō,0.0011005479190460132
+Northern Saami,Proto-Germanic,ahppɑ,MONKEY,apô,0.001149547291600217
+Northern Saami,Proto-Germanic,suvr̃r̃is,SOUR,sūraz,0.0011517037450058387
+Northern Saami,Proto-Germanic,r̃assi,GRASS,grasa,0.0013252056901357223
+Northern Saami,Proto-Germanic,stuor̃ɑt,BIG,stōraz,0.0014233968602966884
+Northern Saami,Proto-Germanic,fahttɑ,DISH,fata,0.0014276623174213077
+Northern Saami,Proto-Germanic,vuollegɑš,LOW,lēgaz,0.0015249200827288645
+Northern Saami,Proto-Germanic,havvɑr̃,OAT,habrô,0.0015373679323673617
+Northern Saami,Proto-Germanic,lase,GLASS,glasa,0.0016283811375312762
+Northern Saami,Proto-Germanic,r̃issi,RICE,hrīsa,0.0017162946655271405
+Northern Saami,Proto-Germanic,stuollu,CHAIR,stōlaz,0.0017593198742507088
+Northern Saami,Proto-Germanic,banno,PAN,pannō,0.0019538742732866377
+Northern Saami,Proto-Germanic,golli,GOLD,gulθa,0.0020102905594927556
+Northern Saami,Proto-Germanic,guossi,GUEST,gastiz,0.002123231498568301
+Northern Saami,Proto-Germanic,fastudit,ABSTAIN FROM FOOD,fastuz,0.0021697498821400263
+Northern Saami,Proto-Germanic,ullu,WOOL,wullō,0.002208815129002839
+Northern Saami,Proto-Germanic,duopmu,JUDGMENT,dōmaz,0.0024982741066994496
+Northern Saami,Proto-Germanic,galbi,CALF,kalbaz,0.0025904904085387592
+Northern Saami,Proto-Germanic,skuvlɑ,SCHOOL,skulō,0.0028020697675047446
+Northern Saami,Proto-Germanic,gonɑgɑs,KING,kuningaz,0.0032965817048672408
+Northern Saami,Proto-Germanic,r̃ikkis,RICH,rīkijaz,0.003514857622231693
+Northern Saami,Proto-Germanic,r̃ogɑš,RYE,rugiz,0.0035644021766544354
+Northern Saami,Proto-Germanic,aksil,AXLE,ahslō,0.003652386928760021
+Northern Saami,Proto-Germanic,biipu,PIPE,pīpana,0.0038395659522806325
+Northern Saami,Proto-Germanic,hammɑn,PORT,habanō,0.003930176270958263
+Northern Saami,Proto-Germanic,fuor̃r̃a,PROSTITUTE,hōrō,0.004043990920280627
+Northern Saami,Proto-Germanic,akšu,AXE,akwisī,0.004294550348095005
+Northern Saami,Proto-Germanic,beɑvdi,TABLE,burda,0.0043339034448947045
+Northern Saami,Proto-Germanic,dɑt,HE OR SHE OR IT,θat,0.004426257934665556
+Northern Saami,Proto-Germanic,gaic̷ɑ,GOAT,gaits,0.004545990677049638
+Northern Saami,Proto-Germanic,bohkka,MALE GOAT,bukkaz,0.004705959696578832
+Northern Saami,Proto-Germanic,gohppu,CUP,kuppaz,0.00510241992016891
+Northern Saami,Proto-Germanic,maŋgɑ,MANY,managaz,0.005151113040092303
+Northern Saami,Proto-Germanic,divr̃r̃ɑs,EXPENSIVE,diurijaz,0.005463375012250471
+Northern Saami,Proto-Germanic,sɑha,SAW,sagō,0.005657498383147552
+Northern Saami,Proto-Germanic,niibi,KNIFE (FOR EATING),knībaz,0.0056962195806598
+Northern Saami,Proto-Germanic,niibi,KNIFE,knībaz,0.0056962195806598
+Northern Saami,Proto-Germanic,dulppɑs,BLUNT,dulaz,0.0060303753775002855
+Northern Saami,Proto-Germanic,mannu,MONTH,mēnōθs,0.006038995448756301
+Northern Saami,Proto-Germanic,šleɑŋgu,SLING,slingwana,0.006108099887715546
+Northern Saami,Proto-Germanic,vuosttɑs,FIRST,furistaz,0.006551919365412218
+Northern Saami,Proto-Germanic,ɑr̃vedavgi,RAINBOW,regnabugô,0.006607520960381308
+Northern Saami,Proto-Germanic,ar̃pɑ,SCAR,arwaz,0.00682166259492023
+Northern Saami,Proto-Germanic,vuoksa,OX,uhsô,0.007630729721403107
+Northern Saami,Proto-Germanic,eɑikɑ,OAK,aiks,0.007859255823595257
+Northern Saami,Proto-Germanic,r̃oɑkkɑs,ROUGH,rūhaz,0.007872199962157711
+Northern Saami,Proto-Germanic,vuosta,CHEESE,justaz,0.008007232117907437
+Northern Saami,Proto-Germanic,bur̃r̃u,BULL,bulô,0.008097193187954765
+Northern Saami,Proto-Germanic,r̃uonɑs,UNRIPE,grōniz,0.008144951482260132
+Northern Saami,Proto-Germanic,r̃uonɑs,GREEN,grōniz,0.008144951482260132
+Northern Saami,Proto-Germanic,lappis,LAMB,lambaz,0.008196420077496658
+Northern Saami,Proto-Germanic,diibmu,HOUR,tīmô,0.00920961167818346
+Northern Saami,Proto-Germanic,viiddis,WIDE,wīdaz,0.009342970757065472
+Northern Saami,Proto-Germanic,mielki,MILK,melkana,0.009410751187069799
+Northern Saami,Proto-Germanic,liibmɑ,GLUE,līmaz,0.009499184702949748
+Udmurt,Ossetic,tatuir̃ovka,TATTOO,татуировкæ,1.3490464670917746e-06
+Udmurt,Ossetic,okean,OCEAN,океан,8.086515728256138e-06
+Udmurt,Ossetic,skulʸptor̃,SCULPTOR,скульптор,1.4141144921264726e-05
+Udmurt,Ossetic,kr̃okodʸil,CROCODILE,крокодил,2.5929246276756857e-05
+Udmurt,Ossetic,yubka,SKIRT,юбкæ,3.29958759064386e-05
+Udmurt,Ossetic,flʸeyta,FLUTE,флейтæ,6.100803814612643e-05
+Udmurt,Ossetic,r̃if,REEF,риф,7.405412223304708e-05
+Udmurt,Ossetic,tr̃uba,BRASS INSTRUMENT (HORN OR TRUMPET),труба,8.870754040868345e-05
+Udmurt,Ossetic,moskit,MOSQUITO,москит,9.756030873542265e-05
+Udmurt,Ossetic,nolʸ,NOTHING OR ZERO,нуль,9.92182906909278e-05
+Udmurt,Ossetic,bambuk,BAMBOO,бамбук,0.00010223002287745864
+Udmurt,Ossetic,blʸuda,SAUCER,блуда,0.00010411272003907346
+Udmurt,Ossetic,soldat,SOLDIER,салдат,0.00012479241000618035
+Udmurt,Ossetic,vilka,FORK,вилкæ,0.00013613232563081112
+Udmurt,Ossetic,skor̃pion,SCORPION,скорпион,0.00015912383500749083
+Udmurt,Ossetic,tuflʸi,SHOE,туфлитæ,0.00016839471139806772
+Udmurt,Ossetic,gor̃šok,COOKING POT,горшок,0.00016858603987823795
+Udmurt,Ossetic,lampa,TORCH OR LAMP,лампæ,0.0002045334867236681
+Udmurt,Ossetic,škola,SCHOOL,скъола,0.00020571088841137009
+Udmurt,Ossetic,laguna,LAGOON,лагунæ,0.00023052827944869403
+Udmurt,Ossetic,bar̃aban,DRUM,барабан,0.0002424591861470704
+Udmurt,Ossetic,altar̃ʸ,ALTAR,алтарь,0.000300939883194018
+Udmurt,Ossetic,akula,SHARK,акулæ,0.00030265232068160675
+Udmurt,Ossetic,dunʸnʸe,WORLD,дуне,0.00031536002413234954
+Udmurt,Ossetic,das,TEN,дæс,0.0003171802181690664
+Udmurt,Ossetic,saxar̃,SUGAR,сæкæр,0.0003322285532826319
+Udmurt,Ossetic,palʸma,PALM TREE,пальмæ,0.0003500022628171173
+Udmurt,Ossetic,magazʸin,STORE,магазин,0.0004019303358252513
+Udmurt,Ossetic,ar̃miya,ARMY,армии,0.0004042252840731342
+Udmurt,Ossetic,bazar̃,MARKET,базар,0.0004051509633284933
+Udmurt,Ossetic,nalog,TAX,налог,0.0004301552658694252
+Udmurt,Ossetic,vualʸ,VEIL,вуаль,0.000560796488896953
+Udmurt,Ossetic,tamak,TOBACCO,тамако,0.0005699939922393371
+Udmurt,Ossetic,r̃uc̷ʸka,PEN,ручкæ,0.0005803957502116264
+Udmurt,Ossetic,šlʸapa,HEADGEAR,шляпæ,0.0007679039430816825
+Udmurt,Ossetic,kor̃olʸ,KING,къарол,0.0009355093697982486
+Udmurt,Ossetic,uksʸo,MONEY,æхца,0.0010197983427658874
+Udmurt,Ossetic,kit,WHALE,кит,0.0011847694569073752
+Udmurt,Ossetic,banan pu,BANANA TREE,банан бæлас,0.0012190172169713742
+Udmurt,Ossetic,nʸim,NAME,ном,0.0012944005399631031
+Udmurt,Ossetic,pušnʸer̃,NETTLE,пысыра,0.001491666248269241
+Udmurt,Ossetic,veyer̃,FAN (OBJECT),веер,0.0016056882049265697
+Udmurt,Ossetic,kolbasa,SAUSAGE,къалбас,0.0016133727195619674
+Udmurt,Ossetic,mac̷ʸta,MAST,мачтæ,0.0016613021928055804
+Udmurt,Ossetic,kar̃toška,POTATO,картоф,0.001909004684745197
+Udmurt,Ossetic,kur̃ɩnɩ,ASK (REQUEST),курын,0.0019506994491880203
+Udmurt,Ossetic,mazʸ,OINTMENT,маз,0.001955231246854816
+Udmurt,Ossetic,kor̃olʸeva,QUEEN,къаролы ус,0.0021715908594300837
+Udmurt,Ossetic,noku,NEVER,никуы,0.002293734812943371
+Udmurt,Ossetic,adǰʸisʸ,WITNESS,æвдисæн,0.0025102156334628756
+Udmurt,Ossetic,pɩd,FOOT,фад,0.002682981036014942
+Udmurt,Ossetic,sʸiyon,BAIT,сайæн,0.0028106347368256346
+Udmurt,Ossetic,plašʸ,CLOAK,пæлæз,0.0030240157979581905
+Udmurt,Ossetic,ar̃ka,ARCH,аркæ,0.0034266436416271473
+Udmurt,Ossetic,mugor̃,BODY,буар,0.0035709801340453318
+Udmurt,Ossetic,knʸiga,BOOK,чиныг,0.005329272390316553
+Komi,Ossetic,okean,OCEAN,океан,8.086515728256138e-06
+Komi,Ossetic,kvadr̃at,SQUARE,квадрат,9.377575731606136e-06
+Komi,Ossetic,kr̃okodil,CROCODILE,крокодил,2.5929246276756857e-05
+Komi,Ossetic,yubka,SKIRT,юбкæ,3.29958759064386e-05
+Komi,Ossetic,fleyta,FLUTE,флейтæ,6.100803814612643e-05
+Komi,Ossetic,tatuir̃uytöm pas,TATTOO,татуировкæ,6.885353605934341e-05
+Komi,Ossetic,bulavka,PIN,булавкæ,7.35900147948998e-05
+Komi,Ossetic,nulʸ,NOTHING OR ZERO,нуль,7.363057019815766e-05
+Komi,Ossetic,bambuk,BAMBOO,бамбук,0.00010223002287745864
+Komi,Ossetic,kr̃olik,RABBIT,кролик,0.00011159323341836114
+Komi,Ossetic,kokosövöy ör̃ek,COCONUT,кокос-бæлас,0.00011313596208761822
+Komi,Ossetic,skor̃pion,SCORPION,скорпион,0.00015912383500749083
+Komi,Ossetic,kley,GLUE,клей,0.00016924740508994507
+Komi,Ossetic,saldat,SOLDIER,салдат,0.00017926539185220136
+Komi,Ossetic,lampa,TORCH OR LAMP,лампæ,0.0002045334867236681
+Komi,Ossetic,bar̃aban,DRUM,барабан,0.0002424591861470704
+Komi,Ossetic,vilki,FORK,вилкæ,0.00025071269860188483
+Komi,Ossetic,akula,SHARK,акулæ,0.00030265232068160675
+Komi,Ossetic,das,TEN,дæс,0.0003171802181690664
+Komi,Ossetic,blyud,SAUCER,блуди,0.0003277371391746664
+Komi,Ossetic,palʸma,PALM TREE,пальмæ,0.0003500022628171173
+Komi,Ossetic,ar̃miya,ARMY,армии,0.0004042252840731342
+Komi,Ossetic,völtar̃,ALTAR,алтарь,0.00040442525761708037
+Komi,Ossetic,bazar̃,MARKET,базар,0.0004051509633284933
+Komi,Ossetic,kuxnya,COOKHOUSE,къухына,0.000407945659334108
+Komi,Ossetic,sakar̃,SUGAR,сæкæр,0.0005132633353813754
+Komi,Ossetic,šlyapa,HEADGEAR,шляпæ,0.0005511590688541679
+Komi,Ossetic,vualʸ,VEIL,вуаль,0.000560796488896953
+Komi,Ossetic,suböta,SATURDAY,сабат,0.000591426610333845
+Komi,Ossetic,kar̃tupelʸ,POTATO,картоф,0.0005930712417804296
+Komi,Ossetic,kor̃olʸ,KING,къарол,0.0009355093697982486
+Komi,Ossetic,kit,WHALE,кит,0.0011847694569073752
+Komi,Ossetic,banan pu,BANANA TREE,банан бæлас,0.0012190172169713742
+Komi,Ossetic,zep,POCKET,дзыпп,0.0012865197842057974
+Komi,Ossetic,nim,NAME,ном,0.0012944005399631031
+Komi,Ossetic,gölös,VOICE,хъæлæс,0.0014949421685624964
+Komi,Ossetic,kodɩr̃,WHEN,кæд,0.001504482153653619
+Komi,Ossetic,mačta,MAST,мачтæ,0.0016613021928055804
+Komi,Ossetic,kalbas,SAUSAGE,къалбас,0.0018715230789904114
+Komi,Ossetic,pač,STOVE,пец,0.0020448406503181804
+Komi,Ossetic,čužöm,FACE,цæсгом,0.0021439880420465185
+Komi,Ossetic,kor̃oleva,QUEEN,къаролы ус,0.0021715908594300837
+Komi,Ossetic,r̃ödvuž kotɩr̃,CLAN,адæмы хатт,0.0024760628203632784
+Komi,Ossetic,sotčɩnɩ,BURNING,судзын,0.002801196169893938
+Komi,Ossetic,plašʸ,CLOAK,пæлæз,0.0030240157979581905
+Komi,Ossetic,kamin,FIREPLACE,камин,0.0033902763771399558
+Komi,Ossetic,tabak,TOBACCO,тамако,0.003536534815077097
+Komi,Ossetic,petšör̃,NETTLE,пысыра,0.003643153510170971
+Komi,Ossetic,kok,LEG,къах,0.0041747561332134975
+Komi,Ossetic,kor̃nɩ,ASK (REQUEST),курын,0.004445948193482985
+Komi,Ossetic,vodz,EARLY,раджы,0.0052407094972702906
+Komi,Ossetic,kniga,BOOK,чиныг,0.005329272390316553
+Hungarian,Ossetic,krokodil,CROCODILE,крокодил,2.5929246276756857e-05
+Hungarian,Ossetic,kontinens,MAINLAND,континент,3.9600836505226944e-05
+Hungarian,Ossetic,iskola,SCHOOL,скъола,7.090899717920873e-05
+Hungarian,Ossetic,skorpió,SCORPION,скорпион,8.111767319640695e-05
+Hungarian,Ossetic,nulla,NOTHING OR ZERO,нуль,0.00010012620889288115
+Hungarian,Ossetic,óceán,OCEAN,океан,0.00010183131338070694
+Hungarian,Ossetic,moszkitó,MOSQUITO,москит,0.00014205508171127867
+Hungarian,Ossetic,lámpa,TORCH OR LAMP,лампæ,0.0002045334867236681
+Hungarian,Ossetic,oltár,ALTAR,алтарь,0.00021677481864035286
+Hungarian,Ossetic,lagúna,LAGOON,лагунæ,0.00023052827944869403
+Hungarian,Ossetic,véna,BLOOD VESSEL,венæ,0.0003399315700171046
+Hungarian,Ossetic,pálma,PALM TREE,пальмæ,0.0003500022628171173
+Hungarian,Ossetic,szappan,SOAP,сапон,0.00040507961278568594
+Hungarian,Ossetic,bambusz,BAMBOO,бамбук,0.0004284119575536094
+Hungarian,Ossetic,szombat,SATURDAY,сабат,0.0005499974010318986
+Hungarian,Ossetic,vásár,MARKET,базар,0.0006678536356610199
+Hungarian,Ossetic,híd,BRIDGE,хид,0.0008955818712873542
+Hungarian,Ossetic,nemez,FELT,нымæт,0.0010964806721536213
+Hungarian,Ossetic,név,NAME,ном,0.0013261193092681811
+Hungarian,Ossetic,bronz,BRONZE OR COPPER,бронзæ,0.0014178185888715777
+Hungarian,Ossetic,kolbász,SAUSAGE,къалбас,0.0014462787598892302
+Hungarian,Ossetic,méreg,POISON,марг,0.0014794034899053843
+Hungarian,Ossetic,fáradt,TIRED,фæллад,0.0014987826997986398
+Hungarian,Ossetic,teve,CAMEL,теуа,0.0015268048797326683
+Hungarian,Ossetic,cukor,SUGAR,сæкæр,0.0016590226187678248
+Hungarian,Ossetic,szőrme,FUR,царм,0.0018162303741755537
+Hungarian,Ossetic,ezüst,SILVER,æвзист,0.0018251968409889185
+Hungarian,Ossetic,részeg,DRUNK,расыг,0.001828546908580475
+Hungarian,Ossetic,kard,SWORD,кард,0.0018747081338974514
+Hungarian,Ossetic,asztal,TABLE,стъол,0.0022665578842875345
+Hungarian,Ossetic,bors,PEPPER,бырц,0.0023453387890245425
+Hungarian,Ossetic,zseb,POCKET,дзыпп,0.002375457338850029
+Hungarian,Ossetic,cukornád,SUGAR CANE,сæкæрын хъæз,0.0023922668615877773
+Hungarian,Ossetic,kapa,HOE,къæпи,0.00239936067027835
+Hungarian,Ossetic,mayom,MONKEY,маймули,0.002403624147614525
+Hungarian,Ossetic,kókuszdió,COCONUT,кокос-æнгуз,0.002627743012840078
+Hungarian,Ossetic,méz,HONEY,мыд,0.0026661920770413294
+Hungarian,Ossetic,kék,BLUE,цъæх,0.00279292736609027
+Hungarian,Ossetic,villa,FORK,вилкæ,0.002944007871654719
+Hungarian,Ossetic,sátor,TENT,цатыр,0.0038854732684439064
+Hungarian,Ossetic,üveg,GLASS,авг,0.003933697491219967
+Hungarian,Ossetic,nem,NO,нæ,0.004048021050588657
+Hungarian,Ossetic,gazdag,RICH,хъæздыг,0.004125070393778407
+Hungarian,Ossetic,király,KING,къарол,0.004238638700781006
+Hungarian,Ossetic,leves,SOUP,бас,0.0042530367989994655
+Hungarian,Ossetic,ár,PRICE,аргъ,0.00429203809971479
+Hungarian,Ossetic,tetoválás,TATTOO,татуировкæ,0.005151099306820006
+Nenets,Lithuanian,kniga,BOOK,knygà,1.0256062765945373e-05
+Nenets,Ossetic,nʸumʔ,NAME,ном,0.00017526223225705628
+Nenets,Ossetic,saxar̃ʔʔ,SUGAR,сæкæр,0.0003584821588135112
+Nenets,Ossetic,pʸečka,STOVE,пец,0.0007334423308510418
+Selkup,Lithuanian,ar̃miya,ARMY,ármija,0.00020486412973919066
+Selkup,Lithuanian,lampa,TORCH OR LAMP,lémpa,0.0005369220371227446
+Selkup,Lithuanian,ni,NO,nè,0.0006244662341274854
+Selkup,Ossetic,yupka,SKIRT,юбкæ,1.708780229525697e-05
+Selkup,Ossetic,nolʸ,NOTHING OR ZERO,нуль,9.92182906909278e-05
+Selkup,Ossetic,kar̃tofelʸ,POTATO,картоф,0.00011250578254251575
+Selkup,Ossetic,soldat,SOLDIER,салдат,0.00012479241000618035
+Selkup,Ossetic,lampa,TORCH OR LAMP,лампæ,0.0002045334867236681
+Selkup,Ossetic,škola,SCHOOL,скъола,0.00020571088841137009
+Selkup,Ossetic,ar̃miya,ARMY,армии,0.0004042252840731342
+Selkup,Ossetic,nɩm,NAME,ном,0.0005836357212163357
+Selkup,Ossetic,šʸæk,SALT,цæхх,0.0013518458740460204
+Selkup,Ossetic,sɔkɨr̃,SUGAR,сæкæр,0.001438581832168162
+Selkup,Ossetic,taḳɨtɨmpɨḳo,HINDER OR PREVENT,къуылымпы кæнын,0.00197116861187685
+Khanty,Lithuanian,tar̃akan,COCKROACH,tarakõnas,7.151130066218592e-05
+Khanty,Lithuanian,lampa,TORCH OR LAMP,lémpa,0.0005369220371227446
+Mansi,Lithuanian,tar̃akan,COCKROACH,tarakõnas,7.151130066218592e-05
+Mansi,Lithuanian,lampa,TORCH OR LAMP,lémpa,0.0005369220371227446
+Mansi,Lithuanian,sampatta,CORNER,kam̃pas,0.0008329522273351486

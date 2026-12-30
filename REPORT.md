@@ -2065,7 +2065,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #64 | Fresh reruns reproduce sections 77 to 111; section 91's 69.9% is 74.9% for Spanish-led pairs and 56.9% for the rest; the 86% label rate left out two pairs and does not show a common donor; section 111's 90.6% is a subset of the candidates and section 110 is not comparable | Section 117: every shared word filed under its own donor on all 79 pairs (Spanish 75%, Arabic 66%, Russian 63%, Chinese 12%; 66.5% of candidates tied to a true partner); section 111's heading and text corrected; README carries the by-donor figures | A donor dictionary for the Hungarian case assembled independently of the known loans: none at hand |
 
-| #70 | Sections 112 to 125 reproduce; with `--more` the tool exported the first chance value and partner while ranking by the stronger of two; internal shuffles do not refit the seeded table; several readings need narrowing (Chinese figures rest on one pair; control totals hide losses and additions; Malagasy denominators differ) | Section 128: both scores, both partners, the winning pass and the ranking statistic exported, with a self-test that they reproduce the list; end-to-end refits under permutation (16% of runs give a short list; the seeding never starts under permutation); the narrowed readings stated | (A planted layer in shuffled data: section 129, met: 155 chance candidates seeded against 178 plain.) Leave-one-meaning-out for the family-level statistic; fresh positive pairs for the recurring pieces; a transition table for the Malagasy words |
+| #70 | Sections 112 to 125 reproduce; with `--more` the tool exported the first chance value and partner while ranking by the stronger of two; internal shuffles do not refit the seeded table; several readings need narrowing (Chinese figures rest on one pair; control totals hide losses and additions; Malagasy denominators differ) | Section 128: both scores, both partners, the winning pass and the ranking statistic exported, with a self-test that they reproduce the list; end-to-end refits under permutation (16% of runs give a short list; the seeding never starts under permutation); the narrowed readings stated | (A planted layer in shuffled data: section 129, met: 155 chance candidates seeded against 178 plain.) (Leave-one-meaning-out and the Malagasy transition table: section 130; the Malagasy repair is withdrawn.) Fresh positive pairs for the recurring pieces |
 
 Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #65, is answered by pull request #66 (merged).
 
@@ -2994,7 +2994,7 @@ Section 97 left Malagasy with French under its bar (22 of 46, 48 percent) with F
 
 **Goal missed** on the second check; the first is met and so is the third (every pair at 50 percent or more, Malagasy now among them). The words found although their recorded source is not on the list come mostly from Romanian (44) and Seychelles Creole (11): a Romance language and a French-based creole, whose inherited words fit French without being the loan the database records. The tool's instructions exclude related languages for that reason, and these two should not have been in the rule that chose the pairs (it took every borrower of French). Read after the run, and so not a check: without them the second figure is 17 of 113 (15 percent).
 
-What stands: pronouncing the witness repairs the Malagasy pair as it repaired the English ones, so three of the four pairs that failed in section 97 failed on spelling. Ket with Russian is the one left unexamined.
+What stands: pronouncing the witness repairs the Malagasy pair as it repaired the English ones, so three of the four pairs that failed in section 97 failed on spelling. Ket with Russian is the one left unexamined. *(Withdrawn in section 130: word by word the gain is five words against three lost, and the percentage rose mostly because nine words left the denominator.)*
 
 ## 125. The last pair under the bar in section 97, Ket with Russian: one sound written another way (`dev_ket_more.py`)
 
@@ -3007,7 +3007,7 @@ A development look, no goal set. Of the 31 Ket words missed although their Russi
 
 Written as the *l* it answers to, the pair is over section 97's bar of 50 percent. Self-seeding recovers only a little of this by itself (23 to 27): the words it learns from are the ones without the sound.
 
-With this, each of the four pairs that failed in section 97 is traced to how one side was written, not to the method: English and French in historical spelling (sections 99 and 124, by test) and Ket's lateral (here, by a look). The scorer's sound classes are left as they are, since changing them would move every earlier figure; the advice goes into the tool's notes: give both lists in the same kind of transcription, and write a lateral as *l* whatever its friction.
+With this, each of the four pairs that failed in section 97 is traced to how one side was written, not to the method: English and French in historical spelling (sections 99 and 124, by test) and Ket's lateral (here, by a look). *(Corrected in section 130: the two English pairs by test, Ket by a look; the Malagasy pair is not shown to be repaired.)* The scorer's sound classes are left as they are, since changing them would move every earlier figure; the advice goes into the tool's notes: give both lists in the same kind of transcription, and write a lateral as *l* whatever its friction.
 
 ## 126. Soft seeding: it repairs the hard pairs and costs too much on the easy ones. Goal missed (`find_layer_soft.py`, `run_candidates6.py`)
 
@@ -3079,6 +3079,32 @@ Section 128 left one question open: under plain permutation the seeding never st
 **Goal met.** With a table learned from a real layer in the data, chance words are listed no more often than without it, a little less in fact, and they stay under the tenth the cut is built to allow. The better of two scores is calibrated in the case that matters, a pair where seeding has something to learn. (The planted changes were made on written forms and are few; a layer with heavier regular change was not tried.)
 
 This closes the first open item of review issue #70 in the ledger.
+
+## 130. Two more items of review issue #70: the family-level statistic with each meaning left out, and the Malagasy words one by one (`describe_family_loo.py`)
+
+Descriptions, no goal set.
+
+**Family-level detection (section 116), unrounded, with each well-fitting meaning left out in turn and the shuffles redone.**
+
+| Case | Real | Shuffled mean, sd | Deviations | Lowest when one meaning is left out | Still detected in |
+|---|---|---|---|---|---|
+| P1 Finnic with Lithuanian, Latvian | 4 | 0.60, 0.940 | 3.616 | 3.261 | 1 of 4 |
+| P2 Saami with Proto-Germanic, Gothic | 10 | 0.65, 0.745 | 12.548 | 7.837 | **10 of 10** |
+| P3 Volga and Permic with four Indo-Iranian lists | 5 | 0.45, 0.686 | 6.629 | 4.775 | 4 of 5 |
+| Control: Volga and Permic with Aymara, Thai (the false alarm) | 2 | 0.15, 0.366 | 5.050 | 0.824 | **0 of 2** |
+| Control: Samoyedic with Proto-Germanic, Gothic | 3 | 0.50, 0.827 | 3.022 | 1.706 | 0 of 3 |
+| Other four controls | 0 to 2 | | −0.4 to 2.2 | | none |
+
+The false alarm of section 116 falls to 0.8 deviations when either of its two meanings is removed; the Saami case stays above 7.8 whichever is removed; P3 drops under the bar once in five. A rule "detected only if still detected with any one meaning left out" would have given one case of three and no control. That rule is stated here after seeing these figures, so it is a proposal for a later test, not a result.
+
+**Malagasy with French, word by word (sections 97 and 124).** The two percentages there, 22 of 46 spelled and 23 of 37 pronounced, have different denominators. The same 46 words:
+
+| Spelled (section 97) | Pronounced: source on list, found | Source on list, missed | Source no longer on list |
+|---|---|---|---|
+| Source on list, found (22) | 18 | 3 | 1 |
+| Source on list, missed (24) | 5 | 11 | 8 |
+
+Pronouncing French gained five words and lost three among those whose source stays on the list; nine words left the "source on list" group because the pronounced source no longer matches a pronounced entry by the rule. The rise from 48 to 62 percent is therefore mostly a change of denominator. **Section 124's statement that pronunciation repairs the Malagasy pair is withdrawn**, and with it section 125's count of three pairs traced to spelling by test: the two English pairs are (section 99), Malagasy is not shown, Ket is traced by a look (section 125).
 
 ## Sources
 

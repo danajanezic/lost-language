@@ -42,5 +42,6 @@ One line per run, as issue #38 asks. This log starts at section 34. Earlier runs
 | 2026-12-30 | 55 | check_lists.py | this commit (with results) | does the packaged tool give section 46's verdicts on the same lists | yes: supported 28.8 against 2.8; not supported 0.7 against 3.4 | packaging |
 | 2026-12-30 | 56 | run_romanian.py | 4abc5e8 (pushed before the run; no restart) | fresh pair: Romanian words labelled Albanian, Hungarian, Turkish, Unidentified against the Albanian vocabulary | 3 of 3 goals met; unidentified words: nothing | need for fresh data |
 | 2026-12-30 | 57 | run_romanian2.py | 7e516ee; import fixed in 0a62eb4 after a first start that failed before computing anything | blind search for Romanian's Albanian-linked layer; checks E1 to E3 | E1 missed (area .747 against .75), E2 missed (7 of 20 against 8), E3 not testable | section 56 |
+| 2026-12-30 | 58 | run_blindpair.py | fbf71df (pushed before the run; no restart) | repaired blind search on two fresh pairs; E1 and E2 for each | both pairs pass both checks; Romanian as a declared second look: area .737, 8 of 20 | section 57 |
 
 Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39, 46 and 55 as the tested list; 42 to 45, 53 and 54 as an after-check only.

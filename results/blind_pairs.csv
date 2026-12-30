@@ -1,0 +1,4 @@
+recipient,partner,second_look,sources,words,target,target_set_aside,ranked,target_ranked,area,p_rank,top20,base_share,p_binomial,E1,E2
+SeliceRomani,Hungarian,False,10,1618,804,147,1156,564,0.8337,2.999160019174617e-86,19,0.4879,1.2844229341608902e-05,True,True
+LowerSorbian,German,False,8,1760,326,125,582,121,0.794,1.1020722300578208e-23,17,0.2079,1.4996953390176937e-09,True,True
+Romanian,Albanian (Tosk variety),True,12,2260,42,4,1035,34,0.7369,1.2839526511836662e-06,8,0.0329,1.1980117395255122e-07,False,True

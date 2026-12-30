@@ -1566,6 +1566,35 @@ What the ranking looks like all the same: seven of the top twenty words are from
 
 **What would be a fair next test.** A stricter cut for "explained" that allows for the number of sources is the obvious repair, but trying it on these same words would be a second look at them. It should be fixed first and tried on a pair not yet used.
 
+## 58. The repaired blind search on two pairs never used before: both pass (`run_blindpair.py`)
+
+Section 57 narrowly missed, and lost half its target because a word could be "explained" by any of twelve sources at a cut of .05 each. The repair was fixed before anything else was run: a word counts as explained only if its chance value is at most .05 divided by the number of source lists. To avoid a second look at the same words, the repaired search was tried on two pairs the project had not used.
+
+| | Recipient (labels used only afterwards) | Unmarked partner | Known sources given |
+|---|---|---|---|
+| 1 | Selice Romani | Hungarian | 10: four Slavic languages, two stages of Greek, Persian, German, Romanian |
+| 2 | Lower Sorbian | German | 8: six Slavic languages (Sorbian's relatives), Latin, French |
+
+The method is told nothing about which words belong to which layer. It sets aside the words a known source explains, ranks the rest by their fit to the partner, and only then are the database's labels laid over the ranking. Script and checks were committed (fbf71df) before the run; nothing was restarted.
+
+| Pair | Words | Set aside as explained | Ranked | Target among the ranked | E1: area under the curve (needed .75, p below .01) | E2: target in the top 20 (needed: above its share, p below .01) | Met |
+|---|---|---|---|---|---|---|---|
+| Selice Romani, Hungarian | 1,618 | 279 | 1,156 | 49% | .834, p below 1e-80 | 19 of 20, p = .00001 | both |
+| Lower Sorbian, German | 1,760 | 948 | 582 | 21% | .794, p below 1e-20 | 17 of 20, p below 1e-8 | both |
+
+**Both pairs pass both checks.** This is the first blind search in the project to pass rules fixed beforehand, and it does so twice on data seen for the first time.
+
+For Lower Sorbian the first step does real work: more than half the vocabulary is set aside because a related Slavic language explains it, and what rises to the top of the remainder is the German layer (*festunga*, *grosfoter*, *hengist*, *štunda*, *towzynt*, *lunga*, *klejd*). Three of the top twenty carry no German label in the database (*enkelsyn*, *štifsyn*, *štifmać*) and look German all the same, which suggests the labels are incomplete and not that the ranking erred.
+
+**Romanian and Albanian again, as a second look that does not count.** With the repaired cut only 4 of the 42 Albanian-labelled words are set aside (22 before). The area is .737, still under .75; 8 of the top 20 are from the layer, against a share of 3% (p below 1e-6).
+
+**What this shows, and its limits.**
+
+- The blind recipe works: set aside what known sources explain, then rank what is left against the other language. It works where the other language really holds the counterparts and they are close in sound.
+- In both pairs the partner is a living, well-known donor, and the layer is large (a fifth to a half of the ranked words). That is why the answer could be checked, and it is also the easy case.
+- A lost language is harder in two ways that sections 42 to 54 ran into. The "partner" is then another recipient, so both sides have reshaped the words; and the layer is a few dozen words in thousands. Romanian and Albanian (3% of the ranked words, area .74) sit between the two.
+- So the line can now be drawn more exactly than "it can only check a specialist's list". Unaided, the method finds a layer shared with another language when that layer is a good share of the vocabulary and the words are still close. It has not yet done so for a thin, old layer.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

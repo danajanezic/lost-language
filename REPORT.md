@@ -2061,7 +2061,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #58 | The tool's detector shuffled over words without a counterpart, so its null was too low; both Telugu detections of section 72 vanish when the compared words are held fixed | Section 86: shuffle fixed in `find_layer.py`; South Asia run again with clean controls (0 of 33) and no detection (0 of 22) | (Many shuffles per pair for the strict list: section 87, 9 lists in 2,000 shuffled searches. Calibration of the candidate list: section 88, 0.09 false candidates per case) |
 
-| #61 | Section 81 reproduces (29 against 13 of 124) but rests on one split, a loose same-source match and no check of the partner; the cell code of sections 80 and 82 was not published; "always detected above forty" overstates 52 of 52 with reused languages | Section 90: row-wise sources, partner check, 20 splits (409 against 230; precision check missed at 80.3%); `check_truth.py` and `recount_same_source.py` published; wording changed to "52 of 52" | Unseen language pairs; blind judgments by a person; seeds split by etymon |
+| #61 | Section 81 reproduces (29 against 13 of 124) but rests on one split, a loose same-source match and no check of the partner; the cell code of sections 80 and 82 was not published; "always detected above forty" overstates 52 of 52 with reused languages | Section 90: row-wise sources, partner check, 20 splits (409 against 230; precision check missed at 80.3%); `check_truth.py` and `recount_same_source.py` published; wording changed to "52 of 52" | Unseen language pairs; blind judgments by a person; seeds split by etymon. (Section 89 repeated under the row-wise count with the partner check: section 91, unchanged) |
 
 Tickets of the phonology model (#3 and its parts #4 to #51) are handled one pull request at a time; #51 is answered by pull request #53.
 
@@ -2406,6 +2406,19 @@ The reviewer reproduced section 81 exactly and asked for four things, all taken 
 - For Vietnamese and Japanese the seeds lift recovery from 8 to 23 of 1,260. Everything listed is Chinese, and almost nothing is listed.
 
 Two of the reviewer's points are not met by this run: the pairs are still three language pairs in two directions with Swahili in four of six runs, and no judgments were made blind by a person. "Found" remains a match against the database's source words.
+
+## 91. Section 89 under the stricter count of issue #61: unchanged. Goal met (`run_candidates3.py`)
+
+Issue #61's criticisms of the same-source count (source words pooled over rows naming different donors; no check that the search picked the right partner) apply to section 89 as much as to section 81. Section 89's measurement was therefore repeated with a shared word defined row by row (a source row of the ranked word and one of the witness word name the same donor and their source words agree) and a shared word counted as found only if it is on the candidate list and the search's best partner for it is a true partner. Same 79 pairs, same bars; committed first (d23bf03).
+
+| Check | Needed | Stricter count | Section 89 |
+|---|---|---|---|
+| Q1 pooled recall | 65% | **69.9%** (2,141 of 3,064) | 70.1% |
+| Q2 candidates with a loan label | 80% | **86.0%** (2,664 of 3,098) | 86.1% |
+
+**Goal met**, with figures that barely move: Spanish 74 percent (median over pairs), Russian 71, Arabic 64, Chinese 12. The stricter count drops two pairs whose shared words reach the two languages under different donor names (Tarifiyt Berber with Bezhta, where Bezhta's Arabic words are labelled Avar; and the pair whose main shared donor was Swahili), and 129 shared words in all.
+
+So the candidate list's odds do not depend on the looser count: where two languages kept a shared layer roughly sound for sound, the list names about seven in ten of the shared words with the right partner, and about six in seven of what it lists are loans.
 
 ## Sources
 

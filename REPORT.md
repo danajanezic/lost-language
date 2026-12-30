@@ -4293,6 +4293,28 @@ The lists that are claimed are what they should be (Mapudungun with Yagua: Wedne
 
 **Where the lost-language case stands, four sets together** (32 pairs, 40 controls): claimed 4 of 8 (known pairs, section 178), 4 of 8 by the rule of its day and 6 of 8 by the present one (section 184), 6 of 8 (section 186), 3 of 8 (this section); no control claimed in any set. With the present rule that is 19 of 32. The tool does not claim a layer that is not there, on any control so far; it finds an absent source through two borrowers in a little over half of the pairs, and which half depends on how many of the source's words both lists happen to hold. One passed set out of four is not a method that works in general for this case.
 
+## 189. Four borrowers pooled into one witness list do worse than the best of the four. Goal missed (`run_pooled_witness.py`)
+
+Section 188's diagnosis was that a pair shows only the words both lists hold under one meaning. If so, pooling several unrelated borrowers into one witness list should help. Eight ranked lists, each against a pool of four unrelated borrowers of the same absent source (Spanish in South America, known source English; Russian in Siberia, known sources English and Spanish), and against each of the four alone; as controls the same ranked lists against the other pool. Rules committed and pushed first, the push checked (80aa453); no restart. 48 runs.
+
+| Ranked list | Pool: deviations, candidates, claimed | Single witnesses claimed (of 4) | Most candidates with one witness |
+|---|---|---|---|
+| Aymara | 6.8, 11, yes | 1 | 11 |
+| Shipibo-Conibo | 10.7, 25, yes | 1 | 23 |
+| Wichí | 10.6, 22, yes | 1 | 35 |
+| Aguaruna | 7.6, 5, **no** | 2 | 11 |
+| Movima | 24.5, 44, yes | 4 | 28 |
+| Khanty | 3.5, 6, no | 0 | 6 |
+| Nenets | 3.6, 3, no | 0 | 6 |
+| Selkup | 4.5, 6, no | 1 | 7 |
+| 8 controls (other pool) | at most 3.0, at most 1 candidate | not run | |
+
+**Goal missed**: the pool claims 4 of 8 (needed 6); controls 0 of 8. Reported beside it: some single witness claims 6 of the 8, and the pool claims nothing that no single witness claims.
+
+So pooling does not help; it loses two cases that one of its own members finds (Aguaruna, Selkup). The reason shows in the numbers: against four lists at once every ranked word has four times as many chances to resemble something, the chance values rise for all words, and the candidate list, which is cut where chance words would make up a tenth of it, gets shorter unless the true pairs are many. This agrees with section 160 from the other direction. Section 188's diagnosis stands (the Siberian lists hold few Russian words under the meanings the Caucasus lists have: at most seven candidates with any witness), but pooling is not the remedy.
+
+What does better is the plain thing: try several other borrowers one by one. That found 6 of 8 here. Three cautions on that number. It is a reported count, not a tested goal, and the controls were not run witness by witness, so its false-claim rate under four tries is not measured in this run (section 162 measured none in 77 for a similar count under the old rule). Four of the single claims stand at the edge of the present rule (4.0 to 4.1 deviations, or exactly seven candidates). And Wichí with Toba, the longest list, pairs two neighbours of the Chaco, whose shared words may be local and not Spanish.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

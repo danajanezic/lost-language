@@ -1328,6 +1328,23 @@ Only Spanish had true sets left for the second run, and English and French, whic
 
 The known cases keep their results almost unchanged: four Spanish sets drop out, nothing else moves. So the three-language findings in the README stand under the stricter rule. What section 48 adds is a number that was missing: about one chain in ten would pass it too.
 
+**Added after an independent rerun (issue #49): errors by middle language, and what the 11 percent can bear.** The reviewer asked for the held-out result per middle language with an interval that respects the clustering. From `results/chain2_sets.csv` (table in `results/chain2_per_middle.csv`):
+
+| Middle language | Chains | Pass the "every pair" rule (errors) | Pass the old rule |
+|---|---|---|---|
+| Seychelles Creole | 11 | 8 | 8 |
+| Archi | 9 | 3 | 3 |
+| Malagasy | 10 | 3 | 5 |
+| Kanuri | 14 | 1 | 3 |
+| Japanese | 24 | 1 | 7 |
+| Swahili | 14 | 1 | 6 |
+| Hausa | 18 | 0 | 3 |
+| Tarifiyt Berber | 38 | 0 | 22 |
+| Vietnamese | 16 | 0 | 0 |
+| All | 154 | 17 (11.0%) | 57 |
+
+Only nine languages serve as the middle of every chain, and the errors are far from evenly spread: one of them gives 8 of the 17. Resampling the nine middle languages (5,000 times) gives a 95 percent interval of 3 to 27 percent for the error rate. So "11 percent" is known very loosely: the effective number of independent cases is nearer nine than 154. Without Seychelles Creole the rate is 9 of 143 (6.3 percent), but that is a figure computed after seeing where the errors lie and proves nothing. The goal of 10 percent stays missed, and whether the rule carries to a middle language outside these nine is untested and cannot be tested with this database, which has no others.
+
 ## 49. Section 27 again: one meaning per word, lists split (`run_recheck_turner.py`, issues #34 and #37)
 
 Section 27 had the two faults of issue #34 (a word pair could count several times; the 8.1 level was not made for single pairs) and a third from issue #37: its "OIA-other" list lumped together words that Turner assigns to Munda, words he calls non-Aryan, and stray hits on the word "foreign".
@@ -2004,7 +2021,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 | #33, #42 | The Mediterranean result does not show a lost source; the loan screen removes none of the six forms | README softened; note added to section 39 today | A new list chosen without knowledge of Greek counterparts; matched irregular known loans |
 | #34 | One pair can count several times; the 8.1 level was not set for single lists | One meaning per word and size-matched random lists from section 38 on; rechecks in sections 46, 49, 51 | Rechecks of sections 16 to 18 by the new rule (argued, not rerun) |
 | #35, #41 | The go-between filter also removes old contact; it cannot show a route | Section 47 withdraws the route claim | Dated known loans under the same removal; equal-size random removals |
-| #36, #49 | Chains of borrowing fool the three-language rule; the stricter rule misses its 10% bar on held-out chains (17 of 154); the same nine middle languages recur | Section 48; pilot count corrected to 15 of 22 | A test with middle languages held out: the database has no further bridge languages |
+| #36, #49 | Chains of borrowing fool the three-language rule; the stricter rule misses its 10% bar on held-out chains (17 of 154); the same nine middle languages recur | Section 48; pilot count corrected to 15 of 22; errors by middle language and a cluster interval (3 to 27%) added to section 48 | A test with middle languages held out: the database has no further bridge languages |
 | #37 | Turner's "unknown origin" list was mostly Munda and non-Aryan notes | List split; recheck in section 49 | A blind audit of overlapping labels |
 | #38 | Rules should be committed before running | Done from section 42 on; every run logged in `TESTS.md` | |
 | #39 | Retroflex, breathy and long sounds are dropped | Section 52: retroflex agreement is real, but adding it did not improve matching beyond chance variation | Tone, which sections 62 and 68 suggest matters for Chinese loans |

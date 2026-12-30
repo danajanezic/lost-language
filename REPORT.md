@@ -4427,6 +4427,27 @@ What it is worth, stated as narrowly as the design requires. The 22 lists are on
 
 So the claim this report can now make is a conditional one, and it is the first general one for the lost-language case: **if a list holds a layer of borrowed words that the tool could see with the source in hand, and a list of another, unrelated borrower of the same source is available, the tool finds the layer without the source in most cases, and it does not claim one where there is none.** Still open: an old source (sections 140 and 178 stand at 4 of 8, not re-examined by this definition because no list of the old source exists to define the cases); a second tested region for the conditional claim; and everything listed before on related languages, direction and naming the source.
 
+## 195. A third source and region (English in Polynesia): no case found, because the witnesses hold no English. Goal missed (`run_visible_cases3.py`)
+
+The conditional claim of section 194 on a third source and region, small because the series offers little else that fits. Pool: the seven Polynesian lists. Stage 1 against English itself (known source Spanish); stage 2 against Hausa, Zuni, Northern Haida and Tlingit one by one, English not given; controls against four lists of the Caucasus. Rules committed and pushed first, the push checked (19ac14d); no restart.
+
+| | Result |
+|---|---|
+| cases by stage 1 | 3 of 7: Maori (18 candidates against English), Rotuman (35), Tongan (38) (needed 4) |
+| cases SAID without the source | **0 of 3**; at most two candidates with any witness |
+| control lists SAID | 0 of 7 (at most 3 candidates) |
+| for the record: ten words confirmed by two witnesses | no case; **two controls** (Hawaiian 10, Tongan 14) |
+
+**Goal missed** on both counts on the case side: one case too few, and none found.
+
+The reason was named as a risk before the run and checked after it (four runs, description): against English itself the four witness lists show 3, 0, 0 and 0 candidates. They hold no visible English layer, so there was nothing in them for the Polynesian lists to meet. The ranked lists were chosen by what they show; the witnesses were chosen by history, which is the error of sections 188 to 191 again, on the other side of the pair.
+
+Two things follow.
+
+**The conditional claim has two conditions, not one.** Sections 193 and 194 passed because both sides visibly held the layer (the witnesses there show 17 to 72 candidates against the source, section 192). Stated in full: when BOTH lists hold a layer that the tool could see with the source in hand, the layer is found between them without the source. When either side holds too little, nothing is found, and nothing is falsely claimed. For a source that is really lost neither condition can be checked beforehand, which means a "no claim" between two candidate borrowers never shows that there was no common source.
+
+**The two-witness count is unsafe**, now for a second time: it reached 10 and 14 on two controls here, because the four Caucasus witnesses share words with each other, so that one chance resemblance to a ranked word tends to repeat across them. It needs witnesses that are unrelated and out of contact with each other, which section 191's rule did not require. It is withdrawn as a reading aid for witnesses that are neighbours.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

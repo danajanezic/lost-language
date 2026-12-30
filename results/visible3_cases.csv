@@ -1,0 +1,11 @@
+kind,ranked,single_claims,most_candidates,confirmed_by_two,said
+case,Maori,0,1,3,False
+case,Rotuman,0,2,4,False
+case,Tongan,0,1,3,False
+control,Hawaiian,0,0,10,False
+control,Maori,0,0,4,False
+control,Marquesan,0,2,4,False
+control,Rapa Nui,0,2,6,False
+control,Rotuman,0,0,8,False
+control,Tongan,0,0,14,False
+control,Tuamotuan,0,3,1,False

@@ -405,3 +405,31 @@ def attestation_structure_valid(record):
             and parameter_fields_and_join_valid(record)
             and annotation_fields_valid(record)
             and source_row_collection_valid(record))
+
+
+_LOOKUP_STATES_BY_DATASET = {
+    "wold": frozenset((_MATCHED, _LOOKUP_EMPTY)),
+    "ids": frozenset((_TABLE_NOT_FETCHED,)),
+}
+
+
+def dataset_lookup_state_compatible(record):
+    """True if `dataset` and `source_rows_state` of one `record` go together as the contract
+    says of the pinned files (docs/phono/attestation.md, "Source rows"; ticket #80):
+
+    dataset "wold"   source_rows_state "matched" or "lookup_empty"
+    dataset "ids"    source_rows_state "table_not_fetched"
+
+    Anything else gives False: a record that is not a mapping, either key missing, a value that
+    is not exactly a str, an unknown dataset or state label, "wold" with "table_not_fetched",
+    or "ids" with "matched" or "lookup_empty". Only these two labels are compared. `source_rows`
+    and its entries, the revision and every other field are not looked at. Nothing is
+    normalized or changed, no file is read, and no other check calls this one."""
+    if not isinstance(record, Mapping):
+        return False
+    if "dataset" not in record or "source_rows_state" not in record:
+        return False
+    dataset, state = record["dataset"], record["source_rows_state"]
+    if type(dataset) is not str or type(state) is not str:
+        return False
+    return state in _LOOKUP_STATES_BY_DATASET.get(dataset, ())

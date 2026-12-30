@@ -2696,6 +2696,19 @@ A development look, no goal set. For a truly lost donor there is no witness list
 
 Among the tenth of words that look least inherited, 20 percent are old Germanic or Baltic loans against 17 percent overall. The signal is real but weak, and the upper bound shows why: 64 percent of these basic words have no cognate in the distant relatives even by expert judgment, and only 37 percent of those are labelled loans. "Not inherited" mostly means "coined within the branch". Without a donor-side list the method cannot separate a lost language's words from a family's own innovations; it can only shorten the list of suspects a little.
 
+## 109. Two borrowers inside one family, relatives set aside: the shared words are not the loans (`dev_twoborrowers.py`)
+
+A development look, no goal set. The project's first idea, two languages that both borrowed from a lost donor, tried where the two are related: a Finnic language and a Saami language both took Germanic and Baltic words. The tool was run on each of the eight Finnic languages with North or South Saami as the second language, once plainly and once with seven distant Uralic relatives given as known sources, which should remove what the two inherited.
+
+| Second language | Mode | Candidates (8 pairs) | Labelled loans among them | Old Germanic or Baltic |
+|---|---|---|---|---|
+| North Saami | plain | 439 | 33% | 16% |
+| North Saami | relatives set aside | 228 | 29% | 14% |
+| South Saami | plain | 308 | 24% | 13% |
+| South Saami | relatives set aside | 123 | 24% | 21% |
+
+Twenty-nine percent of all the Finnic words are labelled loans. The candidates are no richer in loans than the vocabulary at large, with or without the set-aside. Finnic and Saami share far more words through common descent than through common borrowing, and the distant relatives do not have those words either, so setting them aside removes little. The tool's instruction that the two languages be unrelated stands; inside a family the two-borrowers design finds kinship, not contact.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

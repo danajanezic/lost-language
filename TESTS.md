@@ -96,5 +96,6 @@ One line per run, as issue #38 asks. This log starts at section 34. Earlier runs
 | 2026-12-30 | 106 | describe_wot_sources.py | description, no goal | none (where 455 West Old Turkic sources stand in living Turkic lists) | same meaning 5 to 11%; any meaning at fit .85: 16 to 25% against 5 to 15% in unrelated lists | not a test |
 | 2026-12-30 | 107 | run_onw.py | cdd3426 (pushed before the run; no restart) | larger glossed Old Norse vocabulary as witness for 8 Finnic languages: detected in 4; none of 3 controls; 25% of Germanic loans named; 70% of candidates loans | MISSED: 0 of 8; 0 of 3; 0.7% (2 of 292); 2 of 2 | layer looked at before with other witnesses; witness new, nothing tuned |
 | 2026-12-30 | 108 | dev_noninherited.py | development look, no goal; eight Finnic languages against eleven distant relatives | none (rank words by lack of a counterpart in relatives, no donor list) | ranking quality for old loans .613; expert cognate sets .677 | not a test |
+| 2026-12-30 | 109 | dev_twoborrowers.py | development look, no goal; Finnic with Saami, distant relatives as known sources | none | candidates 24 to 33% loans against 29% overall | not a test |
 
 Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39, 46 and 55 as the tested list; 42 to 45, 53 and 54 as an after-check only.

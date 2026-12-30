@@ -1,0 +1,12 @@
+kind,ranked,candidate_rows,distinct_words
+case,Ayoreo,13,11
+case,Cayuvava,11,10
+case,Chipaya,14,13
+case,Erzya Mordvin,85,53
+case,Itonama,18,11
+case,Mansi,20,13
+case,Páez,53,35
+case,Tacana,17,13
+control,Chipaya,4,4
+control,Páez,3,3
+control,Tacana,2,1

@@ -1,0 +1,20 @@
+ranked,witness,words,class,spelling_z,spelling_candidates,spelling_from_witness,spelling_claimed,sounds_z,sounds_candidates,sounds_from_witness,sounds_claimed
+Archi,French,0,negative,0.3,1,0,False,1.5,3,0,False
+Archi,Portuguese,0,negative,1.1,1,0,False,-0.0,3,0,False
+Hausa,French,20,in between,3.6,0,0,False,2.6,6,5,False
+Hup,Portuguese,83,positive,10.8,18,7,True,11.9,29,13,True
+Indonesian,French,16,in between,-0.9,0,0,False,0.7,1,0,False
+Indonesian,Portuguese,28,in between,3.2,9,0,False,3.7,9,0,False
+Iraqw,French,0,negative,0.9,0,0,False,0.2,0,0,False
+Iraqw,Portuguese,0,negative,1.1,0,0,False,2.7,0,0,False
+Kalina,French,22,in between,7.2,21,10,True,6.9,22,9,True
+Kanuri,French,13,in between,1.7,0,0,False,3.9,4,2,False
+Ket,French,0,negative,0.4,0,0,False,0.6,0,0,False
+Ket,Portuguese,0,negative,1.2,0,0,False,1.5,0,0,False
+Malagasy,French,67,positive,6.6,9,8,False,9.1,11,10,True
+Oroqen,French,0,negative,0.8,0,0,False,-0.9,0,0,False
+Oroqen,Portuguese,0,negative,0.9,0,0,False,1.1,0,0,False
+Sakha,French,0,negative,2.9,0,0,False,-1.1,3,0,False
+Sakha,Portuguese,0,negative,2.9,0,0,False,1.0,1,0,False
+Swahili,Portuguese,22,in between,2.1,2,0,False,1.8,3,1,False
+TarifiytBerber,French,17,in between,2.8,11,1,False,1.8,7,1,False

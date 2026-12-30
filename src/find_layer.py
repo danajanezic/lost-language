@@ -34,6 +34,8 @@ When the source is on no list, compare the ranked language with OTHER BORROWERS 
 file or be run one by one: on the one panel where both were done the two gave the same verdicts (7 of 8 groups; sections 141, 160),
 and a witness that does not carry the source can hide what another shows (section 143). Taking the best of several single runs
 gives several chances; its error rate has not been calibrated.
+A witness list in ordinary spelling instead of sounds cost a half to nearly all of the candidates (English: 145 against 303; Hawaiian's
+English words 12 against 58; sections 173 to 175). Convert such a list to sounds first, even by a rough rule.
 KNOWN SOURCES are a choice (sections 158, 159). Without them the tool claims nine layers in ten and also the international words two
 lists share through third languages. With the languages everyone borrowed from given as known sources it claimed none of 72 pairs
 without a layer, and lost 6 of 26 claimed layers, mostly those the witness shows only as a relative or fellow carrier of the source

@@ -4015,6 +4015,24 @@ Spelling was a large part of section 173's misses and not all of it. In sounds t
 
 This settles what section 173 left open, and gives the user's condition "provided there is enough data" two concrete parts, on this evidence: the lists must be in sounds, and the layer needs to be of about fifty words in a list of some 1,300 meanings to be claimed with the witness as source. With both, the English layers are claimed in 5 of 5; the two below fifty are not.
 
+## 175. The spelling finding as a prediction: French and Portuguese turned into sounds. Goal met, narrowly (`run_romance_sounds.py`)
+
+Section 174's conclusion was drawn after the fact. Here it is stated before the run for the two other witnesses of section 173 whose lists are in a spelling far from their pronunciation: French and Portuguese, converted to sounds by rule (the epitran package), English the one known source. Prediction: both positives of section 173's inventory are claimed against the list in sounds, each with more candidates than against the list in spelling, and no negative is claimed. Rules committed first (460bd12).
+
+| Pair | Words naming the witness | Spelling: deviations, candidates, claimed | Sounds: deviations, candidates, claimed |
+|---|---|---|---|
+| Malagasy, French | 67 | 6.6, 9, no | **9.1, 11, yes** |
+| Hup, Portuguese | 83 | 10.8, 18, yes | **11.9, 29, yes** |
+| 10 negatives (Archi, Iraqw, Ket, Oroqen, Sakha against each) | 0 | none claimed | none claimed (at most 3 candidates) |
+| reported, 10 to 29 words: Kalina, French | 22 | 7.2, 21, yes | 6.9, 22, yes |
+| Hausa, Kanuri, Indonesian, Tarifiyt Berber with French; Indonesian, Swahili with Portuguese | 13 to 28 | none claimed | none claimed |
+
+**Goal met**: both positives claimed in sounds with more candidates than in spelling; 0 of 10 negatives.
+
+The prediction held, and narrowly for French: Malagasy goes from 9 candidates to 11, one above the minimum, where English had gone from 12 to 58 for Hawaiian. A rule-based converter is a rough stand-in for a transcription, and Malagasy's French words are fitted to a sound system far from French. Portuguese gains more (18 to 29, with 13 instead of 7 candidates naming Portuguese). Two positives are a thin test; what it adds to section 174 is that the direction was called beforehand and came out, on two other languages and with no negative claimed.
+
+The tool's header already says to give lists in sounds; it now adds the size of the cost seen here (a half to nearly all of the candidates).
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

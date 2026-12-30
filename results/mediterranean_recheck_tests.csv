@@ -1,0 +1,5 @@
+list,partner,evidence,random_median,random_max,random_at_or_above,supported,expected,met
+LatSub,GreekNon,22.81,-0.02,5.52,0,True,True,True
+LatSubGr,GreekNon,19.92,-0.01,3.36,0,True,True,True
+LatSubNo,GreekNon,0.81,-0.01,3.15,1,False,False,True
+LatSub2,GreekInh,-0.1,-0.0,4.58,40,False,False,True

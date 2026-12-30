@@ -731,7 +731,7 @@ Each language is scored twice: against the languages of the other side only (acr
 
 ## 27. Words that Turner's dictionary marks as foreign (`run_turner.py`)
 
-**The first clear positive in South Asia, on a known answer.** Every earlier Sanskrit list came from a filter of my own. Turner's comparative dictionary gives a specialist's judgment in the bracket of each entry. Two lists were taken from it, from all periods of Old Indo-Aryan: 353 words that Turner derives from Dravidian, and 249 that he calls Munda, non-Aryan, foreign or of unknown origin. Rule of section 18; fixed before the run.
+*(Corrected by section 47: this is a check of the scorer, not a discovery. Turner marked these words partly because they resemble Dravidian ones.)* **The first clear positive in South Asia, on a known answer.** Every earlier Sanskrit list came from a filter of my own. Turner's comparative dictionary gives a specialist's judgment in the bracket of each entry. Two lists were taken from it, from all periods of Old Indo-Aryan: 353 words that Turner derives from Dravidian, and 249 that he calls Munda, non-Aryan, foreign or of unknown origin. Rule of section 18; fixed before the run.
 
 One more change: Tamil was no longer filtered against Indo-Aryan. That filter removed any Tamil word like a Sanskrit word of the same meaning, which is exactly what a Dravidian loan in Sanskrit looks like.
 
@@ -844,7 +844,7 @@ The baseline never passed. The check passed: Turner's Dravidian words with Tamil
 
 The check passed: Turner's Dravidian words with Tamil (not filtered), 32.8.
 
-**Reading.** Once the words that Nihali shares with modern Indo-Aryan are set aside, nothing is left: one link above one half ("stick"), against twelve before. "Rice", "plough", "deer" and "white" all went, which means a modern Indo-Aryan word of the same meaning and shape was found for each. These words came into Nihali through its Indo-Aryan neighbours.
+*(Corrected by section 47: the filter also wipes out words with a known older source, so it cannot show which way these words travelled.)* **Reading.** Once the words that Nihali shares with modern Indo-Aryan are set aside, nothing is left: one link above one half ("stick"), against twelve before. "Rice", "plough", "deer" and "white" all went, which means a modern Indo-Aryan word of the same meaning and shape was found for each. These words came into Nihali through its Indo-Aryan neighbours.
 
 **What this does not rule out.** A word from a lost language that survives in Sanskrit and in Marathi is removed here together with the ordinary loans. The test shows that the route through modern Indo-Aryan is enough to explain the Nihali result. It cannot show that no older route existed.
 
@@ -867,7 +867,7 @@ The check passed: Turner's Dravidian words with Tamil, 24.1.
 
 Kharia and Nihali keep some evidence, above their baseline in all five draws, but well under the level of 8.1. What is left is a few words: "stick" and "tail" in Kharia, "stick" and a tree name in Nihali. That is too little to call shared beyond chance.
 
-So three versions of the same question agree. Sanskrit's unexplained words reach the neighbours mostly as modern Indo-Aryan loans (section 31); the few that look older do not add up (this section); and the first, unfiltered signal (sections 29, 30) was that borrowing.
+*(Corrected by section 47: the filtered data cannot tell modern borrowing from an older source.)* So three versions of the same question agree. Sanskrit's unexplained words reach the neighbours mostly as modern Indo-Aryan loans (section 31); the few that look older do not add up (this section); and the first, unfiltered signal (sections 29, 30) was that borrowing.
 
 ## 33. The goods of the Meluhha trade, one by one (exploratory)
 
@@ -1197,6 +1197,42 @@ The boxes of sections 42 to 44 leaked, so this design has no boxes for the words
 - Between them sit a few pairs of the kind looked for: *laridum* and λαρινός (20th), *resina* and ῥητίνη (26th), *ardea* and ἐρῳδιός (29th), *pulpitum* and βαλβίς.
 
 **Reading across the four blind runs.** Wigman's words do stand out from ordinary Latin words, about as much in a ranking (section 45) as in a sorted leftover (section 44). What does not work is everything around them: the lists of what is already known are incomplete, so known inherited words and known loans crowd the top. The limit is the knowledge fed in, more than the scoring.
+
+## 46. Section 35 again with one meaning per word (`run_recheck_medit.py`, issue #34)
+
+A reviewer pointed out two faults (issue #34). One dictionary word was filed under up to six meanings, so the same pair of words could count several times and inflate the score. And the level of 8.1 was never set for single pairs of short lists.
+
+Both are removed here. Each word is filed under one meaning only, the first the matcher finds. A list is judged against 40 random lists of the same size from the same dictionary. The script was committed (e37ad9d) before it ran.
+
+| Latin list | Compared with | Evidence | Random lists: median | Random lists: highest | At or above | Supported | Expected | Met |
+|---|---|---|---|---|---|---|---|---|
+| Unknown source, all (105 words, 64 with a usable meaning) | Greek non-inherited | 22.8 | -0.02 | 5.5 | 0 | yes | yes | yes |
+| ... with a Greek counterpart per Wigman | Greek non-inherited | 19.9 | -0.01 | 3.4 | 0 | yes | yes | yes |
+| ... without | Greek non-inherited | 0.8 | -0.01 | 3.2 | 1 | no | no | yes |
+| Unknown source, all | Greek inherited | -0.1 | 0.00 | 4.6 | 40 | no | no | yes |
+
+**All four goals met, and more clearly than before.** With repeated counting removed, the evidence for the full list is four times the highest random list. So the result of section 35 did not come from counting pairs twice.
+
+This does not touch the other objections to section 35, which stand (issue #33): the split into "with" and "without" a Greek counterpart is the specialist's, so finding it again is a check and not a discovery; and the sections after it show the method cannot yet find such words unaided.
+
+The same recheck is still owed for sections 16 to 18 and 27 to 32, which also used the 8.1 level on single pairs.
+
+## 47. Corrections after review (issues #35 and #40)
+
+**The go-between filter of sections 31 and 32.** Those sections removed each neighbour's words that look like modern Indo-Aryan words, saw the Nihali signal vanish, and concluded that the words "came into Nihali through its Indo-Aryan neighbours". The check offered was Turner's Dravidian words with Tamil, but Tamil was exempt from the filter, so the check could not show what the filter does. The saved results held a better check all along: Sanskrit words that Turner derives from Dravidian, a known older source, scored against each neighbour.
+
+| Neighbour | No filter (section 30) | Section 31 filter | Section 32 filter |
+|---|---|---|---|
+| Kharia | 15.3 | 0.7 | 1.2 |
+| Burushaski | 12.3 | 7.7 | 5.1 |
+| Korku | 5.9 | 0.7 | 2.5 |
+| Nihali | 4.1 | 0.7 | 0.6 |
+
+The filter wipes out this known older signal just as it wipes out the Nihali one. A drop to zero therefore does not show that the words came through modern Indo-Aryan. **Corrected conclusion: the filtered data cannot tell modern borrowing from an older source.** Withdrawing the Nihali lead stays right, because nothing supports it once the filter is applied; but the claim about the route is withdrawn too.
+
+**The Dravidian test of section 27.** It was called "the first clear positive in South Asia, on a known answer". Turner marked those words partly because they resemble Dravidian words. The test shows that the scorer sees the resemblance a specialist saw. It does not show that the method can discover a source nobody has marked. Sections 40 to 45 have since shown the same limit in the Mediterranean case. **Section 27 is a check of the scorer, not a discovery.**
+
+Still open from the reviews: ageing the planted loans and reporting detection by list size (#40), controls for chains of borrowing (#36), splitting Turner's list and recounting it on the real input (#37), and keeping retroflex, breathy and long sounds apart (#39).
 
 ## Sources
 

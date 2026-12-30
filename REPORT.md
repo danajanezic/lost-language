@@ -2125,6 +2125,29 @@ The tool `find_layer.py` now uses this bar; its self-test still passes (12.4 and
 
 **The detector's tested state, sections 68, 76, 77:** on pairs chosen by rule it raises an alarm on under 5 percent of pairs with no shared layer by the labels, and most of those alarms are real sharing by another route; it finds about nine in ten layers of thirty or more shared words, about half of those between eleven and twenty, and it fails on Hmong.
 
+## 78. Forty known pairs as seeds, and an upper bound with all the answers: the old layer still cannot be named (`run_seeds.py`)
+
+A lost-language study rarely starts from nothing; a specialist has some pairs believed to belong together. If the obstacle to naming an old layer's words were only that the general table does not know the pair's sound changes, then seeds should fix it. Rules committed first (cf1e814): 40 true pairs drawn at random as seeds, the table adjusted from them, the seed words removed, the rest searched with the strict list rule. Goal: 20 words or more at 80 percent from the withheld donor in 5 of 8 runs.
+
+| Ranked against (withheld) | True pairs left to find | With 40 seeds: list, from donor | No seeds | Upper bound: every true pair used as a seed |
+|---|---|---|---|---|
+| Swahili, Hausa (Arabic) | 68 | 0 | 2 | 14 words, 86% |
+| Hausa, Swahili | 63 | 0 | 1 | 3 |
+| Kanuri, Swahili | 67 | 0 | 16 at 56% | 40 at 72% |
+| Swahili, Kanuri | 64 | 11, 9 | 7 | 16 at 88% |
+| Vietnamese, Japanese (Chinese) | 190 | 3, 3 | 1 | 1 |
+| Japanese, Vietnamese | 220 | 0 | 0 | 0 |
+| White Hmong, Vietnamese | 93 | 0 | 0 | 0 |
+| Vietnamese, White Hmong | 97 | 0 | 0 | 0 |
+
+**No run met the goal.** Seeds do not help, and in three runs the seeded list is shorter than the unseeded one.
+
+**The upper bound is the result that matters.** In the last column the table was adjusted on every true pair, including the ones it is then asked to find, so it has seen the answers. It still lists 14 of Swahili's 108 Arabic words shared with Hausa, 1 of 230 for Vietnamese and Japanese, none for Hmong. A table that says which sound may stand for which, however well informed, does not carry enough to lift one word of four or five sounds clear of 1,500 competitors at the certainty the list rule asks.
+
+This closes a question the project has circled since section 61. The failure to name the words of an old layer is not for want of the right correspondences, and not for want of seeds. It lies in three things the method does not have and that historical linguists use: sound changes that depend on their surroundings (a table of single sounds cannot say "k becomes h between vowels"), tone and length, and knowledge of each language's own history that says which part of a word is the root. Within the present design, a table over 38 broad sounds compared word by word, the ceiling has been reached. Sections 65 and 68 say what is on the reachable side of it.
+
+Limits of this run: the adjustment was shrunk towards the general table (50 pseudo-counts) and ran three rounds; a freer fit to the answers might list more in the upper-bound column, at the price of meaning less. The seeds were drawn once.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

@@ -1,0 +1,17 @@
+kind,ranked,words,confirmed_by_two,said,single_claims
+case,Cavineña,993,22,True,2
+case,Ese Ejja,946,3,False,0
+case,Catuquina,1105,8,False,0
+case,Ignaciano,1107,13,True,2
+case,Chorote,1496,6,False,0
+case,Araona,1119,6,False,0
+case,Komi,1760,44,True,3
+case,Nenets,1290,13,True,0
+control,Cavineña,993,4,False,0
+control,Ese Ejja,946,1,False,0
+control,Catuquina,1105,4,False,0
+control,Ignaciano,1107,5,False,0
+control,Chorote,1496,2,False,0
+control,Araona,1119,3,False,0
+control,Komi,1760,8,False,0
+control,Nenets,1290,4,False,0

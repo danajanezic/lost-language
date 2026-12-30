@@ -4337,6 +4337,28 @@ The control side holds again, now under four tries a list: 0 of 32 runs, at most
 
 **The lost-language case after six sets** (sections 178, 184, 186, 188, 189, 190; 48 ranked lists or pairs, 56 control lists or pairs; in the last two sets a list counts as claimed if any of four witnesses claims it): claimed 4, 6, 6, 3, 6 and 4 of 8 by the present rule, 29 of 48; no control claimed. The one set that met its goal (section 186) is the one where the shared layer is largest on both sides. The answer to the question this project started from is therefore a qualified one, and it has not changed in six sets: given two word lists of unrelated languages that borrowed from a source of which no list exists, the tool has never claimed a layer between lists that share none, and it claims the layer in about six cases out of ten, the ones where both lists hold at least a dozen or so of the source's words under the same meanings. Loosening the claim, the learning step, cheaper word ends, pooling witnesses and trying several witnesses have each been tried on it (sections 182, 183, 185, 189, 190) and none moves it past that.
 
+## 191. Words confirmed by two witnesses: 4 of 8, one more than single claims. Goal missed (`run_two_witness.py`)
+
+A different use of several witnesses than pooling (section 189) or taking the best (section 190): count the ranked words whose chance value is .01 or less against at least two of four unrelated witnesses, each run alone. One small value is common by chance; two against unrelated lists are not. Development on section 190's lists (`dev_two_witness.py`): 8 to 48 such words in the eight cases, 1 to 7 in the eight controls, where single claims had found four of the cases. Rule frozen at ten or more. Tested on eight other ranked lists with the same witnesses and controls built the same way; rules committed and pushed first, the push checked (51a7a01); no restart.
+
+| Ranked list (absent source) | Words confirmed by two | Rule says | Single-witness claims |
+|---|---|---|---|
+| Cavineña (Spanish) | 22 | layer | 2 |
+| Ignaciano (Spanish) | 13 | layer | 2 |
+| Komi (Russian) | 44 | layer | 3 |
+| Nenets (Russian) | 13 | layer | 0 |
+| Catuquina (Spanish) | 8 | no | 0 |
+| Chorote (Spanish) | 6 | no | 0 |
+| Araona (Spanish) | 6 | no | 0 |
+| Ese Ejja (Spanish) | 3 | no | 0 |
+| the 8 lists as controls | 1 to 8 (Komi 8) | none | none |
+
+**Goal missed**: 4 of 8 cases reach ten (needed 6); no control does.
+
+It is a small real gain and not a solution. The rule finds every list that a single witness claims and one more (Nenets, which no single witness claimed here or in section 189: oven, sugar, table, brick, court, judge, all Russian), and the words it names are nearly all right (Cavineña: cow, sheep, horse, cat, sugar, cheese, shoe, soap, rice, axe, cart, cross, hour). But its margin on the control side is thin, 8 against a line of ten, the control words being the international ones (sugar, cross, Saturday, hundred reach Komi through Russian and the South American lists through Spanish, which is a true shared source at one remove). And the four misses are not near misses of a rule; their lists simply show little: Ese Ejja has three such words (cow, cat, paper), Araona and Chorote six. No way of counting can find a dozen words where the two lists share half a dozen.
+
+That is the limit the last seven sets have run into from different sides, and it is a limit of the lists, not of the comparison: the series' lists hold about a thousand to two thousand meanings, and in many of them a foreign source left only a handful of words under meanings another borrower's list also holds. The rule is kept as a reading aid (`run_two_witness.py` prints the words); the tool is unchanged.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

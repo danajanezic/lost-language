@@ -2073,7 +2073,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #84 | Sections 141 to 155 reproduce (South Asia, section 153, could not be rerun: the Jambu forms file is a large-file pointer). Section 141's 7 of 8 is reached equally by running each witness alone and taking any claim, so no gain from merging is shown, and the tool's "7 of 8 against 3 of 8" compares two different panels. Any-of-three has three chances and needs its own calibration. Direct contact or relatedness may contribute. All four successes of section 155 use one witness (Aramaic). Related-language claims are ambiguous | Section 160: the single runs repeated here (11 of 24 pairs, 7 of 8 groups by any-of-three, controls 0 of 24), the claim of a gain from merging withdrawn in the report, the README and the tool's header. Section 163: the whole selection procedure under permutation (0 of 32 for any-of-three and for merged). **Not done:** a prespecified single witness per group; blind check of each candidate's source (section 161 takes up the second witness for section 155: 0 of 5); making the Jambu file obtainable (its licence is unclear, section 71) |
 
-| #90 | Sections 156 to 159 reproduce (342 rows). The cost of known sources depends on how a positive is defined: regrouped by words whose source name equals the witness exactly, pairs with 30 or more keep 17 of 18 claims under known sources, pairs below lose 5 of 8 (Hup's 83 labels are all Portuguese, Hausa's and Kanuri's all Arabic); 2 of 17 pairs with 100 broad labels or more are also lost, against the tool's "under about a hundred words". The label rate does not show the witness as donor. The second setting was chosen after the first. Length correction: do not apply a blanket correction; median ratio of matched to plain deviations is 0.79, four of 19 rise | Accepted. The tool's header and section 159 are reworded (see the note under section 159). **Not done:** separate frozen evaluations for exact donor, related witness and shared intermediary, with curated language identities and source-word matches; ablation of each known source; resampling by recipient; separate calibration of detector and list on untouched cases |
+| #90 | Sections 156 to 159 reproduce (342 rows). The cost of known sources depends on how a positive is defined: regrouped by words whose source name equals the witness exactly, pairs with 30 or more keep 17 of 18 claims under known sources, pairs below lose 5 of 8 (Hup's 83 labels are all Portuguese, Hausa's and Kanuri's all Arabic); 2 of 17 pairs with 100 broad labels or more are also lost, against the tool's "under about a hundred words". The label rate does not show the witness as donor. The second setting was chosen after the first. Length correction: do not apply a blanket correction; median ratio of matched to plain deviations is 0.79, four of 19 rise | Accepted. The tool's header and section 159 are reworded (see the note under section 159). Section 164: each known source alone, positives split by whether the witness is the recorded source (a description). **Not done:** frozen evaluations with curated language identities and source-word matches; resampling by recipient; separate calibration of detector and list on untouched cases |
 
 Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #89, is answered by pull request #91 (open).
 
@@ -3788,6 +3788,26 @@ Both ways of using several witnesses give a ranked language several chances. The
 **Goal met.** With the meanings shuffled, neither procedure claims anything, the detector never fires, and no run lists more than two words. Against that null, the 7 of 8 groups claimed on the real lists (sections 141, 160) are not a product of having several chances. What they are a product of (the absent source, direct contact, or common descent in the groups where a witness is related) the permutation cannot say; that still rests on reading the lists.
 
 A shuffle of this kind destroys every tie between the lists, including the tie of word length to meaning that section 156 found, so it is a lenient null for the detector's deviations; it is the right null for "does several chances manufacture a claim", which is what was asked.
+
+## 164. Each known source alone on the benchmark, and the positives split by what the witness is (`run_benchmark3.py`, review issue #90)
+
+A description, no goal. The reviewer of issue #90 asked which of section 159's three known sources removes what. The 29 positives and 72 negatives of the benchmark, run with ONE known source at a time (never the witness itself). Positives are split by rule: the witness IS the recorded source when 30 words or more carry its very name as source; otherwise it is a relative or fellow carrier.
+
+| Kind of pair | Known source given | Pairs | Claimed with no known source | Claimed with this one |
+|---|---|---|---|---|
+| Negative | English | 72 | 3 | **0** |
+| Negative | Spanish | 64 | 3 | **0** |
+| Negative | Russian | 46 | 1 | 1 (Iraqw with Persian) |
+| Positive, witness is the recorded source | English | 18 | 18 | 17 (Kalina with Spanish, at 5.0 deviations, just under the bar) |
+| the same | Spanish | 9 | 9 | 9 |
+| the same | Russian | 13 | 13 | 13 |
+| Positive, witness a relative or carrier | English | 11 | 8 | 5 |
+| the same | Spanish | 7 | 5 | 3 |
+| the same | Russian | 11 | 8 | 6 |
+
+What it shows. **One known source is enough for the false layers and costs the true ones almost nothing where the witness is the source**: English alone, or Spanish alone, removes all three claims among the negatives, and of the 40 pair-settings in which the witness is the recorded source, 39 stay claimed. The cost falls on the other kind of positive, where the witness only resembles the source: Indonesian's and Japanese's Portuguese words against Spanish go with English or with Russian known, Hausa's and Kanuri's Arabic words against Persian go with English or Spanish known (9 candidates each, one short). Russian as a known source does little either way.
+
+So the practical rule is narrower than section 159's: give ONE widely borrowed language as known source, not several. It is a description of one benchmark, made after seeing sections 158 and 159, and is recorded as such; the tool's header gives it as a suggestion with that caveat.
 
 ## Sources
 

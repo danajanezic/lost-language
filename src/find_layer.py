@@ -38,6 +38,7 @@ KNOWN SOURCES are a choice (sections 158, 159). Without them the tool claims nin
 lists share through third languages. With the languages everyone borrowed from given as known sources it claimed none of 72 pairs
 without a layer, and lost 6 of 26 claimed layers, mostly those the witness shows only as a relative or fellow carrier of the source
 (Portuguese words against Spanish, Arabic words against Persian); where the witness is the recorded source, 17 of 18 stayed.
+One widely borrowed language as known source did as well against the false layers as three (a description of one benchmark, section 164).
 For an OLD layer run with --more as well: the pair's own correspondences about double the list for worn regular layers (Latin words of
 Welsh, Breton, Albanian) and changed no control of 21 (section 147).
 Between related languages --more also brings in more inherited words (about a quarter of what it adds for Welsh and Breton, section 148).

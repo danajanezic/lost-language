@@ -5072,6 +5072,28 @@ Limits, plainly:
 
 Where the reading of a claimed layer now stands: named (sections 214, 215, 219), not explained by lists that do not hold it (every run since section 216, apart from single words and lists that turned out to be carriers), and explained by a list that holds it when counted over the meanings that list contains (this section; sections 216, 218 within one collection).
 
+## 223. The same rule on the loanword database's pairs: Spanish met, Arabic missed by one pair
+
+Script `src/run_margin4.py`, table `results/margin4.csv`. Rules committed and pushed before the run (commit 86f8216, checked against the remote). The rule is section 222's, unchanged.
+
+| Group | Claimed pairs | With a reading | Source offered: explained | Source not offered: not explained | |
+|---|---|---|---|---|---|
+| 1. Spanish layers, donor lists from the series (a crossing not tried before) | 14 | 14 | 14 of 14 | 14 of 14 | met |
+| 2. Arabic layers, donor lists from NorthEuraLex (section 217's pairs) | 15 | 13 | 11 of 13 = 84.6% | 12 of 13 | missed (needed 85%) |
+
+Goal missed, because both groups had to pass.
+
+Group 1. Spanish was the best candidate on all 14 pairs, holding .66 to 1.0 of the shared words whose meaning its list contains; lists without the source held at most .05 and control lists at most .10. Section 219 read the same pairs through NorthEuraLex's shorter Spanish list and found shares of .18 to .44.
+
+Group 2. Under section 217's fixed .30 line these pairs were explained on 2 of 17; under this rule on 11 of 13. So most of that failure was the way of counting, as review #115 suspected, and not Arabic being unreachable. What still fails:
+- Two pairs gave no reading (Hausa with Archi, Bezhta with Indonesian): no candidate list contained 5 of the meanings.
+- Two pairs were not explained (Indonesian with Bezhta, Indonesian with Kanuri): 6 meanings present each, 1 held.
+- One pair was wrongly explained by a list without the source: Russian held 2 of 12 words of Swahili with Bezhta. Bezhta holds Russian loans, but Swahili should not; I have not looked at the words.
+- The readings rest on little: 5 to 19 meanings present per pair, out of 9 to 47 shared words. NorthEuraLex's lists contain under half of the meanings of these pairs' shared words.
+- The best candidate was Standard Arabic on 9 of the 13, Turkish on 2 and Western Farsi on 2: for the pairs with Indonesian and Archi the nearest list given is a carrier.
+
+After the fact: taken together the two groups give 25 of 27 and 26 of 27, but the goal was set per group and that is what counts.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

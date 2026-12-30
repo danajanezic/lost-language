@@ -1,0 +1,30 @@
+group,ranked,witness,candidates,claimed,a_reading,a_best,a_present,a_held,a_share,a_explained,b_reading,b_best,b_present,b_held,b_share,b_explained,control
+"1 Spanish, series donors",Yaqui,ImbaburaQuechua,85,True,True,Spanish,74.0,63.0,0.85,True,True,Russian,74.0,2.0,0.03,False,0.04
+"1 Spanish, series donors",Yaqui,Mapudungun,49,True,True,Spanish,44.0,38.0,0.86,True,True,Russian,44.0,1.0,0.02,False,0.09
+"1 Spanish, series donors",ImbaburaQuechua,Mapudungun,78,True,True,Spanish,67.0,46.0,0.69,True,True,Russian,67.0,1.0,0.01,False,0.01
+"1 Spanish, series donors",ImbaburaQuechua,ZinacantanTzotzil,49,True,True,Spanish,46.0,42.0,0.91,True,True,Russian,46.0,1.0,0.02,False,0.02
+"1 Spanish, series donors",Mapudungun,ZinacantanTzotzil,31,True,True,Spanish,31.0,27.0,0.87,True,True,Central Thai,31.0,0.0,0.0,False,0.06
+"1 Spanish, series donors",Mapudungun,Wichi,33,True,True,Spanish,29.0,23.0,0.79,True,True,Central Thai,29.0,0.0,0.0,False,0.1
+"1 Spanish, series donors",ZinacantanTzotzil,Wichi,45,True,True,Spanish,42.0,37.0,0.88,True,True,Central Thai,42.0,0.0,0.0,False,0.1
+"1 Spanish, series donors",ZinacantanTzotzil,Otomi,42,True,True,Spanish,37.0,30.0,0.81,True,True,Russian,37.0,1.0,0.03,False,0.05
+"1 Spanish, series donors",Wichi,Otomi,34,True,True,Spanish,30.0,24.0,0.8,True,True,Central Thai,30.0,0.0,0.0,False,0.03
+"1 Spanish, series donors",Wichi,Qeqchi,28,True,True,Spanish,25.0,23.0,0.92,True,True,Hausa,25.0,1.0,0.04,False,0.04
+"1 Spanish, series donors",Otomi,Qeqchi,24,True,True,Spanish,20.0,20.0,1.0,True,True,Russian,20.0,1.0,0.05,False,0.05
+"1 Spanish, series donors",Otomi,Yaqui,61,True,True,Spanish,54.0,38.0,0.7,True,True,Russian,54.0,1.0,0.02,False,0.02
+"1 Spanish, series donors",Qeqchi,Yaqui,68,True,True,Spanish,61.0,40.0,0.66,True,True,Russian,61.0,1.0,0.02,False,0.02
+"1 Spanish, series donors",Qeqchi,ImbaburaQuechua,39,True,True,Spanish,33.0,30.0,0.91,True,True,Russian,33.0,1.0,0.03,False,0.03
+"2 Arabic, NorthEuraLex donors",Swahili,Kanuri,36,True,True,Standard Arabic,15.0,11.0,0.73,True,True,Finnish,15.0,0.0,0.0,False,0.0
+"2 Arabic, NorthEuraLex donors",Kanuri,Swahili,37,True,True,Standard Arabic,13.0,8.0,0.62,True,True,Finnish,13.0,0.0,0.0,False,0.0
+"2 Arabic, NorthEuraLex donors",Hausa,Swahili,43,True,True,Standard Arabic,16.0,4.0,0.25,True,True,Finnish,16.0,0.0,0.0,False,0.0
+"2 Arabic, NorthEuraLex donors",Swahili,Hausa,47,True,True,Standard Arabic,17.0,7.0,0.41,True,True,Finnish,17.0,0.0,0.0,False,0.0
+"2 Arabic, NorthEuraLex donors",Indonesian,Swahili,46,True,True,Turkish,19.0,5.0,0.26,True,True,Finnish,19.0,0.0,0.0,False,0.0
+"2 Arabic, NorthEuraLex donors",Swahili,Indonesian,38,True,True,Standard Arabic,17.0,10.0,0.59,True,True,Finnish,17.0,0.0,0.0,False,0.12
+"2 Arabic, NorthEuraLex donors",Bezhta,Swahili,13,True,True,Standard Arabic,7.0,2.0,0.29,True,True,Russian,7.0,1.0,0.14,False,0.0
+"2 Arabic, NorthEuraLex donors",Swahili,Bezhta,19,True,True,Standard Arabic,12.0,7.0,0.58,True,True,Russian,12.0,2.0,0.17,True,0.0
+"2 Arabic, NorthEuraLex donors",Hausa,Archi,8,True,False,,,,,,False,,,,,,0.0
+"2 Arabic, NorthEuraLex donors",Indonesian,Hausa,9,True,True,Western Farsi,5.0,2.0,0.4,True,True,Finnish,5.0,0.0,0.0,False,0.0
+"2 Arabic, NorthEuraLex donors",Bezhta,Indonesian,12,True,False,,,,,,False,,,,,,0.0
+"2 Arabic, NorthEuraLex donors",Indonesian,Bezhta,18,True,True,Standard Arabic,6.0,1.0,0.17,False,True,Finnish,6.0,0.0,0.0,False,0.0
+"2 Arabic, NorthEuraLex donors",Indonesian,Kanuri,13,True,True,Western Farsi,6.0,1.0,0.17,False,True,Finnish,6.0,0.0,0.0,False,0.0
+"2 Arabic, NorthEuraLex donors",Archi,Swahili,10,True,True,Turkish,5.0,2.0,0.4,True,True,Russian,5.0,1.0,0.2,False,0.0
+"2 Arabic, NorthEuraLex donors",Swahili,Archi,14,True,True,Standard Arabic,6.0,4.0,0.67,True,True,Russian,6.0,1.0,0.17,False,0.0

@@ -1081,3 +1081,85 @@ class ParameterFieldsAndJoin(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+from phono_attestation import required_top_level_keys_present  # noqa: E402
+
+# Written out here on its own, from the contract's tables, not taken from the module.
+_ALL_TOP_LEVEL = {
+    "record_id": "wold:0000000000000000000000000000000000000000:Alphish-7-12-1",
+    "dataset": "wold",
+    "revision": "0000000000000000000000000000000000000000",
+    "source_file": "cldf/forms.csv",
+    "form_row_id": "Alphish-7-12-1",
+    "form_row_number": 4021,
+    "language_id": "Alphish",
+    "form": "tamo", "form_state": "present",
+    "value": "tamo, tammo", "value_state": "present",
+    "segments": "t a m o", "segments_state": "present",
+    "original_script": None, "original_script_state": "blank",
+    "parameter_id": "7-12", "parameter_id_state": "present",
+    "parameter_join": "matched",
+    "parameter_name": "the salt", "parameter_name_state": "present",
+    "concepticon_id": None, "concepticon_id_state": "blank",
+    "borrowed": "2. probably borrowed", "borrowed_state": "present",
+    "calqued": None, "calqued_state": "blank",
+    "age": None, "age_state": "blank",
+    "loan": None, "loan_state": "blank",
+    "cognacy": None, "cognacy_state": "column_absent",
+    "comment": None, "comment_state": "blank",
+    "source_rows": [], "source_rows_state": "lookup_empty",
+}
+
+
+class RequiredTopLevelKeys(unittest.TestCase):
+    def test_fixture_has_the_36_keys_of_the_contract(self):
+        self.assertEqual(len(_ALL_TOP_LEVEL), 36)
+
+    def test_complete_record_passes(self):
+        self.assertTrue(required_top_level_keys_present(_ALL_TOP_LEVEL))
+
+    def test_each_required_key_dropped_alone_fails(self):
+        for key in _ALL_TOP_LEVEL:
+            with self.subTest(dropped=key):
+                record = {k: v for k, v in _ALL_TOP_LEVEL.items() if k != key}
+                self.assertFalse(required_top_level_keys_present(record))
+
+    def test_paired_state_keys_and_source_rows_are_required(self):
+        for key in ("form_state", "comment_state", "concepticon_id_state", "source_rows",
+                    "source_rows_state", "parameter_join"):
+            with self.subTest(dropped=key):
+                record = dict(_ALL_TOP_LEVEL)
+                del record[key]
+                self.assertFalse(required_top_level_keys_present(record))
+
+    def test_extra_keys_are_ignored(self):
+        record = dict(_ALL_TOP_LEVEL, note="x", etymon_id=7, source_rows_extra=None)
+        self.assertTrue(required_top_level_keys_present(record))
+
+    def test_null_values_count_as_present(self):
+        self.assertTrue(required_top_level_keys_present(dict.fromkeys(_ALL_TOP_LEVEL)))
+
+    def test_values_are_not_inspected(self):
+        record = dict(_ALL_TOP_LEVEL, dataset="nowhere", form_state="no such state",
+                      form_row_number="four", source_rows="not a list", parameter_join=0)
+        self.assertTrue(required_top_level_keys_present(record))
+
+    def test_nested_entries_are_not_inspected(self):
+        record = dict(_ALL_TOP_LEVEL, source_rows=[{"unexpected": 1}, None], source_rows_state="matched")
+        self.assertTrue(required_top_level_keys_present(record))
+
+    def test_non_mappings_fail(self):
+        for value in (None, "", "record_id", 0, 3.5, True, [], list(_ALL_TOP_LEVEL),
+                      tuple(_ALL_TOP_LEVEL), set(_ALL_TOP_LEVEL), list(_ALL_TOP_LEVEL.items())):
+            with self.subTest(value=type(value).__name__):
+                self.assertFalse(required_top_level_keys_present(value))
+
+    def test_empty_mapping_fails(self):
+        self.assertFalse(required_top_level_keys_present({}))
+
+    def test_input_is_left_alone(self):
+        record = copy.deepcopy(_ALL_TOP_LEVEL)
+        before = copy.deepcopy(record)
+        required_top_level_keys_present(record)
+        self.assertEqual(record, before)

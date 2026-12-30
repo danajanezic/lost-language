@@ -2071,7 +2071,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #77 | Sections 132 to 140 reproduce field for field. The ten-candidate rule improves specificity; evidence for a common historical donor stays limited. The 79 positives and 201 negatives of section 137 share languages (dependent observations). In section 140 two of three hits share one ranked language, and the gap to section 137 cannot be put down to age alone. Section 135 joins spellings without meanings, pools homonyms, covers 6 of 119 candidates, and its checked-in table was not made by its script. Sensitivity of the minimum list length (8, 10, 12, 13) changes the Indo-Iranian and old-source counts | Section 144: label count redone with concept agreement and written by its script (5 of 5 Germanic with modern sources set aside, 14 of 14 loans plain; one earlier match dropped); wording of sections 137 and 140 narrowed as asked. Sections 141 and 143 were run after the review and partly answer the call for a count by rule. Section 150: 19 language-disjoint pairs with related controls; the relative minimum reported beside the standing rule (goal missed on the related controls). **Not done:** a blind audit of the unmatched candidates |
 
-| #84 | Sections 141 to 155 reproduce (South Asia, section 153, could not be rerun: the Jambu forms file is a large-file pointer). Section 141's 7 of 8 is reached equally by running each witness alone and taking any claim, so no gain from merging is shown, and the tool's "7 of 8 against 3 of 8" compares two different panels. Any-of-three has three chances and needs its own calibration. Direct contact or relatedness may contribute. All four successes of section 155 use one witness (Aramaic). Related-language claims are ambiguous | Section 160: the single runs repeated here (11 of 24 pairs, 7 of 8 groups by any-of-three, controls 0 of 24), the claim of a gain from merging withdrawn in the report, the README and the tool's header. **Not done:** identical frozen groups for both approaches with a prespecified single witness and the whole selection rerun under permutation; blind check of each candidate's source (section 161 takes up the second witness for section 155: 0 of 5); making the Jambu file obtainable (its licence is unclear, section 71) |
+| #84 | Sections 141 to 155 reproduce (South Asia, section 153, could not be rerun: the Jambu forms file is a large-file pointer). Section 141's 7 of 8 is reached equally by running each witness alone and taking any claim, so no gain from merging is shown, and the tool's "7 of 8 against 3 of 8" compares two different panels. Any-of-three has three chances and needs its own calibration. Direct contact or relatedness may contribute. All four successes of section 155 use one witness (Aramaic). Related-language claims are ambiguous | Section 160: the single runs repeated here (11 of 24 pairs, 7 of 8 groups by any-of-three, controls 0 of 24), the claim of a gain from merging withdrawn in the report, the README and the tool's header. Section 163: the whole selection procedure under permutation (0 of 32 for any-of-three and for merged). **Not done:** a prespecified single witness per group; blind check of each candidate's source (section 161 takes up the second witness for section 155: 0 of 5); making the Jambu file obtainable (its licence is unclear, section 71) |
 
 Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #85, is answered by pull request #86 (open).
 
@@ -3768,6 +3768,22 @@ A description from results already in the repository, no new run. The reviewer o
 | Benchmark negatives, no known source (section 158) | 33 | 1 to 4 | **3** (Indonesian, Iraqw, Yaqui: real loans through a third language) |
 
 Where the lists share nothing recorded and either lie far from the international vocabulary or have it set aside, the best of several witnesses claimed a layer for none of 77 ranked languages (dependent in part: the same languages recur across the rows). The only any-of-several claims are section 158's three, which are shared loanwords and not chance. This is a recount, not a permutation of the whole selection procedure, which the reviewer asked for and which remains to be done; but it bounds the worry: with the ten-word rule, several chances have not yet produced a single chance claim.
+
+## 163. The whole selection procedure under permutation: nothing claimed in 32 runs. Goal met (`run_selection_null.py`, review issue #84)
+
+Both ways of using several witnesses give a ranked language several chances. The reviewer of issue #84 asked for the null of the whole procedure. For each of section 141's eight ranked languages and four seeds, the ranked list's meanings were shuffled over its words, so that it shares no layer with anything by construction, and the entire procedure was run on it: three single-witness runs and the merged run, with the same witnesses, known sources and claim rule. Rules committed first (9f7fd6d).
+
+| Over 32 permuted group-runs | Result | Needed |
+|---|---|---|
+| Any of the three single runs claimed | **0** | at most 1 |
+| The merged list claimed | **0** | at most 1 |
+| Single runs claimed, of 96 | 0; the detector alone fired in 0 | |
+| Merged runs in which the detector alone fired | 0 | |
+| Longest candidate list in any of the 128 runs | 2 words | |
+
+**Goal met.** With the meanings shuffled, neither procedure claims anything, the detector never fires, and no run lists more than two words. Against that null, the 7 of 8 groups claimed on the real lists (sections 141, 160) are not a product of having several chances. What they are a product of (the absent source, direct contact, or common descent in the groups where a witness is related) the permutation cannot say; that still rests on reading the lists.
+
+A shuffle of this kind destroys every tie between the lists, including the tie of word length to meaning that section 156 found, so it is a lenient null for the detector's deviations; it is the right null for "does several chances manufacture a claim", which is what was asked.
 
 ## Sources
 

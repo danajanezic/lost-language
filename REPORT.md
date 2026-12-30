@@ -4131,9 +4131,9 @@ Development on the 24 pairs of section 149 (`dev_tail.py`): unrelated pairs with
 
 **Goal missed**: 18 of 24 right (needed 20); unrelated 8 of 12 (needed 9), related 10 of 12.
 
-The sign is there: the two groups differ in the expected direction in both the development and the test pairs, and seven of the twelve related pairs lie above every unrelated one. But it is too noisy to call a single pair. A list has about 200 basic meanings outside the candidates, so the share among them is uncertain by about a quarter of its size either way, and the frozen line at 1.10 sits inside that. Four unrelated pairs (Khanty and Russian, Nahuatl, Mosetén and Guaraní with Spanish) fall between 1.14 and 1.18 by that noise or by borrowed basic words; two related pairs fall below (Old Irish with Sanskrit, Mordvin with Finnish).
+The sign is there: the two groups differ in the expected direction in both the development and the test pairs, and nine of the twelve related test pairs lie above every unrelated one. But it is too noisy to call a single pair. A list has about 200 basic meanings outside the candidates, so the share among them is uncertain by about a sixth of its size (one standard error), and the frozen line at 1.10 sits inside that. Four unrelated pairs (Khanty and Russian, Nahuatl, Mosetén and Guaraní with Spanish) fall between 1.14 and 1.18 by that noise or by borrowed basic words; two related pairs fall below (Old Irish with Sanskrit, Mordvin with Finnish).
 
-What can be said: a ratio of 1.3 or more was reached by no unrelated pair in either set (24 pairs) and by 11 of the 24 related ones. That is an observation after the fact, not a tested rule. The tool is unchanged; it still cannot say whether a claim between related languages is inheritance.
+What can be said: a ratio of 1.3 or more was reached by no unrelated pair in either set (24 pairs) and by 12 of the 24 related ones. That is an observation after the fact, not a tested rule. The tool is unchanged; it still cannot say whether a claim between related languages is inheritance.
 
 ## Sources
 

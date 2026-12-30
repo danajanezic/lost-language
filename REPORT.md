@@ -1313,6 +1313,39 @@ One random list of Old Indo-Aryan words reached 10.6 against Tamil, above the ol
 
 The same recheck is still owed for sections 16 to 18 and 28 to 32.
 
+## 50. How much ageing a planted layer can take, on a short list (`run_power3.py`, issue #40)
+
+Section 22 planted fresh loans into long lists. The single-pair tests from section 27 on compare a short marked list with a long one, and real old loans have changed since they were borrowed. A reviewer asked for detection rates in that setting (issue #40).
+
+- **Short list:** 100 Yagua words drawn at random. **Long list:** Japanese, about 2,000 words. No contact between the two is known.
+- **Planted:** k meanings get an Arabic loan, in the short list as Swahili has it and in the long list as Hausa has it. These are two real, separate adaptations of the same words.
+- **Ageing:** a number of sound changes, drawn separately for each side from twelve common ones and applied to the planted words; and in half the runs, half of the planted meanings are lost on one side.
+- **Rule:** that of sections 46 and 49. The short list must beat all 40 random 100-word lists.
+
+Five trials for each cell. The script was committed before it ran; the first start stopped because the language first chosen for the short list (Basque) was not among the loaded lists, and Yagua was put in its place before anything was scored.
+
+Detected, out of 5 trials:
+
+| Planted meanings | Share lost on one side | No sound change | 2 changes | 4 changes | 6 changes |
+|---|---|---|---|---|---|
+| 0 | | 1 | | | |
+| 5 | none | 5 | 3 | 3 | 3 |
+| 5 | half | 2 | 2 | 2 | 2 |
+| 10 | none | 5 | 4 | 3 | 3 |
+| 10 | half | 3 | 3 | 2 | 2 |
+| 20 | none | 5 | 5 | 5 | 5 |
+| 20 | half | 5 | 5 | 5 | 5 |
+
+- **Twenty shared meanings in a list of 100 are always found,** even after six sound changes on each side and with half of them lost on one side.
+- **Five or ten are found reliably only while they are fresh.** With ageing they are found about three times in five; with half of them lost, about two times in five.
+- **With nothing planted, 1 of 5 trials was "detected".** The goal allowed one. A rule that passes chance lists 1 time in 41 should rarely do that, so five trials are too few to say more than "about right"; the cells at 2 of 5 are barely above this.
+
+**What this means for the short-list results.**
+
+- Section 35's Latin list has 64 usable words and linked about 19 of them to Greek; that is in the range this test always detects.
+- The "nothing found" results for short lists are weaker than they read. Section 49's non-Aryan and Munda lists (71 and 63 words) would be missed about half the time if only five to ten of their words survived in the partner language in recognisable form. So "nothing found" there means "not twenty; perhaps fewer".
+- The ageing here is mild next to three or four thousand years. Regular sound changes were applied to the planted words only, and meanings stayed exact except where dropped.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

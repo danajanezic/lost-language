@@ -22,7 +22,9 @@ What it does not do:
 - **Small layers often give nothing**, and chains of borrowing can pass for a shared source about one time in ten, a figure known only loosely (section 48).
 - **Nothing was found for the Indus question.** With its controls passing, the detector sees no layer shared between eleven South Asian languages and Akkadian or Elamite; that excludes some forty recognisable everyday words, not a handful of trade terms (sections 72, 82).
 
-Earlier sections of the report say several times that the words of an old layer cannot be named. Section 80 found the count behind that was wrong (most "shared" pairs were different words), and sections 81 and 83 replace it. The method that works compares several unrelated languages that borrowed from the same hidden source. Looking at one language alone does not work well enough. Applied to South Asia and Mesopotamia, the question that started the project, it finds nothing that survives its controls.
+Earlier sections of the report say several times that the words of an old layer cannot be named. Section 80 found the count behind that was wrong (most "shared" pairs were different words), and sections 81 and 83 replace it.
+
+The method that works compares several unrelated languages that borrowed from the same hidden source. Looking at one language alone does not work well enough. Applied to South Asia and Mesopotamia, the question that started the project, it finds nothing that survives its controls.
 
 ## Several languages at once
 

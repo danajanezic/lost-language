@@ -1841,6 +1841,46 @@ Section 66 blamed thin reference lists. The loanword database holds full vocabul
 
 **The joined search, summed up over sections 66 and 67.** Counting the 18 runs in which every listed word had been checked against a known source (the second run of section 66 and this section): 108 words listed, 94 from the withheld donor (87 percent); leaving out the one run where a known source could not be given, 87 of 95 (92 percent). It lists few, because what remains after the known sources are removed is the older layer, and older layers are beyond single-word certainty.
 
+## 68. Old layers in bulk: the search can tell that an unexplained shared layer is there. Goal met, 8 of 10 detected and 0 of 10 false alarms (`run_bulk.py`)
+
+Sections 61 to 67 kept arriving at the same place: for an old layer no single word is certain, but the layer shows in bulk. Whether a layer from an unknown source exists at all is the first question about a lost language, and it can be put with known answers. Rules committed first (ca42339); no restart.
+
+**Procedure.** The ranked language, one witness, and English as the known source in every run. Words English explains are removed. The statistic is the number of remaining words whose chance value against the witness is at most .01. It is compared with the same count under 20 shuffles of the witness's meanings. A layer is detected if the real count exceeds all 20 and lies more than 4 of their standard deviations above their mean.
+
+**Positives:** old shared layers from a withheld donor, the very runs where no usable list could be made.
+
+| Ranked against (withheld) | Real count | Shuffled: mean, highest | Detected | Excess at .05 | True shared words kept |
+|---|---|---|---|---|---|
+| Swahili, Hausa (Arabic) | 60 | 11.9, 17 | yes | 82 | 108 |
+| Hausa, Swahili | 59 | 13.8, 22 | yes | 86 | 103 |
+| Kanuri, Swahili | 62 | 12.3, 18 | yes | 81 | 107 |
+| Swahili, Kanuri | 63 | 13.4, 20 | yes | 83 | 104 |
+| Archi, Swahili | 29 | 10.5, 18 | yes | 28 | 29 |
+| Swahili, Archi | 35 | 12.8, 21 | yes | 46 | 34 |
+| Japanese, Vietnamese (Chinese) | 52 | 15.9, 23 | yes | 74 | 260 |
+| Vietnamese, Japanese | 46 | 13.6, 20 | yes | 72 | 230 |
+| White Hmong, Vietnamese | 14 | 11.3, 20 | no | 35 | 133 |
+| Vietnamese, White Hmong | 14 | 10.0, 16 | no | 34 | 137 |
+
+**Negatives:** unrelated pairs with nothing shared but English and its like: Hawaiian with Hausa and with Swahili, Japanese with Swahili, Takia with Hausa, Gurindji with Swahili, Ket with Hausa, Otomi with Ket, Wichí with Sakha, Mapudungun with Oroqen, Yaqui with Thai. **None detected.** The closest were Gurindji with Swahili and Hawaiian with Hausa, at 2.9 and 2.8 standard deviations against a bar of 4.
+
+**D1 met (8 of 10), D0 met (0 of 10). Goal met.**
+
+- **Swahili and Hausa is the case to look at.** Section 67 could list three Arabic words there. The same data say without doubt that an unexplained shared layer exists: 60 words under .01 where shuffling gives 12, with Arabic and every relative of it withheld and English removed.
+- **Archi and Swahili share about thirty Arabic words**, in the Caucasus and in East Africa, out of 1,100 and 1,500. That is detected in both directions.
+- **The size can be read off roughly for the Arabic layer** (excess 28 to 86 against 29 to 108 true), and is badly underestimated for Chinese (74 against 260). This was reported, not tested, and should not be relied on.
+- **White Hmong and Vietnamese are missed**: about 135 shared Chinese words and no bulk signal. The two borrowed at different periods and both lost most of the syllable; with tone not coded, too little is left to compare.
+- Limits. Twenty runs. The positives are pairs that earlier sections had shown to carry some signal in looser lists, which was declared; the negatives were chosen by hand as pairs with nothing shared. "Unexplained" means unexplained by the known source that was given, here English only.
+
+**What the search now amounts to, with the counted results:**
+
+| Question | Answer | Section |
+|---|---|---|
+| Given two vocabularies and nothing else, which words are borrowed? | Lists at better than nine in ten, silent where nothing is shared | 65 (met, 841 runs) |
+| Given the donor's own vocabulary, unmarked: which words came from it? | Ranks them to the top after known sources are set aside | 58 (met, two fresh pairs) |
+| Is there a shared layer that no known source explains? | Detected for old layers, no false alarms | 68 (met, 20 runs) |
+| Which words belong to that old layer? | Not reliably: clean but very short lists, or long lists a third to a half right | 61, 63, 66, 67 (missed) |
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

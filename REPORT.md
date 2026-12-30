@@ -4415,13 +4415,13 @@ Section 193's count for single-witness claims (11 of 14, no control) was after t
 |---|---|
 | cases by stage 1 | 22 of 22 (18 to 53 candidates against Russian itself) |
 | cases SAID without the source | **22 of 22** (needed three quarters) |
-| witnesses claiming, per case | one to four of four; in 19 cases three or more |
+| witnesses claiming, per case | one to four of four; in 18 cases three or more |
 | control lists SAID | **0 of 22** (0 of 88 runs; at most 5 candidates) |
 | for the record: ten words confirmed by two witnesses | all 22 cases (26 to 54 words); no control (at most 4) |
 
 **Goal met.**
 
-What it is worth, stated as narrowly as the design requires. The 22 lists are one family in one region and share their Russian words, so this is one source and one region shown 22 times over, not 22 separate cases; it is strong evidence that the result is stable across lists and weak evidence that it carries to other sources. Mari also brings Turkic, Arabic and Persian words that the pool holds too, so some claims rest on more than Russian; every case, however, is also claimed with Komi, Khanty or Erzya Mordvin, where only Russian can be the common source.
+What it is worth, stated as narrowly as the design requires. The 22 lists are one family in one region and share their Russian words, so this is one source and one region shown 22 times over, not 22 separate cases; it is strong evidence that the result is stable across lists and weak evidence that it carries to other sources. Mari also brings Turkic, Arabic and Persian words that the pool holds too, so some claims rest on more than Russian; 21 of the 22 cases, however, are claimed by two or more witnesses and so by at least one of Komi, Khanty and Erzya Mordvin, where Russian is the expected common source; for the one case with a single claiming witness (Dargwa) the run did not record which witness it was.
 
 **The lost-language case with cases defined by the lists** (sections 193 and 194 together): 33 of 36 lists whose layer the tool can see with the source in hand were also found without it, through another borrower; no layer was claimed for any of 45 control lists in 180 runs. Two sources (Spanish, Russian), two regions, one count after the fact (section 193's 11 of 14) and one tested (22 of 22). Against that stand the earlier sets, where cases were defined by history and about six in ten were found; section 192 showed that most of their misses were lists with nothing visible in them.
 

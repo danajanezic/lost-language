@@ -2941,6 +2941,26 @@ No fresh pair with a Chinese layer and a syllable-marking witness is left, so th
 
 **Goal met.** With the three repairs (different stems only, translations set aside, sound gate) the recurring-pieces evidence adds nothing where nothing is shared, in ten of ten fresh controls, and in development raises the true pairs listed for Japanese against Mandarin by half (41 to 61). It applies where the witness marks its syllables and the layer came in as compounds; it is kept as `dev_chunks2.py` with the options `min 2 stem excl gate.02`, not yet part of `find_layer.py`, and its gain rests on development pairs only.
 
+## 122. Recurring pieces with the roles swapped, a blind test of the gain: a fifth more Chinese words, not the third asked for. Goal missed (`find_pieces.py`, `run_pieces_swap.py`)
+
+The method of sections 119 to 121 was written out as one script, `find_pieces.py`, with every repair fixed in, and given a second way of working: with `swap` the ranked language is the one that marks its syllables and the witness's words are cut. That opens pairs on which the pieces had never been run, Vietnamese and White Hmong against Japanese. The script reproduces section 121's figure (94 candidates, 75 Chinese-labelled for Japanese with Mandarin). Rules committed first (9ddd970).
+
+| Kind | Ranked, witness | Sound alone: candidates (Chinese-labelled) | Pieces alone | Both together |
+|---|---|---|---|---|
+| test | Vietnamese, Japanese | 37 (27) | 15 (13) | 43 (**33**) |
+| test, no bar | White Hmong, Japanese | 1 (0) | 3 (0) | 0 |
+| control | six pairs | 7 in all | 4 in all | 9 in all |
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 Chinese-labelled words, both over sound alone | 1.3 times | **1.22** (33 against 27), missed |
+| Q2 Chinese-labelled share of both-together candidates | 60% | 76.7% (33 of 43), met |
+| Q3 controls: both minus sound, in all; largest single | at most 10; at most 5 | 2; 2, met |
+
+**Goal missed** on Q1. Blind, the gain is a fifth, not the half seen in development on Japanese with Mandarin. What the test does confirm: the pieces by themselves, using no sound resemblance and no donor list, name 15 Vietnamese words of which 13 are Chinese loans; added to the sound evidence they bring 6 more Chinese words at no cost in cleanliness (77 percent against 73); and sixteen controls in two tests (sections 121 and this one) stay quiet.
+
+So the standing of this second kind of evidence is: safe, real, and small. It moves the Chinese layer from about an eighth of its words to somewhat more, where one side marks syllables and the words came in as compounds; it does not turn that layer into one the method lists.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

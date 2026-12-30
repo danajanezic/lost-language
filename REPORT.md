@@ -2482,6 +2482,22 @@ The upper bound is the telling line. Given the answers for four fifths of the me
 
 Limits of this look: one layer; labels by meaning, so a labelled meaning's other words dilute the training; witnesses in ordinary spelling.
 
+## 96. Why the old layer is missed: the source words are mostly not in the witness lists at all (a look by eye)
+
+Section 95 showed that better sound matching cannot help. Listing the 46 Finnish words that UraLex labels as Germanic loans beside the Old Norse, Gothic and Old High German words for the same meaning shows why. This is a reading by eye, not a count by rule, and the etymologies behind it are from general knowledge, not checked against a dictionary.
+
+| What the witness lists hold for the loan's meaning | Finnish words (of 46) | Examples |
+|---|---|---|
+| A word that is recognisably the source | about 9 | *äiti* : Gothic *aiþei* (mother); *leikkiä* : *leika* (play); *lainata* : *lāna* (lend); *kana* : *hœna* (hen); *kampa* : *kambr* (comb); *napa* : *nafli* (navel); *suuri* : *stōrr* (big); *ruoho* : *gras* (grass); *vääntää* : Gothic *inwandjan* (twist) |
+| Another word altogether, or nothing | about 37 | *maha* (belly), source means "stomach"; *leipoa* (bake), source means "loaf"; *makea* (sweet), source means "taste"; *varjo* (shadow), source means "protection"; *musta* (black) beside *svartr*; *tuhka* (ashes) beside *aska*; *pieni* (small) beside *lītill* |
+
+The pooled ranking of section 95 has 8 Germanic-loan meanings in its top 20. So the method already finds about as many as can be found by comparing words of the same meaning; the other four fifths fail because in two thousand years either the borrowed word changed its meaning or the donor's descendants replaced theirs. No scorer recovers a source that is not on the other list.
+
+What follows for the method:
+
+- Its stated condition, "provided there is enough data", has a precise form for old layers: the witness must still hold the source word under the same meaning. For recent layers that is true of most words (sections 89, 91, 92: 70 percent named); for a layer two thousand years old it is true of about one word in five.
+- Searching the witness's words of other meanings would reach some of the rest (*maha* : "stomach"), but the price is large. A word compared with a hundred candidates instead of one or two must fit a hundred times better to stand out, and most of the missing sources (words for "taste", "protection", "loaf") are outside any narrow neighbourhood of the loan's meaning. A fuller donor-side dictionary with meanings attached, and a measured notion of nearby meanings, would be the data this needs.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

@@ -8,6 +8,7 @@ CHECKS Q1 pooled over the five pairs, loans with the source on the list found: a
        Q2 loans without it found: at most 20 percent.
        Q3 every pair with 30 or more loans with the source on the list: at least 50 percent, Malagasy included.
 GOAL: all three.
+RESTART: the first start stopped at once on a line lost in copying (the table of donor names); it was put back, nothing else.
 python run_condition4.py <ids cldf folder> <out prefix> x x     (needs: pip install epitran)"""
 import sys,os; _ids,_out=sys.argv[1],sys.argv[2]
 import find_layer as FL
@@ -22,6 +23,7 @@ def say(f):
     if not f.strip(): return None
     o=''.join(EP.transliterate(w) for w in re.split(r"[ '-]+",f) if w)
     return o or None
+MAP={k:k for k in ['Avar','Bulgarian','Dutch','English','French','Hausa','Hungarian','Latin','Persian','Russian','Spanish']}; MAP['New High German']='German'
 if __name__=='__main__':
     R2.TAB[M]=R2.train_table(T.MODEL[M]); P_,g_=R2.TAB[M][0],R2.TAB[M][1]; sc=lambda a,b: S2.score(np.array(a),np.array(b),P_,g_,.6)
     W=pd.read_csv(EXT+'wold/forms.csv',dtype=str); B=pd.read_csv(EXT+'wold/borrowings.csv',dtype=str); P=pd.read_csv(EXT+'wold/parameters.csv',dtype=str).set_index('ID'); B=B[B.Source_relation=='immediate']; B['L']=B.Target_Form_ID.map(W.set_index('ID').Language_ID)

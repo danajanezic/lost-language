@@ -4980,6 +4980,28 @@ The naming column carries its own lesson. Standard Arabic is never first, althou
 
 Burushaski against Lezgian (12 words) and Tsez (7) are claimed here too, and explained by Persian at three quarters and more of the words.
 
+## 219. Donor lists from another collection, Spanish: named 14 of 14, unexplained 14 of 14, but only 8 of 14 over the line. Goal missed (`run_three_way_cross.py`)
+
+Section 217 failed with Arabic and a donor list from another collection; section 218 cleared the age of the layer. This isolates the crossing itself with a recent source: the seven lists of the loanword database with large Spanish layers, 14 ordered pairs, against donor lists that all come from NorthEuraLex. Rules committed and pushed first, the push checked (3be017c); no restart.
+
+| Check | Result | Needed |
+|---|---|---|
+| pairs claimed | 14 of 14 | |
+| Spanish NAMED among Spanish, Portuguese, Catalan, Italian, French, Latin, German, Russian | **14 of 14** | 80 per cent: met |
+| donors without Romance: UNEXPLAINED | **14 of 14**; highest share .04 | 85 per cent: met |
+| donors with Spanish: EXPLAINED (share .30 or more) | **8 of 14**; shares .18 to .44, median .33 | 85 per cent: **missed** |
+
+**Goal missed** on the third check.
+
+The crossing costs about half of the share. Within one collection Spanish held .57 of a pair's shared words at the median (section 216); met through another collection's Spanish list it holds .33, and six pairs fall under the line although the source is given and is named first every time. The two conditions still do not touch in this run (.04 at most without, .18 at least with), but the fixed line of .30 sits in the wrong place for it, and no single line fits all runs: section 216's highest share with the family withheld was .22, above this run's lowest with the source given.
+
+So, corrected once more:
+
+- **Naming** carries across collections for a recent source (14 of 14, with 49 of 53 before).
+- **Unexplained when no holder of the words is offered** has held in every run: 53 of 53, 17 of 17, 18 of 18, 14 of 14, never above .22.
+- **Explained when the source is offered** cannot be read off a fixed line. It held within one collection (50 of 53, 18 of 18) and not across (8 of 14 here, 2 of 17 for Arabic). What separates the two conditions in every run but section 217's is the comparison itself: the best list's share against what unrelated control lists reach on the same pair. The tool's header is changed to say that, and to drop the fixed line.
+- Section 217's failure had two parts, now separated: half of it is this cost of crossing collections; the rest is Arabic met through a modern standard list, and one pair (Hausa with Kanuri) that was not an Arabic pair.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

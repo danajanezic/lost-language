@@ -1,0 +1,15 @@
+ranked,witness,candidates,claimed,without_share,without_named,without_scores,with_share,with_named,with_scores
+Yaqui,ImbaburaQuechua,85,True,0.02,Turkish,Turkish:2 Hindi:1 Standard Arabic:1 German:0,0.28,Spanish,Spanish:24 Portuguese:8 Catalan:8 Italian:7
+Yaqui,Mapudungun,49,True,0.04,Turkish,Turkish:2 Hindi:1 Standard Arabic:1 German:0,0.41,Spanish,Spanish:20 Catalan:13 Portuguese:9 Latin:8
+ImbaburaQuechua,Mapudungun,78,True,0.03,Hindi,Hindi:2 Turkish:1 Standard Arabic:1 German:0,0.22,Spanish,Spanish:17 Catalan:11 Portuguese:10 Latin:9
+ImbaburaQuechua,ZinacantanTzotzil,49,True,0.0,none,German:0 Russian:0 Finnish:0 Turkish:0,0.37,Spanish,Spanish:18 Catalan:11 Portuguese:10 Latin:9
+Mapudungun,ZinacantanTzotzil,31,True,0.03,none,German:1 Turkish:1 Russian:0 Finnish:0,0.32,Spanish,Spanish:10 Catalan:8 Portuguese:5 Italian:4
+Mapudungun,Wichi,33,True,0.03,Turkish,Turkish:1 German:0 Russian:0 Finnish:0,0.33,Spanish,Spanish:11 Catalan:9 Portuguese:7 Italian:6
+ZinacantanTzotzil,Wichi,45,True,0.02,Turkish,Turkish:1 German:0 Russian:0 Finnish:0,0.44,Spanish,Spanish:20 Catalan:10 Italian:9 Latin:9
+ZinacantanTzotzil,Otomi,42,True,0.02,German,German:1 Russian:0 Finnish:0 Turkish:0,0.21,Spanish,Spanish:9 Catalan:5 Latin:5 Italian:4
+Wichi,Otomi,34,True,0.0,none,German:0 Russian:0 Finnish:0 Turkish:0,0.24,Spanish,Spanish:8 Portuguese:6 Catalan:5 Latin:5
+Wichi,Qeqchi,28,True,0.04,Turkish,Turkish:1 German:0 Russian:0 Finnish:0,0.43,Spanish,Spanish:12 Portuguese:6 Catalan:6 Italian:4
+Otomi,Qeqchi,24,True,0.0,none,German:0 Russian:0 Finnish:0 Turkish:0,0.38,Spanish,Spanish:9 Portuguese:5 Catalan:4 Latin:2
+Otomi,Yaqui,61,True,0.0,none,German:0 Russian:0 Finnish:0 Turkish:0,0.18,Spanish,Spanish:11 Portuguese:6 Catalan:6 Latin:4
+Qeqchi,Yaqui,68,True,0.0,none,German:0 Russian:0 Finnish:0 Turkish:0,0.28,Spanish,Spanish:19 Catalan:12 Portuguese:6 Italian:6
+Qeqchi,ImbaburaQuechua,39,True,0.03,Standard Arabic,Standard Arabic:1 German:0 Russian:0 Finnish:0,0.36,Spanish,Spanish:14 Catalan:8 Portuguese:5 Italian:5

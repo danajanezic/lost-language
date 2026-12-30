@@ -65,13 +65,12 @@ dropped out of the other list (old Germanic words in Finnic against any Germanic
 Naming the source (sections 214, 215): the tool itself does not. For a claimed pair, run_name_source.py ranks donor lists that you give
 by how many of the pair's shared words each also holds; the true source came first in 49 of 53 pairs, ahead of sister languages, when
 the layer held more than a dozen words. It can only rank lists that are given: if the true source is not among them, the nearest
-relative given comes first. Whether ANY given list accounts for the layer can be read from the best donor's share of the pair's
-shared words (section 216, run_unexplained.py): .30 or more with the source or a holder of its words among the lists (50 of 53
-pairs), .22 at most when the source's whole family was withheld (53 of 53). Below .30: a shared layer that no given list explains.
-That line holds for recent sources and donor lists of the pair's own collection only: for Arabic layers met through an Arabic list of
-another collection the share stayed under .30 in 15 of 17 pairs with the source given (section 217), so there it tells nothing.
-Within one collection it held for a medieval layer too (Arabic and Persian words between the Caucasus and India, section 218: 18 of
-18 both ways). The list that comes first is the one whose forms are nearest: for words that travelled, the carrier (Persian), not the origin.
+relative given comes first. Whether ANY given list accounts for the layer (sections 216 to 219, run_unexplained.py): take the best donor's share of the pair's shared
+words and set it beside what unrelated control lists reach on the same pair. With no holder of the words among the lists the share never
+passed .22 (102 pairs in four runs, mostly under .05). With the source or a carrier among them it was .37 to 1.0 when the donor lists
+came from the pair's own collection (all but three of 71 pairs at .30 or more) and .18 to .44 when they came from another collection
+(Spanish), lower still for Arabic met through a modern standard list. No fixed line fits all of these: compare, do not threshold.
+The list that comes first is the one whose forms are nearest: for words that travelled, the carrier (Persian), not the origin (section 218).
 What the tool cannot do (sections 59 to 69): name a source that is not among the lists given; list the words of an old, reshaped layer with any certainty; see a layer when a
 "known" source itself borrowed from the unknown one (section 75: give such a neighbour as B, never as KNOWN)."""
 import sys; _a=sys.argv[1:]; _o=_a[1]

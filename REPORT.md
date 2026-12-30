@@ -3476,6 +3476,18 @@ The gain is largest where the layer is old and regular (the Latin words of Welsh
 
 `find_layer.py`'s header now recommends `--more` for old layers.
 
+## 148. What `--more` adds on three Latin layers, read word by word (`describe_more_added.py`)
+
+A description, no goal. Section 147 left the added words unread. Here they are, for Welsh, Breton and Albanian against Latin; nothing listed plain was dropped in any of the three. My reading follows the standard etymological handbooks from memory, with no labelled source behind it, so the counts are a reading and not a measurement.
+
+| Ranked | Plain | With `--more` | Added | Of the added, by my reading |
+|---|---|---|---|---|
+| Albanian | 3 | 11 | 8 | all 8 Latin loans or generally so taken: *heshtë* (hasta), *mashkull* (masculus), *shtrëngoj* (stringere), *ngjalë* (anguilla), *zgavroj* (cavare), *sipër* (super), *lodroj* (ludere), *nip* (nepos; some take it as inherited) |
+| Welsh | 17 | 36 | 19 | about 11 loans (*dysgu, olew, saeth, llogell, padell, sŵn, maneg, cymysgu*, the day names *dydd Sul, dydd Mercher, dydd Gwener*); about 6 inherited words that Welsh and Latin both keep (*deuddeg* with *duodecim*, *canu* with *canere*, *Duw* with *deus*, *crau* with *cruor*, *cariad* with *caritas*, and likely *cofleidio*); 1 chance pair (*meingorff* with *cingulum*); *caca* is a nursery word |
+| Breton | 21 | 40 | 19 | about 13 loans, from Latin or later through French (*fornigell, segal, fourchell, porhell, preiz, skeul, prenest, soñjal, restajoù, brenkoù*, the day names); about 4 inherited (*c'hoar* with *soror*, *breur* with *frater*, *dehou* with *dexter*, *karantez*); 1 chance pair; *bragoù* with *bracae* is a Celtic word that Latin borrowed |
+
+Two readings. For Albanian the learning does what was hoped: it recovers a worn Latin layer the general table could not see, and all eight additions are of that layer. For Welsh and Breton about two thirds of the additions are loans and about a quarter are inherited cognates, more than in the plain lists: Welsh and Latin are related, the learned correspondences are those of the loans AND of the common inheritance, and so the learning step makes section 138's warning about related languages weigh heavier, not lighter. Between unrelated languages that cost does not arise.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

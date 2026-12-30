@@ -1,0 +1,88 @@
+ranked,form,meaning,counterpart,winning_pass,also_plain
+Welsh,disgybl,PUPIL (STUDENT),discipulus,seeded,True
+Welsh,ffenestr,WINDOW,fenestra,plain,True
+Welsh,gem,JEWEL,gemma,plain,True
+Welsh,deuddeg,TWELVE,duodecim,seeded,False
+Welsh,llusern,TORCH OR LAMP,lucerna,seeded,True
+Welsh,trawst,BEAM,trabs,seeded,True
+Welsh,dysgu,LEARN,discere,seeded,False
+Welsh,blaen,IN FRONT OF,prae,plain,True
+Welsh,dydd Sul,SUNDAY,diēs Sōlis,seeded,False
+Welsh,diawl,DEMON,diabolus,plain,True
+Welsh,poen,PUNISHMENT,poena,plain,True
+Welsh,dydd Gwener,FRIDAY,diēs Veneris,seeded,False
+Welsh,digroeni,PULL OFF (SKIN),dēglūbere,seeded,True
+Welsh,ieuanc,YOUNG,iuvenis,seeded,True
+Welsh,llafur,WORK (LABOUR),labor,seeded,True
+Welsh,cofleidio,EMBRACE,complectī,seeded,False
+Welsh,dydd Mercher,WEDNESDAY,diēs Mercurī,seeded,False
+Welsh,heddiw,TODAY,hodiē,plain,True
+Welsh,o flaen,BEFORE,prae,plain,True
+Welsh,palf,PALM OF HAND,palma,seeded,True
+Welsh,olew,OIL (ORGANIC SUBSTANCE),oleum,seeded,False
+Welsh,chwydd y gwddf,GOITER,tumidum guttur,seeded,True
+Welsh,saeth,ARROW,sagitta,seeded,False
+Welsh,llogell,POCKET,loculus,seeded,False
+Welsh,pâl,SPADE,pāla,seeded,True
+Welsh,padell,PAN,patella,seeded,False
+Welsh,torf,CROWD,turba,plain,True
+Welsh,caca,SHIT (DEFECATE),cacāre,seeded,False
+Welsh,crau,BLOOD,cruor,seeded,False
+Welsh,sŵn,SOUND OR NOISE,sonus,seeded,False
+Welsh,meingorff,WAIST,cingulum,seeded,False
+Welsh,canu,SING,canere,seeded,False
+Welsh,cariad,LOVE,cāritās,seeded,False
+Welsh,maneg,GLOVE,manicae,seeded,False
+Welsh,Duw,GOD,deus,seeded,False
+Welsh,cymysgu,MIX,miscēre,seeded,False
+Breton,falh,SICKLE OR SCYTHE,falx,plain,True
+Breton,arhant,SILVER,argentum,seeded,True
+Breton,digrohennaɲ,PULL OFF (SKIN),dēglūbere,plain,True
+Breton,fenestr,WINDOW,fenestra,plain,True
+Breton,brenkou,GILL,branchiae,seeded,False
+Breton,marhadour,MERCHANT,mercātor,seeded,True
+Breton,arhant,MONEY,argentum,seeded,True
+Breton,bragou,TROUSERS,brācae,seeded,False
+Breton,sabl,SAND,sabulō,seeded,True
+Breton,papillon,BUTTERFLY,pāpiliō,seeded,True
+Breton,fornigell,STOVE,fornāx,seeded,False
+Breton,palv,PALM OF HAND,palma,seeded,True
+Breton,hizio,TODAY,hodiē,plain,True
+Breton,gwiskamant,CLOTHES,vestīmentum,plain,True
+Breton,siɲj,MONKEY,sīmia,seeded,True
+Breton,cʼhoar vihan,YOUNGER SISTER,soror minor,seeded,False
+Breton,just,CORRECT (RIGHT),iūstus,seeded,True
+Breton,krediɲ,BELIEVE,crēdere,seeded,True
+Breton,dehou,RIGHT,dexter,seeded,False
+Breton,lounez,KIDNEY,rēnēs,plain,True
+Breton,segal,RYE,secale,seeded,False
+Breton,dirgwener,FRIDAY,diēs Veneris,seeded,False
+Breton,fourchell,FORKED BRANCH,furca,seeded,False
+Breton,linenn,FISHING LINE,līnea,plain,True
+Breton,deskiɲ,LEARN,discere,seeded,True
+Breton,restajou,REMAINS,restāre,seeded,False
+Breton,spi,HOPE,spēs,seeded,True
+Breton,breur bihan,YOUNGER BROTHER,frāter minor,seeded,False
+Breton,plaɲsonenniɲ,BRAID (VERB) OR WEAVE (BASKET),plectere,seeded,False
+Breton,digwener,FRIDAY,diēs Veneris,seeded,False
+Breton,porhell,PIG,porcellus,seeded,False
+Breton,kontell,KNIFE (FOR EATING),culter,plain,True
+Breton,kontell,KNIFE,culter,plain,True
+Breton,disul,SUNDAY,diēs Sōlis,plain,True
+Breton,preiz,BOOTY,praeda,seeded,False
+Breton,diziou,THURSDAY,diēs Iovis,seeded,False
+Breton,skeul,LADDER,scalae,seeded,False
+Breton,karantez,LOVE,cāritās,seeded,False
+Breton,prenest,WINDOW,fenestra,plain,False
+Breton,soɲjal,THINK (REFLECT),cōgitāre,seeded,False
+Albanian (Tosk variety),ar'gʸend,SILVER,argentum,seeded,True
+Albanian (Tosk variety),šigʸetə,ARROW,sagitta,seeded,True
+Albanian (Tosk variety),'r̃otə,WHEEL,rota,seeded,True
+Albanian (Tosk variety),'heštə,SPEAR,hasta,seeded,False
+Albanian (Tosk variety),'maškul,MALE (OF PERSON),masculus,seeded,False
+Albanian (Tosk variety),lʸo'dron,PLAY,lūdere,seeded,False
+Albanian (Tosk variety),štrə'ngon,SQUEEZE,stringere,seeded,False
+Albanian (Tosk variety),nip,GRANDSON,nepōs,seeded,False
+Albanian (Tosk variety),'ngʸalʸə,FRESHWATER EEL,anguilla,seeded,False
+Albanian (Tosk variety),zgav'ron,HOLLOW OUT,cavāre,seeded,False
+Albanian (Tosk variety),'sipər,UP,super,seeded,False

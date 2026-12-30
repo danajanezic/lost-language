@@ -35,6 +35,7 @@ borrower alone (7 of 8 against 3 of 8, sections 140, 141), PROVIDED they borrowe
 adds chance partners and can hide what another witness shows (section 143). When unsure, run each witness alone as well.
 For an OLD layer run with --more as well: the pair's own correspondences about double the list for worn regular layers (Latin words of
 Welsh, Breton, Albanian) and changed no control of 21 (section 147).
+Between related languages --more also brings in more inherited words (about a quarter of what it adds for Welsh and Breton, section 148).
 A claim says that the two lists share a layer. It does NOT say which way the words went: the ranked language may be the lender
 (Indonesian against a list holding Ceq Wong, section 145).
 Between RELATED languages a claim means shared vocabulary beyond chance, inherited or borrowed: the tool cannot tell which (Lithuanian with

@@ -2075,7 +2075,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #90 | Sections 156 to 159 reproduce (342 rows). The cost of known sources depends on how a positive is defined: regrouped by words whose source name equals the witness exactly, pairs with 30 or more keep 17 of 18 claims under known sources, pairs below lose 5 of 8 (Hup's 83 labels are all Portuguese, Hausa's and Kanuri's all Arabic); 2 of 17 pairs with 100 broad labels or more are also lost, against the tool's "under about a hundred words". The label rate does not show the witness as donor. The second setting was chosen after the first. Length correction: do not apply a blanket correction; median ratio of matched to plain deviations is 0.79, four of 19 rise | Accepted. The tool's header and section 159 are reworded (see the note under section 159). Section 164: each known source alone, positives split by whether the witness is the recorded source (a description). Section 167: the rates resampled by recipient. **Not done:** frozen evaluations with curated language identities and source-word matches; separate calibration of detector and list on untouched cases |
 
-| #96 | Sections 160 to 167 reproduce (seven tables). Japanese with Indonesian entered section 165 through a substring collision: its 40 labels are all "Proto-Malayo-Polynesian", matched by the unanchored pattern `Malay`; without it the count is 9 of 12, still short. Label counts do not verify a proposed word pair. Indonesian with Dutch: only English as known source removes the claim (106 candidates with none, 68 and 71 with Hawaiian or Swahili known, 13 with English). The 0-to-0 bootstrap range cannot show zero risk; paired by recipient, known sources change positives claimed by -37 to -7.5 points. Section 161's miss against Akkadian may be coverage and gloss quality, not distance | Accepted; notes added under sections 161 and 165 (below). Section 170: explicit alias map, inventory published before scoring, rerun (9 of 11, goal missed). **Not done:** a review of the alias map by someone else; matched concept coverage for the Akkadian and Aramaic witnesses; a length-preserving permutation for section 163; fresh recipients for the known-source policy |
+| #96 | Sections 160 to 167 reproduce (seven tables). Japanese with Indonesian entered section 165 through a substring collision: its 40 labels are all "Proto-Malayo-Polynesian", matched by the unanchored pattern `Malay`; without it the count is 9 of 12, still short. Label counts do not verify a proposed word pair. Indonesian with Dutch: only English as known source removes the claim (106 candidates with none, 68 and 71 with Hawaiian or Swahili known, 13 with English). The 0-to-0 bootstrap range cannot show zero risk; paired by recipient, known sources change positives claimed by -37 to -7.5 points. Section 161's miss against Akkadian may be coverage and gloss quality, not distance | Accepted; notes added under sections 161 and 165 (below). Section 170: explicit alias map, inventory published before scoring, rerun (9 of 11, goal missed). **Not done:** a review of the alias map by someone else; matched concept coverage for the Akkadian and Aramaic witnesses; (section 171 gives the length-preserving permutation for section 163: 0 and 0 of 32); fresh recipients for the known-source policy |
 
 Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #97, is answered by pull request #98 (open).
 
@@ -3934,6 +3934,20 @@ Eleven pairs are eligible. Against section 165: Japanese with Indonesian is gone
 **Goal missed.** Not claimed: White Hmong with Mandarin (158 labelled words; 4 candidates) and Indonesian with Dutch (143 labelled words; 13 candidates, 12 of them Dutch, not detected with English as known source). The reviewer's own runs of that last pair show it is English that does it: 106 candidates with no known source, 68 and 71 with Hawaiian or Swahili known, 13 with English.
 
 The label rates are section 165's with the same causes: Malagasy with Indonesian is related languages (39 of 108 labelled), and Hausa with Kanuri, Kanuri with Hausa and Mapudungun with Quechua list many words that both sides took from a third source, so that fewer than half of all candidates name the witness itself. With the recorded source as witness the tool claims the layer four times in five and lists it together with whatever else the two lists share.
+
+## 171. The selection procedure under a permutation that keeps word length: nothing claimed in 32 runs. Goal met (`run_selection_null2.py`, review issue #96)
+
+Section 163's shuffle moved meanings over all words of the ranked list and so also broke the tie between a meaning and the length of its word, which section 156 found to inflate the detector; it was a lenient null. Here meanings are moved only among words of the same length. Otherwise as section 163: eight ranked languages, four seeds, three single runs and the merged run each. Rules committed first (076588a).
+
+| Over 32 permuted group-runs | Length kept (here) | Section 163 | Needed |
+|---|---|---|---|
+| Any of the three single runs claimed | **0** | 0 | at most 1 |
+| The merged list claimed | **0** | 0 | at most 1 |
+| Single runs in which the detector alone fired, of 96 | 0 | 0 | |
+| Merged runs in which the detector alone fired, of 32 | 0 | 0 | |
+| Longest candidate list in any of the 128 runs | 4 words | 2 words | |
+
+**Goal met.** With short words kept on meanings that short words had, the procedure with several chances still claims nothing. The reviewer's other caution stands: 32 runs exclude neither rare errors nor a claim that rests on inherited vocabulary, which no shuffle of meanings can imitate.
 
 ## Sources
 

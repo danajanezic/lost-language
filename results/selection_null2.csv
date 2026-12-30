@@ -1,0 +1,33 @@
+ranked,seed,single_claimed,any_single_claimed,single_detected,merged_claimed,merged_detected,most_candidates
+Chechen,1,0,False,0,False,False,0
+Chechen,3,0,False,0,False,False,0
+Lak,1,0,False,0,False,False,1
+Lak,3,0,False,0,False,False,0
+Mari,1,0,False,0,False,False,0
+Mari,3,0,False,0,False,False,1
+Albanian (Tosk variety),1,0,False,0,False,False,0
+Albanian (Tosk variety),3,0,False,0,False,False,2
+Dargwa,1,0,False,0,False,False,0
+Dargwa,3,0,False,0,False,False,2
+Komi,1,0,False,0,False,False,0
+Komi,3,0,False,0,False,False,0
+Romanian,1,0,False,0,False,False,0
+Romanian,3,0,False,0,False,False,0
+Welsh,1,0,False,0,False,False,0
+Welsh,3,0,False,0,False,False,0
+Chechen,2,0,False,0,False,False,0
+Chechen,4,0,False,0,False,False,0
+Lak,2,0,False,0,False,False,1
+Lak,4,0,False,0,False,False,0
+Mari,2,0,False,0,False,False,0
+Mari,4,0,False,0,False,False,1
+Albanian (Tosk variety),2,0,False,0,False,False,0
+Albanian (Tosk variety),4,0,False,0,False,False,0
+Dargwa,2,0,False,0,False,False,0
+Dargwa,4,0,False,0,False,False,0
+Komi,2,0,False,0,False,False,0
+Komi,4,0,False,0,False,False,0
+Romanian,2,0,False,0,False,False,0
+Romanian,4,0,False,0,False,False,0
+Welsh,2,0,False,0,False,False,1
+Welsh,4,0,False,0,False,False,4

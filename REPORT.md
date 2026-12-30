@@ -2789,6 +2789,18 @@ The nearest open thing to a Germanic donor dictionary with meanings of the time 
 
 What separates this from the Hungarian case (56 to 66 percent, sections 111 and 112) is therefore not the method and not the age but that scholars have already worked out, for Hungarian, which Turkic word each loan comes from and reconstructed it under the loan's meaning. Where that work exists the tool lists the layer; it cannot do that work itself.
 
+## 115. A family-level list for the Germanic layer of Finnic with the best donor-side lists: the layer shows, four meanings can be named (`dev_family_list.py`)
+
+A development look, no goal set. The eight Finnic languages were pooled by meaning (as in section 93) against the two best donor-side lists, reconstructed Proto-Germanic (section 102) and Gothic with its own meanings (section 114), and the list of meanings cut the tool's way: the longest top of the ranking in which meanings paired at random, scoring as high, are a tenth.
+
+| Donor-side lists | Meanings | Scoring 2.5 or more: real / shuffled mean (highest) | Standard deviations over the shuffles | List |
+|---|---|---|---|---|
+| Reconstructed Proto-Germanic | 241 | 4 / 0.5 (1) | 6.8 | *sea, name, navel, seed* |
+| The same and Gothic | 244 | 3 / 0.25 (1) | 6.2 | *sea, name, navel* |
+| Those two, Old Norse, Old High German | 260 | 4 / 0.4 (2) | 5.3 | *sea, navel, name, and* |
+
+Pooled over the family the layer is visible: more well-fitting meanings than any of twenty shuffles, five to seven standard deviations over them, where single Finnic languages mostly stayed under the tool's bar (sections 102, 114). All listed meanings carry a loan label (*navel* and *and* Germanic; *sea*, *seed* Baltic by UraLex; *name* Indo-European). But the list that survives an honest cut is three or four meanings out of some fifty with a Germanic loan. Detection of an old layer, yes, with a family on one side and a reconstruction on the other; a list of its words, no.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

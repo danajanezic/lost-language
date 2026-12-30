@@ -1818,6 +1818,29 @@ Section 65 finds borrowed words without saying from where; section 58 sets aside
 - **The price is length.** Borrowed words cluster in exactly the meanings the known-source lists lack (recent loans name recent things), so requiring a check removes most of what could be listed. Kildin Saami against Archi fell from 31 words to 8.
 - The limit here is the reference lists, not the scoring: with known-source vocabularies that cover the same meanings as the ranked language, the check would not cost these words. No such lists are available in this environment for Spanish, French, Russian or Portuguese.
 
+## 67. The joined search with known-source vocabularies that cover the same meanings: goal missed, and the reason is the old-layer limit again (`run_unknown3.py`)
+
+Section 66 blamed thin reference lists. The loanword database holds full vocabularies, on the same meaning list and in sounds, for English and Hausa, which are known sources of several of its other languages. With those as the known sources nearly every word can be checked (1,746 of 1,805 Swahili words, against 1,600 before). Rules committed first (38df6c6); same checks as the second run of section 66.
+
+| Ranked against (withheld; known) | Set aside | List | From the withheld donor | Without the set-aside step, not counted |
+|---|---|---|---|---|
+| Hausa, Swahili (Arabic; English) | 178 | 19 | 18 | 62 at 50% |
+| Swahili, Kanuri (Arabic; English) | 209 | 23 | 20 | 35 at 66% |
+| Hausa, Tarifiyt Berber (Arabic; English) | 178 | 13 | 7 | 20 at 50% |
+| Swahili, Hausa (Arabic; English) | 209 | 3 | 3 | 41 at 54% |
+| Vietnamese, Japanese (Chinese; English) | 104 | 1 | 1 | 3 |
+| Kanuri, Swahili; Kanuri, Tarifiyt Berber (Arabic; English, Hausa) | 352 | 0 | | 49 at 47%; 0 |
+| Japanese, Vietnamese (Chinese; English) | 226 | 0 | | 3 |
+
+**J1 missed (2 of 3 lists of 10 or more are 80 percent right), J2 missed (3 such lists, 4 needed). Goal missed.**
+
+- Where a list comes out it is clean when the known sources are complete: 18 of 19 and 20 of 23. Hausa against Tarifiyt fails because French, a known source of both, could not be given (no French vocabulary on this meaning list); its wrong words are *kuršet*, *farmii*, *turnabis*.
+- **The surprise is how many lists vanished.** Swahili against Hausa falls from 41 words to 3, although only 2 more Arabic words were set aside than before. The cause is in how the list rule works: it admits words in proportion to how many strong matches there are. The English words, near-identical in both languages, were the strong matches; the Arabic words rode in behind them with chance values near .002, which by themselves are not enough among 1,500 words. Take the English words away and the Arabic words no longer clear the bar.
+- So the earlier Swahili and Hausa lists were being carried by their recent English layer. The Arabic layer, several centuries old and reshaped in both languages, is the old-layer case of sections 61 to 63: visible in bulk, not word by word.
+- Kanuri shows the other cost: with Hausa as a known source, 82 of its Arabic words are set aside, because Hausa carries the same Arabic words. A known source that itself borrowed from the unknown one hides it. That was foreseen for Persian and Avar in section 66 and happened here with Hausa.
+
+**The joined search, summed up over sections 66 and 67.** Counting the 18 runs in which every listed word had been checked against a known source (the second run of section 66 and this section): 108 words listed, 94 from the withheld donor (87 percent); leaving out the one run where a known source could not be given, 87 of 95 (92 percent). It lists few, because what remains after the known sources are removed is the older layer, and older layers are beyond single-word certainty.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

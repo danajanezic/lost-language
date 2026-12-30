@@ -1,0 +1,9 @@
+recipient,witness,withheld,known,words,set_aside,target_set_aside,listed,listed_target,share,plain_listed,plain_share,L1,L2
+Swahili,Hausa,Arabic,English,1805,209,37,3,3,1.0,41,0.537,False,True
+Hausa,Swahili,Arabic,English,1664,178,15,19,18,0.947,62,0.5,True,True
+Swahili,Kanuri,Arabic,English,1805,209,37,23,20,0.87,35,0.657,True,True
+Kanuri,Swahili,Arabic,English+Hausa,1583,352,82,0,0,0.0,49,0.469,False,False
+Hausa,TarifiytBerber,Arabic,English,1664,178,15,13,7,0.538,20,0.5,True,False
+Kanuri,TarifiytBerber,Arabic,English+Hausa,1583,352,82,0,0,0.0,0,0.0,False,False
+Japanese,Vietnamese,Chinese,English,2110,226,43,0,0,0.0,3,0.333,False,False
+Vietnamese,Japanese,Chinese,English,1530,104,15,1,1,1.0,3,0.333,False,True

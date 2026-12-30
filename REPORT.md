@@ -4033,6 +4033,32 @@ The prediction held, and narrowly for French: Malagasy goes from 9 candidates to
 
 The tool's header already says to give lists in sounds; it now adds the size of the cost seen here (a half to nearly all of the candidates).
 
+## 176. A fault in how Cyrillic lists were read, and its repair: 5 of 6 cases claimed, no control. Goal met (`run_cyr_fix.py`)
+
+**The fault.** Asking why Azerbaijani against Aramaic listed one word in section 155, I looked at how its words were being read. The cleaning step shared by every script since the early sections (a) drops seven letters of Azerbaijani Cyrillic, ә ү ҹ һ ғ ө ҝ, 1,869 letters in a list of 1,761 words, so that *ҹәннәт* "paradise" was compared as "nt" and *гәләм* "pen" as "glm"; and (b) reads the palochka of the Daghestanian and Chechen orthographies, which marks the consonant before it and is typed in the series as the Cyrillic letter І, a Latin capital I or the palochka proper (52,028 times in 93 lists), mostly as the vowel *i*, so that *гІадат* "custom" was compared as "giadat". Every earlier run with such a list compared damaged words. Between two Cyrillic lists the damage is alike on both sides; against any other witness it only hurts.
+
+**The repair** is in `find_layer.py` (`CYR_FIX`, on by default; the self-test passes): in a word written in Cyrillic the palochka is no sound of its own, and the seven letters get their sounds. The shared cleaning step of the older scripts is left as it was, so that they still reproduce their published results.
+
+**The test**, each pair with the repair off and on, `--more`, no known source. Rules and repair committed first (466f51f).
+
+| Kind | Ranked, witness | Off: deviations, candidates, claimed | On: deviations, candidates, claimed |
+|---|---|---|---|
+| not claimed before | Azerbaijani, Ancient Aramaic | 8.8, 1, no | **12.5, 20, yes** |
+| not claimed before | Avar, Ancient Aramaic | 2.5, 10, no | 2.4, 8, no |
+| never run | Azerbaijani, Persian | 45.4, 255, yes | 39.6, 290, yes |
+| never run | Lak, Persian | 34.4, 99, yes | 28.2, 90, yes |
+| never run | Lezgian, Persian | 43.4, 178, yes | 44.9, 179, yes |
+| never run | Chechen, Persian | 7.3, 14, yes | 8.0, 15, yes |
+| claimed before | Lezgian, Azerbaijani | 80.0, 393, yes | 103.9, 445, yes |
+| claimed before | Avar, Persian | 18.0, 71, yes | 17.5, 73, yes |
+| 8 controls | | none claimed (at most 2 candidates) | none claimed (at most 2 candidates) |
+
+**Goal met**: with the repair 5 of the 6 first cases are claimed (4 without it), both earlier claims stay, no control is claimed.
+
+What the repair does and does not do. The Azerbaijani letters matter: against Aramaic the list goes from 1 candidate to 20 and a claim, against Persian from 255 to 290, against Lezgian from 393 to 445. The palochka matters little, and not always upward (Avar against Aramaic 10 to 8, Lak against Persian 99 to 90): read as a vowel it added a sound to both sides of many comparisons and cost less than I expected.
+
+**What this changes in earlier sections.** Runs with the Azerbaijani list as ranked language or witness understated it: section 138 (Lezgian with Azerbaijani: claimed anyway), section 140 (Armenian with Azerbaijani: not detected at 4.5 deviations with 15 candidates; not rerun here), section 155 (Azerbaijani with Aramaic: 1 candidate, now 20, which would have made that section 5 of 7), and the Mapudungun and Shipibo-Conibo controls (still nothing). Runs with Daghestanian and Chechen lists (sections 141, 150, 155, 160, 163) read the palochka as *i*; by this test the effect on their verdicts should be small, and they have not been rerun. None of the claims that were made is known to depend on the fault. The older sections stand as run, with this note.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

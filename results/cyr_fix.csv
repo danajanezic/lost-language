@@ -1,0 +1,17 @@
+kind,ranked,witness,off_compared,off_z,off_candidates,off_claimed,on_compared,on_z,on_candidates,on_claimed
+new case,Azerbaijani,Ancient Aramaic,1574,8.8,1,False,1616,12.5,20,True
+new case,Avar,Ancient Aramaic,1411,2.5,10,False,1411,2.4,8,False
+new case,Azerbaijani,Persian,1546,45.4,255,True,1586,39.6,290,True
+new case,Lak,Persian,1362,34.4,99,True,1362,28.2,90,True
+new case,Lezgian,Persian,1679,43.4,178,True,1679,44.9,179,True
+new case,Chechen,Persian,1535,7.3,14,True,1535,8.0,15,True
+kept case,Lezgian,Azerbaijani,1811,80.0,393,True,1845,103.9,445,True
+kept case,Avar,Persian,1384,18.0,71,True,1384,17.5,73,True
+control,Mapudungun,Azerbaijani,1327,1.1,0,False,1363,2.6,1,False
+control,Shipibo-Conibo,Azerbaijani,1279,1.1,1,False,1309,0.4,0,False
+control,Cayapa,Khinalug,1571,0.5,0,False,1571,0.4,0,False
+control,Yagua,Ingush,1752,2.7,1,False,1752,2.4,0,False
+control,Seri,Avar,1263,0.4,1,False,1263,0.1,0,False
+control,Central Thai,Lezgian,1749,2.4,1,False,1749,4.2,2,False
+control,Hawaiian,Lak,2501,3.0,0,False,2501,3.2,0,False
+control,Maori,Chechen,2134,0.8,2,False,2134,0.4,2,False

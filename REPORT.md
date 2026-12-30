@@ -2016,6 +2016,14 @@ The reviewer reproduced section 65 exactly and raised four points: one word of a
 
 The never-used group is lower. Hup accounts for most of the gap (6 of 25; without it 85.0 percent of 287), and its unlabelled words are the Portuguese ones discussed above; Iraqw, Manange and Takia are at 84 to 90 percent. With four languages carrying the equal-weight figure this cannot separate "the design was tuned to the languages it was built on" from "one database entry lacks labels", and both may be true. The honest summary for a language the method has not seen is eight in ten, not nine in ten.
 
+**Added: what the unlabelled listed words of the never-used languages are** (`results/loanfinder2_unlabelled.csv`, each with the witness word it matched). An absent label is not proof of a native word, as the reviewer says; the list lets a reader judge.
+
+- **Hup, 19 unlabelled words.** For 15 the matched witness word is a labelled Spanish loan, and 13 of them are transparent: *cerveca* "beer", *podicija* "police", *capatu* "shoe", *widriu* "glass", *kwadru* "square", *ʔarocu* "rice", *tedevicãw* "television", *copa* "soup", *camana* "week", *cudada* "soldier", *pinta* "to paint", *ʔacuka* "sugar", *koku* "coconut". These are Portuguese words that the database's Hup entry does not label. The rest (*deh* "water" against Otomi *dehe*, *ʔam* "you" against Wichí *am*) are short chance matches. If the thirteen are loans, Hup's figure is 19 of 25, not 6 of 25, and the never-used group is at 84 percent; that reading is mine, not the database's, and the counted figure stays as it is.
+- **Iraqw, 20 unlabelled words**, nearly all against Swahili. Some look like Swahili loans the database did not label (*puʕpuʕi* "motorcycle" against *pikipiki*, *dama* "calf" against *ndama*, *xoɾotɬ* "to snore" against *koroma*, *inkiħim* "wise" against *hekima*); others do not (*wah* "to drink" against *ɲwa*).
+- **Takia, 16 unlabelled words**: mostly short words matched by chance against various witnesses (*da* "with" against Hausa *da*, *asaw* "far" against Iraqw *saw*), with one or two possible loans (*mslani* "to curse" against Swahili *lani*).
+
+So the errors are of two kinds that the label count cannot tell apart: unlabelled loans, concentrated where a language has one dominant donor, and chance matches of very short words, which a minimum length of three sounds (used in section 72) would remove.
+
 ## 74. The open review issues: what has been taken up and what has not
 
 Independent reviews of this project are filed as issues in the repository. This section lists the ones still open, what each found, what was changed in response, and what was asked for and has not been done. "Done" means a section of this report answers it; it does not mean the reviewer has accepted the answer.

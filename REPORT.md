@@ -4941,6 +4941,26 @@ What this adds to the method, said with its limits:
 
 `run_unexplained.py` and `run_name_source.py` together are the procedure; the tool's header points to them.
 
+## 217. The three-way reading on Arabic, across two collections: "unexplained" holds, "explained" does not. Goal missed (`run_three_way_arabic.py`)
+
+Sections 214 to 216 used recent sources and donor lists from the pair's own collection. Here the layer is Arabic, in lists of the World Loanword Database, which has no Arabic list; the donor lists that could explain it (Standard Arabic, Hebrew, Persian, Turkish, Hindi) come from NorthEuraLex. Twenty ordered pairs that earlier sections found to share Arabic words; 17 are claimed here. Rules committed and pushed first, the push checked (c7fb514); no restart.
+
+| Check | Result | Needed |
+|---|---|---|
+| donor set without any Semitic list or borrower of Arabic: pairs UNEXPLAINED | **17 of 17** (best share 0 to .11) | 85 per cent: met |
+| donor set with Standard Arabic and its borrowers: pairs EXPLAINED (best share .30 or more) | **2 of 17** (shares .04 to .37) | 85 per cent: missed |
+| Standard Arabic NAMED | **9 of 17**; a tie or no clear first in 7; Hindi once | 70 per cent: missed |
+
+**Goal missed** on the second and third checks.
+
+What failed is the side that sections 214 and 216 had passed only in-sample or within one collection: with the true source given, the shares stay low. Three reasons can be read from the table, none tested further:
+
+- **Hausa with Kanuri** shares 211 words, of which the Arabic list accounts for eight. The two are neighbours and their common vocabulary is mostly their own; Arabic is a small part of it. "Unexplained by Arabic" is the right answer for that pair, and my choice of it as an "Arabic pair" was wrong.
+- For the pairs that are Arabic in the main (Swahili with Kanuri, with Indonesian, with Bezhta) Standard Arabic does come first, ahead of Persian, Turkish and Hindi, but with a quarter to a third of the words, not the half and more that Spanish and Russian reached. The Arabic list is a modern standard list of about a thousand meanings in another collection's transcription, and the loans were made from spoken and classical forms over a thousand years and reshaped on the way; fewer of them meet the list under the same meaning.
+- In the short lists (eight to fourteen words) one or two words decide, and ties are the rule.
+
+So the reading of section 216 has to be cut back to what was tested: the line at .30 separates "source given" from "family withheld" for recent sources with donor lists of the pair's own collection. For an older source met through a list of another collection the same line calls nearly everything unexplained, source given or not, and so tells nothing. What does carry over is the ordering: where any list comes clearly first, it is Arabic (9 of 10 clear cases), and Persian, Turkish and Hindi, which hold the same words, do not overtake it.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

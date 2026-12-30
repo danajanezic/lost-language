@@ -1,0 +1,21 @@
+ranked,witness,candidates,claimed,without_share,without_named,without_scores,with_share,with_named,with_scores
+Swahili,Kanuri,36,True,0.0,none,Dutch:0 Japanese:0 Thai:0 MandarinChinese:0,0.31,Standard Arabic,Standard Arabic:11 Western Farsi:5 Turkish:5 Hindi:5
+Kanuri,Swahili,37,True,0.03,Hawaiian,Hawaiian:1 Dutch:0 Japanese:0 Thai:0,0.22,Standard Arabic,Standard Arabic:8 Western Farsi:4 Turkish:3 Modern Hebrew:0
+Hausa,Kanuri,211,True,0.0,Hawaiian,Hawaiian:1 Dutch:0 Japanese:0 Thai:0,0.04,Standard Arabic,Standard Arabic:8 Western Farsi:2 Turkish:2 Hindi:1
+Kanuri,Hausa,200,True,0.01,Hawaiian,Hawaiian:1 Dutch:0 Japanese:0 Thai:0,0.04,Standard Arabic,Standard Arabic:8 Western Farsi:4 Turkish:2 Modern Hebrew:0
+Hausa,Swahili,43,True,0.02,Hawaiian,Hawaiian:1 Dutch:0 Japanese:0 Thai:0,0.09,Standard Arabic,Standard Arabic:4 Turkish:3 Western Farsi:2 Hindi:1
+Swahili,Hausa,47,True,0.0,none,Dutch:0 Japanese:0 Thai:0 MandarinChinese:0,0.15,Standard Arabic,Standard Arabic:7 Western Farsi:3 Turkish:3 Hindi:2
+Indonesian,Swahili,46,True,0.02,Thai,Thai:1 Dutch:0 Japanese:0 MandarinChinese:0,0.17,Hindi,Hindi:8 Turkish:5 Western Farsi:4 Standard Arabic:3
+Swahili,Indonesian,38,True,0.0,none,Dutch:0 Japanese:0 Thai:0 MandarinChinese:0,0.26,Standard Arabic,Standard Arabic:10 Western Farsi:6 Turkish:6 Hindi:6
+Bezhta,Swahili,13,True,0.0,none,Dutch:0 Japanese:0 Thai:0 MandarinChinese:0,0.15,none,Standard Arabic:2 Turkish:2 Western Farsi:1 Hindi:1
+Swahili,Bezhta,19,True,0.0,none,Dutch:0 Japanese:0 Thai:0 MandarinChinese:0,0.37,Standard Arabic,Standard Arabic:7 Western Farsi:4 Turkish:4 Hindi:3
+Archi,Hausa,5,False,,,,,,
+Hausa,Archi,8,True,0.0,none,Dutch:0 Japanese:0 Thai:0 MandarinChinese:0,0.12,Standard Arabic,Standard Arabic:1 Modern Hebrew:0 Western Farsi:0 Turkish:0
+Hausa,Indonesian,6,False,,,,,,
+Indonesian,Hausa,9,True,0.0,none,Dutch:0 Japanese:0 Thai:0 MandarinChinese:0,0.22,none,Western Farsi:2 Turkish:2 Standard Arabic:1 Hindi:1
+Bezhta,Indonesian,12,True,0.08,none,Dutch:1 Thai:1 Japanese:0 MandarinChinese:0,0.08,none,Standard Arabic:1 Western Farsi:1 Turkish:1 Hindi:1
+Indonesian,Bezhta,18,True,0.11,Dutch,Dutch:2 Thai:1 Japanese:0 MandarinChinese:0,0.11,none,Hindi:2 Dutch:2 Standard Arabic:1 Western Farsi:1
+Indonesian,Kanuri,13,True,0.08,none,Thai:1 OldHighGerman:1 Hawaiian:1 Dutch:0,0.08,none,Western Farsi:1 Turkish:1 Hindi:1 Thai:1
+Kanuri,Indonesian,4,False,,,,,,
+Archi,Swahili,10,True,0.1,Mapudungun,Mapudungun:1 Dutch:0 Japanese:0 Thai:0,0.2,none,Turkish:2 Hindi:2 Standard Arabic:1 Western Farsi:1
+Swahili,Archi,14,True,0.0,none,Dutch:0 Japanese:0 Thai:0 MandarinChinese:0,0.29,none,Standard Arabic:4 Western Farsi:4 Turkish:4 Hindi:2

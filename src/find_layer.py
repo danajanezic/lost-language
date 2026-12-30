@@ -68,6 +68,8 @@ the layer held more than a dozen words. It can only rank lists that are given: i
 relative given comes first. Whether ANY given list accounts for the layer can be read from the best donor's share of the pair's
 shared words (section 216, run_unexplained.py): .30 or more with the source or a holder of its words among the lists (50 of 53
 pairs), .22 at most when the source's whole family was withheld (53 of 53). Below .30: a shared layer that no given list explains.
+That line holds for recent sources and donor lists of the pair's own collection only: for Arabic layers met through an Arabic list of
+another collection the share stayed under .30 in 15 of 17 pairs with the source given (section 217), so there it tells nothing.
 What the tool cannot do (sections 59 to 69): name a source that is not among the lists given; list the words of an old, reshaped layer with any certainty; see a layer when a
 "known" source itself borrowed from the unknown one (section 75: give such a neighbour as B, never as KNOWN)."""
 import sys; _a=sys.argv[1:]; _o=_a[1]

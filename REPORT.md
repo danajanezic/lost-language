@@ -2654,6 +2654,22 @@ A development look, no goal set, on the enlarged list of section 104. The old Tu
 
 One or two more loans per witness, of 286 in the list. The words found first are the ones that still look alike, so they teach the scorer nothing about the changes that hide the others; and a dozen seeds are too few to learn a correspondence from. Same outcome as the seedless learning of section 95, on a second old layer.
 
+## 106. Where the old sources went: same meaning, another meaning, or out of the lists (`describe_wot_sources.py`)
+
+A description, no goal set. The Hungarian dataset gives 455 reconstructed West Old Turkic source words. For each, the best-fitting word of a living Turkic list was looked up under the same meaning and under any meaning; four unrelated lists give the chance level of a fit under any meaning (the lists differ in length, which moves that level).
+
+| List (words) | Sources with a fitting word of the same meaning (fit .7 or more) | Fitting word under any meaning, fit .85 or more |
+|---|---|---|
+| Azerbaijani (1,718) | 5% | 16% |
+| Kumyk (1,796) | 9% | 25% |
+| Nogai (2,021) | 11% | 24% |
+| Hawaiian (2,555) | 0% | 5% |
+| Aymara (1,022) | 0% | 10% |
+| Basque (1,522) | 1% | 15% |
+| Hausa (1,680) | 0% | 13% |
+
+Reading: about one source in ten still stands in a living Turkic list under the same meaning; at most another one in ten shows up under a different meaning (24 or 25 percent against 5 to 15 by chance); the remaining three quarters or more are not recognisably in a list of two thousand everyday words at all. So for this layer the missing data is chiefly vocabulary, not meaning: the sources are words for things a two-thousand-word list does not cover, or words the living languages have replaced or changed past this scorer's reach. Allowing other meanings (sections 100, 101) could at best have reached the second tenth.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

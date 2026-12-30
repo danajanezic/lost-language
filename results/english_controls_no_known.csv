@@ -1,0 +1,17 @@
+ranked,witness,z,candidates,claimed
+Hawaiian,Yaqui,6.1,18,True
+Hawaiian,ImbaburaQuechua,3.8,8,False
+Hawaiian,Mapudungun,4.9,0,False
+Hawaiian,ZinacantanTzotzil,0.8,2,False
+Japanese,Yaqui,5.6,3,False
+Japanese,ImbaburaQuechua,6.0,7,True
+Japanese,Mapudungun,1.7,2,False
+Japanese,ZinacantanTzotzil,1.6,3,False
+Hausa,Yaqui,5.5,12,True
+Hausa,ImbaburaQuechua,6.2,16,True
+Hausa,Mapudungun,5.2,2,False
+Hausa,ZinacantanTzotzil,6.3,7,True
+Swahili,Yaqui,6.8,11,True
+Swahili,ImbaburaQuechua,8.2,16,True
+Swahili,Mapudungun,4.2,9,True
+Swahili,ZinacantanTzotzil,6.9,7,True

@@ -90,7 +90,7 @@ def load(path):
     for n,c in enumerate(d.meaning): o[c].append(n)
     return d,A,la,o
 ROUNDS=1
-SEED_CROSS=False   # development switch (dev_seed_cross.py): start the learning step from the words at chance value .01 or less, but score each half of the meanings with a table learned from the other half only
+SEED_CROSS=False   # option --cross, with --more (section 205): when the strict list is under ten, start the learning step from the words at chance value .01 or less, scoring each half of the meanings with a table learned from the other half only. Safe on 112 controls; its gain is shown on one pair of lists only (Japanese and Vietnamese). Off by default.
 SEED_LOOSE=False   # UNSAFE, kept for the record only (section 204): starting the learning step from the words at chance value .01 or less made it claim 2 of 112 control pairs and lengthened control lists from 4 words to 14. Do not turn on.
 CLAIM_Z=4.; CLAIM_N=7   # a layer is claimed at more than CLAIM_Z deviations and CLAIM_N candidates or more (section 185; before: detected, i.e. more than 5 and above every shuffle, and ten: section 136, kept as claimed_strict)
 def _claim(z,Cd): return bool(z==z and z>CLAIM_Z and len(Cd)>=CLAIM_N)
@@ -158,4 +158,6 @@ def main(fa,fb,known,out,quiet=False,more=False):
         print(f'2 SHARED LAYER NOT EXPLAINED BY {len(known)} KNOWN SOURCE(S): {"DETECTED" if det else "not detected"}   (words explained and removed {int(expl.sum())}; at .01: {r01} words, shuffled mean {s01.mean():.1f}, highest {s01.max()}, {z:.1f} standard deviations)'+('   ZERO VARIANCE: every shuffle gave the same count, so no deviation can be stated and nothing is detected' if zv else ''))
         print(f'3 CANDIDATES: {len(Cd)} -> {out}_candidates.csv'); print('A LAYER IS CLAIMED' if _claim(z,Cd) else f'NO LAYER IS CLAIMED (a claim needs more than {CLAIM_Z:g} standard deviations in answer 2 and {CLAIM_N} candidates or more in answer 3: sections 136, 185)')
     return dict(borrowed=L,detected=det,claimed=_claim(z,Cd),claimed_strict=bool(det and len(Cd)>=10),z=float(z),zero_variance=zv,candidates=Cd,data=Da)
-if __name__=='__main__': main(_a[2],_a[3],[x for x in _a[4:] if x!='--more'],_o,more='--more' in _a[4:])
+if __name__=='__main__':
+    if '--cross' in _a[4:]: SEED_CROSS=True
+    main(_a[2],_a[3],[x for x in _a[4:] if x not in ('--more','--cross')],_o,more='--more' in _a[4:])

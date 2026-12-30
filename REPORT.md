@@ -4233,6 +4233,30 @@ As declared, the looser rule is now the tool's claim (`CLAIM_Z`, `CLAIM_N`; the 
 
 Two cautions. The controls of this run are far apart by design; pairs from one region that share a few international words are a harder control and are only represented in the pooled count. And no blind set of cases has been run under the new rule yet: that test is owed before the gain is counted as shown.
 
+## 186. The absent-source case on a second blind set: 6 of 8, controls 0 of 10. Goal met (`run_two_borrowers_fresh2.py`)
+
+The blind case test owed in section 185: eight pairs never run before as pairs, same design as section 184 (common source Arabic with the Persian and Turkic words that travelled with it; no Semitic, Persian or Turkic list given; known sources English and Russian), claimed by the tool's rule as adopted.
+
+**A fault of procedure, declared.** The rules were committed locally at 03:20:11 (ea6ccbb) and the run started straight after, but the push of that commit was rejected because a pull request had been merged on the remote one second earlier, and the rejection was not noticed until the run had ended (log written 03:21:43). The script reached the remote only afterwards, rebased as 504b224 at 03:21:51. The file is unchanged between the local commit and the pushed one, but the rule "pushed before running" was broken and this run cannot be checked from the remote history alone.
+
+| Pair | Deviations | Candidates | Claimed (adopted rule) | Old rule |
+|---|---|---|---|---|
+| Hausa, Rutul | 8.4 | 10 | yes | yes |
+| Hausa, Tsakhur | 5.2 | 18 | yes | yes |
+| Hausa, Budukh | 8.9 | 20 | yes | yes |
+| Hausa, Lak | 6.6 | 14 | yes | yes |
+| Ossetic, Lak | 7.8 | 27 | yes | yes |
+| Ossetic, Tsakhur | 4.5 | 26 | yes | no |
+| Armenian, Rutul | 5.5 | 5 | no | no |
+| Armenian, Andi | 0.8 | 4 | no | no |
+| 10 controls | at most 2.2 | at most 1 | none | none |
+
+**Goal met**: 6 of 8 claimed (needed 5); controls 0 of 10. Under the old rule it is 5 of 8, which would also have met it; the adopted rule adds one pair.
+
+All four Hausa pairs are claimed, and the lists are Arabic again, between West Africa and four villages of Dagestan and Azerbaijan with no Arabic list given: world, zero, olive, omen, adultery, doubt, poet, religion (Rutul); teacher, pen, secret, Monday, Tuesday, deny (Tsakhur); soul, Thursday, preach, soap, hell (Budukh); envy (Lak). A few chance or doubtful pairs stand among them (trousers, tree stump, breast, whistle, naked). The Armenian pairs fail as in sections 178 and 182, with four or five right words (cotton, medicine, time, clan, merchant).
+
+Where the absent-source case now stands, all blind or declared runs together: old set 4 of 8 (section 178), first fresh set 4 of 8 by the rule of its day (section 184), second fresh set 6 of 8; controls 0 of 30. It works when the shared layer is large on both sides (Arabic in Hausa and in the eastern Caucasus, the Caucasus's common words in Ossetic) and fails, silently, where one side holds only a handful (Armenian).
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

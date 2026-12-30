@@ -1,0 +1,19 @@
+kind,ranked,witness,with_counterpart,detected,z,strict_list,candidates,claimed,claimed_strict
+case,Hausa,Rutul,1662,True,8.4,1,10,True,True
+case,Hausa,Tsakhur,1654,True,5.2,0,18,True,True
+case,Hausa,Budukh,1639,True,8.9,0,20,True,True
+case,Hausa,Lak,1651,True,6.6,1,14,True,True
+case,Ossetic,Lak,2341,True,7.8,46,27,True,True
+case,Ossetic,Tsakhur,2348,False,4.5,47,26,True,False
+case,Armenian (Eastern variety),Rutul,1838,True,5.5,3,5,False,False
+case,Armenian (Eastern variety),Andi,1839,False,0.8,2,4,False,False
+control,Hawaiian,Rutul,2527,False,0.7,0,0,False,False
+control,Maori,Tsakhur,2114,False,-0.0,0,0,False,False
+control,Tlingit,Budukh,1274,False,-2.7,0,0,False,False
+control,Seri,Lak,1253,False,2.2,0,0,False,False
+control,Mapudungun,Andi,1356,False,1.2,0,1,False,False
+control,Tongan,Kumyk,1719,False,1.1,1,1,False,False
+control,Central Thai,Ossetic,1723,False,0.4,0,0,False,False
+control,Guaraní,Hausa,1870,False,1.1,0,1,False,False
+control,Nenets,Rutul,1279,False,0.1,0,0,False,False
+control,Selkup,Lak,1207,False,2.1,4,0,False,False

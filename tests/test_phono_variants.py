@@ -5,7 +5,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
-from phono_variants import confirmed_groups, etymon_ids_for_record, members_of_etymon  # noqa: E402
+from phono_variants import confirmed_groups, etymon_ids_for_record, members_of_etymon, pending_record_ids  # noqa: E402
 
 _REV = "0000000000000000000000000000000000000000"
 R1 = "wold:" + _REV + ":Alphish-7-12-1"
@@ -306,6 +306,66 @@ class ConfirmedGroups(unittest.TestCase):
         self.assertIsNot(got, sets)
         got[K] = frozenset()
         self.assertEqual(confirmed_groups(sets)[K], frozenset({R1, R2, R3}))
+
+
+class PendingRecordIds(unittest.TestCase):
+    def _assert_partition(self, sets):
+        pending = pending_record_ids(sets)
+        grouped = [r for members in confirmed_groups(sets).values() for r in members]
+        self.assertEqual(len(grouped), len(set(grouped)))
+        self.assertEqual(pending & set(grouped), frozenset())
+        self.assertEqual(pending | set(grouped), set(sets))
+        self.assertEqual(len(pending) + len(grouped), len(sets))
+
+    def test_worked_example(self):
+        got = pending_record_ids(EXAMPLE_SETS)
+        self.assertEqual(got, frozenset({R5, R6}))
+        self.assertIsInstance(got, frozenset)
+
+    def test_empty_input(self):
+        got = pending_record_ids({})
+        self.assertEqual(got, frozenset())
+        self.assertIsInstance(got, frozenset)
+
+    def test_fully_resolved_input_has_nothing_pending(self):
+        sets = {R1: frozenset({K}), R2: frozenset({K}), R4: frozenset({M})}
+        self.assertEqual(pending_record_ids(sets), frozenset())
+
+    def test_all_pending(self):
+        sets = {R5: frozenset(), R6: frozenset({K, M}), R1: frozenset({M, K, "ety:Q"}), R2: frozenset()}
+        self.assertEqual(pending_record_ids(sets), frozenset({R5, R6, R1, R2}))
+        self.assertEqual(confirmed_groups(sets), {})
+
+    def test_unassigned_and_conflicting_are_both_pending(self):
+        self.assertEqual(pending_record_ids({R5: frozenset()}), frozenset({R5}))
+        self.assertEqual(pending_record_ids({R6: frozenset({K, M})}), frozenset({R6}))
+
+    def test_labels_are_opaque(self):
+        sets = {"a": frozenset(), "A": frozenset({"x"}), " a": frozenset({"x", "X"}),
+                "": frozenset(), "b ": frozenset({"x ", "x"})}
+        self.assertEqual(pending_record_ids(sets), frozenset({"a", " a", "", "b "}))
+
+    def test_order_independent(self):
+        items = list(EXAMPLE_SETS.items())
+        want = pending_record_ids(EXAMPLE_SETS)
+        for order in (items[::-1], items[4:] + items[:4]):
+            with self.subTest(first=order[0][0]):
+                self.assertEqual(pending_record_ids(dict(order)), want)
+
+    def test_pending_and_groups_partition_the_input_exactly_once(self):
+        cases = (EXAMPLE_SETS, {}, {R1: frozenset({K})}, {R5: frozenset()},
+                 {R6: frozenset({K, M})}, {R1: frozenset({K}), R6: frozenset({K, M}), R5: frozenset()},
+                 {R1: frozenset({K}), R2: frozenset({M}), R3: frozenset({K}), R4: frozenset({K, M})})
+        for sets in cases:
+            with self.subTest(n=len(sets)):
+                self._assert_partition(sets)
+
+    def test_input_unchanged(self):
+        sets = dict(EXAMPLE_SETS)
+        before = dict(sets)
+        pending_record_ids(sets)
+        self.assertEqual(sets, before)
+        self.assertEqual(list(sets), list(before))
 
 
 if __name__ == "__main__":

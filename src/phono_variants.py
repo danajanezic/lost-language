@@ -5,6 +5,7 @@
   record_state            step 3 for ONE record: its state from that set (ticket #97)
   members_of_etymon       step 4 for ONE etymon: the records resolved to it alone (ticket #99)
   confirmed_groups        step 4 for ALL etyma: every nonempty confirmed group (ticket #101)
+  pending_record_ids      step 3, the other side: the records pending review (ticket #104)
 Forming all groups at once and deciding what is confirmed are not done here."""
 
 
@@ -84,3 +85,22 @@ def confirmed_groups(etymon_ids_by_record):
         etymon_id: members_of_etymon(etymon_id, etymon_ids_by_record)
         for etymon_id in resolved_etyma
     }
+
+
+def pending_record_ids(etymon_ids_by_record):
+    """The records that step 3 of docs/phono/variant_groups.md sends to the pending list.
+    `etymon_ids_by_record` is the mapping that `confirmed_groups` takes: each distinct record
+    ID to the frozenset of its confirmed etymon IDs. Returns a frozenset of the record IDs whose
+    state (`record_state`) is "unassigned" or "conflicting".
+
+    Together with the members of `confirmed_groups` these are all the record IDs of the mapping,
+    each exactly once: a record is pending if and only if it is in no confirmed group. Only the
+    IDs are returned: no reason, no etymon IDs, no count, and nothing is resolved. IDs are
+    opaque: never trimmed, case-folded, parsed or changed. The order of the mapping does not
+    matter. Inputs are assumed well formed and are not modified; raw links are not consumed,
+    nothing is scored and no file is read."""
+    return frozenset(
+        record_id
+        for record_id, etymon_ids in etymon_ids_by_record.items()
+        if record_state(etymon_ids) != "resolved"
+    )

@@ -4543,6 +4543,39 @@ Section 194 tested it on Russian in the Caucasus. This is the second region, Spa
 
 Stated without the conditions, the lost-language case stays at what sections 178 to 198 measured: about half of historically plausible pairs, depending on the size of the smaller layer.
 
+## 201. The conditional claim on other families: 8 of 13. Goal missed; the condition was too weak (`run_conditional2.py`)
+
+Sections 194 and 200 met the claim with ranked lists that share one history. Here the sides of section 194 are turned: the witnesses are the four lists of the Caucasus with the largest layer against Russian itself (Archi 53, Bezhta 50, Andi 40, Hunzib 40), and the ranked lists come from other families (12 Uralic, Ossetic, Judeo-Tat, two Armenian). Controls against four lists of the Americas. Rules committed and pushed first, the push checked (5bade51); no restart.
+
+| Ranked list | Candidates against Russian itself | Witnesses claiming, of 4 | Most candidates with one witness |
+|---|---|---|---|
+| Komi | 182 | 4 | 29 |
+| Udmurt | 137 | 4 | 32 |
+| Erzya Mordvin | 124 | 4 | 20 |
+| Mari | 98 | 4 | 27 |
+| Hungarian | 45 | 2 | 10 |
+| Ossetic | 44 | 4 | 54 |
+| Judeo-Tat | 43 | 4 | 124 |
+| Estonian | 30 | **0** | 3 |
+| Selkup | 30 | **0** | 4 |
+| Khanty | 24 | **0** | 6 |
+| Finnish | 22 | **0** | 3 |
+| Nenets | 20 | **0** | 2 |
+| Mansi | 18 | 2 | 8 |
+| not cases: Northern Saami 8, Armenian 1 and 2 | | | |
+| controls: all 16 lists | | 0 (0 of 64 runs; at most 3 candidates) | |
+
+**Goal missed**: 13 cases, 8 said (62 per cent; needed 80); no control.
+
+The claim as section 200 stated it does not hold here. Five lists with 20 to 30 words against Russian itself are not found through any of four large witnesses. Two different things lie behind that, and both are faults of the condition, not accidents:
+
+- For Finnish and Estonian (and in part Hungarian), "candidates against Russian itself" are mostly not Russian loans. They are words the two share from elsewhere (international words, old Germanic and Slavic ones), which a list of the Caucasus holds only where Russian passed them on. The first stage measures a shared layer with the source list, whatever its origin, and that is not the same as a layer borrowed from it.
+- For Khanty, Nenets and Selkup the words are Russian loans, but they sit under meanings where the lists of the Caucasus hold their own or other words. A layer of 20 to 30 leaves too few meetings, as in the middle band of section 196.
+
+**By size, over the three tests of the claim** (after the fact): ranked lists with 40 or more words against the source were found in 4 of 4 (section 194), 6 of 6 (section 200) and 7 of 7 (here), 17 of 17 together. With 15 to 39 words: 18 of 18, 12 of 14 and 1 of 6. The lower band passed where ranked lists and witnesses are neighbours with one colonial history, and failed where they are not.
+
+**The claim, corrected a second time**: it holds, so far without exception, when the ranked list too holds a large layer (40 words or more against the source) and the witnesses do; below that it depends on how alike the two lists' borrowed vocabularies are, which cannot be known in advance. This form has not been tested as such: the count above was made after seeing all three runs, and a test of it needs lists not used here.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

@@ -1,0 +1,30 @@
+kind,ranked,single_claims,most_candidates,confirmed_by_two,said
+case,Komi,4,29,57,True
+case,Udmurt,4,32,52,True
+case,Mari,4,27,56,True
+case,Erzya Mordvin,4,20,53,True
+case,Khanty,0,6,17,False
+case,Mansi,2,8,20,True
+case,Nenets,0,2,15,False
+case,Selkup,0,4,16,False
+case,Finnish,0,3,26,False
+case,Estonian,0,3,31,False
+case,Hungarian,2,10,31,True
+case,Ossetic,4,54,96,True
+case,Judeo-Tat,4,124,146,True
+control,Komi,0,1,6,False
+control,Udmurt,0,1,11,False
+control,Mari,0,1,9,False
+control,Erzya Mordvin,0,0,14,False
+control,Khanty,0,1,4,False
+control,Mansi,0,2,4,False
+control,Nenets,0,1,4,False
+control,Selkup,0,0,7,False
+control,Finnish,0,0,6,False
+control,Estonian,0,0,12,False
+control,Hungarian,0,3,7,False
+control,Northern Saami,0,0,10,False
+control,Ossetic,0,0,7,False
+control,Judeo-Tat,0,1,4,False
+control,Armenian (Eastern variety),0,0,7,False
+control,Armenian (Western variety),0,1,5,False

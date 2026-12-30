@@ -24,6 +24,9 @@ ANSWERS
    layer it named 70 percent of the words the two languages share and 86 percent of the candidates were loans. That holds where both languages
    kept the words roughly sound for sound (Spanish, Russian, Arabic layers); for layers rebuilt syllable by syllable (Chinese words in Vietnamese
    and Japanese) it names one word in ten. Longer and a little less clean than list 1.
+What decides its reach (sections 92 to 114): a word is listed when its source, or the other borrower's copy of it, stands on the other list in sounds
+under the same meaning; then layers over a thousand years old are listed like recent ones (sections 97, 99, 104, 110, 111). Where the sources have
+dropped out of the other list (old Germanic words in Finnic against any Germanic list) it names one to three words in a hundred.
 What the tool cannot do (sections 59 to 69): name the source; list the words of an old, reshaped layer with any certainty; see a layer when a
 "known" source itself borrowed from the unknown one (section 75: give such a neighbour as B, never as KNOWN)."""
 import sys; _a=sys.argv[1:]; _o=_a[1]

@@ -10,7 +10,8 @@ ANSWERS
    With --more as a last argument the list is used as its own seeds and the search run again (section 85): about a sixth more of the shared words
    are found (69 against 59 percent on 79 pairs) and the list is a little less clean (87 against 90 percent loans). Off by default.
  2 IS THERE A SHARED LAYER THAT THE KNOWN SOURCES DO NOT EXPLAIN? Printed as DETECTED or not detected. Words a known source explains are removed;
-   the number of remaining words with a chance value of .01 or less is compared with 20 shuffles of the meanings; detected if above all 20 and more
+   the number of remaining words with a chance value of .01 or less is compared with 20 shuffles of the meanings
+   (among the words that have a counterpart, so that as many words are compared under the shuffle as for real; issue #58); detected if above all 20 and more
    than 5 standard deviations over their mean. Tested in sections 68, 76 and 77: at this bar an alarm on 4.7 percent of 300 pairs with no shared layer by the labels (most of those alarms being real sharing under two labels); by number of words sharing a source word (section 82): over forty, always detected; 21 to 40, two times in three; 11 to 20, 38 percent; ten or fewer, rarely. With no KNOWN
    file this answers only "is there a shared layer at all".
  3 CANDIDATES (<out>_candidates.csv). The unexplained words ranked by fit, cut where shuffled words scoring as high average a tenth of the list.
@@ -46,8 +47,9 @@ def main(fa,fb,known,out,quiet=False,more=False):
     for k in known:
         Dk,KA,kl,ko=load(k); pk,_=AD.chance(zmat(RA,rl,KA,kl),con,ko); expl|=(pk<=.05/len(known))
     keep&=~expl; r01=int((p[keep]<=.01).sum()); sc=np.where(keep,-np.log10(np.clip(p,1e-300,1)),np.nan); s01=[]; sh=[]
+    elig=np.nonzero(~np.isnan(p))[0]
     for s in range(20):
-        ps,_=AD.chance(Z,np.random.default_rng(s).permutation(con),o); s01.append(int((ps[keep&~np.isnan(ps)]<=.01).sum())); sh.append(np.where(keep,-np.log10(np.clip(ps,1e-300,1)),np.nan))
+        c2=con.copy(); c2[elig]=con[elig][np.random.default_rng(s).permutation(len(elig))]; ps,_=AD.chance(Z,c2,o); s01.append(int((ps[keep&~np.isnan(ps)]<=.01).sum())); sh.append(np.where(keep,-np.log10(np.clip(ps,1e-300,1)),np.nan))
     s01=np.array(s01); z=(r01-s01.mean())/max(s01.std(ddof=1),1e-9); det=bool(r01>s01.max() and z>5)
     idx=np.nonzero(~np.isnan(sc))[0]; od=idx[np.argsort(-sc[idx],kind='stable')]; S=np.sort(np.concatenate([x[~np.isnan(x)] for x in sh])); kb=0
     for k in range(1,len(od)+1):

@@ -1,0 +1,109 @@
+"""DEVELOPMENT copy of find_layer.py with ONE change: the 20 shuffles move meanings only among ranked words of the same length in sounds
+(2 to 7, 8 and over together), so that a null keeps whatever tie there is between a meaning and the length of its words. See dev_strat.py."""
+"""The parts of this project that passed their tests, as one tool. Two vocabularies in, three answers out.
+  python find_layer.py <ids cldf folder> <out prefix> A.csv B.csv [KNOWN1.csv KNOWN2.csv ...] [--more]
+A.csv is the language under study, B.csv another language that may have borrowed from the same sources, KNOWN*.csv the vocabularies of sources
+already known for A (optional). Each file has the columns form and meaning: form in broad phonetic spelling (IPA symbols are read as IPA), meaning any
+label that is written the same way in all files (a number or a short gloss). The two languages should not be related to each other.
+Give forms in sounds, not in a historical spelling such as English or French: with English spelled, 42 percent of its loans in five languages were
+listed, with English pronounced 55 percent (section 98).
+Use the same kind of transcription on both sides, and write a lateral as l whatever its friction: Ket's lateral fricative against Russian l
+cost that pair a third of its findable loans (section 125).
+ANSWERS
+ 1 BORROWED WORDS (<out>_borrowed.csv). Words of A that fit B's word for the same meaning far better than B's other words; list cut by the
+   Benjamini-Hochberg rule at 10 percent. Tested in REPORT.md section 65: on 841 language pairs 92.5 percent of listed words were known loans, and
+   pairs with nothing in common gave no list. Mostly recent, little-reshaped loans. The tool does not say where they came from.
+   With --more as a last argument the list is used as its own seeds and the search run again (section 85): about a sixth more of the shared words
+   are found (69 against 59 percent on 79 pairs) and the list is a little less clean (87 against 90 percent loans). Off by default.
+   With --more the candidates (answer 3) are scored with that learned table as well (section 112): 9 percent more loan words listed on 79 pairs
+   (84.5 against 85.7 percent of candidates loans; 10 words in all on 79 shuffled pairs), and on an old layer with a reconstructed donor list
+   59 against 50 of 89 loans.
+ 2 IS THERE A SHARED LAYER THAT THE KNOWN SOURCES DO NOT EXPLAIN? Printed as DETECTED or not detected. Words a known source explains are removed;
+   the number of remaining words with a chance value of .01 or less is compared with 20 shuffles of the meanings
+   (among the words that have a counterpart, so that as many words are compared under the shuffle as for real; issue #58); detected if above all 20 and more
+   than 5 standard deviations over their mean. Tested in sections 68, 76 and 77: at this bar an alarm on 4.7 percent of 300 pairs with no shared layer by the labels (most of those alarms being real sharing under two labels); by number of words sharing a source word (section 82): over forty, 52 of 52 pairs detected; 21 to 40, two times in three; 11 to 20, 38 percent; ten or fewer, rarely. With no KNOWN
+   file this answers only "is there a shared layer at all".
+ 3 CANDIDATES (<out>_candidates.csv). The unexplained words ranked by fit, cut where shuffled words scoring as high average a tenth of the list.
+   Tested in sections 88 and 89: with nothing shared the list is nearly empty (about one false word in ten cases); on 79 pairs with a shared
+   layer it named 70 percent of the words the two languages share and 86 percent of the candidates were loans. That holds where both languages
+   kept the words roughly sound for sound (Spanish, Russian, Arabic layers); for layers rebuilt syllable by syllable (Chinese words in Vietnamese
+   and Japanese) it names one word in ten. Longer and a little less clean than list 1.
+COLUMNS of both files: row (the word's place in A.csv after unusable forms are dropped), form, meaning; counterpart and chance_value from the
+general table; counterpart_seeded and chance_value_seeded from the table learned with --more (empty without it); winning_pass (which of the two
+is the stronger); evidence = -log10 of the smaller chance value, empty for words a known source explains. The candidates are the words with
+evidence, sorted by evidence from high to low, equal values in row order, cut where shuffled words scoring as high are a tenth (review issue #70).
+When the source is on no list, put SEVERAL unrelated borrowers into one witness file: that reaches an absent source far better than one
+borrower alone (7 of 8 against 3 of 8, sections 140, 141), PROVIDED they borrowed from the same source: a witness that did not only
+adds chance partners and can hide what another witness shows (section 143). When unsure, run each witness alone as well.
+For an OLD layer run with --more as well: the pair's own correspondences about double the list for worn regular layers (Latin words of
+Welsh, Breton, Albanian) and changed no control of 21 (section 147).
+Between related languages --more also brings in more inherited words (about a quarter of what it adds for Welsh and Breton, section 148).
+A claim says that the two lists share a layer. It does NOT say which way the words went: the ranked language may be the lender
+(Indonesian against a list holding Ceq Wong, section 145).
+Between RELATED languages a claim means shared vocabulary beyond chance, inherited or borrowed: the tool cannot tell which (Lithuanian with
+Sanskrit is claimed, section 138).
+If all 20 shuffles give the same count (tiny lists) no deviation can be stated: z is empty, 'zero_variance' is set and nothing is detected.
+A layer is claimed only if answer 2 says DETECTED and the candidate list holds ten words or more (returned as 'claimed'): on 28 controls the
+detector alone fired once, the rule never (section 136).
+A candidate list of one or two words is no finding: pairs with their meanings shuffled give such a list in about one run in six (section 128).
+What decides its reach (sections 92 to 114): a word is listed when its source, or the other borrower's copy of it, stands on the other list in sounds
+under the same meaning; then layers over a thousand years old are listed like recent ones (sections 97, 99, 104, 110, 111). Where the sources have
+dropped out of the other list (old Germanic words in Finnic against any Germanic list) it names one to three words in a hundred.
+What the tool cannot do (sections 59 to 69): name the source; list the words of an old, reshaped layer with any certainty; see a layer when a
+"known" source itself borrowed from the unknown one (section 75: give such a neighbour as B, never as KNOWN)."""
+import sys; _a=sys.argv[1:]; _o=_a[1]
+import run_standins as T
+from run_standins import C,R2
+import collections,numpy as np,pandas as pd,shared2 as S2, adapt as AD
+M='free'; cd=lambda w: S2.code(list(C.clean(str(w)))); okc=lambda c: len(c)>=2 and any(not S2.ISV[t] for t in c)
+def load(path):
+    d=pd.read_csv(path,dtype=str).dropna(subset=['form','meaning']); k=[cd(f)[:16] for f in d.form]; keep=[okc(x) for x in k]; d=d[keep].reset_index(drop=True); k=[x for x,q in zip(k,keep) if q]; A=np.zeros((len(k),16),np.int64); la=np.array([len(x) for x in k])
+    for n,x in enumerate(k): A[n,:len(x)]=x
+    o=collections.defaultdict(list)
+    for n,c in enumerate(d.meaning): o[c].append(n)
+    return d,A,la,o
+ROUNDS=1
+def main(fa,fb,known,out,quiet=False,more=False):
+    if M not in R2.TAB: R2.TAB[M]=R2.train_table(T.MODEL[M])
+    P_,g_=R2.TAB[M][0],R2.TAB[M][1]; selfs=lambda X,lx: np.array([S2.score(X[n,:lx[n]],X[n,:lx[n]],P_,g_,.6) for n in range(len(lx))]); zmat=lambda RA,rl,A,la: S2.simmat(RA,rl,A,la,P_,g_,.6).astype(float)/np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6)
+    Da,RA,rl,_=load(fa); Db,A,la,o=load(fb); con=Da.meaning.values; Z=zmat(RA,rl,A,la); p,best=AD.chance(Z,con,o); L,m=AD.bh(p); Da['chance_value']=p; Da['counterpart']=[Db.form[j] if j>=0 else '' for j in best]
+    Z2=None
+    bestL=np.array(best).copy()
+    for _round in range(ROUNDS if more else 0):
+        if more and len(L)>=10:
+            fa_=np.bincount(np.concatenate([RA[n,:rl[n]] for n in range(len(rl))]),minlength=S2.K0)+1.; fb_=np.bincount(np.concatenate([A[n,:la[n]] for n in range(len(la))]),minlength=S2.K0)+1.; E=np.outer(fa_/fa_.sum(),fb_/fb_.sum()); e0=E*np.exp(P_); e0/=e0.sum(); Pm=P_.copy()
+            for _ in range(3):
+                C=np.zeros((S2.K0,S2.K0))
+                for n in L:
+                    for x,y in S2.align(RA[n,:rl[n]],A[bestL[n],:la[bestL[n]]],Pm,g_):
+                        if x>=0 and y>=0: C[x,y]+=1
+                q=(C+50.*e0)/(C.sum()+50.); Pm=np.clip(P_+np.log(q/e0),-4,5)
+            den=np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6); Z2=S2.simmat(RA,rl,A,la,Pm,g_,.6).astype(float)/den; p2,b2=AD.chance(Z2,con,o); L2,_=AD.bh(p2)
+            for n in L2:
+                if n not in set(L): bestL[n]=b2[n]; L=np.array(sorted(set(L)|set(L2)),dtype=int)
+    Da['row']=np.arange(len(Da)); Da['chance_value_seeded']=p2 if Z2 is not None else np.nan; Da['counterpart_seeded']=[Db.form[j] if j>=0 else '' for j in b2] if Z2 is not None else ''
+    keep=~np.isnan(p); expl=np.zeros(len(rl),bool)
+    for k in known:
+        Dk,KA,kl,ko=load(k); pk,_=AD.chance(zmat(RA,rl,KA,kl),con,ko); expl|=(pk<=.05/len(known))
+    keep&=~expl; r01=int((p[keep]<=.01).sum()); sc=np.where(keep,-np.log10(np.clip(p,1e-300,1)),np.nan); s01=[]; sh=[]
+    if Z2 is not None: sc=np.fmax(sc,np.where(keep,-np.log10(np.clip(p2,1e-300,1)),np.nan))
+    Da['evidence']=sc; Da['winning_pass']=np.where((Da.chance_value_seeded.fillna(2.)<Da.chance_value.fillna(2.)).values,'seeded','plain'); COLS=['row','form','meaning','counterpart','chance_value','counterpart_seeded','chance_value_seeded','winning_pass','evidence']
+    Da.iloc[L][COLS].to_csv(out+'_borrowed.csv',index=False)
+    elig=np.nonzero(~np.isnan(p))[0]
+    for s in range(20):
+        c2=con.copy(); _rg=np.random.default_rng(s); _ln=np.minimum(rl[elig],8)
+        for _L in np.unique(_ln): _sub=elig[_ln==_L]; c2[_sub]=con[_sub][_rg.permutation(len(_sub))]
+        ps,_=AD.chance(Z,c2,o); s01.append(int((ps[keep&~np.isnan(ps)]<=.01).sum())); sh.append(np.where(keep,-np.log10(np.clip(ps,1e-300,1)),np.nan))
+        if Z2 is not None: sh[-1]=np.fmax(sh[-1],np.where(keep,-np.log10(np.clip(AD.chance(Z2,c2,o)[0],1e-300,1)),np.nan))
+    s01=np.array(s01); zv=bool(s01.std(ddof=1)==0)  # all 20 shuffles gave the same count: no spread to measure against (review issue #74)
+    z=float('nan') if zv else (r01-s01.mean())/s01.std(ddof=1); det=bool((not zv) and r01>s01.max() and z>5)
+    idx=np.nonzero(~np.isnan(sc))[0]; od=idx[np.argsort(-sc[idx],kind='stable')]; S=np.sort(np.concatenate([x[~np.isnan(x)] for x in sh])); kb=0
+    for k in range(1,len(od)+1):
+        if (len(S)-np.searchsorted(S,sc[od[k-1]],side='left'))/20<=.10*k: kb=k
+    Cd=od[:kb]; Da.iloc[Cd][COLS].to_csv(out+'_candidates.csv',index=False)
+    if not quiet:
+        print(f'A: {len(rl)} words, {int((~np.isnan(p)).sum())} with a counterpart in B'); print(f'1 BORROWED WORDS: {len(L)} listed -> {out}_borrowed.csv'+('' if len(L)>=10 else '   (fewer than 10: treat as no finding)'))
+        print(f'2 SHARED LAYER NOT EXPLAINED BY {len(known)} KNOWN SOURCE(S): {"DETECTED" if det else "not detected"}   (words explained and removed {int(expl.sum())}; at .01: {r01} words, shuffled mean {s01.mean():.1f}, highest {s01.max()}, {z:.1f} standard deviations)'+('   ZERO VARIANCE: every shuffle gave the same count, so no deviation can be stated and nothing is detected' if zv else ''))
+        print(f'3 CANDIDATES: {len(Cd)} -> {out}_candidates.csv'); print('A LAYER IS CLAIMED' if det and len(Cd)>=10 else 'NO LAYER IS CLAIMED (answer 2 must say DETECTED and answer 3 must hold ten words or more: sections 134, 136)')
+    return dict(borrowed=L,detected=det,claimed=bool(det and len(Cd)>=10),z=float(z),zero_variance=zv,candidates=Cd,data=Da)
+if __name__=='__main__': main(_a[2],_a[3],[x for x in _a[4:] if x!='--more'],_o,more='--more' in _a[4:])

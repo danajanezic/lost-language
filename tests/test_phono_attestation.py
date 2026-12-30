@@ -1644,5 +1644,125 @@ class DatasetOriginalScriptState(unittest.TestCase):
             self.assertEqual(record, before)
 
 
+
+from phono_attestation import dataset_states_compatible  # noqa: E402
+
+_COMPAT_KEYS = ("dataset", "source_rows_state", "borrowed_state", "calqued_state", "age_state",
+                "loan_state", "cognacy_state", "original_script_state")
+
+
+def _compat(ds, /, **changes):
+    """Only the eight labels the three checks read, written out for each dataset."""
+    if ds == "wold":
+        record = {"dataset": "wold", "source_rows_state": "matched",
+                  "borrowed_state": "present", "calqued_state": "blank", "age_state": "blank",
+                  "loan_state": "blank", "cognacy_state": "column_absent",
+                  "original_script_state": "blank"}
+    else:
+        record = {"dataset": "ids", "source_rows_state": "table_not_fetched",
+                  "borrowed_state": "column_absent", "calqued_state": "column_absent",
+                  "age_state": "column_absent", "loan_state": "blank",
+                  "cognacy_state": "blank", "original_script_state": "column_absent"}
+    for key, value in changes.items():
+        if value is KeyError:
+            del record[key]
+        else:
+            record[key] = value
+    return record
+
+
+class DatasetStatesTogether(unittest.TestCase):
+    def test_valid_examples_for_both_datasets(self):
+        self.assertTrue(dataset_states_compatible(_compat("wold")))
+        self.assertTrue(dataset_states_compatible(_compat("ids")))
+        self.assertTrue(dataset_states_compatible(_compat(
+            "wold", source_rows_state="lookup_empty", borrowed_state="blank",
+            loan_state="present", original_script_state="present")))
+        self.assertTrue(dataset_states_compatible(_wold_record()))
+        self.assertTrue(dataset_states_compatible(_ids_record()))
+
+    def test_each_helper_failing_alone_gives_false(self):
+        helpers = {"lookup": dataset_lookup_state_compatible,
+                   "annotation": dataset_annotation_states_compatible,
+                   "script": dataset_original_script_state_compatible}
+        cases = {
+            "wold": {"lookup": dict(source_rows_state="table_not_fetched"),
+                     "annotation": dict(cognacy_state="blank"),
+                     "script": dict(original_script_state="column_absent")},
+            "ids": {"lookup": dict(source_rows_state="lookup_empty"),
+                    "annotation": dict(loan_state="present"),
+                    "script": dict(original_script_state="blank")},
+        }
+        for ds, changes in cases.items():
+            for name, change in changes.items():
+                with self.subTest(dataset=ds, failing=name):
+                    record = _compat(ds, **change)
+                    for other, helper in helpers.items():
+                        self.assertIs(helper(record), other != name)
+                    self.assertFalse(dataset_states_compatible(record))
+
+    def test_each_missing_key_gives_false(self):
+        for ds in ("wold", "ids"):
+            for key in _COMPAT_KEYS:
+                with self.subTest(dataset=ds, dropped=key):
+                    self.assertFalse(dataset_states_compatible(_compat(ds, **{key: KeyError})))
+        self.assertFalse(dataset_states_compatible({}))
+
+    def test_malformed_inputs_give_false(self):
+        class Label(str):
+            pass
+        for ds in ("wold", "ids"):
+            for key in _COMPAT_KEYS:
+                for bad in (None, 0, True, b"blank", ["blank"], Label(_compat(ds)[key]), "",
+                            "Blank", "blank ", "no such label"):
+                    with self.subTest(dataset=ds, key=key, value=repr(bad)):
+                        self.assertFalse(dataset_states_compatible(_compat(ds, **{key: bad})))
+        for dataset in ("uralex", "WOLD", " ids"):
+            for ds in ("wold", "ids"):
+                self.assertFalse(dataset_states_compatible(_compat(ds, dataset=dataset)))
+        for value in (None, "", "wold", 0, 2.5, True, [], list(_COMPAT_KEYS), tuple(_COMPAT_KEYS),
+                      set(_COMPAT_KEYS), list(_compat("wold").items())):
+            with self.subTest(value=type(value).__name__):
+                self.assertFalse(dataset_states_compatible(value))
+
+    def test_the_two_patterns_do_not_cross(self):
+        self.assertFalse(dataset_states_compatible(_compat("wold", dataset="ids")))
+        self.assertFalse(dataset_states_compatible(_compat("ids", dataset="wold")))
+
+    def test_unrelated_keys_and_values_are_ignored(self):
+        # No structural validation: the containers, texts, revision and the states the three
+        # checks do not read may be anything.
+        wold = _compat("wold", source_rows=None, borrowed=None, original_script=7,
+                       comment_state="not a state", form_state="join_failed",
+                       revision="nope", record_id=None, note=object())
+        ids = _compat("ids", source_rows=[{"x": 1}], loan="yes", parameter_join="other",
+                      value_state=3, etymon_id=1)
+        self.assertTrue(dataset_states_compatible(wold))
+        self.assertTrue(dataset_states_compatible(ids))
+        self.assertFalse(attestation_structure_valid(wold))
+        self.assertFalse(attestation_structure_valid(ids))
+
+    def test_structure_and_compatibility_are_separate(self):
+        crossed = _changed(_ids_record, borrowed_state="blank")
+        self.assertTrue(attestation_structure_valid(crossed))
+        self.assertFalse(dataset_states_compatible(crossed))
+
+    def test_is_exactly_the_three_helpers(self):
+        three = (dataset_lookup_state_compatible, dataset_annotation_states_compatible,
+                 dataset_original_script_state_compatible)
+        for record in (_compat("wold"), _compat("ids"), _compat("wold", age_state="column_absent"),
+                       _compat("ids", source_rows_state="matched"),
+                       _compat("ids", original_script_state=KeyError),
+                       _compat("wold", dataset="ids"), _wold_record(), _ids_record(), {}):
+            self.assertIs(dataset_states_compatible(record), all(check(record) for check in three))
+
+    def test_input_is_left_alone(self):
+        for ds in ("wold", "ids"):
+            record = _compat(ds)
+            before = copy.deepcopy(record)
+            dataset_states_compatible(record)
+            self.assertEqual(record, before)
+
+
 if __name__ == "__main__":
     unittest.main()

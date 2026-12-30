@@ -3654,6 +3654,21 @@ Five times the detector fired on a pair that listed no words (sections 134, 136,
 
 The change is not adopted: it fails its own test, it trades three false detections for one new one, and the claim rule already keeps all of them out. But the finding stands and is stated in the tool: **the deviations printed by the detector are too high by roughly a fifth to a half, because its shuffle ignores that short words go with frequent meanings in both lists. A deviation near the bar of 5 is weak evidence by itself; the candidate list is what carries a claim.**
 
+## 157. A length-matched chance value changes nothing (`dev_len.py`, development)
+
+A development look, no goal, recorded so that it is not tried again. Section 156 found that word length ties meanings together across languages. The same tie could sit in each word's chance value, where a short word and its short counterpart are compared with witness words of every length. `find_layer_len.py` compares them only with witness words about as long as the counterpart.
+
+On ten labelled pairs with a shared layer and ten negative pairs of the loanword database:
+
+| | Plain | Length-matched |
+|---|---|---|
+| Candidates in the ten pairs with a layer | 669, of them 568 labelled loans (84.9%) | 676, of them 572 labelled (84.6%) |
+| Detected, of those ten | 10 | 10 |
+| Candidates in the ten negative pairs | 4 | 3 |
+| Detected, of those ten | 0 | 0 |
+
+No difference worth a test. The score is already divided by the shorter word's score against itself, which takes out most of the effect of length at the level of the single word; what section 156 found lives in the count over the whole list, not in the single chance values. Not pursued.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

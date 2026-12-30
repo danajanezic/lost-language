@@ -1709,6 +1709,37 @@ No setting lengthened the lists for the old layers; two got shorter. The recent 
 
 This idea is set down as not working in this form. It is not taken to a frozen test.
 
+## 63. Old layers: longer lists at stated odds. Lists now exist, but the stated odds do not hold; goal missed, 5 of 13 (`run_candidates.py`)
+
+**A development look first (not a test).** For three failed runs the chance values of the known true pairs were printed. Ket *mora* against Sakha *muora*, both from Russian, gets .0045; *koska* against *kuoska* .0013. A third of Ket's true pairs lie under .01, against 1 in 100 by chance, so the layer is plainly there in bulk. But a nine-in-ten-right list of single words out of 1,200 needs values near 1 in 10,000, and a word of four sounds finds an equally good chance partner among 1,300 words too often for that. This is a limit of information in short words and no table can lift it.
+
+**The frozen test.** If single words cannot be near-certain, the honest product for an old layer is a longer list at lower, stated odds. Rule, committed before running (d7b6d72): the same search, list cut by the Benjamini-Hochberg rule at 50 percent, which claims the list is at least half right. Checks per run: at least 20 words; at least 40 percent from the withheld donor (the claim, with ten points of slack); fewer than 10 words listed when meanings are shuffled. Runs: the thirteen old-layer and thin-witness runs that gave no usable list before.
+
+**Goal (9 of 13): missed, 5 of 13.**
+
+| Ranked against (withheld) | List | From the donor | Any loan label | Shuffled list | Met |
+|---|---|---|---|---|---|
+| Ket, Sakha (Russian) | 92 | 35% | 38% | 0 | no |
+| Sakha, Ket | 77 | 47% | 65% | 0 | yes |
+| Vietnamese, Japanese (Chinese) | 221 | 52% | 59% | 0 | yes |
+| Japanese, Vietnamese | 209 | 54% | 66% | 0 | yes |
+| Malagasy, Ceq Wong (Malay) | 110 | 14% | 35% | 0 | no |
+| Ceq Wong, Malagasy | 103 | 58% | 59% | 0 | yes |
+| Archi, Swahili (Arabic) | 93 | 9% | 37% | 0 | no |
+| Swahili, Archi | 75 | 36% | 63% | 0 | no |
+| White Hmong, Vietnamese (Chinese) | 95 | 24% | 37% | 0 | no |
+| Vietnamese, White Hmong | 10 | 40% | 70% | 0 | no |
+| Kanuri, Tarifiyt Berber (Arabic) | 159 | 22% | 45% | 0 | no |
+| Tarifiyt Berber, Kanuri | 178 | 53% | 65% | 0 | yes |
+| Zinacantán Tzotzil, Kalina (Spanish) | 92 | 36% | 38% | 12 | no |
+
+- **Lists now exist where there were none.** Vietnamese against Japanese went from 3 words to 221, of which 115 are Chinese loans, with Chinese and every Chinese language withheld. Twelve of thirteen runs give 75 words or more.
+- **The claim "at least half right" holds in only five runs** if "right" means the withheld donor, and in six if any labelled loan counts. Where it fails, the list holds other shared sources (Russian and English words in Archi and Swahili) and many unlabelled short words.
+- **The shuffled check failed once** (Tzotzil against Kalina, 12 words). At this loose level the chance value is no longer safely calibrated for every pair.
+- The pattern across directions is consistent: the run passes when the ranked language has the larger share of donor words (Sakha, Ceq Wong, Tarifiyt, both Chinese borrowers) and fails when the donor's words are few among many (Archi 60 of 1,216, Malagasy 84 of 1,032, Ket 100 of 1,177).
+
+So the old-layer case moves from "nothing" to "a long candidate list that is a third to a half right, with odds the method cannot yet state reliably". That is material a specialist could sift, and it is not a result the method can vouch for by itself.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

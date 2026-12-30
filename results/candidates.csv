@@ -1,0 +1,14 @@
+recipient,witness,withheld,ranked,listed,listed_target,share,share_any_loan,shuffled_list,U,K,C
+Ket,Sakha,Russian,1177,92,32,0.348,0.38,0,True,False,True
+Sakha,Ket,Russian,1339,77,36,0.468,0.649,0,True,True,True
+Vietnamese,Japanese,Chinese,1504,221,115,0.52,0.593,0,True,True,True
+Japanese,Vietnamese,Chinese,2102,209,112,0.536,0.66,0,True,True,True
+Malagasy,CeqWong,Malay,1032,110,15,0.136,0.345,0,True,False,True
+CeqWong,Malagasy,Malay,928,103,60,0.583,0.592,0,True,True,True
+Archi,Swahili,Arabic,1216,93,8,0.086,0.366,0,True,False,True
+Swahili,Archi,Arabic,1555,75,27,0.36,0.627,0,True,False,True
+WhiteHmong,Vietnamese,Chinese,1460,95,23,0.242,0.368,0,True,False,True
+Vietnamese,WhiteHmong,Chinese,1358,10,4,0.4,0.7,0,False,True,True
+Kanuri,TarifiytBerber,Arabic,1468,159,35,0.22,0.447,0,True,False,True
+TarifiytBerber,Kanuri,Arabic,1609,178,95,0.534,0.646,0,True,True,True
+ZinacantanTzotzil,Kalina,Spanish,1246,92,33,0.359,0.38,12,True,False,False

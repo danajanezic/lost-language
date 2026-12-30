@@ -4504,6 +4504,23 @@ What the run shows:
 
 So the count is kept as a description to read beside the single claims (the script prints it and the words), with this run's control tail stated, and no rule is added to the tool. The middle band of section 196 stays where it was.
 
+## 199. Development: a shuffle null does not separate the flagged control (`dev_union_null.py`, no goal)
+
+Section 198's union count flagged a control. If that list's words simply resemble many things by chance, shuffling its meanings among its words and running the four witnesses again should give a high count too, and a rule could ask the real count to stand above the shuffled ones. Three shuffles each for three controls and five cases of section 198.
+
+| List | Real union | Shuffled unions |
+|---|---|---|
+| control: Nahuatl | 10 | 1, 0, 0 |
+| control: Mosetén | 7 | 0, 1, 0 |
+| control: Yanomámi | 7 | 1, 1, 2 |
+| case: Puinave | 8 | 0, 2, 0 |
+| case: Trinitario | 10 | 1, 0, 1 |
+| case: Chatino | 10 | 0, 1, 0 |
+| case: Epena | 10 | 2, 0, 3 |
+| case: Colorado | 11 | 1, 0, 1 |
+
+The idea fails, and in an instructive way: the controls stand as far above their shuffles as the cases do. Their words are not what a shuffle destroys and restores at random. They are resemblances that are tied to the meaning without any common source: *thou* with a *t*, *father* as *tata* or *tetya*, *mother* as *nana* or *ana*, *cat* as *miši* or *mišik*, beside the international words (*school*, *doctor*, *olive*). No shuffle of meanings can tell such pairs from loans, because they sit under the right meaning for a reason. This is the known problem of nursery words and sound-symbolic words in comparing unrelated languages, and it sets a floor of a few such pairs for any pair of lists, which is why short lists cannot be claimed. No test follows; the union count stays a description.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

@@ -1945,6 +1945,25 @@ For the record, what they printed: against Akkadian, 0 of 11 detected; against E
 - A detector that errs towards false alarms found nothing against Akkadian in eleven tries. That is weak agreement with the earlier negative result, not a test of it.
 - Before the detector is used on material like this it needs one word per meaning per language (or a shuffle that moves variants together) and a rule for nursery words and pronouns, and then its negative control must pass on this kind of data. That is the next step.
 
+## 72. The detector repaired for dictionary material: controls now hold, and South Asia shows no layer shared with Akkadian or Elamite (`run_indus_detector2.py`)
+
+Section 71's false layers were nursery words, two-sound pronouns and dialect variants counted as separate matches. Three repairs, fixed and committed before running (ea12929), applied to every language alike: one word per meaning (the form most often given), no kinship or function-word meanings, no word under three sounds. Same languages, same known sources, same detection rule. The controls were made stricter, and they, not the question runs, decide whether anything may be read. The repairs were chosen after seeing section 71's Elamite pairs; that is declared.
+
+| Control | Needed | Result |
+|---|---|---|
+| Positive: Tamil, Telugu, Kannada, Kharia, Santali against Sanskrit, nothing removed | 4 of 5 detected | 5 of 5 (10 to 29 standard deviations) |
+| Negative: each of the 11 languages against Mapudungun, Yaqui and Hawaiian, known sources removed | at most 2 of 33 detected | 2 of 33 (Telugu with Mapudungun 4.3; Sanskrit with Yaqui 5.4) |
+
+**Controls hold**, the negative one at its limit. The question runs may be read.
+
+**Question runs: 2 of 22 detected**, both Telugu (against Akkadian 5.6, against Elamite 5.0). The other twenty lie between -0.7 and 3.4 standard deviations.
+
+**Reading.**
+
+- Two detections in 22 is the rate at which the negative control gave false alarms (2 in 33). Telugu is also one of the two false alarms against a language of Chile, here and in section 71. The pairs behind its detections are not convincing by eye (Telugu *bʰudʑʌmu* against Akkadian *būd*, both "shoulder"; Telugu *tɕeʋi* against Elamite *siri*, "ear"). The Telugu detections are best taken as the detector's false-alarm rate showing on one word list, and the shoulder pair noted for anyone who wants to look.
+- **No South Asian language tested shows a layer shared with Akkadian or Elamite beyond what Indo-Aryan, Iranian and Arabic explain.** This agrees with the earlier sections, now from a detector whose controls passed on this very material and which saw the Indo-Aryan layer in all five positive controls.
+- What that does and does not rule out. The detector found old layers of about thirty shared words or more (section 68). It rules out a layer of that size among the roughly 700 to 950 meanings compared, in words the two sides kept recognisably alike. It does not rule out a handful of trade words, or words reshaped beyond recognition, or words in languages and meanings not in these lists. The Akkadian list is a general dictionary sample; the Mesopotamian words that specialists actually connect with Meluhha are few and mostly names of goods, which a meaning list of everyday vocabulary hardly contains.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

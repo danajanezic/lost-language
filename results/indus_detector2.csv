@@ -1,0 +1,61 @@
+kind,ranked,witness,detected,z,borrowed,candidates
+positive control,Tamil,Sanskrit,True,10.45,3,23
+positive control,Telugu,Sanskrit,True,27.96,52,65
+positive control,Kannada,Sanskrit,True,28.49,61,74
+positive control,Kharia,Sanskrit,True,15.73,30,32
+positive control,Santali,Sanskrit,True,14.29,19,19
+negative control,Tamil,Mapudungun,False,2.47,2,2
+negative control,Telugu,Mapudungun,True,4.35,1,0
+negative control,Kannada,Mapudungun,False,1.21,0,3
+negative control,Kurux,Mapudungun,False,2.1,0,1
+negative control,Brahui,Mapudungun,False,0.85,0,0
+negative control,Kharia,Mapudungun,False,-0.48,0,2
+negative control,Santali,Mapudungun,False,-0.05,0,0
+negative control,Mundari,Mapudungun,False,-0.33,0,1
+negative control,Burushaski,Mapudungun,False,0.28,0,1
+negative control,Nihali,Mapudungun,False,1.77,0,2
+negative control,Sanskrit,Mapudungun,False,2.54,0,0
+negative control,Tamil,Yaqui,False,2.66,0,1
+negative control,Telugu,Yaqui,False,1.04,0,0
+negative control,Kannada,Yaqui,False,1.7,0,0
+negative control,Kurux,Yaqui,False,-1.28,0,0
+negative control,Brahui,Yaqui,False,0.29,0,0
+negative control,Kharia,Yaqui,False,3.32,0,2
+negative control,Santali,Yaqui,False,0.81,0,0
+negative control,Mundari,Yaqui,False,-0.34,0,0
+negative control,Burushaski,Yaqui,False,1.37,0,0
+negative control,Nihali,Yaqui,False,3.25,0,0
+negative control,Sanskrit,Yaqui,True,5.41,0,2
+negative control,Tamil,Hawaiian,False,1.85,0,1
+negative control,Telugu,Hawaiian,False,1.82,0,1
+negative control,Kannada,Hawaiian,False,2.33,0,0
+negative control,Kurux,Hawaiian,False,-0.65,0,0
+negative control,Brahui,Hawaiian,False,1.48,0,0
+negative control,Kharia,Hawaiian,False,-1.85,0,0
+negative control,Santali,Hawaiian,False,3.01,0,2
+negative control,Mundari,Hawaiian,False,-0.14,0,0
+negative control,Burushaski,Hawaiian,False,2.72,0,2
+negative control,Nihali,Hawaiian,False,2.15,0,0
+negative control,Sanskrit,Hawaiian,False,1.4,0,2
+question,Tamil,Akkadian,False,0.86,0,0
+question,Telugu,Akkadian,True,5.58,0,1
+question,Kannada,Akkadian,False,0.72,1,1
+question,Kurux,Akkadian,False,2.42,0,1
+question,Brahui,Akkadian,False,-0.47,0,1
+question,Kharia,Akkadian,False,2.34,0,0
+question,Santali,Akkadian,False,2.07,0,0
+question,Mundari,Akkadian,False,0.63,0,0
+question,Burushaski,Akkadian,False,2.56,0,0
+question,Nihali,Akkadian,False,3.33,0,0
+question,Sanskrit,Akkadian,False,2.27,0,1
+question,Tamil,Elamite,False,-0.45,0,0
+question,Telugu,Elamite,True,5.05,0,2
+question,Kannada,Elamite,False,1.95,0,14
+question,Kurux,Elamite,False,1.0,0,0
+question,Brahui,Elamite,False,-0.53,0,0
+question,Kharia,Elamite,False,0.82,0,1
+question,Santali,Elamite,False,2.26,0,1
+question,Mundari,Elamite,False,0.53,0,0
+question,Burushaski,Elamite,False,-0.72,0,0
+question,Nihali,Elamite,False,1.0,0,0
+question,Sanskrit,Elamite,False,3.45,0,3

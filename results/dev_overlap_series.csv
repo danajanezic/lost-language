@@ -1,0 +1,61 @@
+ranked,witness,candidates,claimed,overlap_s
+Nahuatl (Sierra de Zacapoaxtla variety),Puinave,2,False,1
+Chipaya,Cayapa,15,True,11
+Cavineña,Chipaya,11,True,3
+Cofán,Nahuatl (Sierra de Zacapoaxtla variety),4,False,2
+Sanapaná (Enlhet dialect),Cofán,25,True,16
+Cayuvava,Puinave,1,False,3
+Ignaciano,Chipaya,17,True,6
+Chipaya,Cofán,8,False,4
+Páez,Chipaya,11,True,12
+Chatino (Zacatepec variety),Nahuatl (Sierra de Zacapoaxtla variety),1,False,2
+Mosetén,Yaminahua,26,True,19
+Siona,Chipaya,4,False,4
+Puinave,Epena,0,False,3
+Colorado,Sanapaná (Enlhet dialect),9,False,4
+Páez,Yanomámi,14,True,7
+Ignaciano,Nahuatl (Sierra de Zacapoaxtla variety),6,False,1
+Cofán,Epena,8,False,4
+Trinitario,Cayapa,11,True,8
+Yanomámi,Colorado,1,False,3
+Sanapaná (Enlhet dialect),Puinave,6,False,5
+Cayapa,Cofán,42,True,25
+Siona,Trinitario,4,False,4
+Cavineña,Nahuatl (Sierra de Zacapoaxtla variety),2,False,0
+Panare,Chipaya,2,False,1
+Panare,Cofán,12,False,10
+Cayuvava,Cavineña,13,True,3
+Yanomámi,Sanapaná (Enlhet dialect),8,False,5
+Epena,Chipaya,4,False,1
+Trinitario,Chipaya,6,False,2
+Chatino (Zacatepec variety),Mosetén,32,True,23
+Cavineña,Yanomámi,2,False,2
+Cofán,Páez,31,True,12
+Trinitario,Cavineña,16,True,8
+Mosetén,Cavineña,23,True,14
+Trinitario,Panare,5,False,2
+Sanapaná (Enlhet dialect),Mosetén,19,True,20
+Mosetén,Cayuvava,3,False,9
+Cavineña,Cayapa,18,True,10
+Cayapa,Yanomámi,7,True,14
+Chipaya,Yaminahua,1,False,4
+Cofán,Yanomámi,17,True,6
+Yanomámi,Chatino (Zacatepec variety),5,False,6
+Cayuvava,Cayapa,2,False,5
+Siona,Panare,1,False,3
+Cayapa,Chatino (Zacatepec variety),28,True,24
+Siona,Yanomámi,2,False,2
+Chipaya,Chatino (Zacatepec variety),5,False,5
+Cayuvava,Chipaya,0,False,2
+Yanomámi,Panare,7,True,3
+Ignaciano,Panare,6,False,4
+Sanapaná (Enlhet dialect),Siona,7,True,6
+Páez,Ignaciano,13,True,11
+Ignaciano,Yaminahua,17,True,11
+Chatino (Zacatepec variety),Cayuvava,0,False,3
+Chatino (Zacatepec variety),Panare,4,False,4
+Páez,Cavineña,11,False,7
+Panare,Yaminahua,12,False,8
+Panare,Cayapa,6,False,8
+Yaminahua,Sanapaná (Enlhet dialect),39,True,21
+Yaminahua,Chatino (Zacatepec variety),10,True,13

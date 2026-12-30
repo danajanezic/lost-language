@@ -1,0 +1,40 @@
+kind,ranked,witness,plain_z,plain_candidates,plain_claimed,more_z,more_candidates,more_claimed,strict_list,seeded
+case,Armenian (Eastern variety),Persian,16.2,29,True,16.2,29,True,1,False
+case,Albanian (Tosk variety),Latin,9.6,3,False,9.6,11,True,172,True
+case,Welsh,Latin,11.0,17,True,11.0,36,True,227,True
+case,Breton,Latin,17.1,21,True,17.1,40,True,271,True
+case,Romanian,Old Church Slavonic,25.2,72,True,25.2,76,True,137,True
+case,Hungarian,Old Church Slavonic,15.7,36,True,15.7,42,True,50,True
+case,Lezgian,Azerbaijani,82.7,313,True,82.7,348,True,421,True
+case,Avar,Persian,16.9,52,True,16.9,59,True,69,True
+case,Romani,Modern Greek,9.7,26,True,9.7,28,True,56,True
+unrelated,Hawaiian,Persian,2.4,4,False,2.4,4,False,0,False
+unrelated,Maori,Latin,0.8,0,False,0.8,0,False,0,False
+unrelated,Tongan,Old Church Slavonic,1.7,0,False,1.7,0,False,0,False
+unrelated,Mapudungun,Azerbaijani,0.0,0,False,0.0,0,False,0,False
+unrelated,Seri,Persian,1.0,0,False,1.0,0,False,0,False
+unrelated,Tlingit,Latin,-1.5,0,False,-1.5,0,False,0,False
+unrelated,Central Thai,Old Church Slavonic,0.6,0,False,0.6,0,False,0,False
+unrelated,Guaraní,Modern Greek,0.5,4,False,0.5,4,False,0,False
+unrelated,Shipibo-Conibo,Azerbaijani,0.9,1,False,0.9,1,False,0,False
+related,Lithuanian,Sanskrit,16.6,22,True,16.6,22,True,0,False
+related,Old Irish,Sanskrit,1.1,1,False,1.1,1,False,0,False
+related,Welsh,Sanskrit,4.7,0,False,4.7,0,False,0,False
+related,Albanian (Tosk variety),Sanskrit,3.0,0,False,3.0,0,False,0,False
+related,Latvian,Ancient Greek,6.5,0,False,6.5,0,False,6,False
+related,Armenian (Eastern variety),Old Irish,1.7,0,False,1.7,0,False,0,False
+case,Finnish,Proto-Germanic,18.3,42,True,18.3,54,True,74,True
+case,Estonian,Proto-Germanic,26.0,77,True,26.0,76,True,121,True
+case,Finnish,Lithuanian,5.7,6,False,5.7,8,False,61,True
+case,Estonian,Latvian,19.7,43,True,19.7,53,True,140,True
+case,Erzya Mordvin,Lithuanian,0.6,0,False,0.6,0,False,40,True
+case,Northern Saami,Proto-Germanic,11.1,23,True,11.1,33,True,71,True
+case,Udmurt,Ossetic,2.0,2,False,2.0,3,False,60,True
+case,Komi,Ossetic,0.2,2,False,0.2,3,False,47,True
+case,Hungarian,Ossetic,3.7,0,False,3.7,0,False,29,True
+unrelated,Nenets,Lithuanian,0.0,0,False,0.0,0,False,1,False
+unrelated,Nenets,Ossetic,-0.2,0,False,-0.2,0,False,0,False
+unrelated,Selkup,Lithuanian,1.5,0,False,1.5,0,False,0,False
+unrelated,Selkup,Ossetic,-0.5,0,False,-0.5,0,False,8,False
+unrelated,Khanty,Lithuanian,5.2,0,False,5.2,0,False,1,False
+unrelated,Mansi,Lithuanian,-1.0,0,False,-1.0,0,False,0,False

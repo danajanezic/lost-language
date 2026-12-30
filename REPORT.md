@@ -3447,6 +3447,35 @@ Two things to read from the table. First, a trap that the base was there to avoi
 
 The direction of a layer is therefore not something the tool or this rule can give. It stays a matter for outside knowledge, and the header's warning stands.
 
+## 147. The tool's own learning of a pair's sound correspondences on the old layers: 13 of 18 claimed, one more than plain. Goal met (`run_old_layers_more.py`)
+
+With `--more` the tool learns a pair's own correspondences from its strict list and scores again. Sections 112 and 129 tested that on recent layers and on planted ones. Here it is run on the 39 old-layer pairs of sections 134 and 138, plain and with `--more`, known sources as there. Rules committed first (d634879); the plain results were known.
+
+| Check | Result | Needed |
+|---|---|---|
+| Q1 cases claimed with `--more` | **13 of 18** (plain 12); none lost | 13, none lost |
+| Q2 unrelated controls claimed | **0 of 15**; the learning never started in any of them; longest list 4 words | 0 |
+| Q3 related controls claimed | 1 of 6 (Lithuanian with Sanskrit, as plain; no learning started) | at most 1 |
+
+**Goal met.** The case gained is the one section 138 lost to wear: Albanian with Latin goes from 3 candidates to 11. Elsewhere the lists grow without a change of verdict:
+
+| Pair | Candidates plain | with `--more` |
+|---|---|---|
+| Albanian, Latin | 3 | 11 |
+| Welsh, Latin | 17 | 36 |
+| Breton, Latin | 21 | 40 |
+| Finnish, Proto-Germanic | 42 | 54 |
+| Northern Saami, Proto-Germanic | 23 | 33 |
+| Estonian, Latvian | 43 | 53 |
+| Lezgian, Azerbaijani | 313 | 348 |
+| Hungarian, Old Church Slavonic | 36 | 42 |
+| Finnish, Lithuanian | 6 | 8 (still under ten) |
+| Udmurt, Komi, Hungarian with Ossetic; Erzya with Lithuanian | 0 to 2 | 0 to 3 (not detected either way) |
+
+The gain is largest where the layer is old and regular (the Latin words of Welsh, Breton and Albanian roughly double), which is what learned correspondences should do. It does nothing where the plain run detects nothing: the Iranian cases and Erzya stay out. Albanian's claim rests on 11 words, at the edge of the rule (section 144). The added words have not been checked by label (none exist for these lists) or read one by one; that they are loans is so far shown only for recent layers (section 112: 84.5%).
+
+`find_layer.py`'s header now recommends `--more` for old layers.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

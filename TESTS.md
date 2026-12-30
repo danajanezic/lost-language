@@ -43,5 +43,7 @@ One line per run, as issue #38 asks. This log starts at section 34. Earlier runs
 | 2026-12-30 | 56 | run_romanian.py | 4abc5e8 (pushed before the run; no restart) | fresh pair: Romanian words labelled Albanian, Hungarian, Turkish, Unidentified against the Albanian vocabulary | 3 of 3 goals met; unidentified words: nothing | need for fresh data |
 | 2026-12-30 | 57 | run_romanian2.py | 7e516ee; import fixed in 0a62eb4 after a first start that failed before computing anything | blind search for Romanian's Albanian-linked layer; checks E1 to E3 | E1 missed (area .747 against .75), E2 missed (7 of 20 against 8), E3 not testable | section 56 |
 | 2026-12-30 | 58 | run_blindpair.py | fbf71df (pushed before the run; no restart) | repaired blind search on two fresh pairs; E1 and E2 for each | both pairs pass both checks; Romanian as a declared second look: area .737, 8 of 20 | section 57 |
+| 2026-12-30 | 59 | run_withheld.py | 5af9cc1 (pushed before the run; no restart) | donor withheld, two borrowers; 5 of 6 fresh runs to meet E1 and E2 | MISSED: 1 of 6 (top-20 check 6 of 6, area check 1 of 6) | none; harder set reported apart |
+| 2026-12-30 | 59 | run_withheld2.py | 9a5692c (pushed before the run; no restart) | list by Benjamini-Hochberg 10%; 4 of 5 fresh runs with a list of 10 or more, 80% from the donor | MISSED: 1 of 5 (two empty lists, 78% and 66%) | second look at the ten earlier runs, labelled |
 
 Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39, 46 and 55 as the tested list; 42 to 45, 53 and 54 as an after-check only.

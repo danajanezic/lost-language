@@ -1,0 +1,16 @@
+recipient,partner,withheld,second_look,ranked,target_ranked,listed,listed_target,share,listed_other_loan,listed_no_label,L1,L2
+Sakha,Ket,Russian,False,1339,198,22,19,0.864,0,3,True,True
+Ket,Sakha,Russian,False,1177,100,0,0,0.0,0,0,False,False
+KildinSaami,Bezhta,Russian,False,1310,203,65,51,0.785,4,10,True,False
+Bezhta,KildinSaami,Russian,False,1421,99,71,47,0.662,10,14,True,False
+ZinacantanTzotzil,Kalina,Spanish,False,1246,191,0,0,0.0,0,0,False,False
+Yaqui,Otomi,Spanish,True,1571,410,108,96,0.889,0,12,True,True
+Otomi,Yaqui,Spanish,True,2451,246,101,88,0.871,0,13,True,True
+Wichi,Mapudungun,Spanish,True,1140,142,56,50,0.893,0,6,True,True
+Mapudungun,Wichi,Spanish,True,1246,214,60,51,0.85,1,8,True,True
+ImbaburaQuechua,Qeqchi,Spanish,True,1252,361,78,71,0.91,1,6,True,True
+Qeqchi,ImbaburaQuechua,Spanish,True,1838,173,73,67,0.918,1,5,True,True
+Swahili,Hausa,Arabic,True,1740,371,66,30,0.455,21,15,True,False
+Hausa,Swahili,Arabic,True,1612,178,85,36,0.424,36,13,True,False
+Vietnamese,Japanese,Chinese,True,1504,414,18,13,0.722,5,0,True,False
+Japanese,Vietnamese,Chinese,True,2102,669,0,0,0.0,0,0,False,False

@@ -1595,6 +1595,43 @@ For Lower Sorbian the first step does real work: more than half the vocabulary i
 - A lost language is harder in two ways that sections 42 to 54 ran into. The "partner" is then another recipient, so both sides have reshaped the words; and the layer is a few dozen words in thousands. Romanian and Albanian (3% of the ranked words, area .74) sit between the two.
 - So the line can now be drawn more exactly than "it can only check a specialist's list". Unaided, the method finds a layer shared with another language when that layer is a good share of the vocabulary and the words are still close. It has not yet done so for a thin, old layer.
 
+## 59. The lost-donor case built from known material: the top of the list is right, but both goals were missed (`run_withheld.py`, `run_withheld2.py`)
+
+In section 58 the partner was the donor itself. With a lost language the donor is gone and the only witnesses are other languages that borrowed from it. That case can be built with a known answer: take two unrelated languages that both borrowed from the same donor, withhold the donor and all its relatives, and give the search nothing but the two vocabularies. It ranks one language's words by their fit to the other's word for the same meaning. The labels are laid over the ranking afterwards. Both scripts were committed with their goals before running (5af9cc1, 9a5692c); nothing was restarted.
+
+**First test: the checks of section 58, six fresh runs with Spanish withheld. Goal (5 of 6 meet both checks): missed, 1 of 6.**
+
+| Ranked language, against | Spanish share of ranked words | Area under the curve (needed .75) | Spanish in the top 20 | Both met |
+|---|---|---|---|---|
+| Yaqui, Otomi | 26% | .619 | 20 | no |
+| Otomi, Yaqui | 10% | .723 | 19 | no |
+| Wichí, Mapudungun | 12% | .754 | 20 | yes |
+| Mapudungun, Wichí | 17% | .636 | 19 | no |
+| Imbabura Quechua, Q'eqchi' | 29% | .601 | 19 | no |
+| Q'eqchi', Imbabura Quechua | 9% | .744 | 18 | no |
+
+The top-20 check passed in all six runs, and in the four harder runs reported apart (Swahili and Hausa with Arabic withheld: 16 and 15 of 20; Vietnamese and Japanese with Chinese withheld: 14 and 12). The area check failed in five of six. The reason is visible in the counts: the two languages borrowed different words. Of Yaqui's 410 Spanish words only 141 have a Spanish word for the same meaning in Otomi, and the rest cannot rank high whatever the method does. The area check asks for all of the donor's words; two witnesses only share part of them. That is a real limit of the design, and the rule fixed beforehand counts it as a miss.
+
+**Second test: is the list the search hands over reliable? Goal (4 of 5 fresh runs): missed, 1 of 5.** The list rule was fixed before running: the words whose chance value passes the Benjamini-Hochberg rule at 10 percent. Checks: at least 10 words, at least 80 percent of them from the withheld donor.
+
+| Ranked language, against (withheld) | List | From the donor | Other loan label | No label | Met |
+|---|---|---|---|---|---|
+| Sakha, Ket (Russian) | 22 | 19 (86%) | 0 | 3 | yes |
+| Ket, Sakha (Russian) | 0 | | | | no |
+| Kildin Saami, Bezhta (Russian) | 65 | 51 (78%) | 4 | 10 | no |
+| Bezhta, Kildin Saami (Russian) | 71 | 47 (66%) | 10 | 14 | no |
+| Zinacantán Tzotzil, Kalina (Spanish) | 0 | | | | no |
+
+Three kinds of failure, each different:
+
+- **Empty lists (Ket, Tzotzil).** The chance value is a rank among the partner's words, so it cannot go below about one in a thousand, and the list rule then needs several words tied at that floor. Where the two languages share few borrowed meanings the rule lists nothing, though 100 and 191 donor words were there to find. This is a fault in the chance value, not in the data.
+- **Other shared sources (Bezhta).** Ten listed words carry Georgian or Avar labels (*pʼaltʼo*, *tammako*, *markʼa*). The search finds words the two languages share; it cannot say that they come from one donor. Swahili and Hausa show the same more strongly in the second look: half their list is English.
+- **Near miss (Kildin Saami, 78%).** Several unlabelled words on the list are Russian compounds the database did not label (*mašɨnanomʲer*).
+
+**Second look, not counted:** the same list rule on the six Spanish runs of the first test gives lists of 56 to 108 words, 85 to 92 percent Spanish, in all six. On the harder runs: Swahili 45%, Hausa 42%, Vietnamese 72% (18 words), Japanese no list.
+
+**Reading.** With the donor withheld and only two borrowers as witnesses, the method does produce words of the withheld donor at the top of its ranking in every one of fifteen runs. It does not yet meet a rule fixed beforehand, for two repairable reasons and one that is not: the chance value has a floor (repairable: a finer null), the list mixes every shared source (repairable only with a third witness or knowledge of the other sources, which section 58's first step supplies), and two witnesses never share more than part of the donor's words (not repairable; more witnesses help).
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

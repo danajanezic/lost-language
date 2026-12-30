@@ -2598,6 +2598,21 @@ No gain; the wider the net, the worse. The matches it adds are the expected ones
 
 This was the last route that the available data offers for this layer. Sections 92 to 101 together: an old layer's words can be listed where their sources still stand under the same meaning in a list given in sounds (sections 97, 99), and not otherwise; for the Germanic and Baltic layers of Finnic that is about one word in five. Going further needs data of another kind: a reconstructed or etymological dictionary of the donor side.
 
+## 102. A reconstructed donor dictionary as witness: cleaner, slightly stronger, still far from listing the layer. Goal missed (`run_pgmc.py`)
+
+Section 101 ended on the need for a reconstructed dictionary of the donor side. One exists in the open: 4,736 Proto-Germanic lemmas with their descendants, drawn from Wiktionary (github.com/PLanza/Proto-Germanic-Cognates, CC0). A lemma was given every meaning that one of its English, Dutch, German, Swedish or Danish descendants has in the Intercontinental Dictionary Series (2,114 word-meaning rows, 978 meanings), and the tool was run unchanged on the eight Finnic languages. Rules committed first (f857753).
+
+| Check | Needed | Result | Old Norse as witness (section 92) |
+|---|---|---|---|
+| Q1 layer detected | 4 of 8 | 2 of 8, missed | 1 of 8 |
+| Q2 detected in controls (Nganasan, Nenets, Selkup) | 0 | 0 of 3, met | |
+| Q3 Germanic loans named | 25% | **2.6%** (7 of 269), missed | 1.3% |
+| Q4 candidates with a loan label | 70% | 96% (27 of 28), met | 8 of 10 |
+
+**Goal missed.** The reconstructed witness lifts the detection score in every language (mean 3.7 against 2.3) and the short list it gives is almost wholly loans, but it is short: 28 words over eight languages. Most are not labelled Germanic at all: *meri* "sea" with \*mari, *siemen* "seed" with \*sēmô, *sisar* "sister" with \*swestēr (labelled Baltic), *nimi* "name" with \*namô (labelled Indo-European), beside *kampa*, *napa*, *lainata*. A Germanic witness finds old Indo-European loans whichever branch gave them, because the branches' words are still alike; that matches the tops seen in section 93, now as a counted list (27 of 28 loans).
+
+Why the reconstruction did not do more: it mends the sound side (\*kambaz is closer to *kampa* than Old Norse *kambr*) but not the meaning side. A lemma only gets the meanings its living descendants still have in a 1,300-meaning list, and section 96's missing sources (\*magô, \*hlaibaz, \*skadwaz with their old meanings) are attached to "maw", "loaf" and "shadow" or to nothing, not to *belly*, *bake* and *shade*. A donor dictionary with the reconstructed meanings themselves, which this file lacks, is the piece still missing.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

@@ -4881,6 +4881,26 @@ None of the six is a chance claim, by their words; that is my reading, made afte
 
 Sections 212 and 213 together: 700 random pairs of unrelated lists, 41 claimed. The tool claims a layer in about one random pair in seventeen of this collection, where contact is dense, and each claim that I have read rests on words the two lists do share for a historical reason: direct contact, a common donor, or a donor's relative. It never says which.
 
+## 214. Naming the source among candidate donor lists: Spanish 24 of 25, Russian 7 of 9. Goal missed by one pair (`run_name_source.py`)
+
+The tool's header has said since section 69 that it cannot name the source of a layer. A narrower thing was tested: when a pair of borrowers is claimed with the source withheld, and a list of the true source stands among nine or ten candidate donor lists that include its close relatives, does the true one come out on top? A donor's score is the number of the pair's candidate meanings under which the ranked list's word is also a candidate against that donor; the highest score names it; a tie names nothing. Rules committed and pushed first, the push checked (62a7bcb); no restart.
+
+| Group | Pairs claimed | Candidate donors | True source named |
+|---|---|---|---|
+| Spanish (the 25 claimed pairs of sections 196 and 197, lists of the Americas) | 25 | Spanish, Portuguese, Catalan, Italian, French, Latin, Romanian, German, Russian | **24** (96%); one tie with Portuguese |
+| Russian (ten lists of the Caucasus against Komi or Erzya Mordvin) | 9 (one pair not claimed) | Russian, Polish, Czech, Bulgarian, Serbo-Croatian, Old Church Slavonic, German, Latin, Persian, Azerbaijani | **7** (78%); one tie with Azerbaijani, one where Azerbaijani wins by a word |
+| needed | | | 80 per cent in each |
+
+**Goal missed**, by one Russian pair. Together 31 of 34, where picking a donor at random would be right about one time in ten.
+
+Read as a capability, not a verdict:
+
+- Among close relatives the true source is separated cleanly where the layer is large. Spanish beats Portuguese and Catalan in 24 of 25 pairs, usually by a wide margin; Russian beats every other Slavic list in all nine pairs (Bulgarian, the nearest, scores a third to a half of Russian's).
+- The two Russian failures are not confusion with a relative. Azerbaijani ties or wins by one word in two pairs of ten to twelve candidates. The lists of the Caucasus share Turkic, Persian and Arabic words with the Volga lists as well as Russian ones (declared, section 194), and when a pair's list is short that second layer can weigh as much as the first. The naming answers "which given list fits these shared words best", and the shared words here have two sources.
+- It names a source only among the lists given. Had no Spanish list been given, Portuguese would have been named and nothing in the output would show the error. That limit is the old one; this section moves it only from "cannot name" to "can rank the donor lists it is given, and is right in nine cases of ten when the true one is among them and the layer is large".
+
+The procedure is not added to the tool; `run_name_source.py` can be run for any claimed pair and set of donor lists.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

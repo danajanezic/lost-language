@@ -1,0 +1,36 @@
+truth,ranked,witness,candidates,claimed,named,right,scores
+Spanish,Chipaya,Cayapa,15,True,Spanish,True,Spanish:7 Portuguese:6 Catalan:4 Italian:4
+Spanish,Cavineña,Chipaya,11,True,Spanish,True,Spanish:3 Portuguese:1 Italian:1 Latin:1
+Spanish,Sanapaná (Enlhet dialect),Cofán,25,True,Spanish,True,Spanish:12 Portuguese:4 Catalan:3 Romanian:3
+Spanish,Ignaciano,Chipaya,17,True,none,False,Spanish:5 Portuguese:5 Latin:3 Catalan:2
+Spanish,Páez,Chipaya,11,True,Spanish,True,Spanish:8 Portuguese:6 Catalan:5 Italian:5
+Spanish,Mosetén,Yaminahua,26,True,Spanish,True,Spanish:18 Portuguese:7 Italian:7 Catalan:6
+Spanish,Páez,Yanomámi,14,True,Spanish,True,Spanish:5 Portuguese:4 Catalan:4 Italian:4
+Spanish,Trinitario,Cayapa,11,True,Spanish,True,Spanish:8 Romanian:2 Portuguese:1 Catalan:1
+Spanish,Cayapa,Cofán,42,True,Spanish,True,Spanish:24 Portuguese:14 Catalan:13 Latin:9
+Spanish,Cayuvava,Cavineña,13,True,Spanish,True,Spanish:3 Portuguese:1 Catalan:1 Italian:0
+Spanish,Chatino (Zacatepec variety),Mosetén,32,True,Spanish,True,Spanish:21 Portuguese:9 Catalan:6 French:3
+Spanish,Cofán,Páez,31,True,Spanish,True,Spanish:13 Romanian:5 Portuguese:3 Catalan:2
+Spanish,Trinitario,Cavineña,16,True,Spanish,True,Spanish:8 Romanian:2 Portuguese:0 Catalan:0
+Spanish,Mosetén,Cavineña,23,True,Spanish,True,Spanish:14 Portuguese:6 Catalan:5 Romanian:5
+Spanish,Sanapaná (Enlhet dialect),Mosetén,19,True,Spanish,True,Spanish:16 Portuguese:8 Italian:6 Catalan:5
+Spanish,Cavineña,Cayapa,18,True,Spanish,True,Spanish:11 Italian:4 Portuguese:2 Romanian:2
+Spanish,Cayapa,Yanomámi,7,True,Spanish,True,Spanish:5 Portuguese:4 Catalan:3 Italian:2
+Spanish,Cofán,Yanomámi,17,True,Spanish,True,Spanish:8 Portuguese:2 Catalan:1 Latin:1
+Spanish,Cayapa,Chatino (Zacatepec variety),28,True,Spanish,True,Spanish:23 Portuguese:14 Catalan:10 Latin:7
+Spanish,Yanomámi,Panare,7,True,Spanish,True,Spanish:3 Italian:1 French:1 Portuguese:0
+Spanish,Sanapaná (Enlhet dialect),Siona,7,True,Spanish,True,Spanish:5 Latin:3 Portuguese:2 Romanian:2
+Spanish,Páez,Ignaciano,13,True,Spanish,True,Spanish:6 Catalan:4 Latin:4 Portuguese:3
+Spanish,Ignaciano,Yaminahua,17,True,Spanish,True,Spanish:9 Portuguese:6 Catalan:6 Italian:3
+Spanish,Yaminahua,Sanapaná (Enlhet dialect),39,True,Spanish,True,Spanish:24 Portuguese:10 Catalan:9 Latin:7
+Spanish,Yaminahua,Chatino (Zacatepec variety),10,True,Spanish,True,Spanish:10 Portuguese:3 Catalan:3 Latin:2
+Russian,Andi,Komi,25,True,Russian,True,Russian:14 Azerbaijani:13 Bulgarian:11 Serbo-Croatian:6
+Russian,Akhvakh (Northern dialect),Komi,17,True,Russian,True,Russian:12 Azerbaijani:6 Bulgarian:5 Serbo-Croatian:5
+Russian,Bagvalal,Komi,13,True,Russian,True,Russian:9 Azerbaijani:6 Bulgarian:4 Polish:3
+Russian,Botlikh,Komi,12,True,Azerbaijani,False,Azerbaijani:8 Russian:7 Bulgarian:3 Serbo-Croatian:3
+Russian,Godoberi,Komi,10,True,none,False,Russian:7 Azerbaijani:7 Bulgarian:4 Serbo-Croatian:3
+Russian,Karata,Erzya Mordvin,16,True,Russian,True,Russian:12 Azerbaijani:7 Bulgarian:5 Serbo-Croatian:4
+Russian,Tindi,Erzya Mordvin,16,True,Russian,True,Russian:12 Azerbaijani:6 Bulgarian:5 Serbo-Croatian:3
+Russian,Chamalal,Erzya Mordvin,17,True,Russian,True,Russian:13 Bulgarian:7 Azerbaijani:6 Serbo-Croatian:4
+Russian,Hunzib,Erzya Mordvin,17,False,,,
+Russian,Bezhta,Erzya Mordvin,19,True,Russian,True,Russian:16 Bulgarian:6 Serbo-Croatian:6 Azerbaijani:6

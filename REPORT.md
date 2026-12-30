@@ -4118,6 +4118,23 @@ The pass no longer sits on its margin. Two cautions. The detector alone now fire
 
 With sections 176 and 178 this closes the reruns owed for the reading fault: every earlier run that used the Azerbaijani list has now been repeated (sections 140, 155, and the pairs of section 176), and in each the Azerbaijani pair moved from missed to claimed, with no control gained.
 
+## 180. A sign of relatedness in the basic words outside the candidate list: real but too noisy. Goal missed (`run_tail.py`)
+
+The tool cannot tell an inherited set from a borrowed layer (sections 138, 149, 168). A different sign was tried: leave the candidates aside and look at the rest of the list. Between unrelated languages the rest should compare at chance, basic words included; between related languages the basic words should still score above chance more often than the others, because they are the ones kept. RATIO = share of basic meanings with a chance value of .10 or less, divided by that share over all meanings, both outside the candidates. It needs no claim.
+
+Development on the 24 pairs of section 149 (`dev_tail.py`): unrelated pairs with a borrowed layer .64 to 1.08; related pairs 1.14 to 1.56 in 10 of 12. Rule frozen: above 1.10 = related. Tested on 24 other pairs; rules committed first (d326186). The first start named three lists that are not in this series and stopped on the missing name before any ratio was read; they were replaced and the change committed (d891e8b) before the run.
+
+| Group | Pairs | Called right | Ratios |
+|---|---|---|---|
+| unrelated, with a borrowed layer (six languages with Russian, six with Spanish) | 12 | 8 | .80 to 1.18, median 1.03 |
+| related, old and distant (Old Irish, Hittite, Tocharian B, Old English, Old Church Slavonic with Latin, Sanskrit or Greek; Mordvin with Finnish; Khanty with Hungarian; Tongan with Hawaiian) | 12 | 10 | 1.03 to 1.53, median 1.27 |
+
+**Goal missed**: 18 of 24 right (needed 20); unrelated 8 of 12 (needed 9), related 10 of 12.
+
+The sign is there: the two groups differ in the expected direction in both the development and the test pairs, and seven of the twelve related pairs lie above every unrelated one. But it is too noisy to call a single pair. A list has about 200 basic meanings outside the candidates, so the share among them is uncertain by about a quarter of its size either way, and the frozen line at 1.10 sits inside that. Four unrelated pairs (Khanty and Russian, Nahuatl, Mosetén and Guaraní with Spanish) fall between 1.14 and 1.18 by that noise or by borrowed basic words; two related pairs fall below (Old Irish with Sanskrit, Mordvin with Finnish).
+
+What can be said: a ratio of 1.3 or more was reached by no unrelated pair in either set (24 pairs) and by 11 of the 24 related ones. That is an observation after the fact, not a tested rule. The tool is unchanged; it still cannot say whether a claim between related languages is inheritance.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

@@ -42,7 +42,7 @@ if __name__=='__main__':
     gi={x:j for j,x in enumerate(gk)}; byc=collections.defaultdict(list)
     for x in gk:
         for c in GM[x]: byc[c].append(gi[x])
-    L=R3.loans(); ks=sorted(L); rl=np.random.default_rng(36); rl.shuffle(ks); cut=int(.8*len(ks)); Sl,gl_=R3.learn([L[k] for k in ks[:cut]]); LOAN=mk(Sl,gl_); tL=float(np.percentile([LOAN(a,b) for a,b in (L[k] for k in ks[cut:])],5)); rows=[]
+    L=R3.loans(); ks=sorted(L); rl=np.random.default_rng(int(__import__('os').environ.get('LOANSEED','36')))   # 36 in the published run; LOANSEED varies the split of known loans (issue #45); rl.shuffle(ks); cut=int(.8*len(ks)); Sl,gl_=R3.learn([L[k] for k in ks[:cut]]); LOAN=mk(Sl,gl_); tL=float(np.percentile([LOAN(a,b) for a,b in (L[k] for k in ks[cut:])],5)); rows=[]
     for i,k in enumerate(lk):
         c=sorted({j for m in LM[k] for j in byc.get(m,())})
         if not c: continue

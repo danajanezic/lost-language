@@ -30,5 +30,6 @@ One line per run, as issue #38 asks. This log starts at section 34. Earlier runs
 | 2026-12-30 | 49 | run_recheck_turner.py | a324a4f (pushed before the run) | section 27 with one meaning per word, split lists, size-matched random lists (issues #34, #37) | both goals met; 1 of 7 questions positive (Munda-named words with Tamil) | issues #34, #37 |
 | 2026-12-30 | 50 | run_power3.py | ef4e984 | aged planted loans on a short list (issue #40) | first start stopped at a check: Basque not loaded; changed to Yagua in 70cd604 before anything was scored | issue #40 |
 | 2026-12-30 | 50 | run_power3.py | 70cd604 (pushed before the run) | same | goal met (1 of 5 with nothing planted); 20 planted always found, 5 to 10 found 2 to 5 times of 5 depending on ageing | issue #40 |
+| 2026-12-30 | 45 | run_blind4.py with LOANSEED 1 to 10 | this commit, before the runs | how often do checks E1 to E3 of section 45 hold when the split of known loans is drawn anew (issue #45); stated beforehand: the section 45 pass counts as stable only if E1 holds in at least 8 of 10 | pending | issue #45 |
 
 Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39 and 46 as the tested list; 42 to 45 as an after-check only.

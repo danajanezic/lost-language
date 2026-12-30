@@ -4468,6 +4468,23 @@ Section 195 said the conditional claim has two conditions. This tests it pair by
 
 This is a description of the method's reach, pair by pair, and it is not "works in general": for most pairs of borrowers in this series the shared layer is too small to claim.
 
+## 197. A claim by the candidate list alone: 16 of 30 against 14, controls clean but close. Goal missed; not adopted (`run_claim_list.py`)
+
+Several misses of section 196 list eight to twelve right words under four deviations. Rule tried: claim if the present rule claims, or if the candidate list holds eight words or more whatever the deviation. Tested on 30 fresh pairs among the 15 pool lists that show 15 candidates or more against Spanish itself (none run in section 196 in either order), Spanish withheld, and on 60 fresh controls (those lists against lists of the Caucasus and Uralic). Rules committed and pushed first, the push checked (ce39d09); no restart.
+
+| Smaller side's candidates against Spanish | Pairs | Present rule | With the list rule |
+|---|---|---|---|
+| 15 to 39 | 23 | 9 | 11 |
+| 40 and more | 7 | 5 | 5 |
+| all | 30 | 14 | **16** (needed 20) |
+| controls | 60 | 0 | 0; most candidates **6**; largest deviation 5.7 |
+
+**Goal missed**: 16 of 30. No control is claimed by either rule, but one control list holds six candidates, two short of the line. The rule adds two pairs and halves the margin on the control side, so it is not adopted; the tool keeps the rule of section 185.
+
+A correction to this script's own header, which was frozen with it: it says that no control "of sections 185 to 196 (187 pairs)" holds more than five candidates. The number of pairs was not counted when that was written; the control runs of those sections are 390, and for the 32 single runs of section 191 the candidate counts were not recorded. The statement holds for the runs that recorded them, and section 197 itself now shows a control with six.
+
+**The reach, with two draws together** (sections 196 and 197, 60 pairs, present rule): smaller side under 15, 0 of 12; larger, 25 of 48: 14 of 34 where the smaller side is 15 to 39, and 11 of 14 where it is 40 or more. The middle band is where pairs are lost, and neither rule moves it much: the pairs missed in this draw list none to six words, which is what two lists of a thousand meanings share of a layer of twenty or thirty.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

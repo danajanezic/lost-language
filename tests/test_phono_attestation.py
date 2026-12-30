@@ -11,6 +11,7 @@ from phono_attestation import scalar_text_valid as sv  # noqa: E402
 from phono_attestation import record_id_valid as rv  # noqa: E402
 from phono_attestation import record_number_valid  # noqa: E402
 from phono_attestation import source_row_entry_valid as ev  # noqa: E402
+from phono_attestation import source_rows_in_file_order as fo  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -332,6 +333,55 @@ class SourceRowEntryInputIsLeftAlone(unittest.TestCase):
             ev(e)
             self.assertEqual(e, before)
             self.assertEqual(list(e), list(before))
+
+
+def _rows(*numbers):
+    return [{"source_row_number": n} for n in numbers]
+
+
+class SourceRowOrderAllowed(unittest.TestCase):
+    def test_empty_and_single(self):
+        self.assertIs(fo([]), True)
+        self.assertIs(fo(_rows(1)), True)
+        self.assertIs(fo(_rows(20411)), True)
+
+    def test_rising_with_and_without_gaps(self):
+        self.assertIs(fo(_rows(15003, 15004, 20411)), True)
+        self.assertIs(fo(_rows(1, 2, 3)), True)
+        self.assertIs(fo(_rows(1, 10**9)), True)
+
+    def test_other_fields_are_ignored(self):
+        rows = [{"source_row_number": 5, "source_row_id": "", "relation": 7}, {"source_row_number": 6, "x": None}]
+        self.assertIs(fo(rows), True)
+
+
+class SourceRowOrderRejected(unittest.TestCase):
+    def test_ties_and_reversals(self):
+        for numbers in ((3, 3), (4, 3), (1, 5, 5), (1, 5, 4), (2, 1, 3)):
+            self.assertIs(fo(_rows(*numbers)), False, numbers)
+
+    def test_invalid_containers(self):
+        for v in (None, (), tuple(_rows(1, 2)), {"source_row_number": 1}, "rows", 3, iter(_rows(1))):
+            self.assertIs(fo(v), False, repr(v))
+
+    def test_entries_that_are_not_mappings(self):
+        for v in ([1, 2], [None], [_rows(1)], ["source_row_number"]):
+            self.assertIs(fo(v), False, repr(v))
+
+    def test_missing_or_invalid_numbers(self):
+        self.assertIs(fo([{}]), False)
+        self.assertIs(fo([{"source_row_number": 1}, {"source_row_id": "9002"}]), False)
+        for bad in (0, -1, True, 1.0, "2", None):
+            self.assertIs(fo(_rows(1, bad)), False, repr(bad))
+            self.assertIs(fo(_rows(bad)), False, repr(bad))
+
+
+class SourceRowOrderInputIsLeftAlone(unittest.TestCase):
+    def test_nothing_is_sorted_or_changed(self):
+        for rows in (_rows(3, 1, 2), _rows(1, 2, 3), [{"source_row_number": 2, "k": [1]}, {"source_row_number": 1}]):
+            before = copy.deepcopy(rows)
+            fo(rows)
+            self.assertEqual(rows, before)
 
 
 if __name__ == "__main__":

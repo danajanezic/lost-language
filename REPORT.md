@@ -4757,6 +4757,22 @@ The two claims under 15 are instructive, and both are shared layers that the exa
 
 **What this establishes.** The tool's claim between two unrelated lists is, to within about one pair in fourteen on 235 pairs, the statement that the two lists hold some thirty or more words of a common source under the same meanings; where that is so the layer is found (42 of 51 pairs at 30 or more over both sets, the misses being Chinese and Tarifiyt pairs and two near the line), and where it is not, almost nothing is claimed (7 of 184; their saved words show shared layers that the labels file under another name or relation, with a few chance pairs among them). That is a general statement about what the method does, checked on pairs it had not seen, for one collection whose loans are labelled. It is also the statement of its limit: the tool finds what two lists share word for word under one meaning, and a lost source leaves that only when both borrowers kept enough of the same words for the same things, in forms that have not drifted apart (Chinese).
 
+## 209. The overlap rule in the other collection, with a label-free stand-in: right at the ends, not in the middle. Goal missed (`dev_overlap_series.py`, `run_overlap_series.py`)
+
+Section 208's rule rests on loan labels, which only one collection has. For the series a stand-in was tried: OVERLAP-S of a pair is the number of meanings under which each list's word is a candidate against Spanish itself. Development on the 60 pairs of sections 196 and 197: "claimed if and only if OVERLAP-S is 6 or more" agreed with 51; at 10 or more, 16 of 17 claimed; at 2 or less, none of 12. Tested on 50 pairs of the same 20 lists that had not been run, Spanish withheld; rules committed and pushed first, the push checked (b14ae57); no restart.
+
+| OVERLAP-S | Pairs | Claimed |
+|---|---|---|
+| 10 or more | 8 | **7** (needed 80 per cent: met) |
+| 6 to 9 | 9 | 4 |
+| 3 to 5 | 18 | 8 |
+| 2 or less | 15 | **1** (needed at most 5 per cent: 6.7) |
+| agreement with the rule | 50 | **35 = 70 per cent** (needed 80) |
+
+**Goal missed.** The ends behave as in section 208 (a large overlap is found, almost none is not); between 3 and 9 the stand-in says little, and that is where 27 of the 50 pairs lie.
+
+The stand-in is the weaker measure, for a reason that can be named: it counts a meaning only if each list's word is strong enough alone to be a candidate against Spanish, while two reshaped copies of one Spanish word can match each other better than either matches Spanish (Colorado with Mosetén: OVERLAP-S 5, eleven candidates at 11 deviations). The labelled count of section 208 has no such filter. So the general statement of section 208 stands as tested there, for the labelled collection; for the series it is supported at the ends only, and the series has no labels to test it properly.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

@@ -1,0 +1,51 @@
+ranked,witness,overlap_s,z,candidates,claimed,rule
+Cavineña,Sanapaná (Enlhet dialect),6,4.7,9,True,True
+Páez,Siona,5,4.9,7,True,False
+Siona,Epena,2,4.3,0,False,False
+Colorado,Mosetén,5,11.2,11,True,False
+Panare,Páez,2,1.1,0,False,False
+Panare,Mosetén,11,8.4,14,True,True
+Mosetén,Yanomámi,9,4.8,12,True,True
+Yaminahua,Cayapa,23,7.4,21,True,True
+Cofán,Siona,8,5.7,14,True,True
+Sanapaná (Enlhet dialect),Trinitario,9,4.6,8,True,True
+Cofán,Colorado,4,7.6,7,True,False
+Páez,Epena,3,2.7,4,False,False
+Puinave,Cofán,8,4.0,12,False,True
+Cofán,Cayuvava,3,1.8,3,False,False
+Puinave,Trinitario,3,0.9,4,False,False
+Siona,Yaminahua,8,9.0,0,False,True
+Chatino (Zacatepec variety),Epena,2,2.5,5,False,False
+Mosetén,Cayapa,35,15.3,55,True,True
+Chipaya,Sanapaná (Enlhet dialect),3,1.6,4,False,False
+Yaminahua,Cofán,17,8.6,27,True,True
+Epena,Cayuvava,2,4.6,3,False,False
+Ignaciano,Cayapa,13,7.4,14,True,True
+Sanapaná (Enlhet dialect),Ignaciano,10,3.4,11,False,True
+Yanomámi,Chipaya,3,3.2,6,False,False
+Colorado,Epena,1,2.7,0,False,False
+Nahuatl (Sierra de Zacapoaxtla variety),Colorado,2,3.0,3,False,False
+Cavineña,Chatino (Zacatepec variety),9,4.0,6,False,True
+Chatino (Zacatepec variety),Colorado,5,7.5,3,False,False
+Colorado,Siona,3,5.0,15,True,False
+Cayuvava,Panare,5,4.8,3,False,False
+Yaminahua,Páez,12,5.8,14,True,True
+Epena,Panare,3,4.0,2,False,False
+Nahuatl (Sierra de Zacapoaxtla variety),Páez,1,2.7,1,False,False
+Colorado,Panare,1,5.7,6,False,False
+Epena,Cavineña,1,4.4,7,True,False
+Siona,Cavineña,5,8.4,11,True,False
+Sanapaná (Enlhet dialect),Cayuvava,1,3.4,0,False,False
+Trinitario,Chatino (Zacatepec variety),7,3.3,5,False,True
+Epena,Mosetén,4,6.7,13,True,False
+Yaminahua,Epena,3,1.9,0,False,False
+Nahuatl (Sierra de Zacapoaxtla variety),Siona,1,4.2,4,False,False
+Cayuvava,Nahuatl (Sierra de Zacapoaxtla variety),0,2.8,3,False,False
+Páez,Colorado,4,5.9,7,True,False
+Chipaya,Nahuatl (Sierra de Zacapoaxtla variety),1,0.9,0,False,False
+Nahuatl (Sierra de Zacapoaxtla variety),Cayapa,3,4.6,3,False,False
+Nahuatl (Sierra de Zacapoaxtla variety),Trinitario,0,5.7,3,False,False
+Cofán,Trinitario,7,4.6,3,False,True
+Cayuvava,Ignaciano,5,7.3,8,True,False
+Mosetén,Cofán,24,12.6,38,True,True
+Trinitario,Yanomámi,2,1.7,3,False,False

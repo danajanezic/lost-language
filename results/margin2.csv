@@ -1,0 +1,48 @@
+group,ranked,witness,candidates,claimed,control,a_best,b_best,a_share,b_share,a_words,b_words,a_explained,b_explained
+"1 series pairs, NorthEuraLex donors",Andi,Komi,25,True,0.0,Russian,Hindi,0.04,0.04,1.0,1.0,False,False
+"1 series pairs, NorthEuraLex donors",Akhvakh (Northern dialect),Komi,17,True,0.0,Russian,Hindi,0.0,0.0,0.0,0.0,False,False
+"1 series pairs, NorthEuraLex donors",Bagvalal,Komi,13,True,0.0,Russian,Hindi,0.08,0.0,1.0,0.0,False,False
+"1 series pairs, NorthEuraLex donors",Botlikh,Komi,12,True,0.0,Russian,Hindi,0.0,0.0,0.0,0.0,False,False
+"1 series pairs, NorthEuraLex donors",Godoberi,Komi,10,True,0.0,Russian,Hindi,0.0,0.0,0.0,0.0,False,False
+"1 series pairs, NorthEuraLex donors",Karata,Erzya Mordvin,16,True,0.0,Russian,Hindi,0.06,0.06,1.0,1.0,False,False
+"1 series pairs, NorthEuraLex donors",Tindi,Erzya Mordvin,16,True,0.0,Russian,Hindi,0.0,0.06,0.0,1.0,False,False
+"1 series pairs, NorthEuraLex donors",Chamalal,Erzya Mordvin,17,True,0.0,Russian,Hindi,0.0,0.0,0.0,0.0,False,False
+"1 series pairs, NorthEuraLex donors",Bezhta,Erzya Mordvin,19,True,0.0,Russian,Hindi,0.21,0.05,4.0,1.0,True,False
+2 NorthEuraLex,Tundra Nenets,Kalmyk,8,True,0.0,Russian,Japanese,1.0,0.12,8.0,1.0,True,False
+2 NorthEuraLex,Tundra Nenets,Abkhaz,2,False,,,,,,,,,
+2 NorthEuraLex,Tundra Nenets,Southern Yukaghir,3,False,,,,,,,,,
+2 NorthEuraLex,Tundra Nenets,Central Siberian Yupik,13,True,0.0,Russian,Hindi,0.92,0.0,12.0,0.0,True,False
+2 NorthEuraLex,Tundra Nenets,Georgian,0,False,,,,,,,,,
+2 NorthEuraLex,Tundra Nenets,Kazakh,0,False,,,,,,,,,
+2 NorthEuraLex,Kalmyk,Tundra Nenets,6,False,,,,,,,,,
+2 NorthEuraLex,Kalmyk,Abkhaz,2,False,,,,,,,,,
+2 NorthEuraLex,Kalmyk,Southern Yukaghir,0,False,,,,,,,,,
+2 NorthEuraLex,Kalmyk,Central Siberian Yupik,9,True,0.0,Russian,Hindi,1.0,0.0,9.0,0.0,True,False
+2 NorthEuraLex,Kalmyk,Georgian,0,False,,,,,,,,,
+2 NorthEuraLex,Abkhaz,Tundra Nenets,1,False,,,,,,,,,
+2 NorthEuraLex,Abkhaz,Kalmyk,6,False,,,,,,,,,
+2 NorthEuraLex,Abkhaz,Southern Yukaghir,3,False,,,,,,,,,
+2 NorthEuraLex,Abkhaz,Central Siberian Yupik,5,False,,,,,,,,,
+2 NorthEuraLex,Abkhaz,Kazakh,6,False,,,,,,,,,
+2 NorthEuraLex,Southern Yukaghir,Tundra Nenets,4,False,,,,,,,,,
+2 NorthEuraLex,Southern Yukaghir,Kalmyk,0,False,,,,,,,,,
+2 NorthEuraLex,Southern Yukaghir,Abkhaz,0,False,,,,,,,,,
+2 NorthEuraLex,Southern Yukaghir,Central Siberian Yupik,0,False,,,,,,,,,
+2 NorthEuraLex,Southern Yukaghir,Georgian,0,False,,,,,,,,,
+2 NorthEuraLex,Southern Yukaghir,Kazakh,0,False,,,,,,,,,
+2 NorthEuraLex,Central Siberian Yupik,Tundra Nenets,13,True,0.0,Russian,Hindi,0.85,0.0,11.0,0.0,True,False
+2 NorthEuraLex,Central Siberian Yupik,Kalmyk,7,False,,,,,,,,,
+2 NorthEuraLex,Central Siberian Yupik,Abkhaz,3,False,,,,,,,,,
+2 NorthEuraLex,Central Siberian Yupik,Southern Yukaghir,0,False,,,,,,,,,
+2 NorthEuraLex,Central Siberian Yupik,Georgian,0,False,,,,,,,,,
+2 NorthEuraLex,Central Siberian Yupik,Kazakh,0,False,,,,,,,,,
+2 NorthEuraLex,Georgian,Tundra Nenets,0,False,,,,,,,,,
+2 NorthEuraLex,Georgian,Kalmyk,1,False,,,,,,,,,
+2 NorthEuraLex,Georgian,Southern Yukaghir,0,False,,,,,,,,,
+2 NorthEuraLex,Georgian,Central Siberian Yupik,0,False,,,,,,,,,
+2 NorthEuraLex,Georgian,Kazakh,11,True,0.0,Russian,Hindi,0.27,0.18,3.0,2.0,True,True
+2 NorthEuraLex,Kazakh,Tundra Nenets,0,False,,,,,,,,,
+2 NorthEuraLex,Kazakh,Abkhaz,4,False,,,,,,,,,
+2 NorthEuraLex,Kazakh,Southern Yukaghir,0,False,,,,,,,,,
+2 NorthEuraLex,Kazakh,Central Siberian Yupik,0,False,,,,,,,,,
+2 NorthEuraLex,Kazakh,Georgian,9,True,0.0,Russian,Hindi,0.11,0.22,1.0,2.0,False,True

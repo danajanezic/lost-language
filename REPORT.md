@@ -5024,6 +5024,26 @@ After the fact, not a test: a rule of "margin of .15 or more" or "at least two w
 
 Second finding, outside the goal: only 6 of the 14 new Siberian pairs were claimed at all (the others showed 0 to 11 shared words; one with 11 failed on z). This is the known middle-sized-layer failure again, on pairs chosen without looking.
 
+## 221. The two-word margin rule on unseen pairs: goal missed, and a new limit (Cyrillic spelling against sounds)
+
+Script `src/run_margin2.py`, table `results/margin2.csv`. Rules committed and pushed before the run (commit c7757cc, checked against the remote).
+
+Rule, found after the fact on section 220's table and frozen here: a claimed pair is "explained" by the candidate donor lists if the best candidate holds at least two more of the pair's shared words than the best control list, and its share is higher by .15 or more.
+
+| Group | Pairs claimed | Source offered: explained | Source not offered: not explained |
+|---|---|---|---|
+| 1. Nine Russian pairs of the series (Cyrillic spelling), donors from NorthEuraLex (sounds) | 9 of 9 | 1 of 9 | 9 of 9 |
+| 2. Seven NorthEuraLex lists never ranked before, 38 ordered pairs | 6 of 38 | 5 of 6 | 4 of 6 |
+| Together | 15 of 47 | 6 of 15 (needed 85%) | 13 of 15 (87%) |
+
+Goal missed, on the side that passed last time.
+
+Group 1 is the failure. The Russian list of NorthEuraLex held 0 to 1 of the shared words on eight of nine pairs, although section 216 found the same pairs explained by the series' own Russian list. Description after the test (`src/describe_script_crossing.py`, three lists, not a test): read against the series' Russian list, Andi shows 40 candidate words, Botlikh 26, Bezhta 50; read against NorthEuraLex's Russian list, 3, 3 and 10. These Daghestanian lists are written in Cyrillic, as the series' Russian list is; NorthEuraLex is in phonetic symbols. So the tool did not bridge Cyrillic spelling to phonetic symbols here. Sections 219 and 220 crossed the same two collections for Spanish and held, where spelling and phonetic symbols mostly share letters. I have not tested whether the cause is the script alone or also Russian's spelling being far from its sounds (unstressed vowels, soft consonants).
+
+Group 2: the four claimed pairs among Tundra Nenets, Kalmyk and Central Siberian Yupik were explained by Russian with shares of .85 to 1.0 and nothing in the lists without the source. The two Georgian and Kazakh pairs went wrong both ways: Russian held 3 and 1 of the shared words and Hindi held 2. I chose Hindi as a list "without the source", but Georgian, Kazakh and Hindi all hold Persian and Arabic words, so Hindi may be a true carrier here; that is a fault of my design, and I have not checked the words. Only 6 of 38 new pairs were claimed (the rest showed 0 to 7 shared words).
+
+Standing: within one collection, or across collections that share an alphabet, the comparison with control lists has separated "source offered" from "not offered" (sections 216, 218, 219, 220 and group 2 here apart from the Georgian and Kazakh pairs). Across scripts it failed outright.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

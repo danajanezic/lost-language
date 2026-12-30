@@ -2994,6 +2994,19 @@ Section 97 left Malagasy with French under its bar (22 of 46, 48 percent) with F
 
 What stands: pronouncing the witness repairs the Malagasy pair as it repaired the English ones, so three of the four pairs that failed in section 97 failed on spelling. Ket with Russian is the one left unexamined.
 
+## 125. The last pair under the bar in section 97, Ket with Russian: one sound written another way (`dev_ket_more.py`)
+
+A development look, no goal set. Of the 31 Ket words missed although their Russian source is on the list, most hold the sound that Ket's transcription writes ɮ where Russian has *l*: *ɮampa* for lámpa, *ʃkoɮa* for škóla, *iɮi* for íli, *ɮes* for les. The scorer files ɮ, a lateral with friction, among the z-sounds, so each such word carries a mismatch that is no difference at all.
+
+| Ket's forms | Loans with the source on the list found (of 54) | With `--more` | Found without the source on the list (of 36) |
+|---|---|---|---|
+| As transcribed | 23 (43%) | 27 | 1 |
+| With ɮ written l | **33 (61%)** | 34 | 1 |
+
+Written as the *l* it answers to, the pair is over section 97's bar of 50 percent. Self-seeding recovers only a little of this by itself (23 to 27): the words it learns from are the ones without the sound.
+
+With this, each of the four pairs that failed in section 97 is traced to how one side was written, not to the method: English and French in historical spelling (sections 99 and 124, by test) and Ket's lateral (here, by a look). The scorer's sound classes are left as they are, since changing them would move every earlier figure; the advice goes into the tool's notes: give both lists in the same kind of transcription, and write a lateral as *l* whatever its friction.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

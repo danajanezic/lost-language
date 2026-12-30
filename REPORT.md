@@ -2075,7 +2075,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #90 | Sections 156 to 159 reproduce (342 rows). The cost of known sources depends on how a positive is defined: regrouped by words whose source name equals the witness exactly, pairs with 30 or more keep 17 of 18 claims under known sources, pairs below lose 5 of 8 (Hup's 83 labels are all Portuguese, Hausa's and Kanuri's all Arabic); 2 of 17 pairs with 100 broad labels or more are also lost, against the tool's "under about a hundred words". The label rate does not show the witness as donor. The second setting was chosen after the first. Length correction: do not apply a blanket correction; median ratio of matched to plain deviations is 0.79, four of 19 rise | Accepted. The tool's header and section 159 are reworded (see the note under section 159). Section 164: each known source alone, positives split by whether the witness is the recorded source (a description). Section 167: the rates resampled by recipient. **Not done:** frozen evaluations with curated language identities and source-word matches; separate calibration of detector and list on untouched cases |
 
-| #96 | Sections 160 to 167 reproduce (seven tables). Japanese with Indonesian entered section 165 through a substring collision: its 40 labels are all "Proto-Malayo-Polynesian", matched by the unanchored pattern `Malay`; without it the count is 9 of 12, still short. Label counts do not verify a proposed word pair. Indonesian with Dutch: only English as known source removes the claim (106 candidates with none, 68 and 71 with Hawaiian or Swahili known, 13 with English). The 0-to-0 bootstrap range cannot show zero risk; paired by recipient, known sources change positives claimed by -37 to -7.5 points. Section 161's miss against Akkadian may be coverage and gloss quality, not distance | Accepted; notes added under sections 161 and 165 (below). **Not done:** an explicit reviewed alias map with the eligible-pair inventory published before scoring, and the rerun; matched concept coverage for the Akkadian and Aramaic witnesses; a length-preserving permutation for section 163; fresh recipients for the known-source policy |
+| #96 | Sections 160 to 167 reproduce (seven tables). Japanese with Indonesian entered section 165 through a substring collision: its 40 labels are all "Proto-Malayo-Polynesian", matched by the unanchored pattern `Malay`; without it the count is 9 of 12, still short. Label counts do not verify a proposed word pair. Indonesian with Dutch: only English as known source removes the claim (106 candidates with none, 68 and 71 with Hawaiian or Swahili known, 13 with English). The 0-to-0 bootstrap range cannot show zero risk; paired by recipient, known sources change positives claimed by -37 to -7.5 points. Section 161's miss against Akkadian may be coverage and gloss quality, not distance | Accepted; notes added under sections 161 and 165 (below). Section 170: explicit alias map, inventory published before scoring, rerun (9 of 11, goal missed). **Not done:** a review of the alias map by someone else; matched concept coverage for the Akkadian and Aramaic witnesses; a length-preserving permutation for section 163; fresh recipients for the known-source policy |
 
 Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #97, is answered by pull request #98 (open).
 
@@ -3918,6 +3918,22 @@ No setting takes the inherited claims away while keeping the borrowed ones. Thre
 The tool keeps its level of .05. The two settings exist in `find_layer.py` as named constants with their defaults unchanged (the self-test passes), so that a reader can repeat this.
 
 **Where the related-language question stands after sections 138, 149, 150, 168 and this one:** the tool cannot separate inheritance from borrowing by the share of basic meanings, by a relative as known source at any strictness, or by a minimum list size. Between related languages its claim means shared vocabulary, and a human reading of the list, helped by the relative filter, has to do the rest.
+
+## 170. The direct-donor test again with an explicit alias map: 9 of 11 claimed. Goal missed (`run_direct_donor2.py`, review issue #96)
+
+Section 165 picked its pairs with loose patterns and one pair came in wrongly. Here a source row counts for a witness only if its source language name equals one of a short list written down for that witness (Indonesian: Malay, Indonesian; Mandarin: Chinese, Mandarin Chinese, Northern Chinese; and the witness's own name for the rest), other stages and varieties left out by name. The inventory of every pair with its count was written and committed (96305df, `results/direct_donor2_inventory.csv`) before anything was scored. Rules: 192367e.
+
+Eleven pairs are eligible. Against section 165: Japanese with Indonesian is gone (its labels are Proto-Malayo-Polynesian), and so is Thai with Mandarin (its Chinese labels are Old and Middle Chinese, a different stage; 2 words say Chinese).
+
+| Check | Result | Needed |
+|---|---|---|
+| Q1 eligible pairs claimed | **9 of 11 = 82%** | 85%: missed |
+| Q2 plain candidates with a loan label | **773 of 1,001 = 77%** | 80%: missed |
+| candidates whose own label is one of the witness's listed names | 462 of 1,001 = 46% | |
+
+**Goal missed.** Not claimed: White Hmong with Mandarin (158 labelled words; 4 candidates) and Indonesian with Dutch (143 labelled words; 13 candidates, 12 of them Dutch, not detected with English as known source). The reviewer's own runs of that last pair show it is English that does it: 106 candidates with no known source, 68 and 71 with Hawaiian or Swahili known, 13 with English.
+
+The label rates are section 165's with the same causes: Malagasy with Indonesian is related languages (39 of 108 labelled), and Hausa with Kanuri, Kanuri with Hausa and Mapudungun with Quechua list many words that both sides took from a third source, so that fewer than half of all candidates name the witness itself. With the recorded source as witness the tool claims the layer four times in five and lists it together with whatever else the two lists share.
 
 ## Sources
 

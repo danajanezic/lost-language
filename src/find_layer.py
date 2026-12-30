@@ -45,6 +45,8 @@ Welsh, Breton, Albanian) and changed no control of 21 (section 147).
 Between related languages --more also brings in more inherited words (about a quarter of what it adds for Welsh and Breton, section 148).
 A claim says that the two lists share a layer. It does NOT say which way the words went: the ranked language may be the lender
 (Indonesian against a list holding Ceq Wong, section 145).
+A close relative of the ranked language given as known source takes much of the inheritance out of the list (a filter for reading,
+not a verdict: 7 of 9 purely inherited pairs were still claimed, section 168).
 Between RELATED languages a claim means shared vocabulary beyond chance, inherited or borrowed: the tool cannot tell which (Lithuanian with
 Sanskrit is claimed, section 138).
 The standard deviations printed for answer 2 run HIGH by about a fifth to a half: the shuffle ignores that short words go with frequent

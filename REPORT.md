@@ -3866,6 +3866,38 @@ A description, no new run. The benchmark's 132 pairs come from 33 ranked languag
 
 Read with these ranges, section 158's "90%" does not clear its bar of 80% with certainty (the range starts at 77%), and its miss on the negatives (4.2% against 3%) is within what a different draw of languages could reverse either way. The difference between the two settings in positives claimed (90% against 69%) is larger than either range's half-width but the ranges overlap; it is the same 29 pairs under both, so the paired count of section 164 (losses only, no gains) is the firmer evidence for it. A range of 0% to 0% is not a claim that the rate is zero: with 72 pairs and none claimed, a true rate of up to about 4% would still give that result one time in twenty.
 
+## 168. A close relative of the ranked language as known source, to set inheritance aside: 7 of 9 inherited pairs still claimed. Goal missed (`run_sister_known.py`)
+
+Between related languages the tool claims inheritance as readily as borrowing. The tool's own provision might answer it: an inherited word is shared with the ranked language's closest relatives, a borrowed one is not; so give a close relative (sister, ancestor or descendant, closer than the witness) as known source and see what is left. Nine inherited pairs and eight borrowed layers between related languages; no `--more`; no known source for comparison. Rules committed first (e7329bc).
+
+| Kind | Ranked, witness | Known source | Plain: deviations / candidates | With it: deviations / candidates | Candidates kept | Claimed with it |
+|---|---|---|---|---|---|---|
+| inherited | Lithuanian, Sanskrit | Latvian | 26.8 / 46 | 7.8 / 11 | 24% | yes |
+| inherited | Old Norse, Gothic | Old English | 98.5 / 406 | 20.8 / 42 | 10% | yes |
+| inherited | Avestan, Sanskrit | Persian | 89.2 / 323 | 65.8 / 221 | 68% | yes |
+| inherited | Latin, Sanskrit | Italian | 22.1 / 46 | 7.5 / 14 | 30% | yes |
+| inherited | Ancient Greek, Sanskrit | Modern Greek | 14.8 / 40 | 9.9 / 14 | 35% | yes |
+| inherited | Hawaiian, Maori | Marquesan | 76.3 / 600 | 64.2 / 367 | 61% | yes |
+| inherited | Maori, Rapa Nui | Tuamotuan | 68.4 / 375 | 49.1 / 229 | 61% | yes |
+| inherited | Finnish, Hungarian | Estonian | 19.2 / 77 | 4.0 / 10 | 13% | no |
+| inherited | Finnish, Mansi | Estonian | 8.8 / 23 | 3.9 / 8 | 35% | no |
+| borrowed | Middle English, French | Old English | 68.0 / 435 | 74.8 / 295 | 68% | yes |
+| borrowed | Irish, Old English | Old Irish | 23.4 / 65 | 8.6 / 32 | 49% | yes |
+| borrowed | Polish, Middle High German | Old Church Slavonic | 32.6 / 129 | 34.1 / 91 | 71% | yes |
+| borrowed | Serbo-Croatian, Italian | Old Church Slavonic | 35.1 / 111 | 26.9 / 77 | 69% | yes |
+| borrowed | Romanian, Old Church Slavonic | Latin | 32.6 / 114 | 22.0 / 74 | 65% | yes |
+| borrowed | Romani, Modern Greek | Sanskrit | 15.5 / 58 | 13.0 / 43 | 74% | yes |
+| borrowed | Welsh, Latin | Old Irish | 45.9 / 190 | 27.4 / 108 | 57% | yes |
+| borrowed | Breton, Latin | Old Irish | 50.0 / 226 | 33.3 / 135 | 60% | yes |
+
+**Goal missed** on Q1: 7 of the 9 inherited pairs are still claimed (at most 1 allowed). Q2 met: all 8 borrowed layers stay claimed.
+
+The relative does take inheritance away, but not enough of it. A word is set aside only when it clearly matches the known list, and a sister's cognate is often too changed, or filed under a neighbouring meaning, or missing from a list of some 1,300 meanings. So Lithuanian loses three quarters of its words shared with Sanskrit when Latvian is known (46 to 11) and Old Norse nine tenths of those shared with Gothic (406 to 42), and what is left still passes ten words. Where the relative is not close (Persian for Avestan) or the family's lists agree poorly in which meanings they fill (the Polynesian lists), a third is taken at most.
+
+The borrowed layers keep 49% to 74% of their candidates, the inherited sets 10% to 68%: the two kinds differ on average and overlap (Avestan with Sanskrit and the Polynesian pairs keep as much as a borrowed layer does). No threshold on "kept" separates them here, and none is proposed.
+
+So this provision does not solve the related-language problem either. It is useful one way: with the ranked language's closest relative known, the list that remains is much richer in borrowed words where the layer is borrowed (Romanian against Old Church Slavonic with Latin known keeps 74 of 114), and that is how the header now suggests using it, as a filter for reading, not as a verdict.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

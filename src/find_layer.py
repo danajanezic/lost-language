@@ -40,6 +40,8 @@ A claim says that the two lists share a layer. It does NOT say which way the wor
 (Indonesian against a list holding Ceq Wong, section 145).
 Between RELATED languages a claim means shared vocabulary beyond chance, inherited or borrowed: the tool cannot tell which (Lithuanian with
 Sanskrit is claimed, section 138).
+The standard deviations printed for answer 2 run HIGH by about a fifth to a half: the shuffle ignores that short words go with frequent
+meanings in both lists (section 156). Near the bar of 5 the figure is weak by itself; the candidate list is what carries a claim.
 If all 20 shuffles give the same count (tiny lists) no deviation can be stated: z is empty, 'zero_variance' is set and nothing is detected.
 A layer is claimed only if answer 2 says DETECTED and the candidate list holds ten words or more (returned as 'claimed'): on 28 controls the
 detector alone fired once, the rule never (section 136).

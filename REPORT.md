@@ -3636,6 +3636,24 @@ Old layers were found with "the source or a close relative on the list". How far
 
 So a witness one branch away from the source, and a millennium older, still shows a large layer (Persian) and does so unevenly: three other Arabic layers of similar size give 10, 9 and 1 words. "A relative on the list" works; how distant a relative, and for which borrower, is not predictable from these seven.
 
+## 156. Why the detector fires on pairs that list nothing, and a length-matched shuffle: 17 of 19 cases kept. Goal missed (`dev_strat.py`, `run_strat.py`)
+
+Five times the detector fired on a pair that listed no words (sections 134, 136, 138, 145, 155); only the ten-word rule kept those out. The likely cause: in every language frequent meanings have short words. Under the real pairing a short word therefore meets short counterparts more often than under a shuffle that ignores length, and short against short scores high by chance. The tool's null does not hold that tie between meaning and length, so it is too low.
+
+**Development** (`dev_strat.py`, no goal): with meanings shuffled only among ranked words of the same length, every deviation fell, real layers and false detections alike, by a fifth to a half (Hungarian with Old Church Slavonic 15.7 to 10.7; Welsh with Latin 11.0 to 10.1; Mansi with Persian 5.6 to 3.1; Khanty with Lithuanian 5.2 to 4.1). Three of four false detections went, and one borderline real one (Finnish with Lithuanian, 5.7 to 4.6). Candidate lists hardly moved.
+
+**Test** on every single-witness unrelated control run from the series' lists so far (59) and every case the plain tool claimed there (19). Rules committed first (5a08cc3); not blind.
+
+| Check | Length-matched shuffle | Plain tool, on record | Needed |
+|---|---|---|---|
+| Q1 controls on which the detector fires | **1 of 59** (Seri with Aramaic, 5.6, two candidates) | 3 of 59 | at most 1: met |
+| controls claimed | 0 | 0 | |
+| Q2 cases still claimed | **17 of 19** | 19 | at least 18: missed |
+
+**Goal missed** by one case. The two lost are the two that section 150 already called weak: Yiddish with Aramaic falls from 11 candidates to 9, and Nahuatl with Catalan (twelve candidates, four of them chance pairs of two-sound words) is no longer detected (5.5 to 4.7). All 17 others stay, with deviations a fifth to a third lower.
+
+The change is not adopted: it fails its own test, it trades three false detections for one new one, and the claim rule already keeps all of them out. But the finding stands and is stated in the tool: **the deviations printed by the detector are too high by roughly a fifth to a half, because its shuffle ignores that short words go with frequent meanings in both lists. A deviation near the bar of 5 is weak evidence by itself; the candidate list is what carries a claim.**
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

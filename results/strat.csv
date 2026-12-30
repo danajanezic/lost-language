@@ -1,0 +1,79 @@
+kind,ranked,witness,z,detected,candidates,claimed
+control,Nenets,Lithuanian,0.1,False,0,False
+control,Nenets,Ossetic,-0.5,False,0,False
+control,Selkup,Lithuanian,0.5,False,0,False
+control,Selkup,Ossetic,-1.3,False,0,False
+control,Khanty,Lithuanian,4.1,False,0,False
+control,Mansi,Lithuanian,-1.9,False,0,False
+control,Nenets,Latvian,0.8,False,0,False
+control,Nenets,Sanskrit,1.1,False,0,False
+control,Nenets,Avestan,1.5,False,0,False
+control,Nenets,Persian,0.1,False,0,False
+control,Nenets,Proto-Germanic,0.1,False,0,False
+control,Nenets,Old Norse,1.4,False,0,False
+control,Nenets,Gothic,0.1,False,0,False
+control,Selkup,Latvian,-1.0,False,0,False
+control,Selkup,Sanskrit,-0.9,False,0,False
+control,Selkup,Avestan,-0.9,False,0,False
+control,Selkup,Persian,1.5,False,0,False
+control,Selkup,Proto-Germanic,-1.1,False,0,False
+control,Selkup,Old Norse,0.3,False,0,False
+control,Selkup,Gothic,-0.4,False,0,False
+control,Khanty,Latvian,1.9,False,0,False
+control,Khanty,Sanskrit,-0.6,False,0,False
+control,Khanty,Avestan,1.8,False,0,False
+control,Khanty,Persian,0.0,False,0,False
+control,Khanty,Proto-Germanic,1.9,False,0,False
+control,Khanty,Old Norse,0.3,False,0,False
+control,Khanty,Gothic,2.5,False,0,False
+control,Mansi,Latvian,2.1,False,0,False
+control,Mansi,Sanskrit,3.3,False,0,False
+control,Mansi,Avestan,0.0,False,1,False
+control,Mansi,Persian,3.1,False,0,False
+control,Mansi,Proto-Germanic,1.1,False,0,False
+control,Mansi,Old Norse,1.3,False,1,False
+control,Mansi,Gothic,1.4,False,0,False
+control,Hawaiian,Persian,1.9,False,2,False
+control,Maori,Latin,0.4,False,0,False
+control,Tongan,Old Church Slavonic,1.3,False,0,False
+control,Mapudungun,Azerbaijani,0.1,False,0,False
+control,Seri,Persian,0.7,False,0,False
+control,Tlingit,Latin,-1.0,False,0,False
+control,Central Thai,Old Church Slavonic,0.9,False,0,False
+control,Guaraní,Modern Greek,-0.1,False,0,False
+control,Shipibo-Conibo,Azerbaijani,0.4,False,0,False
+control,Páez,Tai Lü,3.8,False,0,False
+control,Cayapa,Khinalug,0.4,False,0,False
+control,Waorani,Marquesan,2.0,False,0,False
+control,Aguaruna,Shan,-0.6,False,0,False
+control,Yagua,Ingush,2.9,False,0,False
+control,Kaingáng,Rotuman,0.4,False,0,False
+control,Ayoreo,Uncunwee,0.6,False,1,False
+control,Pilagá,Sui,1.4,False,0,False
+control,Hawaiian,Ancient Aramaic,4.6,False,0,False
+control,Maori,Ancient Aramaic,-0.5,False,0,False
+control,Tlingit,Ancient Aramaic,-0.8,False,2,False
+control,Seri,Ancient Aramaic,5.6,True,2,False
+control,Guaraní,Ancient Aramaic,-0.7,False,1,False
+control,Mapudungun,Ancient Aramaic,0.5,False,0,False
+control,Central Thai,Ancient Aramaic,-0.8,False,1,False
+control,Nenets,Ancient Aramaic,-1.0,False,0,False
+case,Armenian (Eastern variety),Persian,12.7,True,27,True
+case,Welsh,Latin,10.1,True,17,True
+case,Breton,Latin,12.6,True,11,True
+case,Romanian,Old Church Slavonic,20.5,True,64,True
+case,Hungarian,Old Church Slavonic,10.7,True,34,True
+case,Lezgian,Azerbaijani,84.2,True,297,True
+case,Avar,Persian,11.7,True,48,True
+case,Romani,Modern Greek,7.2,True,25,True
+case,Finnish,Proto-Germanic,20.3,True,33,True
+case,Estonian,Proto-Germanic,22.1,True,67,True
+case,Northern Saami,Proto-Germanic,14.5,True,19,True
+case,Estonian,Latvian,12.3,True,41,True
+case,Middle English,French,58.9,True,404,True
+case,Yiddish,Ancient Aramaic,13.1,True,9,False
+case,Rutul,Kumyk,36.8,True,193,True
+case,Nahuatl (Sierra de Zacapoaxtla variety),Catalan,4.7,False,11,False
+case,Irish,Old English,15.2,True,55,True
+case,Polish,Middle High German,24.8,True,113,True
+case,Serbo-Croatian,Italian,18.0,True,98,True

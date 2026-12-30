@@ -15,6 +15,7 @@ Tested with rules and goals fixed beforehand. The method was not told the hidden
 | Does it find a source shared by eight languages with few loans each? | 19 of 20 sets |
 | Does it find a source shared by all of three languages? | 20 of 20 qualifying sets, all with Russian contact. On an earlier, harder mix of sets: 45 of 60 |
 | Does it raise false alarms? | 0 of 40 control sets of eight, 0 of 80 control sets of three |
+| Can it tell a shared source from a chain of borrowing (A with B, B with C, nothing common to all)? | Not with the rule used above: it called 70 of 214 chains (33%) a source shared by all three. Asking every pair of the three to pass cuts that to 20 of 214 (9%) and keeps 24 of 34 true sets. Read "shared by all three" in this table as "in contact" until the earlier sets are re-read under the stricter rule (section 48) |
 | Are the word links right? | 84% of a sample of 210 |
 | Can it pick loans in a language it did not use? | 15.0 of its top 20 on average, against 4.7 from word meaning alone |
 | Does it work on older contact with a known answer? | Yes under the strictest rule reached (stand-ins from near and far, random outsiders, five draws): Arabic before about 1900, 5 of 5 languages; old Chinese, 8 of 9; Sanskrit in Southeast Asia, 5 of 5; outsiders 0 of 16 (sections 20, 23). Akkadian, 2,500 to 4,500 years old: 2 of 4 languages with the usual model, 4 of 4 by a thin margin with a model learned from older loans (section 25) |
@@ -26,7 +27,7 @@ Tested with rules and goals fixed beforehand. The method was not told the hidden
 
 Claude judged the links and picks, not a specialist. Earlier versions of this page said the method found 57 of 60 sets of three. That rule could also count sets where only two languages shared a source.
 
-Sections 9 to 47 of [REPORT.md]. [TESTS.md](TESTS.md) logs every run from section 34 on(REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
+Sections 9 to 48 of [REPORT.md]. [TESTS.md](TESTS.md) logs every run from section 34 on(REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
 
 ## One language at a time
 

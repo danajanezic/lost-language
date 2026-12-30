@@ -1234,6 +1234,40 @@ The filter wipes out this known older signal just as it wipes out the Nihali one
 
 Still open from the reviews: ageing the planted loans and reporting detection by list size (#40), controls for chains of borrowing (#36), splitting Turner's list and recounting it on the real input (#37), and keeping retroflex, breathy and long sounds apart (#39).
 
+## 48. Chains of borrowing: the rule for three languages is fooled too often (`run_chain.py`, `run_chain2.py`, issue #36)
+
+The rival to "these three languages share a source" is a chain: A and B share words from one donor, B and C share words from another, and nothing is common to all three. The project had no control for this. A reviewer asked for one (issue #36).
+
+Chains were built from the labelled loans of the World Loanword Database. A keeps its native words and its loans from donor X; B keeps native words and loans from both X and Y; C keeps native words and loans from Y. The three are from different families and X and Y from unrelated groups. 214 such chains exist; 60 were drawn at random for the first run and the other 154 kept back. Each is scored exactly like a set of three in section 9.
+
+**First run (60 chains, 22 true sets).** Goals written beforehand: the rule "all three" (pooled evidence above 8.1 and every language above 14.7) calls a chain a shared source in 10% of cases or fewer; the two end languages A and C pass as a pair in 10% or fewer.
+
+| | Sets | "Found" (pooled above 8.1) | "All three" | The end pair passes |
+|---|---|---|---|---|
+| Chains | 60 | 51 | **13 (22%)** | 4 (7%) |
+| True shared sets | 22 | 22 | 17 | 19 |
+
+**The first goal failed.** The rule that the README's claims about three languages rest on calls more than one chain in five a source shared by all three. "Found" fires on 85% of chains, as expected, since two of the three pairs do share words.
+
+**A stricter rule, tested on the sets kept back.** In a chain the end languages share nothing, so a rule that asks every one of the three pairs to pass should reject chains. That was seen after the first run (3 of 60 chains, 14 of 22 true sets), so it was written down and committed, and then run on the 154 unused chains and 12 unused true sets. Goals: 10% of chains or fewer; 60% of true sets or more.
+
+| | Sets | "Every pair" | "All three" (old rule) |
+|---|---|---|---|
+| Fresh chains | 154 | **17 (11%)** | 57 (37%) |
+| Fresh true sets | 12 | 10 (83%) | 11 |
+
+**One goal met, one missed by a little.** "Every pair" keeps most true sets and lets through 11% of chains against a bar of 10%. The old rule lets through 37%. Over all 214 chains: 70 (33%) for "all three", 20 (9%) for "every pair".
+
+The chains that fool even the stricter rule are not clean. Most have Seychelles Creole, Iraqw, Malagasy or Ceq Wong in them, and their donors carry each other's words: Swahili is full of Arabic and English, Malay of Arabic, and the "native" words of a French creole are French. So some end languages do share words by a third route. That is a fault of the controls, and it is also what real cases look like.
+
+**What changes.**
+
+- Where this report or the README says that a source is "shared by all three" under the old rule, read "these three languages are in contact, directly or through a shared source". The old rule cannot tell the two apart often enough.
+- "Every pair above the level" is the better rule for a shared source. The earlier results for sets of three (sections 9 and 10) have not been re-read under it; the saved pair scores allow that and it is owed.
+- For two languages, as in sections 27 and 35, there is no chain to rule out by this means at all. A go-between has to be excluded some other way, which is the problem sections 36 and 37 ran into.
+
+Only Spanish had true sets left for the second run, and English and French, which the sound table was learned from, are among the donors of the chains.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

@@ -18,6 +18,7 @@ from phono_attestation import dataset_revision_valid as dr  # noqa: E402
 from phono_attestation import language_id_valid as lv  # noqa: E402
 from phono_attestation import form_text_fields_valid as ft  # noqa: E402
 from phono_attestation import annotation_fields_valid as af  # noqa: E402
+from phono_attestation import parameter_text_fields_valid as pt  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -735,6 +736,72 @@ class AnnotationFieldsTogether(unittest.TestCase):
         for change in ({}, {"age": ""}, {"loan_state": "present"}, {"cognacy": KeyError}):
             record = _notes(**change)
             self.assertIs(af(record), all(sv(record, n) for n in self.FIELDS))
+
+
+def _params(**changes):
+    record = {"parameter_id": "1-100", "parameter_id_state": "present",
+              "parameter_name": "world", "parameter_name_state": "present",
+              "concepticon_id": "965", "concepticon_id_state": "present"}
+    for key, value in changes.items():
+        if value is KeyError:
+            record.pop(key)
+        else:
+            record[key] = value
+    return record
+
+
+class ParameterTextFieldsTogether(unittest.TestCase):
+    FIELDS = ("parameter_id", "parameter_name", "concepticon_id")
+
+    def test_all_present(self):
+        self.assertIs(pt(_params()), True)
+
+    def test_mixed_valid_states(self):
+        self.assertIs(pt(_params(concepticon_id=None, concepticon_id_state="blank")), True)
+        self.assertIs(pt(_params(parameter_name=None, parameter_name_state="join_failed",
+                                 concepticon_id=None, concepticon_id_state="join_failed")), True)
+        self.assertIs(pt(_params(parameter_name=None, parameter_name_state="not_fetched",
+                                 concepticon_id=None, concepticon_id_state="column_absent")), True)
+        self.assertIs(pt(_params(parameter_id=None, parameter_id_state="blank", parameter_name=None,
+                                 parameter_name_state="blank", concepticon_id=None,
+                                 concepticon_id_state="blank")), True)
+
+    def test_each_field_failing_alone(self):
+        for name in self.FIELDS:
+            bad = ({name: ""}, {name: "   "}, {name: None}, {name: "x", name + "_state": "blank"},
+                   {name: 5}, {name + "_state": "unknown"}, {name + "_state": None},
+                   {name + "_state": 1}, {name: KeyError}, {name + "_state": KeyError}, {name: ["x"]})
+            for change in bad:
+                with self.subTest(name=name, change=repr(change)):
+                    self.assertIs(pt(_params(**change)), False)
+
+    def test_values_are_opaque_text(self):
+        for value in ("965", "0", "not-a-number", "1-100", "S24.5", "the world"):
+            with self.subTest(value=value):
+                self.assertIs(pt(_params(parameter_id=value, parameter_name=value, concepticon_id=value)), True)
+
+    def test_parameter_join_and_other_fields_are_ignored(self):
+        for join in ("matched", "nonsense", None, 7, KeyError):
+            with self.subTest(join=repr(join)):
+                record = _params(parameter_join=join) if join is not KeyError else _params()
+                self.assertIs(pt(record), True)
+        self.assertIs(pt(_params(form="", form_state="nonsense", borrowed=5, extra=object())), True)
+
+    def test_not_a_mapping_or_empty(self):
+        for v in (None, [], "parameter_id", 3, (("parameter_id", "1-100"),), {}, {"parameter_id": "1-100"}):
+            with self.subTest(v=repr(v)):
+                self.assertIs(pt(v), False)
+
+    def test_nothing_is_changed(self):
+        for record in (_params(), _params(parameter_name="", concepticon_id=KeyError)):
+            before = copy.deepcopy(record)
+            pt(record)
+            self.assertEqual(record, before)
+
+    def test_agrees_with_the_single_field_helper(self):
+        for change in ({}, {"parameter_name": ""}, {"concepticon_id_state": "blank"}, {"parameter_id": KeyError}):
+            record = _params(**change)
+            self.assertIs(pt(record), all(sv(record, n) for n in self.FIELDS))
 
 
 if __name__ == "__main__":

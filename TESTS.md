@@ -26,5 +26,7 @@ One line per run, as issue #38 asks. This log starts at section 34. Earlier runs
 | 2026-12-30 | 48 | run_chain.py | f026a2a, fixed in fbd4a4c before any run | chain-of-borrowing controls, 60 chains (issue #36) | first start crashed while saving, nothing read; fixed in 2f030f0 and rerun | issue #36 |
 | 2026-12-30 | 48 | run_chain.py | same | same | goal 1 failed (13 of 60 chains called shared by all three); goal 2 met (4 of 60) | issue #36 |
 | 2026-12-30 | 48 | run_chain2.py | 7dab629 (pushed before the run) | every-pair rule on 154 fresh chains and 12 fresh true sets | goal 1 missed (17 of 154, 11%); goal 2 met (10 of 12) | first chain run |
+| 2026-12-30 | 48 | (cell, not a script) | none | earlier sets of three re-read under the every-pair rule from saved scores | known cases keep their results | section 48 |
+| 2026-12-30 | 49 | run_recheck_turner.py | a324a4f (pushed before the run) | section 27 with one meaning per word, split lists, size-matched random lists (issues #34, #37) | both goals met; 1 of 7 questions positive (Munda-named words with Tamil) | issues #34, #37 |
 
 Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39 and 46 as the tested list; 42 to 45 as an after-check only.

@@ -1282,6 +1282,35 @@ Only Spanish had true sets left for the second run, and English and French, whic
 
 The known cases keep their results almost unchanged: four Spanish sets drop out, nothing else moves. So the three-language findings in the README stand under the stricter rule. What section 48 adds is a number that was missing: about one chain in ten would pass it too.
 
+## 49. Section 27 again: one meaning per word, lists split (`run_recheck_turner.py`, issues #34 and #37)
+
+Section 27 had the two faults of issue #34 (a word pair could count several times; the 8.1 level was not made for single pairs) and a third from issue #37: its "OIA-other" list lumped together words that Turner assigns to Munda, words he calls non-Aryan, and stray hits on the word "foreign".
+
+Here each word is filed under one meaning. Each list is judged against 40 random lists of as many Old Indo-Aryan entries from the same dictionary. And the lists are split by what Turner's bracket says. The script was committed (a324a4f) before it ran.
+
+Counts on the real input: 202 entries derived from Dravidian, 63 that name Munda and not Dravidian, 71 called non-Aryan with no source named, and 2 brackets saying "unknown origin". The old "OIA-other" was called "unknown origin" in this report; that name was wrong for nearly all of it.
+
+| Turner's list | Compared with | Evidence | Random lists: median | Random lists: highest | At or above | Supported | Expected |
+|---|---|---|---|---|---|---|---|
+| From Dravidian (202) | Tamil | 35.5 | 0.4 | 10.6 | 0 | yes | yes |
+| From Dravidian | Proto-Dravidian | 34.3 | 0.0 | 1.2 | 0 | yes | yes |
+| Munda named (63) | Kharia | 2.3 | 0.0 | 4.7 | 3 | no | question |
+| Munda named | Santali | -0.1 | 0.0 | 2.9 | 40 | no | question |
+| Munda named | Tamil | 2.7 | 0.0 | 1.9 | 0 | yes | question |
+| Non-Aryan (71) | Tamil | -0.2 | 0.0 | 4.4 | 40 | no | question |
+| Non-Aryan | Kharia | 4.0 | 0.2 | 5.5 | 3 | no | question |
+| Non-Aryan | Santali | 0.0 | 0.0 | 4.8 | 13 | no | question |
+| Non-Aryan | Burushaski | -0.1 | 0.0 | 2.0 | 37 | no | question |
+
+- **The Dravidian check holds** with repeated counting removed and against a level made for the purpose. It remains a check of the scorer (section 47).
+- **The words Turner assigns to Munda do not fit the two Munda languages.** Kharia gives 2.3, below three random lists; Santali gives nothing. Either the scorer cannot see these loans, or Turner's Munda notes are as doubtful as he often says they are. The run cannot tell which.
+- **One small positive among seven questions:** the Munda-named words with Tamil, 2.7 against a highest random list of 1.9. With seven questions asked, one such result is expected about one time in six by chance, and it is not followed up here.
+- **Nothing for the non-Aryan words** with any of the four languages.
+
+One random list of Old Indo-Aryan words reached 10.6 against Tamil, above the old level of 8.1. That confirms the reviewer's point that 8.1 was not safe for single pairs.
+
+The same recheck is still owed for sections 16 to 18 and 28 to 32.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

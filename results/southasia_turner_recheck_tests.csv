@@ -1,0 +1,10 @@
+list,partner,evidence,random_median,random_max,random_at_or_above,supported,expected
+OIA-Drav,Tamil,35.45,0.39,10.56,0,True,True
+OIA-Drav,Proto-Dravidian,34.33,-0.02,1.19,0,True,True
+OIA-Munda,Kharia,2.29,0.03,4.73,3,False,
+OIA-Munda,Santali,-0.12,0.0,2.91,40,False,
+OIA-Munda,Tamil,2.72,-0.03,1.87,0,True,
+OIA-nonAryan,Tamil,-0.24,0.04,4.35,40,False,
+OIA-nonAryan,Kharia,3.98,0.22,5.45,3,False,
+OIA-nonAryan,Santali,0.03,-0.01,4.77,13,False,
+OIA-nonAryan,Burushaski,-0.11,0.0,1.96,37,False,

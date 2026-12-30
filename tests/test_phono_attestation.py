@@ -1335,5 +1335,94 @@ class AttestationStructure(unittest.TestCase):
             self.assertEqual(record, before)
 
 
+
+from phono_attestation import dataset_lookup_state_compatible  # noqa: E402
+
+
+class DatasetLookupState(unittest.TestCase):
+    def test_all_six_combinations(self):
+        expected = {("wold", "matched"): True, ("wold", "lookup_empty"): True,
+                    ("wold", "table_not_fetched"): False,
+                    ("ids", "matched"): False, ("ids", "lookup_empty"): False,
+                    ("ids", "table_not_fetched"): True}
+        self.assertEqual(len(expected), 6)
+        for (dataset, state), want in expected.items():
+            with self.subTest(dataset=dataset, state=state):
+                record = {"dataset": dataset, "source_rows_state": state}
+                self.assertIs(dataset_lookup_state_compatible(record), want)
+
+    def test_missing_keys_fail(self):
+        for record in ({}, {"dataset": "wold"}, {"source_rows_state": "matched"},
+                       {"dataset": "ids"}, {"source_rows_state": "table_not_fetched"},
+                       {"Dataset": "wold", "source_rows_state": "matched"}):
+            with self.subTest(record=record):
+                self.assertFalse(dataset_lookup_state_compatible(record))
+
+    def test_values_that_are_not_strings_fail(self):
+        class Label(str):
+            pass
+        for bad in (None, 0, 1, True, b"wold", ["wold"], ("wold",), {"wold": 1}, Label("wold")):
+            with self.subTest(dataset=repr(bad)):
+                self.assertFalse(dataset_lookup_state_compatible(
+                    {"dataset": bad, "source_rows_state": "matched"}))
+        for bad in (None, 0, True, b"matched", ["matched"], ("matched",), Label("matched")):
+            with self.subTest(state=repr(bad)):
+                self.assertFalse(dataset_lookup_state_compatible(
+                    {"dataset": "wold", "source_rows_state": bad}))
+
+    def test_unknown_labels_fail(self):
+        for dataset in ("", "WOLD", "Wold", " wold", "wold ", "uralex", "ids2", "wold,ids"):
+            for state in ("matched", "lookup_empty", "table_not_fetched"):
+                with self.subTest(dataset=dataset, state=state):
+                    self.assertFalse(dataset_lookup_state_compatible(
+                        {"dataset": dataset, "source_rows_state": state}))
+        for state in ("", "Matched", "matched ", "present", "blank", "column_absent",
+                      "not_fetched", "join_failed", "lookup-empty", "table not fetched"):
+            for dataset in ("wold", "ids"):
+                with self.subTest(dataset=dataset, state=state):
+                    self.assertFalse(dataset_lookup_state_compatible(
+                        {"dataset": dataset, "source_rows_state": state}))
+
+    def test_non_mappings_fail(self):
+        for value in (None, "", "wold", 0, 2.5, True, [], ["dataset", "source_rows_state"],
+                      ("wold", "matched"), {"dataset", "source_rows_state"},
+                      [("dataset", "wold"), ("source_rows_state", "matched")]):
+            with self.subTest(value=type(value).__name__):
+                self.assertFalse(dataset_lookup_state_compatible(value))
+
+    def test_row_values_and_other_fields_are_ignored(self):
+        # The container need not fit the state here, the revision need not be the pinned one,
+        # and unrelated keys change nothing: only the two labels are compared.
+        self.assertTrue(dataset_lookup_state_compatible(
+            {"dataset": "wold", "source_rows_state": "matched", "source_rows": None,
+             "revision": "not a revision", "record_id": 5, "note": object()}))
+        self.assertTrue(dataset_lookup_state_compatible(
+            {"dataset": "ids", "source_rows_state": "table_not_fetched",
+             "source_rows": [{"anything": 1}], "revision": None}))
+        self.assertFalse(dataset_lookup_state_compatible(
+            {"dataset": "ids", "source_rows_state": "matched", "source_rows": [],
+             "revision": "94d9982f2a2e3b2f8b4c352109a3e642c441d6e6"}))
+        self.assertFalse(dataset_lookup_state_compatible(
+            {"dataset": "wold", "source_rows_state": "table_not_fetched", "source_rows": None,
+             "revision": "1df62b9bdc7292b35982aea49b4d5bd1951f6f3e"}))
+
+    def test_complete_fixture_records(self):
+        self.assertTrue(dataset_lookup_state_compatible(_wold_record()))
+        self.assertTrue(dataset_lookup_state_compatible(_ids_record()))
+
+    def test_is_not_part_of_the_structural_check(self):
+        # attestation_structure_valid adds no dataset rule (ticket #78) and still does not.
+        rows = _wold_record()["source_rows"]
+        mixed = _changed(_ids_record, source_rows_state="matched", source_rows=rows)
+        self.assertTrue(attestation_structure_valid(mixed))
+        self.assertFalse(dataset_lookup_state_compatible(mixed))
+
+    def test_input_is_left_alone(self):
+        record = _wold_record()
+        before = copy.deepcopy(record)
+        dataset_lookup_state_compatible(record)
+        self.assertEqual(record, before)
+
+
 if __name__ == "__main__":
     unittest.main()

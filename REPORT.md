@@ -1543,6 +1543,29 @@ The script, goals and rule were committed (4abc5e8) before it ran, and nothing w
 - It does not decide the old dispute. A word that Romanian took from early Albanian and a word that both took from a lost language look the same to this method, as section 36 found for Latin and Greek.
 - The shared Turkish layer passing is a reminder of the other reading of any "supported": a common donor that is perfectly well known.
 
+## 57. Blind search on the fresh pair: two near misses (`run_romanian2.py`)
+
+Section 56 checked a specialist's list. Here no list is given. The method gets the whole Romanian vocabulary (2,260 words), the whole Albanian list, and survey lists of twelve languages Romanian is known to have taken words from (Latin, Italian, French, four Slavic languages, a Turkic one, two stages of Greek, Hungarian, German). The database's source labels are used only afterwards.
+
+- **Step 1:** set aside every Romanian word that some known source explains (a word of the same meaning that is closer than chance allows, p at most .05). 1,545 words go.
+- **Step 2:** rank the rest by how unlikely their best Albanian match is by chance. 452 words have an Albanian word of the same meaning and are ranked.
+
+Committed (7e516ee) before it ran; the first start failed on an import before anything was computed, which was fixed in 0a62eb4.
+
+| Check | Result | Needed | Met |
+|---|---|---|---|
+| E1. Words labelled Albanian rank higher than the others | 16 words; area under the curve .747, p = .0004 | area .75, p below .01 | **no, by .003** |
+| E2. Albanian or Unidentified labels among the 20 top-ranked | 7 | 8 | **no, by one** |
+| E3. Hungarian-labelled words do not rank high | only 2 remain | at least 10 to test | not testable |
+
+**By the bars set beforehand this is a miss on both counts, each by the smallest margin.** It is reported as a miss.
+
+What the ranking looks like all the same: seven of the top twenty words are from the layer being looked for (*mânz*, *vatră*, *buză*, *brad*, *cătun*, *cioară*, *cursă*, with *ceafă* at 23rd), where one in thirty of the ranked words is. That is by far the best outcome of any blind run in this project. It is also what one would hope to see if the approach is sound: here the unmarked partner, Albanian, really holds the counterparts, and they are close in sound.
+
+**The step that loses most is the first one.** Of the 42 words labelled Albanian, 22 were set aside as "explained" before ranking, by ten different sources. With twelve source lists and a cut at .05 for each, a word has a fair chance of being "explained" by accident. Some of these may be right (a few of the words are also found in Slavic languages), but losing half the target is too much.
+
+**What would be a fair next test.** A stricter cut for "explained" that allows for the number of sources is the obvious repair, but trying it on these same words would be a second look at them. It should be fixed first and tried on a pair not yet used.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

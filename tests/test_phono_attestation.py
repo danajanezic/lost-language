@@ -1424,5 +1424,137 @@ class DatasetLookupState(unittest.TestCase):
         self.assertEqual(record, before)
 
 
+
+from phono_attestation import dataset_annotation_states_compatible  # noqa: E402
+
+_FIVE = ("borrowed_state", "calqued_state", "age_state", "loan_state", "cognacy_state")
+
+
+def _ann(ds, borrowed, calqued, age, loan, cognacy, /, **extra):
+    record = {"dataset": ds, "borrowed_state": borrowed, "calqued_state": calqued,
+              "age_state": age, "loan_state": loan, "cognacy_state": cognacy}
+    for key, value in extra.items():
+        if value is KeyError:
+            del record[key]
+        else:
+            record[key] = value
+    return record
+
+
+def _ann_wold(**extra):
+    return _ann("wold", "present", "blank", "blank", "blank", "column_absent", **extra)
+
+
+def _ann_ids(**extra):
+    return _ann("ids", "column_absent", "column_absent", "column_absent", "blank", "blank", **extra)
+
+
+class DatasetAnnotationStates(unittest.TestCase):
+    def test_valid_examples(self):
+        self.assertTrue(dataset_annotation_states_compatible(_ann_wold()))
+        self.assertTrue(dataset_annotation_states_compatible(_ann_ids()))
+
+    def test_wold_takes_present_or_blank_in_each_available_column(self):
+        for key in _FIVE[:4]:
+            for state in ("present", "blank"):
+                with self.subTest(key=key, state=state):
+                    self.assertTrue(dataset_annotation_states_compatible(_ann_wold(**{key: state})))
+        all_present = _ann("wold", "present", "present", "present", "present", "column_absent")
+        all_blank = _ann("wold", "blank", "blank", "blank", "blank", "column_absent")
+        self.assertTrue(dataset_annotation_states_compatible(all_present))
+        self.assertTrue(dataset_annotation_states_compatible(all_blank))
+
+    def test_wold_single_mismatches(self):
+        for key in _FIVE[:4]:
+            for state in ("column_absent", "not_fetched", "join_failed"):
+                with self.subTest(key=key, state=state):
+                    self.assertFalse(dataset_annotation_states_compatible(_ann_wold(**{key: state})))
+        for state in ("present", "blank", "not_fetched", "join_failed"):
+            with self.subTest(key="cognacy_state", state=state):
+                self.assertFalse(dataset_annotation_states_compatible(_ann_wold(cognacy_state=state)))
+
+    def test_ids_single_mismatches(self):
+        for key in _FIVE[:3]:
+            for state in ("present", "blank", "not_fetched", "join_failed"):
+                with self.subTest(key=key, state=state):
+                    self.assertFalse(dataset_annotation_states_compatible(_ann_ids(**{key: state})))
+        for key in _FIVE[3:]:
+            for state in ("present", "column_absent", "not_fetched", "join_failed"):
+                with self.subTest(key=key, state=state):
+                    self.assertFalse(dataset_annotation_states_compatible(_ann_ids(**{key: state})))
+
+    def test_the_two_patterns_do_not_cross(self):
+        wold_pattern = _ann_wold()
+        ids_pattern = _ann_ids()
+        self.assertFalse(dataset_annotation_states_compatible(dict(wold_pattern, dataset="ids")))
+        self.assertFalse(dataset_annotation_states_compatible(dict(ids_pattern, dataset="wold")))
+
+    def test_each_missing_key_fails(self):
+        for make in (_ann_wold, _ann_ids):
+            for key in ("dataset",) + _FIVE:
+                with self.subTest(dataset=make()["dataset"], dropped=key):
+                    self.assertFalse(dataset_annotation_states_compatible(make(**{key: KeyError})))
+        self.assertFalse(dataset_annotation_states_compatible({}))
+
+    def test_malformed_labels_fail(self):
+        class Label(str):
+            pass
+        for bad in (None, 0, True, b"blank", ["blank"], ("blank",), Label("blank"), "", "Blank",
+                    "blank ", " present", "present|blank", "matched", "lookup_empty", "absent"):
+            for key in _FIVE[:4]:
+                with self.subTest(key=key, value=repr(bad)):
+                    self.assertFalse(dataset_annotation_states_compatible(_ann_wold(**{key: bad})))
+            with self.subTest(key="loan_state", dataset="ids", value=repr(bad)):
+                self.assertFalse(dataset_annotation_states_compatible(_ann_ids(loan_state=bad)))
+        for bad in (None, 3, b"column_absent", Label("column_absent"), "Column_absent", "column absent"):
+            with self.subTest(key="cognacy_state", value=repr(bad)):
+                self.assertFalse(dataset_annotation_states_compatible(_ann_wold(cognacy_state=bad)))
+
+    def test_unknown_or_malformed_datasets_fail(self):
+        class Name(str):
+            pass
+        for dataset in ("", "WOLD", "Ids", " wold", "ids ", "uralex", None, 0, b"wold", ["ids"],
+                        Name("wold")):
+            for make in (_ann_wold, _ann_ids):
+                with self.subTest(dataset=repr(dataset)):
+                    self.assertFalse(dataset_annotation_states_compatible(make(dataset=dataset)))
+
+    def test_non_mappings_fail(self):
+        for value in (None, "", "wold", 0, 1.5, True, [], list(_ann_wold()), tuple(_ann_ids()),
+                      set(_FIVE), list(_ann_wold().items())):
+            with self.subTest(value=type(value).__name__):
+                self.assertFalse(dataset_annotation_states_compatible(value))
+
+    def test_values_and_unrelated_keys_are_ignored(self):
+        # The texts need not fit their states here, comment_state is not one of the five, and
+        # nothing else of the record is read.
+        wold = _ann_wold(borrowed=None, calqued="x", age=5, loan=["y"], cognacy="z",
+                         comment_state="join_failed", comment=None, revision="nope",
+                         source_rows_state="table_not_fetched", note=object())
+        ids = _ann_ids(borrowed="1. clearly borrowed", loan="yes", cognacy="12",
+                       comment_state="not a state", source_rows_state="matched")
+        self.assertTrue(dataset_annotation_states_compatible(wold))
+        self.assertTrue(dataset_annotation_states_compatible(ids))
+
+    def test_complete_fixture_records(self):
+        self.assertTrue(dataset_annotation_states_compatible(_wold_record()))
+        # The complete IDS fixture of ticket #78 predates this rule only in spirit: it already
+        # has the pinned pattern.
+        self.assertTrue(dataset_annotation_states_compatible(_ids_record()))
+
+    def test_is_not_part_of_other_checks(self):
+        crossed = _changed(_ids_record, borrowed_state="blank")
+        self.assertTrue(attestation_structure_valid(crossed))
+        self.assertTrue(dataset_lookup_state_compatible(crossed))
+        self.assertFalse(dataset_annotation_states_compatible(crossed))
+
+    def test_input_is_left_alone(self):
+        for make in (_ann_wold, _ann_ids):
+            record = make()
+            before = copy.deepcopy(record)
+            dataset_annotation_states_compatible(record)
+            self.assertEqual(record, before)
+
+
 if __name__ == "__main__":
     unittest.main()

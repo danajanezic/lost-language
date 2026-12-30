@@ -433,3 +433,45 @@ def dataset_lookup_state_compatible(record):
     if type(dataset) is not str or type(state) is not str:
         return False
     return state in _LOOKUP_STATES_BY_DATASET.get(dataset, ())
+
+
+_PRESENT_OR_BLANK = frozenset(("present", "blank"))
+_ANNOTATION_STATES_BY_DATASET = {
+    "wold": {"borrowed_state": _PRESENT_OR_BLANK, "calqued_state": _PRESENT_OR_BLANK,
+             "age_state": _PRESENT_OR_BLANK, "loan_state": _PRESENT_OR_BLANK,
+             "cognacy_state": frozenset(("column_absent",))},
+    "ids": {"borrowed_state": frozenset(("column_absent",)),
+            "calqued_state": frozenset(("column_absent",)),
+            "age_state": frozenset(("column_absent",)),
+            "loan_state": frozenset(("blank",)), "cognacy_state": frozenset(("blank",))},
+}
+
+
+def dataset_annotation_states_compatible(record):
+    """True if `dataset` and the five annotation states of one `record` go together as the
+    contract and the headers of the pinned `forms.csv` files say (docs/phono/attestation.md;
+    ticket #82):
+
+    dataset "wold"   borrowed_state, calqued_state, age_state, loan_state each "present" or
+                     "blank" (the columns exist); cognacy_state "column_absent"
+    dataset "ids"    borrowed_state, calqued_state, age_state "column_absent";
+                     loan_state and cognacy_state "blank" (the columns exist and are empty in
+                     every row of the pinned file)
+
+    All six keys are required. Anything else gives False: a record that is not a mapping, a
+    missing key, a value that is not exactly a str, an unknown dataset, or a state other than
+    those listed for that dataset. Only these six labels are compared. The fields the states
+    belong to, `comment_state` and every other key are not looked at, and "blank" is not read
+    as meaning anything about the word. Nothing is normalized or changed, no file is read, and
+    no other check calls this one."""
+    if not isinstance(record, Mapping):
+        return False
+    if "dataset" not in record or type(record["dataset"]) is not str:
+        return False
+    allowed = _ANNOTATION_STATES_BY_DATASET.get(record["dataset"])
+    if allowed is None:
+        return False
+    for key, states in allowed.items():
+        if key not in record or type(record[key]) is not str or record[key] not in states:
+            return False
+    return True

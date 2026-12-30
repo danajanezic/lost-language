@@ -33,7 +33,7 @@ if __name__=='__main__':
     def merged(names):
         fn=tmp+'M_'+'_'.join(x[:3] for x in names)+'.csv'; pd.concat([pd.read_csv(get(x),dtype=str) for x in names]).drop_duplicates().to_csv(fn,index=False); return fn
     ak=pd.read_csv(get('Akkadian'),dtype=str); ar=pd.read_csv(get('Ancient Aramaic'),dtype=str); cov=set(ak.meaning); arm=ar[ar.meaning.isin(cov)]; per=ak.groupby('meaning').size().to_dict()
-    arm2=arm.groupby('meaning',group_keys=False).apply(lambda g: g.head(per[g.name]))   # no more Aramaic words for a meaning than Akkadian has
+    arm2=arm[arm.groupby('meaning').cumcount()<arm.meaning.map(per)]   # no more Aramaic words for a meaning than Akkadian has
     F['Aramaic on the meanings of Akkadian']=tmp+'Aramaic_matched.csv'; arm.to_csv(F['Aramaic on the meanings of Akkadian'],index=False); F['Aramaic, meanings and words per meaning matched']=tmp+'Aramaic_matched2.csv'; arm2.to_csv(F['Aramaic, meanings and words per meaning matched'],index=False)
     print('Akkadian: meanings',len(cov),'rows',len(ak),'| Aramaic: meanings',ar.meaning.nunique(),'rows',len(ar),'| Aramaic on Akkadian meanings: rows',len(arm),'| also capped per meaning: rows',len(arm2),flush=True)
     RUNS=[('case',a,w,F[w]) for a in ('Armenian (Eastern variety)','Persian','Azerbaijani','Avar','Hausa') for w in ('Ancient Aramaic','Aramaic on the meanings of Akkadian','Aramaic, meanings and words per meaning matched','Akkadian')]

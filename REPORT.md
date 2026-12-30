@@ -2468,6 +2468,20 @@ Section 93's look suggested that pooling over a family on each side shows an old
 
 Together with sections 92 and 93 this closes the simple routes to old layers on this dataset: one witness, a better witness, several witnesses, setting inherited words aside, and pooling over families all fail for layers about two thousand years old or more.
 
+## 95. Learning sound correspondences without seeds, and an upper bound with the answers given: neither moves the old layer (`dev_uralex_corr.py`, `dev_uralex_oracle.py`)
+
+Development looks on the Germanic layer of Finnic (the layer already looked at in section 93); no goal set. The remaining idea for old layers was that their words still correspond to the source regularly even where they no longer resemble it, so a table of sound correspondences learned for the two families should find them. Two versions, both cross-fitted over five folds of meanings (a meaning is ranked with a table that never saw it), pooled over 8 Finnic and 6 Germanic languages; 50 of 264 meanings have a Germanic loan.
+
+| Table used for ranking | Ranking quality (.50 chance, 1 perfect) | Germanic-loan meanings in the top 20 / top 40 |
+|---|---|---|
+| General table (as in the tool) | .599 | 8 / 11 |
+| Learned from all same-meaning pairs against shuffled ones, two rounds | .617 | 8 / 11 |
+| **Upper bound**: learned only from meanings the labels say are loans | .612 | 8 / 11 |
+
+The upper bound is the telling line. Given the answers for four fifths of the meanings, the scorer ranks the remaining fifth no better than without them. So the failure on old layers is not a lack of seeds or of a cleverer search; with a table of 38 broad sounds compared one for one, the regularity of a two-thousand-year-old layer in two hundred basic meanings is not there to be learned. What could still carry it is a different kind of model (sounds in their context, whole-syllable changes, finer sound classes) trained on far more than two hundred meanings, which is a new method, not an iteration of this one.
+
+Limits of this look: one layer; labels by meaning, so a labelled meaning's other words dilute the training; witnesses in ordinary spelling.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

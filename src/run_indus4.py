@@ -34,7 +34,7 @@ if __name__=='__main__':
     Pw=P.set_index('ID'); Wall=pd.read_csv(EXT+'wold/forms.csv',dtype=str)
     for far in ('Mapudungun','Yaqui','Hawaiian'): m=Wall[(Wall.Language_ID==far)&Wall.Segments.notna()]; put(far,[(c,''.join(D.segs(x))) for c,x in zip(m.Parameter_ID.map(Pw.Concepticon_ID),m.Segments) if isinstance(c,str) and c not in modern])
     import json,re,collections as _c
-    g_=lambda x: re.sub(r'\\(.*?\\)|^the |^to ','',str(x).lower()).strip(); M_=_c.defaultdict(set)
+    g_=lambda x: re.sub(r'\(.*?\)|^the |^to ','',str(x).lower()).strip(); M_=_c.defaultdict(set)
     for r_ in Pi.dropna(subset=['Concepticon_ID']).itertuples():
         for p_ in re.split('[,/;]',str(r_.Name).lower()):
             if g_(p_): M_[g_(p_)].add(r_.Concepticon_ID)

@@ -1,0 +1,49 @@
+"""The parts of this project that passed their tests, as one tool. Two vocabularies in, three answers out.
+  python find_layer.py <ids cldf folder> <out prefix> A.csv B.csv [KNOWN1.csv KNOWN2.csv ...]
+A.csv is the language under study, B.csv another language that may have borrowed from the same sources, KNOWN*.csv the vocabularies of sources
+already known for A (optional). Each file has the columns form and meaning: form in broad phonetic spelling (IPA symbols are read as IPA), meaning any
+label that is written the same way in all files (a number or a short gloss). The two languages should not be related to each other.
+ANSWERS
+ 1 BORROWED WORDS (<out>_borrowed.csv). Words of A that fit B's word for the same meaning far better than B's other words; list cut by the
+   Benjamini-Hochberg rule at 10 percent. Tested in REPORT.md section 65: on 841 language pairs 92.5 percent of listed words were known loans, and
+   pairs with nothing in common gave no list. Mostly recent, little-reshaped loans. The tool does not say where they came from.
+ 2 IS THERE A SHARED LAYER THAT THE KNOWN SOURCES DO NOT EXPLAIN? Printed as DETECTED or not detected. Words a known source explains are removed;
+   the number of remaining words with a chance value of .01 or less is compared with 20 shuffles of the meanings; detected if above all 20 and more
+   than 4 standard deviations over their mean. Tested in section 68: 8 of 10 old layers detected, no false alarm in 10 unrelated pairs. With no KNOWN
+   file this answers only "is there a shared layer at all".
+ 3 CANDIDATES (<out>_candidates.csv). The unexplained words ranked by fit, cut where shuffled words scoring as high average a tenth of the list.
+   NOT a tested result: in sections 63 to 69 such lists were between one-half and four-fifths right for old layers. Material for a specialist to sift.
+What the tool cannot do (sections 59 to 69): name the source; list the words of an old, reshaped layer with any certainty; see a layer when a
+"known" source itself borrowed from the unknown one."""
+import sys; _a=sys.argv[1:]; _o=_a[1]
+import run_standins as T
+from run_standins import C,R2
+import collections,numpy as np,pandas as pd,shared2 as S2, adapt as AD
+M='free'; cd=lambda w: S2.code(list(C.clean(str(w)))); okc=lambda c: len(c)>=2 and any(not S2.ISV[t] for t in c)
+def load(path):
+    d=pd.read_csv(path,dtype=str).dropna(subset=['form','meaning']); k=[cd(f)[:16] for f in d.form]; keep=[okc(x) for x in k]; d=d[keep].reset_index(drop=True); k=[x for x,q in zip(k,keep) if q]; A=np.zeros((len(k),16),np.int64); la=np.array([len(x) for x in k])
+    for n,x in enumerate(k): A[n,:len(x)]=x
+    o=collections.defaultdict(list)
+    for n,c in enumerate(d.meaning): o[c].append(n)
+    return d,A,la,o
+def main(fa,fb,known,out,quiet=False):
+    R2.TAB[M]=R2.train_table(T.MODEL[M]); P_,g_=R2.TAB[M][0],R2.TAB[M][1]; selfs=lambda X,lx: np.array([S2.score(X[n,:lx[n]],X[n,:lx[n]],P_,g_,.6) for n in range(len(lx))]); zmat=lambda RA,rl,A,la: S2.simmat(RA,rl,A,la,P_,g_,.6).astype(float)/np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6)
+    Da,RA,rl,_=load(fa); Db,A,la,o=load(fb); con=Da.meaning.values; Z=zmat(RA,rl,A,la); p,best=AD.chance(Z,con,o); L,m=AD.bh(p); Da['chance_value']=p; Da['counterpart']=[Db.form[j] if j>=0 else '' for j in best]
+    Da.iloc[L][['form','meaning','counterpart','chance_value']].to_csv(out+'_borrowed.csv',index=False)
+    keep=~np.isnan(p); expl=np.zeros(len(rl),bool)
+    for k in known:
+        Dk,KA,kl,ko=load(k); pk,_=AD.chance(zmat(RA,rl,KA,kl),con,ko); expl|=(pk<=.05/len(known))
+    keep&=~expl; r01=int((p[keep]<=.01).sum()); sc=np.where(keep,-np.log10(np.clip(p,1e-300,1)),np.nan); s01=[]; sh=[]
+    for s in range(20):
+        ps,_=AD.chance(Z,np.random.default_rng(s).permutation(con),o); s01.append(int((ps[keep&~np.isnan(ps)]<=.01).sum())); sh.append(np.where(keep,-np.log10(np.clip(ps,1e-300,1)),np.nan))
+    s01=np.array(s01); z=(r01-s01.mean())/max(s01.std(ddof=1),1e-9); det=bool(r01>s01.max() and z>4)
+    idx=np.nonzero(~np.isnan(sc))[0]; od=idx[np.argsort(-sc[idx],kind='stable')]; S=np.sort(np.concatenate([x[~np.isnan(x)] for x in sh])); kb=0
+    for k in range(1,len(od)+1):
+        if (len(S)-np.searchsorted(S,sc[od[k-1]],side='left'))/20<=.10*k: kb=k
+    Cd=od[:kb]; Da.iloc[Cd][['form','meaning','counterpart','chance_value']].to_csv(out+'_candidates.csv',index=False)
+    if not quiet:
+        print(f'A: {len(rl)} words, {int((~np.isnan(p)).sum())} with a counterpart in B'); print(f'1 BORROWED WORDS: {len(L)} listed -> {out}_borrowed.csv'+('' if len(L)>=10 else '   (fewer than 10: treat as no finding)'))
+        print(f'2 SHARED LAYER NOT EXPLAINED BY {len(known)} KNOWN SOURCE(S): {"DETECTED" if det else "not detected"}   (words explained and removed {int(expl.sum())}; at .01: {r01} words, shuffled mean {s01.mean():.1f}, highest {s01.max()}, {z:.1f} standard deviations)')
+        print(f'3 CANDIDATES (untested odds, see the note in this file): {len(Cd)} -> {out}_candidates.csv')
+    return dict(borrowed=L,detected=det,z=float(z),candidates=Cd,data=Da)
+if __name__=='__main__': main(_a[2],_a[3],_a[4:],_o)

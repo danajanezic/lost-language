@@ -1903,6 +1903,26 @@ The one honest way to get more evidence per word is more witnesses. Each word's 
 
 After this run the question "which words belong to the old layer" has been tried six ways (sections 61, 62, 63, 66, 67, 69) and no frozen goal for it has been met. The best that can be handed over for an old layer remains: a firm statement that the layer exists (section 68), and a candidate list of some dozens of words of which roughly two in three are right.
 
+## 70. The parts that passed, as one tool (`find_layer.py`, `test_find_layer.py`)
+
+After section 69 the tested state of the method is stable enough to be put in one place. `find_layer.py` takes two vocabularies as plain CSV files (columns `form` and `meaning`), optionally the vocabularies of known sources, and gives three answers, each labelled with what stands behind it:
+
+1. **Borrowed words** of the first language (tested, section 65).
+2. **Whether a shared layer exists that the known sources do not explain** (tested, section 68).
+3. **A candidate list** of the unexplained words (not a tested result; between one-half and four-fifths right for old layers in sections 63 to 69, and marked so in the output).
+
+The file's header also says what the tool cannot do: name the source, list the words of an old reshaped layer with certainty, or see a layer when a "known" source itself borrowed from the unknown one.
+
+`test_find_layer.py` is a software check, not a new scientific test: it writes three known cases out as CSV files and checks that the tool, reading only those files, gives what the earlier sections found. Expectations were written into the test before the tool was first run.
+
+| Case | Expected | Got |
+|---|---|---|
+| Yaqui with Imbabura Quechua | 50 words or more, 80 percent labelled loans | 126 words, 90 percent |
+| Swahili with Hausa, English known | layer detected | detected, 12.4 standard deviations; 44 candidates |
+| Otomi with Ket, English known | not detected, fewer than 10 borrowed words | not detected (2.0); 2 words |
+
+All three pass.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

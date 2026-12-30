@@ -4910,11 +4910,11 @@ Section 214's procedure in NorthEuraLex, in sounds, on the Russian layer of sect
 | pairs claimed (Russian not given as known or as witness) | 19 of 20 |
 | Russian named | **18 of 19** (needed 80 per cent) |
 | the one failure | Ket with Sakha, seven candidates: Russian and Bulgarian tie at six |
-| the runner-up | Bulgarian, Belarusian or Ukrainian, at about half to two thirds of Russian's count in most pairs |
+| the runner-up | Bulgarian, Belarusian or Ukrainian, at 53 to 87 per cent of Russian's count, 63 at the median |
 
 **Goal met.**
 
-With section 214: the true source came first among nine to twelve given donor lists, close relatives included, in 49 of 53 claimed pairs (Spanish 24 of 25, Russian 7 of 9 and 18 of 19), in two collections and in spelling and in sounds. The four failures are three ties and one loss by a word, all in pairs with twelve candidates or fewer or with a second layer in play.
+With section 214: the true source came first among nine to twelve given donor lists, close relatives included, in 49 of 53 claimed pairs (Spanish 24 of 25, Russian 7 of 9 and 18 of 19), in two collections and in spelling and in sounds. The four failures are three ties and one loss by a word; three of them are in pairs with twelve candidates or fewer, the fourth (Ignaciano with Chipaya, 17 candidates) is a tie of Spanish with Portuguese at five words each.
 
 So the header's old line, "the tool cannot name the source", needs its correction stated exactly: it cannot name a source that is not among the lists it is given, and it does not say so when that is the case; among lists it is given, the count of shared words ranks the true source first, and separates it from sister languages, when the pair's layer holds more than a dozen words. The tool's header now says this, and points to the scripts.
 

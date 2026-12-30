@@ -3703,6 +3703,22 @@ The same holds for the claims in the band of 1 to 9 labelled words (Hawaiian, Ta
 
 What this benchmark shows that the hand-picked tests could not: with pairs set by rule, a layer of 30 labelled words or more is claimed nine times in ten, 100 or more always (17 of 17), and five candidates in six are labelled loans. And it shows the limit of "negative": between lists that both carry international vocabulary, a shared layer of 10 to 30 words is the normal state, not a false alarm, and the tool cannot say that it came through a third language.
 
+## 159. The benchmark with the colonial languages as known sources: no negative claimed, but 20 of 29 positives. Goal missed (`run_benchmark2.py`)
+
+Section 158's three claimed "negatives" were loans that came through a third language. The tool's provision for that is the known source. The same 132 pairs again, with the series' lists of English, Spanish and Russian given as known sources (the witness left out when it is one of them). Rules committed first (e6aee0e); not blind, the rule was made after section 158.
+
+| Check | With known sources | Section 158, none | Needed |
+|---|---|---|---|
+| Q1 positives claimed | **20 of 29 = 69%** | 26 of 29 = 90% | 80%: **missed** |
+| Q2 negatives claimed | **0 of 72**; the detector alone 0 of 72 | 3 of 72; detector alone 7 | at most 3%: met |
+| Q3 candidates in the positives with a loan label | 1,242 of 1,496 = 83% | 84% | 80%: met |
+| pairs with 1 to 29 labelled words claimed | 0 of 31 | 5 of 31 | |
+| pairs with 100 labelled words or more claimed | 15 of 17 | 17 of 17 | |
+
+**Goal missed on Q1.** The two runs are the two ends of one trade. Without known sources the tool claims nine layers in ten and also the international vocabulary that lists share through third languages. With the three colonial languages set aside it claims nothing at all where the labels say nothing is there (0 of 72, and the detector alone is silent too), and loses the smaller and the mediated layers: Hup, Kalina, Indonesian, Japanese and Malagasy against Spanish (their Romance words are Portuguese or French and largely the same words English has), and Hausa and Kanuri against Persian (9 and 8 candidates, where 13 and 14 stood: part of their Arabic words are also in Spanish).
+
+Neither setting meets both goals; which one a user wants depends on the question. To ask "is there ANY shared layer" run without known sources and read the list. To ask "is there a layer BEYOND the languages everyone borrowed from" give those languages as known sources and accept that layers under about a hundred words may be lost. That choice is now stated in the tool's header.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

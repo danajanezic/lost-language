@@ -33,6 +33,9 @@ evidence, sorted by evidence from high to low, equal values in row order, cut wh
 When the source is on no list, put SEVERAL unrelated borrowers into one witness file: that reaches an absent source far better than one
 borrower alone (7 of 8 against 3 of 8, sections 140, 141), PROVIDED they borrowed from the same source: a witness that did not only
 adds chance partners and can hide what another witness shows (section 143). When unsure, run each witness alone as well.
+KNOWN SOURCES are a choice (sections 158, 159). Without them the tool claims nine layers in ten and also the international words two
+lists share through third languages. With the languages everyone borrowed from given as known sources it claimed none of 72 pairs
+without a layer, and lost layers under about a hundred words (20 of 29 claimed).
 For an OLD layer run with --more as well: the pair's own correspondences about double the list for worn regular layers (Latin words of
 Welsh, Breton, Albanian) and changed no control of 21 (section 147).
 Between related languages --more also brings in more inherited words (about a quarter of what it adds for Welsh and Breton, section 148).

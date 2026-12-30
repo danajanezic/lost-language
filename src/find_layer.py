@@ -1,5 +1,5 @@
 """The parts of this project that passed their tests, as one tool. Two vocabularies in, three answers out.
-  python find_layer.py <ids cldf folder> <out prefix> A.csv B.csv [KNOWN1.csv KNOWN2.csv ...]
+  python find_layer.py <ids cldf folder> <out prefix> A.csv B.csv [KNOWN1.csv KNOWN2.csv ...] [--more]
 A.csv is the language under study, B.csv another language that may have borrowed from the same sources, KNOWN*.csv the vocabularies of sources
 already known for A (optional). Each file has the columns form and meaning: form in broad phonetic spelling (IPA symbols are read as IPA), meaning any
 label that is written the same way in all files (a number or a short gloss). The two languages should not be related to each other.
@@ -7,6 +7,8 @@ ANSWERS
  1 BORROWED WORDS (<out>_borrowed.csv). Words of A that fit B's word for the same meaning far better than B's other words; list cut by the
    Benjamini-Hochberg rule at 10 percent. Tested in REPORT.md section 65: on 841 language pairs 92.5 percent of listed words were known loans, and
    pairs with nothing in common gave no list. Mostly recent, little-reshaped loans. The tool does not say where they came from.
+   With --more as a last argument the list is used as its own seeds and the search run again (section 85): about a sixth more of the shared words
+   are found (69 against 59 percent on 79 pairs) and the list is a little less clean (87 against 90 percent loans). Off by default.
  2 IS THERE A SHARED LAYER THAT THE KNOWN SOURCES DO NOT EXPLAIN? Printed as DETECTED or not detected. Words a known source explains are removed;
    the number of remaining words with a chance value of .01 or less is compared with 20 shuffles of the meanings; detected if above all 20 and more
    than 5 standard deviations over their mean. Tested in sections 68, 76 and 77: at this bar an alarm on 4.7 percent of 300 pairs with no shared layer by the labels (most of those alarms being real sharing under two labels); by number of words sharing a source word (section 82): over forty, always detected; 21 to 40, two times in three; 11 to 20, 38 percent; ten or fewer, rarely. With no KNOWN
@@ -26,10 +28,19 @@ def load(path):
     o=collections.defaultdict(list)
     for n,c in enumerate(d.meaning): o[c].append(n)
     return d,A,la,o
-def main(fa,fb,known,out,quiet=False):
+def main(fa,fb,known,out,quiet=False,more=False):
     if M not in R2.TAB: R2.TAB[M]=R2.train_table(T.MODEL[M])
     P_,g_=R2.TAB[M][0],R2.TAB[M][1]; selfs=lambda X,lx: np.array([S2.score(X[n,:lx[n]],X[n,:lx[n]],P_,g_,.6) for n in range(len(lx))]); zmat=lambda RA,rl,A,la: S2.simmat(RA,rl,A,la,P_,g_,.6).astype(float)/np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6)
     Da,RA,rl,_=load(fa); Db,A,la,o=load(fb); con=Da.meaning.values; Z=zmat(RA,rl,A,la); p,best=AD.chance(Z,con,o); L,m=AD.bh(p); Da['chance_value']=p; Da['counterpart']=[Db.form[j] if j>=0 else '' for j in best]
+    if more and len(L)>=10:
+        fa_=np.bincount(np.concatenate([RA[n,:rl[n]] for n in range(len(rl))]),minlength=S2.K0)+1.; fb_=np.bincount(np.concatenate([A[n,:la[n]] for n in range(len(la))]),minlength=S2.K0)+1.; E=np.outer(fa_/fa_.sum(),fb_/fb_.sum()); e0=E*np.exp(P_); e0/=e0.sum(); Pm=P_.copy()
+        for _ in range(3):
+            C=np.zeros((S2.K0,S2.K0))
+            for n in L:
+                for x,y in S2.align(RA[n,:rl[n]],A[best[n],:la[best[n]]],Pm,g_):
+                    if x>=0 and y>=0: C[x,y]+=1
+            q=(C+50.*e0)/(C.sum()+50.); Pm=np.clip(P_+np.log(q/e0),-4,5)
+        den=np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6); p2,_=AD.chance(S2.simmat(RA,rl,A,la,Pm,g_,.6).astype(float)/den,con,o); L2,_=AD.bh(p2); L=np.array(sorted(set(L)|set(L2)),dtype=int)
     Da.iloc[L][['form','meaning','counterpart','chance_value']].to_csv(out+'_borrowed.csv',index=False)
     keep=~np.isnan(p); expl=np.zeros(len(rl),bool)
     for k in known:
@@ -47,4 +58,4 @@ def main(fa,fb,known,out,quiet=False):
         print(f'2 SHARED LAYER NOT EXPLAINED BY {len(known)} KNOWN SOURCE(S): {"DETECTED" if det else "not detected"}   (words explained and removed {int(expl.sum())}; at .01: {r01} words, shuffled mean {s01.mean():.1f}, highest {s01.max()}, {z:.1f} standard deviations)')
         print(f'3 CANDIDATES (untested odds, see the note in this file): {len(Cd)} -> {out}_candidates.csv')
     return dict(borrowed=L,detected=det,z=float(z),candidates=Cd,data=Da)
-if __name__=='__main__': main(_a[2],_a[3],_a[4:],_o)
+if __name__=='__main__': main(_a[2],_a[3],[x for x in _a[4:] if x!='--more'],_o,more='--more' in _a[4:])

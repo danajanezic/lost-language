@@ -1664,6 +1664,34 @@ Harder set, apart (Arabic withheld): Swahili 82 words at 57%, Tarifiyt Berber 55
 
 So the state of the lost-donor case is: one witness with the finer chance value gives lists that looked 86 to 98 percent right on Spanish, but that was not the counted check; the counted checks of sections 59 and 60 were all missed. The single-witness rule has to be tested as its own frozen rule on pairings not yet scored, of which few are left in this database.
 
+## 61. The single-witness lost-donor search as its own frozen rule: 10 of 14, one short of the goal (`run_withheld4.py`)
+
+Section 60 saw, beside its counted check, that one other borrower with the finer chance value gave mostly correct lists. Here that is the counted check, with nothing changed, on pairings of unrelated borrowers that no earlier section had scored. Rules committed first (9f6320e); no restart. Checks per run: a list of at least 10 words, at least 80 percent from the withheld donor, and at most 5 words listed when the witness's meanings are shuffled.
+
+**Goal (11 of 14 runs): missed, 10 of 14.**
+
+| Pairing (withheld donor) | One direction: list, from the donor | Other direction | Met |
+|---|---|---|---|
+| Yaqui, Imbabura Quechua (Spanish) | 126, 90% | 115, 94% | both |
+| Yaqui, Zinacantán Tzotzil | 88, 92% | 90, 87% | both |
+| Otomi, Q'eqchi' | 55, 98% | 63, 90% | both |
+| Wichí, Q'eqchi' | 47, 100% | 53, 91% | both |
+| Mapudungun, Zinacantán Tzotzil | 44, 98% | 50, 94% | both |
+| Mapudungun, Imbabura Quechua | 118, 75% | 109, 78% | neither |
+| Ceq Wong, Malagasy (Malay) | 5, 80% | 8, 25% | neither |
+
+The shuffled check passed in all eighteen runs (no word listed).
+
+- **Ten of twelve Spanish runs pass**, with lists of 44 to 126 words that are 87 to 100 percent Spanish loans, found with Spanish and every Romance language withheld.
+- **Mapudungun and Quechua fail for a reason that is not an error of matching.** Mapudungun borrowed from Quechua directly; 13 of its listed words carry Quechua or Aymara labels (*mɨski*, *ɲaɲa*, *antɨ*), and their counterparts on the Quechua side are native words with no label. The search found a real second contact. It cannot tell that contact from the withheld donor, as section 59 already said.
+- **Malay fails outright**: 5 and 8 words listed out of 355 and 84. The Malay words in Malagasy are a thousand years old and reshaped; in Ceq Wong they are recent. The harder set, reported apart, is the same: Archi and Swahili (Arabic) 1 and 4 words, White Hmong and Vietnamese (Chinese) none.
+
+**Where the lost-donor case now stands.** Four frozen tests (sections 59 to 61), four goals missed, the last by one run. What they agree on:
+
+1. For a recent, dense layer the search works with the donor gone: two unrelated borrowers are enough to list dozens of the donor's words at about nine in ten correct, and it does not invent matches.
+2. It lists every shared source together and cannot separate them.
+3. For old layers, where each borrower has reshaped the words for centuries, it lists almost nothing. That is the case of a truly lost language, and it is the same wall the Latin and Greek runs met in sections 42 to 54: the scorer needs words that are still close in sound, and it has no means of learning the regular sound changes that separate old loans.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

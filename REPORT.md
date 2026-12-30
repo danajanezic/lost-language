@@ -2069,7 +2069,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #74 | Sections 126 to 131 reproduce. Section 129 credited every listed row of a planted meaning, synonyms included (three runs over 40 of 40; on nine runs the other share moves from 25 to 38 of 378). Plain permutation tests only the first screen. The family statistic of section 131 reaches absurd values when all 20 shuffles give zero (deviation floored); the removal test holds the normalisation fixed | Section 142: all 60 runs recounted by exact generating row: other share 7.8% (184 of 2,371; limit 10%), 184 against 194 plain, planted meanings found 2,187 of 2,400, synonym rows 29. Goal still met by the stricter count. **Not done:** a larger null and an explicit zero-variance report for the family statistic; recomputing the normalisation after removal; a fixture with a partner switch for self-test S5 |
 
-| #77 | Sections 132 to 140 reproduce field for field. The ten-candidate rule improves specificity; evidence for a common historical donor stays limited. The 79 positives and 201 negatives of section 137 share languages (dependent observations). In section 140 two of three hits share one ranked language, and the gap to section 137 cannot be put down to age alone. Section 135 joins spellings without meanings, pools homonyms, covers 6 of 119 candidates, and its checked-in table was not made by its script. Sensitivity of the minimum list length (8, 10, 12, 13) changes the Indo-Iranian and old-source counts | Section 144: label count redone with concept agreement and written by its script (5 of 5 Germanic with modern sources set aside, 14 of 14 loans plain; one earlier match dropped); wording of sections 137 and 140 narrowed as asked. Sections 141 and 143 were run after the review and partly answer the call for a count by rule. **Not done:** a minimum effect relative to eligible vocabulary, frozen and tested on donor- and recipient-disjoint data with matched related-language controls; a blind audit of the unmatched candidates |
+| #77 | Sections 132 to 140 reproduce field for field. The ten-candidate rule improves specificity; evidence for a common historical donor stays limited. The 79 positives and 201 negatives of section 137 share languages (dependent observations). In section 140 two of three hits share one ranked language, and the gap to section 137 cannot be put down to age alone. Section 135 joins spellings without meanings, pools homonyms, covers 6 of 119 candidates, and its checked-in table was not made by its script. Sensitivity of the minimum list length (8, 10, 12, 13) changes the Indo-Iranian and old-source counts | Section 144: label count redone with concept agreement and written by its script (5 of 5 Germanic with modern sources set aside, 14 of 14 loans plain; one earlier match dropped); wording of sections 137 and 140 narrowed as asked. Sections 141 and 143 were run after the review and partly answer the call for a count by rule. Section 150: 19 language-disjoint pairs with related controls; the relative minimum reported beside the standing rule (goal missed on the related controls). **Not done:** a blind audit of the unmatched candidates |
 
 Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #78, is answered by pull request #79 (open).
 
@@ -3506,6 +3506,33 @@ The rule holds on one side only. Every borrowed layer has a ratio under 1, as in
 - **One case was mislabelled by me in part**: Gothic with Ancient Greek lists ten words of which two are Greek loans in the Gothic Bible (*paraskaiwe, sabbato*) beside inherited ones; with ten words the ratio means little.
 
 What can be said: **a ratio of 1.5 or more has so far always been inheritance (4 of 4), and a ratio under 1 is what a borrowed layer looks like but does not exclude inheritance.** That is a one-sided hint, not a test, and it is not put into the tool.
+
+## 150. The claim rule on language-disjoint pairs: 7 of 8 cases, 0 of 8 unrelated controls, but all 3 related controls claimed. Goal missed (`run_disjoint.py`, review issue #77)
+
+The reviewer of issue #77 asked for a test in which no language is used twice, with matched related-language controls and an effect measured against the eligible vocabulary. Nineteen pairs, no language twice, no known source given. Rules committed first (e655405).
+
+| Kind | Ranked, witness | Deviations | Candidates | Share of eligible words | Standing rule | Relative rule (1%) |
+|---|---|---|---|---|---|---|
+| case | Middle English, French | 68.0 | 435 | 21.9% | claimed | claimed |
+| case | Yiddish, Ancient Aramaic | 10.5 | 11 | 0.7% | claimed | no |
+| case | Rutul, Kumyk | 46.6 | 202 | 13.3% | claimed | claimed |
+| case | Nahuatl, Catalan | 5.5 | 12 | 0.9% | claimed | no |
+| case | Irish, Old English | 23.4 | 65 | 2.8% | claimed | claimed |
+| case | Western Armenian, Nogai | 5.2 | 7 | 0.4% | **no** | no |
+| case | Polish, Middle High German | 32.6 | 129 | 6.4% | claimed | claimed |
+| case | Serbo-Croatian, Italian | 35.1 | 111 | 5.2% | claimed | claimed |
+| unrelated | eight pairs | at most 4.2 | at most 1 | under 0.1% | none | none |
+| related | Czech, Portuguese | 18.2 | 60 | 3.3% | **claimed** | claimed |
+| related | Bulgarian, Old Irish | 10.6 | 21 | 1.3% | **claimed** | claimed |
+| related | Danish, Judeo-Tat | 10.8 | 31 | 2.0% | **claimed** | claimed |
+
+**Goal missed on Q3**: all three related controls are claimed (at most one allowed). Q1 met (7 of 8), Q2 met (0 of 8).
+
+The three "controls" were wrongly chosen, and the weakness had been declared: they do share a layer. Czech with Portuguese lists *oceán, laguna, delfín, bambus, kanoe, démon, škorpion, papír, škola, tabák, bronz, maniok*; Danish with Judeo-Tat lists *statue, lampe, krokodille, soldat, ocean, tobak, sukker, skole, nul, kartoffel*; Bulgarian with Old Irish lists *démon, škóla, ídol, pipér, oltár, kamíla*. These are the learned and trade words of Europe, borrowed on both sides from Greek, Latin and later carriers. A minority are inherited (*nóšt* with *nocht*, *bror* with *biror*, *désen* with *dess*). So the tool is right that the lists share vocabulary beyond chance, and the test does not show a false alarm of the kind it was built to catch; but neither does it show what was asked, that related languages WITHOUT a layer are left alone. For modern or learned word lists of Europe such pairs may not exist. Counted as missed.
+
+Two cases sit at the edge and are honest to call weak. Yiddish with Aramaic: 11 words, of which *talmed, xoxem, ganef, šed, dajen, xazerte* are the Hebrew-Aramaic component and *krokodil, delfin, poet* are Greek words on both sides. Nahuatl with Catalan: 12 words, of which *anima, hora, burro, kantaro-, šapoh, pʷebloh* are Spanish loans and four are chance pairs of two-sound words (*mah* with *mà* three times, *ti-* with *tu*). The relative rule (one percent of eligible words) drops both, and with them leaves 5 of 8 cases; it does not drop any related control.
+
+What this run adds: on fresh languages the standing rule again claims the layers that are there and none between unrelated lists (now 0 of 260 unrelated control runs, dependent in part), and its edge is where section 144 put it. What it does not settle is the related-language question, and a relative minimum does not help with it.
 
 ## Sources
 

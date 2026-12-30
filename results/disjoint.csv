@@ -1,0 +1,20 @@
+kind,ranked,witness,with_counterpart,detected,z,strict_list,candidates,claimed,share_of_eligible,claimed_relative
+case,Middle English,French,1985,True,68.0,443,435,True,0.2191,True
+case,Yiddish,Ancient Aramaic,1633,True,10.5,2,11,True,0.0067,False
+case,Rutul,Kumyk,1523,True,46.6,199,202,True,0.1326,True
+case,Nahuatl (Sierra de Zacapoaxtla variety),Catalan,1410,True,5.5,1,12,True,0.0085,False
+case,Irish,Old English,2324,True,23.4,0,65,True,0.028,True
+case,Armenian (Western variety),Nogai,1816,True,5.2,0,7,False,0.0039,False
+case,Polish,Middle High German,2001,True,32.6,71,129,True,0.0645,True
+case,Serbo-Croatian,Italian,2119,True,35.1,96,111,True,0.0524,True
+unrelated,Páez,Tai Lü,1149,False,4.2,0,0,False,0.0,False
+unrelated,Cayapa,Khinalug,1571,False,0.5,0,0,False,0.0,False
+unrelated,Waorani,Marquesan,606,False,2.1,0,0,False,0.0,False
+unrelated,Aguaruna,Shan,1249,False,0.4,0,0,False,0.0,False
+unrelated,Yagua,Ingush,1752,False,2.7,0,1,False,0.0006,False
+unrelated,Kaingáng,Rotuman,1583,False,0.8,0,0,False,0.0,False
+unrelated,Ayoreo,Uncunwee,1267,False,0.6,0,1,False,0.0008,False
+unrelated,Pilagá,Sui,1122,False,1.3,0,0,False,0.0,False
+related,Czech,Portuguese,1801,True,18.2,29,60,True,0.0333,True
+related,Bulgarian,Old Irish,1556,True,10.6,0,21,True,0.0135,True
+related,Danish,Judeo-Tat,1539,True,10.8,8,31,True,0.0201,True

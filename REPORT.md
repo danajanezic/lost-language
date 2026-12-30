@@ -3701,7 +3701,7 @@ The three positives missed: Swahili and Manange against Sanskrit (their Indic wo
 
 The same holds for the claims in the band of 1 to 9 labelled words (Hawaiian, Takia and Kildin Saami with Spanish: English and Russian loans of Latin stock). So the tool did what its header says, "the two lists share a layer", every time; what failed is my rule for what counts as no layer, because Europe's learned words have travelled into the lists on both sides. Counted as missed all the same: the rule was fixed before the run.
 
-What this benchmark shows that the hand-picked tests could not: with pairs set by rule, a layer of 30 labelled words or more is claimed nine times in ten, 100 or more always (16 of 16), and five candidates in six are labelled loans. And it shows the limit of "negative": between lists that both carry international vocabulary, a shared layer of 10 to 30 words is the normal state, not a false alarm, and the tool cannot say that it came through a third language.
+What this benchmark shows that the hand-picked tests could not: with pairs set by rule, a layer of 30 labelled words or more is claimed nine times in ten, 100 or more always (17 of 17), and five candidates in six are labelled loans. And it shows the limit of "negative": between lists that both carry international vocabulary, a shared layer of 10 to 30 words is the normal state, not a false alarm, and the tool cannot say that it came through a third language.
 
 ## Sources
 

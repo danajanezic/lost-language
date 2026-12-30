@@ -4936,8 +4936,8 @@ A sign was taken from the saved tables of those sections: the share of a pair's 
 What this adds to the method, said with its limits:
 
 - For a claimed pair, the tool's output together with this count now gives a three-way reading: a layer explained by a given list (and which one fits best: sections 214, 215); a layer that **no given list explains**; or no claim. The second is the lost-language signal: two unrelated lists share a body of words under the same meanings, and none of the candidate languages offered holds them.
-- It is a statement about the lists given and no more. "Unexplained" turns into "explained" as soon as any list holding the words is added, whether the source, a sister of it (Bulgarian explains half to four fifths of a Russian layer, section 215), or another borrower of it (Azerbaijani nearly as much as Russian, section 214). So an unexplained layer says the source is absent from what was offered, and an explained one says only that some offered list holds the words.
-- The threshold was set on the with-source tables; the withheld side is the tested one. Three sources of layers were used (Spanish twice over two collections is not available; Spanish in one, Russian in two). Whether the gap stays as wide for old or reshaped layers is not known.
+- It is a statement about the lists given and no more. "Unexplained" turns into "explained" as soon as any list holding the words is added, whether the source, a sister of it (the best other Slavic list holds 53 to 87 per cent as many of a Russian layer's words as Russian does, section 215), or another borrower of it (Azerbaijani nearly as much as Russian, section 214). So an unexplained layer says the source is absent from what was offered, and an explained one says only that some offered list holds the words.
+- The threshold was set on the with-source tables; the withheld side is the tested one. Two sources were used: Spanish in one collection and Russian in two. Whether the gap stays as wide for old or reshaped layers is not known.
 
 `run_unexplained.py` and `run_name_source.py` together are the procedure; the tool's header points to them.
 

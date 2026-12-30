@@ -15,8 +15,10 @@ ANSWERS
    than 5 standard deviations over their mean. Tested in sections 68, 76 and 77: at this bar an alarm on 4.7 percent of 300 pairs with no shared layer by the labels (most of those alarms being real sharing under two labels); by number of words sharing a source word (section 82): over forty, always detected; 21 to 40, two times in three; 11 to 20, 38 percent; ten or fewer, rarely. With no KNOWN
    file this answers only "is there a shared layer at all".
  3 CANDIDATES (<out>_candidates.csv). The unexplained words ranked by fit, cut where shuffled words scoring as high average a tenth of the list.
-   NOT a tested result: in sections 63 to 69 such lists were between one-half and four-fifths right for old layers. Material for a specialist to sift.
-   With nothing shared the list is nearly empty (section 88: about one false word in ten cases).
+   Tested in sections 88 and 89: with nothing shared the list is nearly empty (about one false word in ten cases); on 79 pairs with a shared
+   layer it named 70 percent of the words the two languages share and 86 percent of the candidates were loans. That holds where both languages
+   kept the words roughly sound for sound (Spanish, Russian, Arabic layers); for layers rebuilt syllable by syllable (Chinese words in Vietnamese
+   and Japanese) it names one word in ten. Longer and a little less clean than list 1.
 What the tool cannot do (sections 59 to 69): name the source; list the words of an old, reshaped layer with any certainty; see a layer when a
 "known" source itself borrowed from the unknown one (section 75: give such a neighbour as B, never as KNOWN)."""
 import sys; _a=sys.argv[1:]; _o=_a[1]

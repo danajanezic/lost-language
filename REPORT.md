@@ -2352,6 +2352,32 @@ The last open point of issue #58. The candidate list of `find_layer.py` is cut w
 
 With this, all three points of issue #58 are answered (sections 86, 87, 88).
 
+## 89. The odds of the candidate list, measured: 70 percent of a shared layer named, 86 percent of candidates are loans. Goal met (`run_candidates2.py`)
+
+The tool's candidate list had been called untested. Section 88 showed it stays empty when nothing is shared. Here its content is measured where something is shared, on the 79 pairs of section 83 with shared words counted by source word. The list is made exactly as the tool makes it. Committed first (d037f0b).
+
+| Check | Needed | Candidate list | Strict list (section 83) | Self-seeded (section 85) |
+|---|---|---|---|---|
+| Q1 pooled recall | 65% | **70.1%** (2,237 of 3,193) | 59.0% | 69.2% |
+| Q2 listed words with a loan label | 80% | **86.1%** (2,773 of 3,221) | 90.4% | 87.4% |
+| pairs with 10 words or more (not a check here) | | 88.6% | 72% | 72% |
+
+**Goal met.**
+
+| Shared donor | Median recall | Candidates | With a loan label |
+|---|---|---|---|
+| Spanish (52 pairs) | 74% | 2,032 | 88% |
+| Russian (14) | 69% | 339 | 86% |
+| Arabic (10) | 68% | 733 | 81% |
+| Chinese (2) | 12% | 17 | 16 of 17 |
+
+- **The candidate list is the better list.** It names more of the shared layer than the strict list, it gives ten words or more in 89 percent of the pairs (the check the strict list missed in section 83 at 72 percent against 80), and it loses four points of cleanness. Its cut comes from shuffles of the data in hand, where the strict list's comes from a formula that section 87 showed to be far more cautious than it claims.
+- **The pair the strict list could not do, it does**: Swahili against Hausa, 18 of the 28 same-source Arabic words on a list of 47 (the strict list: 2). Kanuri against Tarifiyt Berber stays poor (2 of 15).
+- **Vietnamese and Japanese move for the first time**: 11 of 63 and 4 of 62, with 12 of 13 and 4 of 4 candidates being loans. Still a small part.
+- For the Arabic layer one candidate in five carries no loan label or another donor's; for Spanish and Russian about one in eight.
+
+**Consequence for the earlier sections.** Sections 63 and 69 judged lists made in this way to be "a third to a half right" or "two-thirds right" for old layers. Those figures counted a listed word as right only if it carried the withheld donor's label, on runs where English had not always been removed, and compared against counts of shared words that section 80 showed to be inflated. Measured as here, the candidate list is 81 to 88 percent loans and names about seven in ten of the words two languages really share. The tool's note is changed accordingly: the candidate list is now a tested output for layers that both languages kept roughly sound for sound, and remains weak for layers rebuilt syllable by syllable.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

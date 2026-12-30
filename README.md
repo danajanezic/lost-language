@@ -4,12 +4,12 @@ Can a language that left no records be detected from the words other languages b
 
 This project hides the origins of known loanwords and asks statistical methods to find them again from the sounds and meanings of words. No large language model is part of the methods.
 
-**Where it stands (sections 58 to 88 of the report; every figure from a test whose rules were committed before it ran, unless marked).**
+**Where it stands (sections 58 to 89 of the report; every figure from a test whose rules were committed before it ran, unless marked).**
 
 What it does:
 
 - **Finds borrowed words from two vocabularies alone.** Given two unrelated languages and nothing else, about 88% of the words it lists are loans by the reference database (80% for languages never used while the method was built), and pairs that share nothing give no list: with meanings shuffled, a list appeared in 9 of 2,000 searches (sections 65, 73, 87).
-- **Names about half to three-fifths of a shared layer**, when "shared" means both words go back to the same source word and the two borrowers kept the word roughly sound for sound. That holds for recent Spanish and Russian layers and for the centuries-old Arabic layer alike (section 83; one of its three checks, lists of ten words or more in 80% of pairs, was missed at 72%). Letting the list seed itself raises that to about 69% of the shared words at 87% clean, which missed its precision bar of 88% (section 85).
+- **Names about seven in ten words of a shared layer**, when "shared" means both words go back to the same source word and the two borrowers kept the word roughly sound for sound: 70% named and 86% of the listed words loans, with the list cut by shuffles of the data (section 89). That holds for recent Spanish and Russian layers and the centuries-old Arabic layer alike. A stricter cut gives 59% at 90% clean (section 83).
 - **Tells that an unexplained shared layer exists**, with the donor withheld and known sources removed: always above forty shared words, two times in three for 21 to 40, rarely below ten; alarms on under 5% of pairs with nothing shared (sections 68, 77, 82).
 - **Extends a handful of known pairs.** With a dozen or so true pairs as seeds it finds more of the remaining ones than without, in 6 of 6 runs (section 81).
 - **Ranks a known donor's words to the top** when the donor's own vocabulary is given unmarked (section 58), and confirms whether two specialist-made lists fit each other (sections 46, 56).

@@ -266,3 +266,22 @@ def annotation_fields_valid(record):
     if not isinstance(record, Mapping):
         return False
     return all(scalar_text_valid(record, name) for name in _ANNOTATION_FIELDS)
+
+
+_PARAMETER_TEXT_FIELDS = ("parameter_id", "parameter_name", "concepticon_id")
+
+
+def parameter_text_fields_valid(record):
+    """True if the three parameter text fields of `record` pass scalar_text_valid, each with its
+    own state: `parameter_id`, `parameter_name` and `concepticon_id`, with `parameter_id_state`,
+    `parameter_name_state` and `concepticon_id_state`.
+
+    The three are judged independently, so any mix of valid states passes (one present, another
+    blank, another join_failed). One failing pair makes the whole check False: a missing key, an
+    unknown or non-string state, a present value that is empty or only ordinary spaces, or a
+    value beside a missing state. A record that is not a mapping gives False. Other fields are
+    ignored, `parameter_join` included (parameter_join_consistent judges it); nothing is looked
+    up or joined, the values are opaque text, nothing is normalized and nothing is changed."""
+    if not isinstance(record, Mapping):
+        return False
+    return all(scalar_text_valid(record, name) for name in _PARAMETER_TEXT_FIELDS)

@@ -1,0 +1,16 @@
+kind,ranked,witness,with_counterpart,z,detected,strict_list,candidates,claimed,void
+case,Ancient Greek,Akkadian,1523,0.2,False,0,0,False,False
+case,Ancient Greek,Ancient Aramaic,2099,12.3,True,5,35,True,False
+case,Armenian (Eastern variety),Ancient Aramaic,1706,7.7,True,0,11,True,False
+case,Persian,Ancient Aramaic,1520,10.9,True,0,31,True,False
+case,Azerbaijani,Ancient Aramaic,1615,12.5,True,0,11,True,False
+case,Avar,Ancient Aramaic,1410,1.5,False,0,6,False,False
+case,Hausa,Ancient Aramaic,1558,9.8,True,0,10,True,False
+control,Hawaiian,Ancient Aramaic,2392,9.4,True,0,0,False,False
+control,Maori,Ancient Aramaic,2040,0.0,False,0,0,False,False
+control,Tlingit,Ancient Aramaic,1229,-0.3,False,0,1,False,False
+control,Seri,Ancient Aramaic,1183,8.2,True,0,2,False,False
+control,Guaraní,Ancient Aramaic,1762,-0.3,False,0,1,False,False
+control,Mapudungun,Ancient Aramaic,1272,0.9,False,0,0,False,False
+control,Central Thai,Ancient Aramaic,1601,-0.1,False,0,0,False,False
+control,Nenets,Ancient Aramaic,1205,-1.0,False,0,0,False,False

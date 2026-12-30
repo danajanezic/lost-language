@@ -4100,6 +4100,24 @@ Section 176 noted that section 140's Armenian pairs had been run with damaged Cy
 
 One pair changes, the one with the Azerbaijani list. Armenian with Azerbaijani is now detected and claimed on 18 words, and they are the intended ones: Persian words in both languages, neither of which is Persian (*darman* medicine, *žamanak* with *заман* time, *panir* cheese, *xəmor* dough, *šahen* hawk, *peri* fairy, *hašiv* with *һесаб* account, *ašakert* with *шаҝирд* pupil, *bampak* cotton, *kuyr* blind), beside two Russian words and two chance pairs. That makes two of the eight (with Hungarian and Albanian) that show an old absent source through a second borrower. Section 140's conclusion stands with that amendment: an old source on no list is found in some pairs and not reliably.
 
+## 179. Section 155 repeated with the lists read correctly: 5 of 7, controls 0 of 8. Goal met (`run_semitic.py`, declared repeat)
+
+Section 155 (an Aramaic list as a distant witness of Semitic words in unrelated languages) passed at its margin, 4 of 7, and one of its misses was Azerbaijani, whose list was then being misread. This is the rerun with the reading repairs, same script, rules and goal (at least 4 of 7, no control). Not blind. A first start failed on a wrong folder argument before any result and was restarted unchanged.
+
+| Ranked list | Section 155 | Repeat |
+|---|---|---|
+| Ancient Greek, Armenian, Persian, Hausa (against Aramaic) | claimed (35, 11, 31, 10 candidates) | the same |
+| Azerbaijani | 9.9 deviations, 1 candidate, no | **12.5, 11, claimed** |
+| Avar | 1.8, 9, no | 1.5, 6, no |
+| Ancient Greek against Akkadian | no | no |
+| 8 controls | none claimed | none claimed (at most 2 candidates) |
+
+**Goal met**: 5 of 7 (needed 4); controls 0 of 8.
+
+The pass no longer sits on its margin. Two cautions. The detector alone now fires on two of the eight controls (Hawaiian as before, and Seri, at 8.2 deviations with two candidates); the claim rule's second condition, ten candidates, is what keeps them out, as in section 136. And Avar, the other list written in Cyrillic, did not gain: its Arabic words are still listed (six) below the ten that a claim needs.
+
+With sections 176 and 178 this closes the reruns owed for the reading fault: every earlier run that used the Azerbaijani list has now been repeated (sections 140, 155, and the pairs of section 176), and in each the Azerbaijani pair moved from missed to claimed, with no control gained.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

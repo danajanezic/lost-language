@@ -16,6 +16,7 @@ from phono_attestation import parameter_join_consistent as pj  # noqa: E402
 from phono_attestation import source_file_valid as sf  # noqa: E402
 from phono_attestation import dataset_revision_valid as dr  # noqa: E402
 from phono_attestation import language_id_valid as lv  # noqa: E402
+from phono_attestation import form_text_fields_valid as ft  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -606,6 +607,66 @@ class LanguageIdValue(unittest.TestCase):
             record = {"record_id": "wold:r:" + v, "dataset": "wold", "revision": "r", "form_row_id": v}
             with self.subTest(v=repr(v)):
                 self.assertIs(lv(v), rv(record))
+
+
+def _forms(**changes):
+    record = {"form": "tamo", "form_state": "present", "value": "tamo", "value_state": "present",
+              "segments": "t a m o", "segments_state": "present",
+              "original_script": None, "original_script_state": "blank"}
+    for key, value in changes.items():
+        if value is KeyError:
+            record.pop(key)
+        else:
+            record[key] = value
+    return record
+
+
+class FormTextFieldsTogether(unittest.TestCase):
+    FIELDS = ("form", "value", "segments", "original_script")
+
+    def test_all_present(self):
+        self.assertIs(ft(_forms(original_script="\u0442\u0430\u043c\u043e", original_script_state="present")), True)
+
+    def test_mixed_valid_states(self):
+        self.assertIs(ft(_forms()), True)
+        self.assertIs(ft(_forms(segments=None, segments_state="column_absent")), True)
+        self.assertIs(ft(_forms(value=None, value_state="not_fetched", original_script=None,
+                                original_script_state="column_absent")), True)
+        self.assertIs(ft(_forms(form=None, form_state="blank", value=None, value_state="blank",
+                                segments=None, segments_state="blank")), True)
+        self.assertIs(ft(_forms(segments=None, segments_state="join_failed")), True)
+
+    def test_each_field_failing_alone(self):
+        for name in self.FIELDS:
+            bad = ({name: ""}, {name: "   "}, {name: None, name + "_state": "present"},
+                   {name: "x", name + "_state": "blank"}, {name: 5, name + "_state": "present"},
+                   {name + "_state": "unknown"}, {name + "_state": None}, {name + "_state": 1},
+                   {name: KeyError}, {name + "_state": KeyError},
+                   {name: ["x"], name + "_state": "present"})
+            for change in bad:
+                with self.subTest(name=name, change=repr(change)):
+                    self.assertIs(ft(_forms(**change)), False)
+
+    def test_unrelated_fields_are_ignored(self):
+        record = _forms(language_id="", source_rows="nonsense", parameter_join=None, extra=object(),
+                        form_row_number=-1)
+        self.assertIs(ft(record), True)
+
+    def test_not_a_mapping_or_empty(self):
+        for v in (None, [], "form", 3, (("form", "tamo"),), {}, {"form": "tamo"}):
+            with self.subTest(v=repr(v)):
+                self.assertIs(ft(v), False)
+
+    def test_nothing_is_changed(self):
+        for record in (_forms(), _forms(form="", segments=None)):
+            before = copy.deepcopy(record)
+            ft(record)
+            self.assertEqual(record, before)
+
+    def test_agrees_with_the_single_field_helper(self):
+        for change in ({}, {"value": ""}, {"segments_state": "blank"}, {"form": KeyError}):
+            record = _forms(**change)
+            self.assertIs(ft(record), all(sv(record, n) for n in self.FIELDS))
 
 
 if __name__ == "__main__":

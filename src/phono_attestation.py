@@ -229,3 +229,21 @@ def language_id_valid(value):
     looked up in any language table. Anything that is not a string (None, bytes, numbers,
     containers, a mapping) gives False without raising. No other field is looked at."""
     return isinstance(value, str) and value.strip(" ") != ""
+
+
+_FORM_TEXT_FIELDS = ("form", "value", "segments", "original_script")
+
+
+def form_text_fields_valid(record):
+    """True if all four form text fields of `record` pass scalar_text_valid, each with its own
+    state: `form`, `value`, `segments` and `original_script`, with `form_state`, `value_state`,
+    `segments_state` and `original_script_state`.
+
+    The four are judged independently, so any mix of valid states passes (one present, another
+    blank, another not_fetched). One failing pair makes the whole check False: a missing key, an
+    unknown or non-string state, a present value that is empty or only ordinary spaces, or a
+    value beside a missing state. A record that is not a mapping gives False. Other fields are
+    ignored, no dataset rule is applied, nothing is normalized and nothing is changed."""
+    if not isinstance(record, Mapping):
+        return False
+    return all(scalar_text_valid(record, name) for name in _FORM_TEXT_FIELDS)

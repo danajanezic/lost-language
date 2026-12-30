@@ -1767,6 +1767,31 @@ Section 63's lists held many unlabelled native words although shuffling meanings
 
 **The lost-donor case after six frozen tests (sections 59 to 64).** No goal was met. Counting runs of the single-witness search with the strict list rule by donor: Spanish 10 of 12, Russian 4 of 4 in this section (1 of 4 in section 59 with the coarser chance value), Malay 0 of 2, English through Hawaiian or Japanese 1 of 8. The method lists a withheld donor's words reliably when the borrowers kept them close to their source, down to a layer of 5 percent, and fails when either borrower rebuilds words heavily.
 
+## 65. What the lost-donor search reliably is: a finder of borrowed words. One goal missed, then one met on 841 runs (`run_reliable.py`, `run_loanfinder.py`)
+
+**First a miss.** `run_reliable.py` (rules committed first, 2383aea) asked whether the search is at least right when it speaks: over the 36 pairings left that share a donor, of the runs that list 10 words or more, are 80 percent of them 80 percent right, where "right" meant a donor the witness is also labelled with? **No: 7 of 14.** The other two checks passed (14 of 36 runs gave a list; no run listed more than 5 words with shuffled meanings). In 14 of the 22 remaining runs the list was empty; the search stayed silent on Hawaiian, Japanese, Oroqen and White Hmong pairings.
+
+**What the "wrong" words were.** Looking at them afterwards: Tarifiyt Berber *plastik* and *tiliβizyun*, labelled French, matched against Spanish loans in American languages; Archi *radio* and *bank*, labelled Russian, matched against Tarifiyt. Of the 299 words listed in those 14 runs, 286 carry a loan label of some kind. The lists were lists of borrowed words; what failed was naming one source for them. That count was made after the fact and proves nothing by itself.
+
+**The same claim as a frozen test.** `run_loanfinder.py` (committed first, 7fdaf27; no restart): the unchanged search on every ordered pairing of the database not yet scored, 841 runs, with no shared donor required. Indo-European languages and creoles are left out, the two languages are in different families, and the ranked language is not a donor of the witness. Most of these pairs share nothing, and there the right answer is an empty list.
+
+| Check | Needed | Result |
+|---|---|---|
+| W1 listed words, pooled, that carry a loan label | 90% | **92.5%** (2,317 of 2,504) |
+| W2 runs with 10 words or more whose list is 80% or more labelled loans | 80% | **94%** (77 of 82) |
+| W3 runs with 10 words or more | 20 | **82** |
+
+**Goal met.** For comparison, labelled loans are 24 percent of the ranked words on average. 556 of the 841 runs listed nothing. 22 of the 31 ranked languages gave a list of 10 or more against some witness.
+
+Two of the five lists that fell under 80 percent are Hup against Otomi and against Wichí. The "unlabelled" Hup words are *cerveca*, *kwadru*, *tedevicãw*, *podicija*, *ʔacuka*: plainly Portuguese (cerveja, quadro, televisão, polícia, açúcar), which the database had not labelled. There the search found borrowed words the reference list lacks, and the check counted them against it, as the rule fixed beforehand said it would.
+
+**What this is and is not.**
+
+- Given two unrelated languages and nothing else, the search lists words of the first that are borrowed, at better than nine in ten, and lists nothing where there is nothing shared. It needs no donor, no source lists and no labels.
+- It does not say where the words came from. Two languages on different continents share *radio* and *bank* without sharing a donor in any useful sense. Section 58's first step (setting aside what known sources explain) is what turns "borrowed" into "borrowed from something unknown".
+- The words it finds are those both languages kept close to the source: mostly recent layers. Sections 61 to 64 stand: old, reshaped layers yield only long uncertain candidate lists.
+- "Carries a loan label" is the database's judgement, and unlabelled words counted as errors.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

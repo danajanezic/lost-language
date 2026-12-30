@@ -3276,6 +3276,25 @@ The one claimed control shows the limit that Q3 was there to find. Lithuanian wi
 
 Where old layers stand: with the source or a close relative on the list, the tool has now claimed 12 of 18 old or middle-aged layers in two families' worth of settings (4 of 9 Uralic cases in section 134 under the rule, 8 of 9 here) and none of 244 unrelated controls (sections 134, 136, 137 and here). Not reached: layers whose source has no relative on any list (sections 93 to 109), layers worn down in sound (Albanian, the Iranian words of Permic), and layers too small for the list (Erzya with Baltic).
 
+## 139. The worn Iranian layer against four relatives at once: 1 of 5 claimed. Goal missed (`run_old_layers_ids5.py`)
+
+The Iranian words of the Volga and Permic languages and of Hungarian come from no single attested language. This run puts four relatives of the source (Sanskrit, Avestan, Persian, Ossetic) into one witness list. Known sources Russian, English, Spanish; rules committed first (a298e1e).
+
+| Ranked | Deviations | Candidates | Claimed |
+|---|---|---|---|
+| Udmurt | 8.2 | 11 | yes |
+| Komi | 2.7 | 1 | no |
+| Mari | 6.0 | 9 | no |
+| Hungarian | 5.2 | 0 | no |
+| Erzya Mordvin | 4.4 | 7 | no |
+| 8 controls | at most 6.9 | at most 2 | none |
+
+**Goal missed** on Q1 (1 of 5; needed 3). Q2 met (0 of 8).
+
+Three things the lists show. (1) The one claim is not the old layer. Udmurt's eleven are recent words of Persian or Arabic origin that came through Tatar (*kagaz* paper, *adʸami* person, *vakɩt* time, *dunʸnʸe* world) and two Russian words that Ossetic borrowed as well; only *gadʸ* and *kuaka* could be older, and *mon* with *mæn* ("I") is chance. So the old Indo-Iranian words of these languages are found in none of the five. (2) Setting Russian aside leaks when the witness itself borrowed from Russian: *krolik* is listed for Komi and Mari because Ossetic has it. (3) One control was badly chosen: Central Thai has a real Sanskrit layer, and the detector (6.9) and its two candidates (*hima*, *anujñā*) are right. It is not claimed, so Q2 stands, but it was no clean control.
+
+Merging relatives of the source into one list does not reach a worn layer. That closes the cheap routes to it: a single relative (sections 133, 134), reconstructed forms where a reconstruction exists (that one worked for Germanic, section 132), several relatives pooled (sections 93, 94, here).
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

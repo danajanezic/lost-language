@@ -1,0 +1,16 @@
+kind,ranked,witness,with_counterpart,detected,z,strict_list,candidates,claimed
+case,Udmurt,Indo-Iranian,1503,True,8.2,36,11,True
+case,Komi,Indo-Iranian,1743,False,2.7,20,1,False
+case,Mari,Indo-Iranian,1540,True,6.0,31,9,False
+case,Hungarian,Indo-Iranian,1698,True,5.2,5,0,False
+case,Erzya Mordvin,Indo-Iranian,1364,False,4.4,23,7,False
+control,Nenets,Indo-Iranian,1289,False,0.4,0,0,False
+control,Selkup,Indo-Iranian,1219,False,-0.4,0,0,False
+control,Basque,Indo-Iranian,1522,False,1.4,0,0,False
+control,Hawaiian,Indo-Iranian,2545,False,3.6,0,0,False
+control,Maori,Indo-Iranian,2141,False,3.2,0,0,False
+control,Seri,Indo-Iranian,1269,False,-0.7,0,1,False
+control,Tlingit,Indo-Iranian,1314,False,0.6,0,0,False
+control,Central Thai,Indo-Iranian,1750,True,6.9,0,2,False
+reported,Khanty,Indo-Iranian,1392,False,0.0,0,0,False
+reported,Mansi,Indo-Iranian,1455,False,2.5,0,0,False

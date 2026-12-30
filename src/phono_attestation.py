@@ -505,3 +505,20 @@ def dataset_original_script_state_compatible(record):
     if type(dataset) is not str or type(state) is not str:
         return False
     return state in _ORIGINAL_SCRIPT_STATES_BY_DATASET.get(dataset, ())
+
+
+def dataset_states_compatible(record):
+    """True if all three dataset compatibility checks pass on one `record` (ticket #87):
+
+    dataset_lookup_state_compatible            `dataset` against `source_rows_state`
+    dataset_annotation_states_compatible       `dataset` against the five annotation states
+    dataset_original_script_state_compatible   `dataset` against `original_script_state`
+
+    Each check is applied as it stands; none is relaxed, extended or replaced, and one failing
+    check gives False. So a record that is not a mapping, or that lacks a key any of the three
+    needs, gives False. Keys the three do not use are ignored. This is not a structural check:
+    values, entries, the revision and the other states are not looked at, no rule is added,
+    nothing is normalized or changed, no file is read, and no other check calls this one."""
+    return (dataset_lookup_state_compatible(record)
+            and dataset_annotation_states_compatible(record)
+            and dataset_original_script_state_compatible(record))

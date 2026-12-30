@@ -4407,6 +4407,26 @@ What the run shows beyond its verdict:
 - **The single-witness part alone would have met the goal:** 11 of 14 (79 per cent) with no control among 23 lists and 92 runs. It was not the declared rule, so this is a count after the fact; it is the rule to test next, alone.
 - **The two-witness count is not safe at ten.** Its control values run from 1 to 10 here (median 3). It finds two more cases than single claims do, and it costs two false flags. It stays a reading aid and is not joined to the claim.
 
+## 194. Single-witness claims alone, cases chosen by the lists, Russian and the Caucasus: 22 of 22, controls 0 of 22. Goal met (`run_visible_cases2.py`)
+
+Section 193's count for single-witness claims (11 of 14, no control) was after the fact. Here that rule is tested alone on another source and other lists. Pool: 22 Nakh-Daghestanian lists, one per language, none used before as a ranked list with these witnesses. Stage 1: each against Russian itself; a list is a case if the tool claims a layer. Stage 2: each case against Komi, Mari, Khanty and Erzya Mordvin one by one, no Russian or other Slavic list given; a layer is SAID if at least one witness gives a claim. Controls: every pool list against four lists of South America, same rule. Rules committed and pushed first, the push checked (d7e4765); no restart. 198 runs.
+
+| | Result |
+|---|---|
+| cases by stage 1 | 22 of 22 (18 to 53 candidates against Russian itself) |
+| cases SAID without the source | **22 of 22** (needed three quarters) |
+| witnesses claiming, per case | one to four of four; in 19 cases three or more |
+| control lists SAID | **0 of 22** (0 of 88 runs; at most 5 candidates) |
+| for the record: ten words confirmed by two witnesses | all 22 cases (26 to 54 words); no control (at most 4) |
+
+**Goal met.**
+
+What it is worth, stated as narrowly as the design requires. The 22 lists are one family in one region and share their Russian words, so this is one source and one region shown 22 times over, not 22 separate cases; it is strong evidence that the result is stable across lists and weak evidence that it carries to other sources. Mari also brings Turkic, Arabic and Persian words that the pool holds too, so some claims rest on more than Russian; every case, however, is also claimed with Komi, Khanty or Erzya Mordvin, where only Russian can be the common source.
+
+**The lost-language case with cases defined by the lists** (sections 193 and 194 together): 33 of 36 lists whose layer the tool can see with the source in hand were also found without it, through another borrower; no layer was claimed for any of 45 control lists in 180 runs. Two sources (Spanish, Russian), two regions, one count after the fact (section 193's 11 of 14) and one tested (22 of 22). Against that stand the earlier sets, where cases were defined by history and about six in ten were found; section 192 showed that most of their misses were lists with nothing visible in them.
+
+So the claim this report can now make is a conditional one, and it is the first general one for the lost-language case: **if a list holds a layer of borrowed words that the tool could see with the source in hand, and a list of another, unrelated borrower of the same source is available, the tool finds the layer without the source in most cases, and it does not claim one where there is none.** Still open: an old source (sections 140 and 178 stand at 4 of 8, not re-examined by this definition because no list of the old source exists to define the cases); a second tested region for the conditional claim; and everything listed before on related languages, direction and naming the source.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

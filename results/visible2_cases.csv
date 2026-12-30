@@ -1,0 +1,45 @@
+kind,ranked,single_claims,most_candidates,confirmed_by_two,said
+case,Andi,3,25,48,True
+case,Akhvakh (Northern dialect),3,22,42,True
+case,Bagvalal,3,24,36,True
+case,Botlikh,3,22,39,True
+case,Godoberi,3,23,36,True
+case,Karata,3,21,35,True
+case,Tindi,3,21,43,True
+case,Chamalal,3,21,50,True
+case,Hunzib,2,23,46,True
+case,Khwarshi (Khwarshi dialect),4,27,46,True
+case,Bezhta,3,25,54,True
+case,Tsez (Mokok dialect),3,21,47,True
+case,Archi (variety 1),3,31,51,True
+case,Budukh,3,19,39,True
+case,Rutul,3,33,44,True
+case,Khinalug,2,15,28,True
+case,Tsakhur,3,24,43,True
+case,Kryz,4,25,46,True
+case,Udi,3,24,40,True
+case,Ingush,3,11,26,True
+case,Tabasaran (Southern dialect),2,16,32,True
+case,Dargwa,1,25,37,True
+control,Andi,0,0,3,False
+control,Akhvakh (Northern dialect),0,0,2,False
+control,Bagvalal,0,3,3,False
+control,Botlikh,0,1,4,False
+control,Godoberi,0,2,1,False
+control,Karata,0,0,2,False
+control,Tindi,0,1,1,False
+control,Chamalal,0,2,2,False
+control,Hunzib,0,1,1,False
+control,Khwarshi (Khwarshi dialect),0,2,0,False
+control,Bezhta,0,0,3,False
+control,Tsez (Mokok dialect),0,2,3,False
+control,Archi (variety 1),0,1,1,False
+control,Budukh,0,1,3,False
+control,Rutul,0,1,0,False
+control,Khinalug,0,2,3,False
+control,Tsakhur,0,1,1,False
+control,Kryz,0,1,3,False
+control,Udi,0,5,4,False
+control,Ingush,0,1,1,False
+control,Tabasaran (Southern dialect),0,1,2,False
+control,Dargwa,0,0,2,False

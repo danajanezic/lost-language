@@ -30,6 +30,7 @@ COLUMNS of both files: row (the word's place in A.csv after unusable forms are d
 general table; counterpart_seeded and chance_value_seeded from the table learned with --more (empty without it); winning_pass (which of the two
 is the stronger); evidence = -log10 of the smaller chance value, empty for words a known source explains. The candidates are the words with
 evidence, sorted by evidence from high to low, equal values in row order, cut where shuffled words scoring as high are a tenth (review issue #70).
+A candidate list of one or two words is no finding: pairs with their meanings shuffled give such a list in about one run in six (section 128).
 What decides its reach (sections 92 to 114): a word is listed when its source, or the other borrower's copy of it, stands on the other list in sounds
 under the same meaning; then layers over a thousand years old are listed like recent ones (sections 97, 99, 104, 110, 111). Where the sources have
 dropped out of the other list (old Germanic words in Finnic against any Germanic list) it names one to three words in a hundred.

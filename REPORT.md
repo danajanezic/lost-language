@@ -2065,6 +2065,8 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #64 | Fresh reruns reproduce sections 77 to 111; section 91's 69.9% is 74.9% for Spanish-led pairs and 56.9% for the rest; the 86% label rate left out two pairs and does not show a common donor; section 111's 90.6% is a subset of the candidates and section 110 is not comparable | Section 117: every shared word filed under its own donor on all 79 pairs (Spanish 75%, Arabic 66%, Russian 63%, Chinese 12%; 66.5% of candidates tied to a true partner); section 111's heading and text corrected; README carries the by-donor figures | A donor dictionary for the Hungarian case assembled independently of the known loans: none at hand |
 
+| #70 | Sections 112 to 125 reproduce; with `--more` the tool exported the first chance value and partner while ranking by the stronger of two; internal shuffles do not refit the seeded table; several readings need narrowing (Chinese figures rest on one pair; control totals hide losses and additions; Malagasy denominators differ) | Section 128: both scores, both partners, the winning pass and the ranking statistic exported, with a self-test that they reproduce the list; end-to-end refits under permutation (16% of runs give a short list; the seeding never starts under permutation); the narrowed readings stated | A planted layer in shuffled data to test the seeded score under a null; leave-one-meaning-out for the family-level statistic; fresh positive pairs for the recurring pieces; a transition table for the Malagasy words |
+
 Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #65, is answered by pull request #66 (merged).
 
 ## 75. A known source that borrowed from the unknown one hides it: the reviewer's hypothesis holds (`run_hides.py`, issue #52)
@@ -3041,6 +3043,23 @@ A development look, no goal set. Soft seeding lifted the old Turkic layer of Hun
 Under the tool's rule the seeding never starts here: no Finnic language has ten listed words to learn from. Let loose without that rule it does find a few more Germanic loans (7 to 15, 6 to 19), but the lists fill with other words and the controls, which share nothing with Germanic, get lists of their own (3 to 31, 0 to 27). With no solid core, the table learns from chance resemblances and then finds more of them. The rule that seeding needs a list to start from is what keeps it honest, and the Finnic layer does not supply one.
 
 This is the difference from Hungarian once more: there the reconstructed sources gave fifty sure words to learn from, here the witness lists give three or four.
+
+## 128. Review issue #70: the seeded scores are now exported and audited; end-to-end refits under permutation give a list in 16 percent of runs. Goal missed by one run (`run_calib3.py`)
+
+The reviewer reproduced ten tables of sections 112 to 125 and found one implementation fault and one gap in calibration.
+
+**The fault.** With `--more`, `find_layer.py` ranked candidates by the stronger of two chance values but wrote out only the first one and its partner, so a listed word's file entry did not show why it was listed (285 of 362 listings in three directions had a lower seeded value than the one exported). No count changes, but single decisions could not be audited. Fixed: both files now carry `row`, both chance values, both partners, `winning_pass` and `evidence` (the ranking statistic), and the header states the rule. A fifth self-test checks, on a plain and a seeded run, that `evidence` is the stronger of the two exported values, that sorting by it with ties in row order gives exactly the emitted list, and that `winning_pass` names the stronger score. It passes: Kanuri with Swahili, 66 candidates with `--more`, 57 won by the seeded score, none with a changed partner.
+
+**The gap.** The internal shuffles re-score under the seeded table but do not learn it again. The whole procedure was therefore repeated from scratch on shuffled data: the first 20 of the 79 pairs, witness meanings shuffled with ten seeds each, `--more` on, rules committed first (3e6648f).
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 shuffled runs with any candidate | at most 15% | **16.0%** (32 of 200), missed |
+| Q2 mean candidates per shuffled run | at most 0.3 | 0.23 (highest 6), met |
+
+**Goal missed**, by one run in two hundred. Two readings. First, the lists that appear under permutation are short (0.23 words a run against 66 for the same pairs unshuffled), so the 10 percent cut holds in the sense it was built for; but a list of one or two candidates is no evidence, and the tool's notes now say so. Second, and more to the reviewer's point: **in none of the 200 shuffled runs did the seeding start**, since a shuffled pair never yields the ten listed words it needs. So refitting end to end under permutation never exercises the seeded score at all. What these runs calibrate is the plain candidate cut (16 percent here against 8 percent on other pairs in section 88); the better-of-two score is covered only by the internal shuffles, which use the table learned from the real data. Whether that table gives shuffled words an advantage could be tested only by planting a layer in shuffled data, which has not been done.
+
+Other points of the review, taken as read: the Chinese figures of section 117 rest on two directions of one pair (Japanese and Vietnamese), so they describe that pair, not the donor; a loan label or a same-source match is not an independent etymology; section 121's control total (23 against 26) hides seven losses and four additions; section 124's Malagasy figures have different denominators (46 spelled, 37 pronounced), so the two percentages are not a paired comparison.
 
 ## Sources
 

@@ -1,0 +1,17 @@
+kind,ranked,words,two_at_0.01,two_at_0.02,two_at_0.05,three_at_.05
+case,Tacana,1184,11,17,37,11
+case,Chipaya,1007,14,21,40,8
+case,Itonama,902,12,14,32,10
+case,Cayuvava,1136,8,10,42,7
+case,Páez,1190,20,32,62,12
+case,Ayoreo,1390,11,16,40,8
+case,Mansi,1458,13,24,82,20
+case,Erzya Mordvin,1369,48,57,106,40
+control,Tacana,1184,5,11,43,8
+control,Chipaya,1007,4,9,30,6
+control,Itonama,902,1,7,30,3
+control,Cayuvava,1136,1,11,41,7
+control,Páez,1190,7,20,46,12
+control,Ayoreo,1390,4,13,49,9
+control,Mansi,1458,4,10,33,6
+control,Erzya Mordvin,1369,6,11,26,3

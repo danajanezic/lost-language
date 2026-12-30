@@ -2498,6 +2498,39 @@ What follows for the method:
 - Its stated condition, "provided there is enough data", has a precise form for old layers: the witness must still hold the source word under the same meaning. For recent layers that is true of most words (sections 89, 91, 92: 70 percent named); for a layer two thousand years old it is true of about one word in five.
 - Searching the witness's words of other meanings would reach some of the rest (*maha* : "stomach"), but the price is large. A word compared with a hundred candidates instead of one or two must fit a hundred times better to stand out, and most of the missing sources (words for "taste", "protection", "loaf") are outside any narrow neighbourhood of the loan's meaning. A fuller donor-side dictionary with meanings attached, and a measured notion of nearby meanings, would be the data this needs.
 
+## 97. The data condition, checked by rule: where the source word is on the other list the tool finds 86 percent of the loans, old layers included; goal missed on four pairs (`run_condition.py`)
+
+Section 96 argued by eye that old loans are missed because the witness no longer has their source word under the same meaning. The loanword database records each loan's source word, so this can be checked by rule. For every language and donor with 80 or more loans whose donor has a word list in the Intercontinental Dictionary Series (31 pairs), the tool was run unchanged with the donor's list as witness, and each loan was sorted by condition C: some witness word of the same meaning fits the recorded source word (normalised score .7 or more). Rules committed first (ad87e76).
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 loans with C found | 70% | **85.8%** (2,772 of 3,231), met |
+| Q2 loans without C found | at most 20% | **16.3%** (288 of 1,767), met |
+| Q3 every pair with 30 or more such loans reaches 50% | all | 25 of 29; **missed** on Hausa–English 23%, Swahili–English 37%, Ket–Russian 43%, Malagasy–French 48% |
+
+**Goal missed** on Q3. Selected pairs (all 31 in `results/condition.csv`):
+
+| Ranked | Donor | Found, source on the list | Found, source not on the list |
+|---|---|---|---|
+| Dutch | French | 45 of 59 (76%) | 1 of 27 (4%) |
+| Dutch | Latin | 31 of 49 (63%) | 4 of 50 (8%) |
+| English | French | 94 of 112 (84%) | 7 of 56 (12%) |
+| English | Latin | 42 of 51 (82%) | 6 of 45 (13%) |
+| Hausa | English | 11 of 48 (23%) | 0 of 13 (0%) |
+| ImbaburaQuechua | Spanish | 226 of 256 (88%) | 5 of 63 (8%) |
+| Ket | Russian | 23 of 54 (43%) | 1 of 36 (3%) |
+| KildinSaami | Russian | 108 of 114 (95%) | 11 of 52 (21%) |
+| Malagasy | French | 22 of 46 (48%) | 0 of 18 (0%) |
+| SeliceRomani | Hungarian | 398 of 423 (94%) | 61 of 288 (21%) |
+| Swahili | English | 14 of 38 (37%) | 0 of 8 (0%) |
+
+What it shows.
+
+- The condition is what matters. With the source word on the other list, six loans in seven are named; without it, one in six. The split is fivefold and holds pair by pair.
+- **Age is not the obstacle where the condition holds.** Latin words in English (82 percent), French words in English (84), Latin words in Dutch (63) and French words in Dutch (76) are medieval or older layers and are found like recent ones. This is the first counted result of this project in which an old layer's words are listed, and it supports section 96: the Germanic layer of Finnic fails because its sources are gone from the witness lists, not because it is old.
+- The four pairs under the bar share a cause that is neither: three have English or French as witness in ordinary spelling, against borrowers that took the words by ear and reshaped them heavily (Hausa, Swahili, Malagasy); Ket–Russian was not examined. Sound-based witness lists would be the first thing to try.
+- Limits: the condition uses the same scorer as the tool, so a source word spelled unlike the witness's entry counts as absent; Romanian with Latin and French is a related pair, which the tool's instructions exclude, and its high figures should not be leaned on; Avar's loans without C are found often (Bezhta 54 percent), probably because the recorded source and the witness entry are the same word in two spellings.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

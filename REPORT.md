@@ -3404,6 +3404,26 @@ One match of section 135 falls away (*maha*: the two lists file it under differe
 
 **The ten-word minimum is not tuned to these results, and is fragile for small layers.** The reviewer's sensitivity table (minimum 8, 10, 12, 13) gives 2, 1, 0, 0 of the Indo-Iranian cases and 3, 3, 2, 1 of section 140's. The rule was fixed in section 136 before those runs and is kept; but claims resting on lists of 10 to 13 words (Udmurt 11, Hungarian with Albanian 11, Hungarian with Romanian 12) are at its edge and should be read as such.
 
+## 145. Screen the witnesses, then merge those that show something: 10 of 22. Goal missed (`run_screen_merge.py`)
+
+Section 143 found that a witness which does not carry the source hides what another shows. The remedy tried: run each available witness alone (up to eight), keep those reaching 3 deviations, merge the kept ones and run once more. Rules committed first (2f71057).
+
+| Check | Result | Needed |
+|---|---|---|
+| Q1 weak groups claimed | **10 of 22 = 45%** (any single pair claimed: 9 groups) | 60% |
+| Q2 negative groups claimed | **0 of 27** (12 groups kept a witness or two by chance; 6 candidates in all) | at most 1: met |
+| Q3 candidates with a loan label | **243 of 465 = 52%** | 80% |
+
+**Goal missed on Q1 and Q3.**
+
+Q2 is the result worth keeping: choosing witnesses by their own score and then testing on the same words did not manufacture a layer. In 12 of the 27 negative groups one or two of eight witnesses reached 3 deviations by chance; merged, none came near a claim (Kanuri with Sakha and Oroqen reached 5.7 deviations and listed nothing, the claim rule's case again).
+
+Q1: the screen gains two groups over section 143's blind merge (10 against 8) and one over simply running every witness alone and taking any claim (9). That is not a different method; it is the same reach.
+
+Q3 fails on one group. Indonesian lists 211 words at 54.8 deviations, 36 of them labelled loans. One kept witness is Ceq Wong, a language of the Malay Peninsula full of Malay words: the list is Indonesian's own vocabulary matching Malay loans in Ceq Wong. The shared layer is real and the tool is right to claim it, but the borrowing runs the other way, so the ranked words carry no loan label. Without that group the label rate is 207 of 254 = 81.5%; the declared weakness (a witness may stand in a donor relation to the ranked language) is what happened. **The tool says that two lists share a layer; it never says which way the words went.** That now stands in its header.
+
+For weak layers, then: neither merging three witnesses (section 143) nor screening eight and merging the better ones (here) lifts the claim rate much above what the single pairs give. With 5 to 19 shared words per witness the method claims a layer in a little under half of the cases, safely.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

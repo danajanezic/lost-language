@@ -33,6 +33,8 @@ evidence, sorted by evidence from high to low, equal values in row order, cut wh
 When the source is on no list, put SEVERAL unrelated borrowers into one witness file: that reaches an absent source far better than one
 borrower alone (7 of 8 against 3 of 8, sections 140, 141), PROVIDED they borrowed from the same source: a witness that did not only
 adds chance partners and can hide what another witness shows (section 143). When unsure, run each witness alone as well.
+A claim says that the two lists share a layer. It does NOT say which way the words went: the ranked language may be the lender
+(Indonesian against a list holding Ceq Wong, section 145).
 Between RELATED languages a claim means shared vocabulary beyond chance, inherited or borrowed: the tool cannot tell which (Lithuanian with
 Sanskrit is claimed, section 138).
 A layer is claimed only if answer 2 says DETECTED and the candidate list holds ten words or more (returned as 'claimed'): on 28 controls the

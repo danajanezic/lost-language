@@ -1,0 +1,19 @@
+kind,ranked,witness,with_counterpart,detected,z,strict_list,candidates,claimed
+case,Hungarian,Romanian,1201,True,6.0,35,12,True
+case,Hungarian,Albanian (Tosk variety),1642,True,5.6,27,11,True
+case,Armenian (Eastern variety),Avar,1848,False,4.0,3,3,False
+case,Armenian (Eastern variety),Lezgian,1857,False,2.5,10,7,False
+case,Armenian (Eastern variety),Azerbaijani,1826,False,4.5,11,15,False
+case,Basque,Welsh,1518,False,4.1,0,0,False
+case,Basque,Breton,1483,True,9.1,157,25,True
+case,Basque,Albanian (Tosk variety),1478,False,3.4,59,6,False
+control,Hawaiian,Hungarian,2541,False,3.8,0,0,False
+control,Maori,Armenian (Eastern variety),2145,False,2.2,0,0,False
+control,Tlingit,Basque,1252,False,-0.9,0,0,False
+control,Seri,Avar,1263,False,0.6,0,1,False
+control,Mapudungun,Welsh,1364,False,-1.6,0,0,False
+control,Tongan,Albanian (Tosk variety),1685,False,-0.7,1,2,False
+control,Central Thai,Lezgian,1749,False,1.6,0,1,False
+control,Guaraní,Hungarian,1906,False,0.2,0,0,False
+control,Nenets,Basque,1226,False,1.5,0,0,False
+control,Selkup,Armenian (Eastern variety),1218,False,1.1,1,0,False

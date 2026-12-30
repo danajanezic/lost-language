@@ -3295,6 +3295,30 @@ Three things the lists show. (1) The one claim is not the old layer. Udmurt's el
 
 Merging relatives of the source into one list does not reach a worn layer. That closes the cheap routes to it: a single relative (sections 133, 134), reconstructed forms where a reconstruction exists (that one worked for Germanic, section 132), several relatives pooled (sections 93, 94, here).
 
+## 140. An old source on no list, two unrelated borrowers compared: 3 of 8 claimed. Goal missed (`run_two_borrowers_old.py`)
+
+The lost-language case proper: the source and all its relatives are withheld, and two unrelated languages that both borrowed from it are compared with each other. Section 137 showed this works for recent sources (64 of 79). Here the common source is old. Known sources English and Spanish only; rules committed first (ca02813).
+
+| Ranked, witness (common source) | Deviations | Candidates | Claimed |
+|---|---|---|---|
+| Hungarian, Romanian (Slavic) | 6.0 | 12 | yes |
+| Hungarian, Albanian (Slavic) | 5.6 | 11 | yes |
+| Armenian, Avar (Persian) | 4.0 | 3 | no |
+| Armenian, Lezgian (Persian) | 2.5 | 7 | no |
+| Armenian, Azerbaijani (Persian) | 4.5 | 15 | no (not detected) |
+| Basque, Welsh (Latin) | 4.1 | 0 | no |
+| Basque, Breton (Latin) | 9.1 | 25 | yes |
+| Basque, Albanian (Latin) | 3.4 | 6 | no |
+| 10 controls | at most 3.8 | at most 2 | none |
+
+**Goal missed** on Q1 (3 of 8; needed 5). Q2 met (0 of 10).
+
+What the three claims are, read by eye. Hungarian with Albanian is the intended thing in part: *kovács, széna, barázda, lapát, rab* are Slavic in both, beside Turkish words in both (*csizma, dohány, teve*) and one chance pair. Hungarian with Romanian mixes Slavic words in both (*barázda, lapát, pap, gereblye*) with Hungarian words borrowed by Romanian (*hotar, tăgădui, făgădui*): direct contact, not a third source. Basque with Breton is neither: its 25 are French words in both (*papillon, serviette, allumette, casquette*), recent, and listed because French was not among the known sources. So one claim of eight shows an old absent source, and thinly.
+
+Where the candidates of the unclaimed pairs are right (Armenian with Azerbaijani: *žamanak, darman, taxtak, panir, bampak, mex, kuyr*; Basque with Albanian: *errota* with *rrotë*, *sekale* with *thekër*), the words are there but too few rise above chance: two borrowers each wear the word down their own way, and the comparison pays for both.
+
+**The lost-language case stands so: a recent absent source with a large layer in both borrowers is found (section 137); an old absent source is not found reliably, and what is found needs reading to tell a third source from direct contact or a recent common donor.** Safety held again: no control claimed.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

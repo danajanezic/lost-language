@@ -3542,6 +3542,30 @@ No test of the method; a fault in the tool and the family scripts found by the r
 
 Still open from that review: a larger null for the family statistic, recomputing the normalisation after a meaning is removed, and a self-test fixture in which the seeded score wins with a different partner (six further pairs were searched for one; none has it).
 
+## 152. The ancient Near East with the present tool: Sumerian with Akkadian claimed, Elamite and Hittite not. Goal missed (`run_near_east.py`)
+
+The project began with Akkadian and Sumerian and left them when its first method was replaced. The present tool, the claim rule and `--more` had never been run there. Lists: Sumerian from ePSD2 (1,643 word-meaning rows), Akkadian from three Oracc glossaries (1,038 rows), Elamite, Hittite and Ancient Aramaic from the series. No known source; every run with `--more`. Rules committed first (e4d88dd).
+
+| Run | Words compared | Deviations | Candidates | Claimed |
+|---|---|---|---|---|
+| A Sumerian, Akkadian | 1,360 | 11.6 | 48 | **yes** |
+| A Elamite, Akkadian | 529 | 3.1 | 4 | no |
+| A Hittite, Akkadian | 705 | 0.0 | 0 | no |
+| reported: Ancient Aramaic, Akkadian (related) | 958 | 57.9 | 200 | yes |
+| B reported: Sumerian against Elamite, Hittite, Aramaic in one list (Akkadian withheld) | 1,603 | 7.5 | 7 | no |
+| B reported: Elamite, and Hittite, likewise | 764; 1,076 | 3.0; 1.7 | 0; 0 | no |
+| 12 controls (six far languages against Akkadian; six against the lists of B) | | at most 3.4 | at most 2 | none |
+
+**Goal missed** on Q1 (1 of 3 claimed; needed 2). Q2 met (0 of 12).
+
+**Sumerian with Akkadian is the clearest ancient result of the project.** The 48 candidates, read by eye, are nearly all the textbook loans between the two, in both directions (the tool does not tell which, section 146): *damgar* with *tamkāru* (merchant), *banšur* with *paššuru* (table), *bahar* with *pahāru* (potter), *guza* with *kussû* (chair), *abula* with *abullu* (gate), *mar* with *marru* (shovel), *egar* with *igāru* (wall), *niŋkas* with *nikkassu* (account), *saŋa* with *šangû* (priest), *muhaldim* with *nuhatimmu* (cook), *kimah* with *kimahhu* (grave), *hursaŋ* with *huršānu* (mountain), *sudin* with *šuttinnu* (bat), *kalab* with *kalbu* (dog), *garnum* with *qarnu* (horn), *limum* with *līmu* (thousand). Four thousand years old, from dictionaries with no loan labels, with no tuning to this pair. A few look like chance (*mun* with *nūnu*).
+
+Elamite and Hittite are not reached. Their lists are small (529 and 705 words with a counterpart), the Akkadian list covers only meanings whose dictionary guide word happens to equal a meaning name of the series, and Elamite's four candidates include real ones (*a-na-ku* with *annaku*, tin). Too little overlap to say more; this is "not enough data", not evidence of absence.
+
+With Akkadian withheld (B), Sumerian against the three others is detected (7.5 deviations) and lists seven words, six of them Mesopotamian culture words that reached Aramaic through Akkadian (*nagar* with *naggārā* carpenter, *banšur* with *paššūrā* table, *bahar* with *paḥḥārā* potter, *darlugal* with *tarnāglā* rooster). Under ten, so no claim; the right words, too few, the pattern of section 140.
+
+Ancient Aramaic with Akkadian is claimed on 200 words, mostly common Semitic inheritance (*kalbā* with *kalbu*, *leššānā* with *lišānu*, *dmā* with *dāmu*) with the Akkadian loans among them (*paššūrā, paḥḥārā, tarnāgūltā*): the related-language case again.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

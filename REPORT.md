@@ -2531,6 +2531,29 @@ What it shows.
 - The four pairs under the bar share a cause that is neither: three have English or French as witness in ordinary spelling, against borrowers that took the words by ear and reshaped them heavily (Hausa, Swahili, Malagasy); Ket–Russian was not examined. Sound-based witness lists would be the first thing to try.
 - Limits: the condition uses the same scorer as the tool, so a source word spelled unlike the witness's entry counts as absent; Romanian with Latin and French is a related pair, which the tool's instructions exclude, and its high figures should not be leaned on; Avar's loans without C are found often (Bezhta 54 percent), probably because the recorded source and the witness entry are the same word in two spellings.
 
+## 98. English as witness by pronunciation instead of spelling: more loans found, but the check itself was flawed. Goal missed (`run_condition2.py`)
+
+Section 97's failing pairs mostly had English or French in ordinary spelling as witness. The five English pairs were rerun with each English word replaced by its pronunciation (CMU Pronouncing Dictionary). Rules committed first (b1a6aa2).
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 loans with the source on the list found | 70% | 70.5% (122 of 173), met |
+| Q2 loans without it found | at most 20% | **43.4%** (98 of 226), missed |
+| Q3 each pair with 30 or more such loans at 50% | all | 2 of 2 (the other three pairs fell under 30) |
+
+**Goal missed**, and by a fault of the design, not of the tool: the database gives source words in English spelling, the witness was now in sounds, so the rule that decides whether the source is on the list misfiled many loans as "source absent" (173 with the condition against 294 before). The split by condition is not readable in this run. What can be read is the plain count of the donor's loans found, with or without the condition:
+
+| Ranked | Loans from English found, witness spelled | Witness pronounced |
+|---|---|---|
+| Hausa | 11 of 61 (18%) | 27 of 61 (44%) |
+| Swahili | 14 of 46 (30%) | 28 of 46 (61%) |
+| Hawaiian | 54 of 132 (41%) | 67 of 132 (51%) |
+| Japanese | 56 of 92 (61%) | 68 of 91 (75%) |
+| Seychelles Creole | 33 of 70 (47%) | 30 of 69 (43%) |
+| All five | 168 of 401 (42%) | 220 of 399 (55%) |
+
+So spelling was a real part of those failures (Hausa and Swahili more than double) but not all of it: even by sound, half of Hausa's and Hawaiian's English loans stay unlisted, which is reshaping by ear into a very different sound system. This table was not a pre-set check and should be read as description. Practical consequence, added to the tool's notes: give word lists in sounds, not in a spelling like English or French.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

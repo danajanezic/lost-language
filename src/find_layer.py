@@ -3,6 +3,8 @@
 A.csv is the language under study, B.csv another language that may have borrowed from the same sources, KNOWN*.csv the vocabularies of sources
 already known for A (optional). Each file has the columns form and meaning: form in broad phonetic spelling (IPA symbols are read as IPA), meaning any
 label that is written the same way in all files (a number or a short gloss). The two languages should not be related to each other.
+Give forms in sounds, not in a historical spelling such as English or French: with English spelled, 42 percent of its loans in five languages were
+listed, with English pronounced 55 percent (section 98).
 ANSWERS
  1 BORROWED WORDS (<out>_borrowed.csv). Words of A that fit B's word for the same meaning far better than B's other words; list cut by the
    Benjamini-Hochberg rule at 10 percent. Tested in REPORT.md section 65: on 841 language pairs 92.5 percent of listed words were known loans, and

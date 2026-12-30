@@ -3363,6 +3363,23 @@ The reviewer of issue #74 found a counting fault in section 129. The planted wit
 
 **Goal met by the stricter count**, with less room: 7.8% against a limit of 10%. Section 129's 2,216 of 2,400 "recovered" should read 2,187 of 2,400 planted meanings found (91.1%). The seeded table lists 13 more synonym rows than the plain one and 23 fewer rows of other meanings; a synonym of a planted word is a word of the same meaning that resembles the planted one, so some of these are the ranked language's own variants of the same word, but they are not what was planted and are counted against the method here.
 
+## 143. Several borrowers in one list, by rule on labelled weak pairs: 8 of 22 groups claimed. Goal missed (`run_merged_wold.py`)
+
+Section 141's lists were read by eye. This run puts the same recipe to a count on the labelled loanword database, and on its hard band: a ranked language with three witnesses that each share only 5 to 19 same-source loanwords with it. English is the known source; rules committed first (b23d40a).
+
+| Check | Result | Needed |
+|---|---|---|
+| Q1 weak groups claimed with the three witnesses in one list | **8 of 22 = 36%** | 60% |
+| Q2 against groups in which any of the three single pairs is claimed | 6 of 22 (single pairs claimed: 8 of 66 = 12%) | merged at least as many: met |
+| Q3 merged candidates with a loan label | 164 of 198 = 82.8% | 80%: met |
+| Q4 negative groups claimed (three witnesses sharing nothing, in one list) | 0 of 27 (11 candidates in all) | at most 1: met |
+
+**Goal missed on Q1.** Three of four checks hold: the merged list is safe (no claim in 27 negative groups), its candidates are loans by label at the usual rate, and it claims more than the single pairs do (36% of groups against 12% of single pairs, and 8 groups against 6 with any single claim). But it does not turn weak pairs into a claim most of the time.
+
+The table shows why. Merging gains where the three witnesses share the SAME source with the ranked language: Tarifiyt Berber against Archi, Kanuri and Ceq Wong goes from lists of 18, 8 and 3 to 28 at 11.9 deviations (Arabic in all); Swahili, Hausa, Bezhta likewise. It loses where they do not: Qeqchi with Kalina alone lists 9 words at 6.6 deviations, and with Sakha and Iraqw added, which share nothing with Qeqchi, it lists none at 3.2. Every added witness that does not carry the source adds chance partners and raises the bar for the one that does. In section 141 all three witnesses were chosen as borrowers of one source, which is why it did better; that choice is knowledge a user of a truly lost language may not have.
+
+So the recipe needs its condition stated: **several borrowers in one list help when they borrowed from the same absent source, and hurt when some of them did not.** The tool's note is corrected accordingly.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

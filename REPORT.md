@@ -1182,6 +1182,17 @@ It is still a weak instrument:
 
 The leftover is no richer in words without an Indo-European source than the inherited class is (2 of 25 against 2 of 34, p = .57). And 23 of its 77 words, three in ten, have an accepted Indo-European source, so they are in the leftover by mistake. Of the two words without one, *careo* and *saxum*, neither is paired with a convincing Greek word. This check was thought of after the run and is small, but it cuts against the reading above: by de Vaan's marks the leftover looks no different from the rest. The signal in E3 rests on Wiktionary's Greek tags alone.
 
+**Added: the same run with the inherited words split first (`run_blind3b.py`, issue #45).** A reviewer pointed out that the run above picked its inherited pairs before setting some aside, so the pairs used to draw the "inherited" line had helped choose the pattern. Here the Latin words with an Indo-European source are split first; the pattern is learned from four fifths and the line is set on the held-out fifth. The script was committed (7cdd844) before it ran, with this stated: the reading above stands if E2 and E3 are met again.
+
+| Check | Section 44 as first run | With the split done first |
+|---|---|---|
+| Leftover | 77 words | 106 words |
+| E1 (odds ratio at least 5, p below .01) | 4.6, p = .016: not met | 3.2, p = .045: not met |
+| E2 | met | met |
+| E3 (p below .01) | odds ratio 2.3, p = .006: met | odds ratio 1.8, p = .041: **not met** |
+
+**E3 no longer passes, so by the rule set beforehand the reading above does not stand.** The stricter line calls fewer pairs inherited, more inherited words spill into the leftover (the numerals *triginta*, *sexaginta*, *octoginta* among them), and both signals shrink to about p = .04. What is left is a tendency in the expected direction, not a result. Section 44's sentence "this is the first blind run with a real signal" was too strong.
+
 ## 45. Fourth blind test: ranking instead of sorting (`run_blind4.py`)
 
 The boxes of sections 42 to 44 leaked, so this design has no boxes for the words it tests. Each simple Latin word gets one number: how unlikely it is that its best Greek word of the same meaning is that close by chance. Two kinds of words are taken out first as known: those with an Indo-European source in de Vaan (844) and those whose best pair fits the Greek loan pattern (67). 2,607 words remain and are ranked. The script was committed and pushed (625b942) before it ran.

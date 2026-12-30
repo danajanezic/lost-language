@@ -1,0 +1,39 @@
+kind,ranked,witness,detected,z,borrowed,candidates
+positive control,Tamil,Sanskrit,True,18.67,0,30
+positive control,Telugu,Sanskrit,True,43.63,81,96
+positive control,Kannada,Sanskrit,True,60.68,101,135
+positive control,Kharia,Sanskrit,True,35.58,0,111
+positive control,Santali,Sanskrit,True,17.93,0,30
+negative control,Tamil,Mapudungun,False,0.91,0,1
+negative control,Telugu,Mapudungun,True,4.08,0,0
+negative control,Kannada,Mapudungun,False,1.69,0,1
+negative control,Kurux,Mapudungun,True,7.27,0,4
+negative control,Brahui,Mapudungun,False,2.02,0,0
+negative control,Kharia,Mapudungun,False,2.5,0,0
+negative control,Santali,Mapudungun,False,-0.56,0,0
+negative control,Mundari,Mapudungun,False,3.36,0,6
+negative control,Burushaski,Mapudungun,False,1.34,0,0
+negative control,Nihali,Mapudungun,False,0.36,0,0
+negative control,Sanskrit,Mapudungun,False,2.84,0,0
+question,Tamil,Akkadian,False,-0.14,0,0
+question,Telugu,Akkadian,False,3.88,0,5
+question,Kannada,Akkadian,False,1.31,0,1
+question,Kurux,Akkadian,False,2.53,0,0
+question,Brahui,Akkadian,False,1.61,0,0
+question,Kharia,Akkadian,False,3.33,0,4
+question,Santali,Akkadian,False,1.31,0,0
+question,Mundari,Akkadian,False,1.06,0,1
+question,Burushaski,Akkadian,False,2.78,0,0
+question,Nihali,Akkadian,False,3.78,0,0
+question,Sanskrit,Akkadian,False,3.19,0,1
+question,Tamil,Elamite,False,3.72,0,3
+question,Telugu,Elamite,True,8.72,0,7
+question,Kannada,Elamite,True,6.82,0,25
+question,Kurux,Elamite,True,13.42,0,0
+question,Brahui,Elamite,True,7.69,0,5
+question,Kharia,Elamite,True,6.04,0,10
+question,Santali,Elamite,False,3.55,0,2
+question,Mundari,Elamite,True,4.92,0,2
+question,Burushaski,Elamite,True,9.13,0,4
+question,Nihali,Elamite,True,6.2,0,0
+question,Sanskrit,Elamite,False,3.42,0,2

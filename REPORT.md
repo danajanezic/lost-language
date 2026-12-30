@@ -1923,6 +1923,28 @@ The file's header also says what the tool cannot do: name the source, list the w
 
 All three pass.
 
+## 71. The detector applied to South Asia and Mesopotamia: its controls fail on this material, so no answer may be read (`run_indus_detector.py`)
+
+The question the project began with, put once to the detector that passed in section 68: do South Asian languages share with Akkadian or Elamite a layer of words that Indo-Aryan, Iranian and Arabic do not explain? Eleven ranked languages (five Dravidian, three Munda, Burushaski, Nihali, Sanskrit), known sources removed first, detection as in section 68. Rules and controls committed before running (5ff21a2, renamed in f9a3888; an unused import that stopped the script before it computed anything was removed in 777e3e8).
+
+**Controls, fixed beforehand to decide whether the answers may be read:**
+
+| Control | Needed | Result |
+|---|---|---|
+| Positive: Tamil, Telugu, Kannada, Kharia, Santali against Sanskrit, nothing removed (they are full of Indo-Aryan words) | 4 of 5 detected | 5 of 5 (18 to 61 standard deviations) |
+| Negative: each of the 11 languages against Mapudungun of Chile, known sources removed | at most 1 of 11 detected | **2 of 11** (Kurux 7.3, Telugu 4.1) |
+
+**The negative control fails.** By the rule set beforehand the question runs may not be read as answers.
+
+For the record, what they printed: against Akkadian, 0 of 11 detected; against Elamite, 8 of 11 "detected". The Elamite pairs behind those detections show what is going wrong: *amma* "mother" against Burushaski *mama*, Brahui *ammā*, Kannada *əma*; Elamite *ni* and *nu* (pronouns) against Brahui *nī*, Kannada *n̪in̪u*; *pat* "foot" against Brahui *pād*, which is the Iranian word. These are nursery words, pronouns of two or three sounds, and one known loan that slipped past the known-source lists. They are not a layer.
+
+**Why the detector, sound on the loanword database, is not sound here.** That database gives one or two carefully chosen words per meaning in a uniform transcription. This material has many dialect variants per meaning (so one chance resemblance is counted several times), a witness of under 800 very short words, and meanings assigned by matching glosses. The shuffle keeps none of the first effect: variants of one word stay together under the real meanings and are scattered by the shuffle.
+
+**What can and cannot be said.**
+- Nothing new about the Indus question. Earlier sections found no shared layer between South Asia and Mesopotamia with other statistics; this run neither supports nor overturns that.
+- A detector that errs towards false alarms found nothing against Akkadian in eleven tries. That is weak agreement with the earlier negative result, not a test of it.
+- Before the detector is used on material like this it needs one word per meaning per language (or a shuffle that moves variants together) and a rule for nursery words and pronouns, and then its negative control must pass on this kind of data. That is the next step.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

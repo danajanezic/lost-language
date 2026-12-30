@@ -3319,6 +3319,33 @@ Where the candidates of the unclaimed pairs are right (Armenian with Azerbaijani
 
 **The lost-language case stands so: a recent absent source with a large layer in both borrowers is found (section 137); an old absent source is not found reliably, and what is found needs reading to tell a third source from direct contact or a recent common donor.** Safety held again: no control claimed.
 
+## 141. An absent source and three borrowers in one witness list: 7 of 8 claimed, no control. Goal met (`run_merged_borrowers.py`)
+
+Section 140 compared two borrowers one to one and reached an old absent source in 3 of 8 cases. A development look on those same pairs (`dev_merged_borrowers.py`) showed that putting three borrowers into ONE witness list helps: Armenian went from 4.0, 2.5 and 4.5 deviations to 9.0 and a claim, Hungarian from 6.0 to 12.6 (Basque did not move). This run tests that on eight configurations never run, each with a far language against the same witness list as control. The source and its whole family are withheld; known sources English and Spanish. Rules committed first (fe55efb).
+
+| Ranked | Witness list | Deviations | Candidates | Claimed | Control on the same list |
+|---|---|---|---|---|---|
+| Chechen | Armenian, Albanian, Udmurt | 7.5 | 29 | yes | Hawaiian: 0.5, 2 words |
+| Lak | Armenian, Albanian, Mari | 16.2 | 28 | yes | Maori: 1.2, none |
+| Mari | Armenian, Albanian, Avar | 9.9 | 26 | yes | Tongan: 3.8, none |
+| Albanian | Armenian, Lezgian, Mari | 14.1 | 32 | yes | Tlingit: 0.3, none |
+| Dargwa | Armenian, Romanian, Udmurt | 9.5 | 34 | yes | Seri: -0.9, none |
+| Komi | Hungarian, Romanian, Albanian | 11.9 | 39 | yes | Mapudungun: -1.1, none |
+| Romanian | Hungarian, Komi, Estonian | 14.2 | 34 | yes | Guarani: 0.5, none |
+| Welsh | Basque, Albanian, Hungarian | 5.6 | 0 | **no** | Central Thai: 0.7, none |
+
+**Goal met**: Q1 7 of 8 claimed (needed 5); Q2 0 of 8 controls.
+
+What the lists hold, read by eye (no labels exist for these lists; a reading, not a count). They do hold the absent sources, and more than one of them at a time:
+
+- **Albanian** (32): almost wholly the Ottoman layer, shared with Lezgian, Armenian and Mari, none of which is Turkish, Arabic or Persian: *adet, jetim, akrep, mejit, deve, pazar, pambuk, jastëk, shahin, xhenet, dynja, hendek, top, hasër, penxhere, hallë, shahit*. This is the cleanest case: a source on no list, recovered from three unrelated borrowers.
+- **Lak, Dargwa, Chechen**: the same Islamic-world words (*dushman, darman, taxta, adat, bazar, tuxum, dunya, adam, xalq, sihir, chirag*) mixed with recent Russian words shared with Udmurt and Mari (*yubka, nalog, ruchka, palto, rul, akula, nol*). Two absent sources of different age in one list.
+- **Mari**: mostly Russian words shared with Avar, some Islamic-world words (*tushman, namus, kagaz, sagat, pazar*).
+- **Romanian** and **Komi**: Slavic words on both sides, one side's old and the other's Russian (*nicovală* with *nakövalnya*, *sticlă* with *steklö*, *nădejde* with *nadeya*, *iad* with *ad*, *jertfă* with *žertva*, *popă* with *pop*, *coasă* with *kosa*), beside Hungarian words in Romanian (direct contact, declared) and a few chance pairs of short words (*ti* with *ti*, *mamă* with *mam*).
+- **Welsh** against Basque, Albanian and Hungarian is detected (5.6) and lists nothing: the Latin layer is not reached this way, as in section 140.
+
+**For the lost-language case this is the working recipe so far: not two borrowers compared, but one borrower ranked against a list holding several others.** It finds that an absent source exists and lists words of it. It does not say how many sources there are or which word belongs to which; in these lists a recent one (Russian) and an older one (the Islamic world's words) lie side by side and are told apart only by reading. The Latin cases fail both ways of asking.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

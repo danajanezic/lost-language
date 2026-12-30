@@ -1,0 +1,17 @@
+kind,ranked,witness,z,detected,candidates,claimed
+case,Chechen,Armenian (Eastern variety) + Albanian (Tosk variety) + Udmurt,7.5,True,29,True
+control,Hawaiian,Armenian (Eastern variety) + Albanian (Tosk variety) + Udmurt,0.5,False,2,False
+case,Lak,Armenian (Eastern variety) + Albanian (Tosk variety) + Mari,16.2,True,28,True
+control,Maori,Armenian (Eastern variety) + Albanian (Tosk variety) + Mari,1.2,False,0,False
+case,Mari,Armenian (Eastern variety) + Albanian (Tosk variety) + Avar,9.9,True,26,True
+control,Tongan,Armenian (Eastern variety) + Albanian (Tosk variety) + Avar,3.8,False,0,False
+case,Albanian (Tosk variety),Armenian (Eastern variety) + Lezgian + Mari,14.1,True,32,True
+control,Tlingit,Armenian (Eastern variety) + Lezgian + Mari,0.3,False,0,False
+case,Dargwa,Armenian (Eastern variety) + Romanian + Udmurt,9.5,True,34,True
+control,Seri,Armenian (Eastern variety) + Romanian + Udmurt,-0.9,False,0,False
+case,Komi,Hungarian + Romanian + Albanian (Tosk variety),11.9,True,39,True
+control,Mapudungun,Hungarian + Romanian + Albanian (Tosk variety),-1.1,False,0,False
+case,Romanian,Hungarian + Komi + Estonian,14.2,True,34,True
+control,Guaraní,Hungarian + Komi + Estonian,0.5,False,0,False
+case,Welsh,Basque + Albanian (Tosk variety) + Hungarian,5.6,True,0,False
+control,Central Thai,Basque + Albanian (Tosk variety) + Hungarian,0.7,False,0,False

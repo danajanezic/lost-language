@@ -30,6 +30,8 @@ COLUMNS of both files: row (the word's place in A.csv after unusable forms are d
 general table; counterpart_seeded and chance_value_seeded from the table learned with --more (empty without it); winning_pass (which of the two
 is the stronger); evidence = -log10 of the smaller chance value, empty for words a known source explains. The candidates are the words with
 evidence, sorted by evidence from high to low, equal values in row order, cut where shuffled words scoring as high are a tenth (review issue #70).
+When the source is on no list, put SEVERAL unrelated borrowers into one witness file: that reaches an absent source far better than one
+borrower alone (7 of 8 against 3 of 8, sections 140, 141).
 Between RELATED languages a claim means shared vocabulary beyond chance, inherited or borrowed: the tool cannot tell which (Lithuanian with
 Sanskrit is claimed, section 138).
 A layer is claimed only if answer 2 says DETECTED and the candidate list holds ten words or more (returned as 'claimed'): on 28 controls the

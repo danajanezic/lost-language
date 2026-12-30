@@ -5,7 +5,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
-from phono_variants import etymon_ids_for_record  # noqa: E402
+from phono_variants import etymon_ids_for_record, members_of_etymon  # noqa: E402
 
 _REV = "0000000000000000000000000000000000000000"
 R1 = "wold:" + _REV + ":Alphish-7-12-1"
@@ -168,6 +168,68 @@ class RecordState(unittest.TestCase):
     def test_the_collector_is_unchanged(self):
         self.assertEqual(etymon_ids_for_record(R6, EXAMPLE_LINKS), frozenset({K, M}))
         self.assertEqual(etymon_ids_for_record(R5, EXAMPLE_LINKS), frozenset())
+
+
+# E(r) for the six records of the worked example, as a mapping (the input of step 4).
+EXAMPLE_SETS = {
+    R1: frozenset({K}), R2: frozenset({K}), R3: frozenset({K}),
+    R4: frozenset({M}), R5: frozenset(), R6: frozenset({K, M}),
+}
+
+
+class MembersOfEtymon(unittest.TestCase):
+    def test_worked_example_groups(self):
+        self.assertEqual(members_of_etymon(K, EXAMPLE_SETS), frozenset({R1, R2, R3}))
+        self.assertEqual(members_of_etymon(M, EXAMPLE_SETS), frozenset({R4}))
+
+    def test_agrees_with_sets_built_from_the_example_links(self):
+        sets = {r: etymon_ids_for_record(r, EXAMPLE_LINKS) for r in (R1, R2, R3, R4, R5, R6)}
+        self.assertEqual(sets, EXAMPLE_SETS)
+        self.assertEqual(members_of_etymon(K, sets), frozenset({R1, R2, R3}))
+
+    def test_singleton_group_is_kept(self):
+        got = members_of_etymon(M, EXAMPLE_SETS)
+        self.assertEqual(got, frozenset({R4}))
+        self.assertEqual(len(got), 1)
+
+    def test_absent_etymon_gives_empty_frozenset(self):
+        got = members_of_etymon("ety:ZZZZ", EXAMPLE_SETS)
+        self.assertEqual(got, frozenset())
+        self.assertIsInstance(got, frozenset)
+        self.assertEqual(members_of_etymon(K, {}), frozenset())
+
+    def test_conflicting_record_containing_the_target_is_not_a_member(self):
+        self.assertNotIn(R6, members_of_etymon(K, EXAMPLE_SETS))
+        self.assertNotIn(R6, members_of_etymon(M, EXAMPLE_SETS))
+        only_conflicts = {R1: frozenset({K, M}), R2: frozenset({M, K, "ety:Q"})}
+        self.assertEqual(members_of_etymon(K, only_conflicts), frozenset())
+
+    def test_unassigned_records_are_not_members(self):
+        self.assertNotIn(R5, members_of_etymon(K, EXAMPLE_SETS))
+        self.assertEqual(members_of_etymon(K, {R5: frozenset()}), frozenset())
+
+    def test_labels_are_opaque(self):
+        sets = {"r 1": frozenset({"ety:k7q2"}), "R 1": frozenset({"ety:K7Q2"}),
+                "r2": frozenset({" ety:K7Q2"}), "r3": frozenset({"ety:K7Q2 "}),
+                "r4": frozenset({"ety:K7Q"}), "": frozenset({"ety:K7Q2"})}
+        self.assertEqual(members_of_etymon("ety:K7Q2", sets), frozenset({"R 1", ""}))
+        self.assertEqual(members_of_etymon("ety:k7q2", sets), frozenset({"r 1"}))
+        self.assertEqual(members_of_etymon("", {"a": frozenset({""}), "b": frozenset({"x"})}), frozenset({"a"}))
+
+    def test_order_independent(self):
+        items = list(EXAMPLE_SETS.items())
+        want = members_of_etymon(K, EXAMPLE_SETS)
+        for order in (items, items[::-1], items[3:] + items[:3]):
+            with self.subTest(first=order[0][0]):
+                self.assertEqual(members_of_etymon(K, dict(order)), want)
+
+    def test_returns_frozenset_and_leaves_input_unchanged(self):
+        sets = dict(EXAMPLE_SETS)
+        before = dict(sets)
+        got = members_of_etymon(K, sets)
+        self.assertIsInstance(got, frozenset)
+        self.assertEqual(sets, before)
+        self.assertEqual(list(sets), list(before))
 
 
 if __name__ == "__main__":

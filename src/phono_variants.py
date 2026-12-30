@@ -3,7 +3,8 @@
   etymon_ids_for_record   steps 1 and 2 of the rule for ONE record: the distinct etymon IDs
                           linked to that record (ticket #94)
   record_state            step 3 for ONE record: its state from that set (ticket #97)
-Forming groups and deciding what is confirmed are not done here."""
+  members_of_etymon       step 4 for ONE etymon: the records resolved to it alone (ticket #99)
+Forming all groups at once and deciding what is confirmed are not done here."""
 
 
 def etymon_ids_for_record(record_id, links):
@@ -38,3 +39,22 @@ def record_state(etymon_ids):
     if count == 1:
         return "resolved"
     return "conflicting"
+
+
+def members_of_etymon(etymon_id, etymon_ids_by_record):
+    """Step 4 of docs/phono/variant_groups.md for one etymon. `etymon_ids_by_record` maps each
+    distinct record ID to the frozenset of confirmed etymon IDs that `etymon_ids_for_record`
+    gives for it. Returns a frozenset of the record IDs whose state (`record_state`) is
+    "resolved" and whose single etymon ID equals `etymon_id` exactly.
+
+    Unassigned records (empty set) and conflicting records (two or more IDs) are never members,
+    also when a conflicting record's set contains `etymon_id`. A group of one record is
+    returned as it is; if no record matches, the result is the empty frozenset. IDs are opaque:
+    compared for equality only, never trimmed, case-folded, parsed or changed. The order of the
+    mapping does not matter. Inputs are assumed well formed and are not modified; raw links are
+    not consumed, groups of other etymons are not built, and no file is read."""
+    return frozenset(
+        record_id
+        for record_id, etymon_ids in etymon_ids_by_record.items()
+        if record_state(etymon_ids) == "resolved" and etymon_id in etymon_ids
+    )

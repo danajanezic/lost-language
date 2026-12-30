@@ -181,3 +181,17 @@ def parameter_join_consistent(record):
     if join == "matched":
         return all(s in _JOINED_STATES for s in states)
     return False
+
+
+_SOURCE_FILE = "cldf/forms.csv"
+
+
+def source_file_valid(value):
+    """True only if `value` is the string "cldf/forms.csv", the one source file an attestation
+    record may name.
+
+    Any other value gives False without raising: another path, the same path written differently
+    (leading "./", a backslash, other letter case, surrounding spaces, a trailing slash, an
+    absolute path), bytes, a path object, a subclass of str, None, or any other type. The value
+    is only compared; no file is opened, no path is resolved, and no other field is looked at."""
+    return type(value) is str and value == _SOURCE_FILE

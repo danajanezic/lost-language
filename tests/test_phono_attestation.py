@@ -13,6 +13,7 @@ from phono_attestation import record_number_valid  # noqa: E402
 from phono_attestation import source_row_entry_valid as ev  # noqa: E402
 from phono_attestation import source_rows_in_file_order as fo  # noqa: E402
 from phono_attestation import parameter_join_consistent as pj  # noqa: E402
+from phono_attestation import source_file_valid as sf  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -451,6 +452,46 @@ class ParameterJoinInputIsLeftAlone(unittest.TestCase):
             pj(r)
             self.assertEqual(r, before)
             self.assertEqual(list(r), list(before))
+
+
+class SourceFileValue(unittest.TestCase):
+    def test_the_literal_is_accepted(self):
+        self.assertIs(sf("cldf/forms.csv"), True)
+        self.assertIs(sf("cldf/" + "forms" + ".csv"), True)
+
+    def test_other_paths_are_rejected(self):
+        for v in ("", "forms.csv", "cldf/borrowings.csv", "cldf/forms.tsv", "cldf/forms", "cldf",
+                  "raw/forms.csv", "cldf/forms.csv.bak", "cldf/forms.csv/x", "cldf/sub/forms.csv"):
+            with self.subTest(v=v):
+                self.assertIs(sf(v), False)
+
+    def test_normalization_variants_are_rejected(self):
+        for v in ("./cldf/forms.csv", "/cldf/forms.csv", "cldf//forms.csv", "cldf\\forms.csv",
+                  "cldf/./forms.csv", "x/../cldf/forms.csv", "cldf/forms.csv/", "CLDF/forms.csv",
+                  "cldf/Forms.csv", "cldf/forms.CSV", " cldf/forms.csv", "cldf/forms.csv ",
+                  "cldf/forms.csv\n", "\tcldf/forms.csv", "cldf/forms.csv\x00",
+                  "cldf\u2215forms.csv", "\ufeffcldf/forms.csv", "file:cldf/forms.csv"):
+            with self.subTest(v=v):
+                self.assertIs(sf(v), False)
+
+    def test_nonstrings_are_rejected_without_raising(self):
+        import pathlib
+
+        class Text(str):
+            pass
+
+        class Odd:
+            def __eq__(self, other):
+                raise RuntimeError("must not be compared")
+
+            __hash__ = None
+
+        for v in (None, True, False, 0, 1, 1.5, b"cldf/forms.csv", bytearray(b"cldf/forms.csv"),
+                  pathlib.PurePosixPath("cldf/forms.csv"), ["cldf/forms.csv"], ("cldf/forms.csv",),
+                  {"source_file": "cldf/forms.csv"}, {"cldf/forms.csv"}, Text("cldf/forms.csv"),
+                  Odd(), object()):
+            with self.subTest(v=repr(type(v))):
+                self.assertIs(sf(v), False)
 
 
 if __name__ == "__main__":

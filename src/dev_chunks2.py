@@ -4,7 +4,9 @@ of the same meaning tends to hold the stretch of sounds S. Count how often each 
 opposite each syllable of the witness in words of the same meaning; a pair of words fits if the ranked word can be cut, in order, into one
 stretch per witness syllable so that each stretch-syllable pair recurs in OTHER word pairs more than its parts' frequencies predict.
 Score of a cut = mean over syllables of log((count without this pair + .5) / (expected + .5)), floored at 0; a word's score = its best
-same-meaning partner. Option 'stem' (fifth version): a recurrence counts only if it comes from a DIFFERENT word of the ranked language, one that shares with
+same-meaning partner. Option 'gateX' (sixth version): in the both-together list the pieces count only for words whose sound chance value is X or less, so that
+pieces need at least a faint resemblance behind them (pronoun sets and verb endings that merely line up have none).
+Option 'stem' (fifth version): a recurrence counts only if it comes from a DIFFERENT word of the ranked language, one that shares with
 the word in hand no longer run of sounds than the stretch itself (so 'son-in-law' and 'daughter-in-law' built on one stem do not support each other).
 Option 'field' (fourth version): the shuffles move meanings only within their semantic field (kinship, food, the body, ...), so that
 pieces which recur because a field's words are built alike (in-law terms, meals) recur in the shuffles too and stop counting as evidence.
@@ -19,7 +21,7 @@ from find_layer import *
 from paths import EXT
 import realdata as D
 import unicodedata as U, re, math
-A_,B_=_av[5],_av[6]; MODE=_av[7] if len(_av)>7 else 'mean'; KMIN=int(_av[8]) if len(_av)>8 else 1; EXCL='excl' in _av[9:]; FIELD='field' in _av[9:]; STEM='stem' in _av[9:]
+A_,B_=_av[5],_av[6]; MODE=_av[7] if len(_av)>7 else 'mean'; KMIN=int(_av[8]) if len(_av)>8 else 1; EXCL='excl' in _av[9:]; FIELD='field' in _av[9:]; STEM='stem' in _av[9:]; GATE=float([x[4:] for x in _av[9:] if x.startswith('gate')][0]) if any(x.startswith('gate') for x in _av[9:]) else 1.
 Wf=pd.read_csv(EXT+'wold/forms.csv',dtype=str); P=pd.read_csv(EXT+'wold/parameters.csv',dtype=str).set_index('ID'); Bw=pd.read_csv(EXT+'wold/borrowings.csv',dtype=str)
 pin=lambda w: re.sub(r'[^a-z]','',''.join(c for c in U.normalize('NFD',str(w).lower()) if not U.combining(c)))
 tone=re.compile(r'[⁰¹²³⁴⁵⁶⁷⁸⁹˥˦˧˨˩0-9]')
@@ -111,5 +113,7 @@ def cut(real,nulls,name):
         if (len(S)-np.searchsorted(S,real[od[k-1]],side='left'))/20<=.10*k: kb=k
     L=od[:kb]; print(name,'| candidates',kb,'| Chinese-labelled',int(isl[L].sum()),'| true pairs listed',len(true&set(L)),'of',len(true),flush=True); return L
 print(A_,'with',B_,'| words',len(RA),'| Chinese-labelled',int(isl.sum()),'| true pairs',len(true))
-L1=cut(lg(ps),[lg(x) for x in shs],'sound alone'); L2=cut(lg(pc(sc)),[lg(pc(x)) for x in shc],'recurring pieces alone'); L3=cut(lg(ps)+lg(pc(sc)),[lg(a)+lg(pc(b)) for a,b in zip(shs,shc)],'both together')
-print(' in both-together but not in sound alone:',' '.join(f"{vals.get(RA[n][0])}~{vals.get(RB[bj[n]][0]) if bj[n]>=0 else '?'}" for n in L3 if n not in set(L1))[:900]); print('DONE')
+L1=cut(lg(ps),[lg(x) for x in shs],'sound alone'); L2=cut(lg(pc(sc)),[lg(pc(x)) for x in shc],'recurring pieces alone'); gt=(lambda v,q: np.where(np.nan_to_num(q,nan=1.)<=GATE,v,np.nan)) if GATE<1 else (lambda v,q: v)
+L3=cut(lg(ps)+lg(pc(gt(sc,ps))),[lg(a)+lg(pc(gt(b,a))) for a,b in zip(shs,shc)],'both together')
+print(' in both-together but not in sound alone:',' '.join(f"{vals.get(RA[n][0])}~{vals.get(RB[bj[n]][0]) if bj[n]>=0 else '?'}" for n in L3 if n not in set(L1))[:900]); print(' pieces-alone list:',' '.join(f"{vals.get(RA[n][0])}~{vals.get(RB[bj[n]][0]) if bj[n]>=0 else '?'}" for n in L2[:40])[:1500])  # SHOWALL
+print('DONE')

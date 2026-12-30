@@ -2571,6 +2571,19 @@ The rule that sorts loans by whether their source word is on the witness list no
 
 Caveats: the candidate lists had been seen in section 98 (220 of 399 found), so only the sorting was blind; five pairs, one donor; Ket with Russian and Malagasy with French from section 97 remain under the bar and unexamined.
 
+## 100. Searching the donor side's whole word lists, whatever the meaning: it picks word shape, not loans (`dev_anymeaning.py`)
+
+A development look, no goal set, on the Germanic layer of Finnic. Sections 96 to 99 say the source word has to be on the other list; the same-meaning rule hides sources that changed meaning. So the rule was dropped: each word of eight Finnic languages was compared with every word of six Germanic lists, and its best fit was ranked against its best fit in each of 60 lexicons from South America and the Pacific.
+
+| | Result |
+|---|---|
+| Words, of which labelled Germanic loans | 2,838, 320 (11 percent) |
+| Ranking quality (.50 chance) | .527 |
+| Germanic loans in the top 20 / 50 / 100 | 1 / 4 / 12 (chance: 2 / 6 / 11) |
+| Any labelled loan in the top 100 | 37 (chance: 30) |
+
+Nothing. The top of the ranking is Estonian, Veps and Livonian words ending in consonant groups (*harv*, *lind*, *jalg*, *järv*): words shaped like Germanic words, which South American and Pacific words are not. Without the meaning to pin the comparison, the search measures how alike two languages' word shapes are, and that swamps the few real sources. So the same-meaning rule cannot simply be dropped; reaching sources that changed meaning would need meanings on the donor side and a measured notion of which meanings are near each other, with controls whose word shapes resemble the donor's.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

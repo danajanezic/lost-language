@@ -2454,6 +2454,20 @@ Not tests: no goal was set, and only the Germanic layer was looked at (the Balti
 
 Two things are worth keeping. First, old loans cannot be reached by adding witnesses or pooling relatives: the words no longer resemble their sources sound for sound, and thirty to forty of them in two hundred meanings are too few to learn the sound correspondences from. Second, the pooled ranking's top is not noise: 16 of its 20 best meanings carry some loan label (base rate 108 of 198), among them *sea*, *salt*, *sister*, which UraLex ascribes to Baltic or older Indo-European sources. A Germanic witness sees an Indo-European layer without being able to say which branch gave the word; whether that holds beyond this look would need a test on the untouched layers.
 
+## 94. Pooling by meaning over two families on untouched old layers: no excess of loan meanings. Goal missed (`run_uralex_family.py`)
+
+Section 93's look suggested that pooling over a family on each side shows an old Indo-European layer as an excess of loan meanings at the top of the ranking. Tested on the layers left untouched, rules committed first (2b5cba4).
+
+| Case | Meanings | Labelled Indo-European loan | In the top 20 | Expected by chance | p |
+|---|---|---|---|---|---|
+| T1 Finnic (8) with Lithuanian, Latvian | 264 | 126 | 12 | 9.5 | .18 |
+| T2 Volga and Permic (5) with Sanskrit, Avestan, Persian, Ossetic | 266 | 100 | 8 | 7.5 | .50 |
+| Controls (four: each group with Hawaiian and Maori, with Aymara and Thai) | | | 9, 11, 9, 7 | 9.4, 9.5, 7.5, 7.5 | .31 to .68 |
+
+**Goal missed**: neither case reaches p of .01, and neither differs from its controls. Section 93's pattern was a chance impression from one look and is withdrawn. The tops are instructive all the same: with Indo-Iranian witnesses the best-scoring meanings are *who, thou, we, I, where, how, when* and *name*, the short pronoun-like words whose resemblance between Uralic and Indo-European is an old and unsettled question in its own right, not loans the method can list.
+
+Together with sections 92 and 93 this closes the simple routes to old layers on this dataset: one witness, a better witness, several witnesses, setting inherited words aside, and pooling over families all fail for layers about two thousand years old or more.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

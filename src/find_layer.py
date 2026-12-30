@@ -73,7 +73,9 @@ SYM_FIX=True   # letters of the series' transcriptions that the shared cleaning 
 _SYM={'ɩ':'i','ι':'i','φ':'f','δ':'d','ϑ':'θ','þ':'θ','ß':'s','λ':'l','ƛ':'l','ᵐ':'m','ᵑ':'ŋ','ĳ':'ij'}
 def prep(w):
     """Before the shared cleaning: in a word written in Cyrillic, the palochka (typed as Ӏ, ӏ, the Cyrillic letter І or a Latin capital I)
-    marks the consonant before it and is no sound of its own; and seven letters of Azerbaijani Cyrillic get their sounds."""
+    marks the consonant before it and is no sound of its own; and seven letters of Azerbaijani Cyrillic get their sounds.
+    Caution (section 187): a list that writes a real vowel with a CAPITAL Cyrillic І (Ukrainian, Belarusian or Kazakh in capitals) would
+    lose it here; no list of the series does. Set CYR_FIX=False for such data."""
     w=str(w)
     if SYM_FIX: w=''.join(_SYM.get(c,_SYM.get(c.lower(),c)) for c in w)
     if not CYR_FIX or not _re.search('[\u0400-\u04ff]',w): return w

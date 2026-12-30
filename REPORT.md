@@ -2022,7 +2022,16 @@ The never-used group is lower. Hup accounts for most of the gap (6 of 25; withou
 - **Iraqw, 20 unlabelled words**, nearly all against Swahili. Some look like Swahili loans the database did not label (*puʕpuʕi* "motorcycle" against *pikipiki*, *dama* "calf" against *ndama*, *xoɾotɬ* "to snore" against *koroma*, *inkiħim* "wise" against *hekima*); others do not (*wah* "to drink" against *ɲwa*).
 - **Takia, 16 unlabelled words**: mostly short words matched by chance against various witnesses (*da* "with" against Hausa *da*, *asaw* "far" against Iraqw *saw*), with one or two possible loans (*mslani* "to curse" against Swahili *lani*).
 
-So the errors are of two kinds that the label count cannot tell apart: unlabelled loans, concentrated where a language has one dominant donor, and chance matches of very short words, which a minimum length of three sounds (used in section 72) would remove.
+So the errors are of two kinds that the label count cannot tell apart: unlabelled loans, concentrated where a language has one dominant donor, and chance matches of short words.
+
+**A minimum word length would help only a little** (second look at the same saved words, not a test). Share of unique listed words with a loan label, by length in sounds:
+
+| Sounds | 2 | 3 | 4 | 5 | 6 | 7 or more |
+|---|---|---|---|---|---|---|
+| Words | 15 | 98 | 270 | 349 | 310 | 366 |
+| Labelled | 27% | 71% | 86% | 92% | 92% | 88% |
+
+Two-sound words are right about one time in four, but there are only fifteen of them: dropping them moves the overall figure from 87.9 to 88.5 percent, and requiring four sounds to 89.8 while losing 113 words. An earlier sentence in this note said a three-sound minimum would remove the chance matches; the table shows it would not.
 
 ## 74. The open review issues: what has been taken up and what has not
 

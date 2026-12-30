@@ -1268,6 +1268,20 @@ The chains that fool even the stricter rule are not clean. Most have Seychelles 
 
 Only Spanish had true sets left for the second run, and English and French, which the sound table was learned from, are among the donors of the chains.
 
+**The earlier sets of three, re-read under "every pair".** The saved pair scores of the last confirmation run (sections 9 and 10) allow this without a new run.
+
+| Sets of three | Sets | "All three" (old rule) | "Every pair" |
+|---|---|---|---|
+| Russian contact, new sets | 20 | 20 | 20 |
+| Russian contact, old sets | 20 | 19 | 19 |
+| Arabic contact | 16 | 16 | 16 |
+| Spanish contact, old sets | 24 | 10 | 8 |
+| Spanish contact, new sets | 30 | 4 | 3 |
+| Far apart (controls) | 100 | 0 | 0 |
+| Two sharing languages plus an outsider (controls) | 40 | 0 | 0 |
+
+The known cases keep their results almost unchanged: four Spanish sets drop out, nothing else moves. So the three-language findings in the README stand under the stricter rule. What section 48 adds is a number that was missing: about one chain in ten would pass it too.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

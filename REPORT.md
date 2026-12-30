@@ -1451,6 +1451,30 @@ Retroflexion is kept in these loans far more often than chance. Vowel length is 
 
 **What this settles and what it does not.** Retroflexion carries real information in known loans, but a crude yes-or-no term added on top of the present scorer does not turn it into better detection. Aligning retroflex consonants with each other position by position (step 3) gains under one point. If the feature-based sound model planned under issue #3 is to pay off, it will have to be through more than this one feature. Length looks not worth the trouble for these loans. Every South Asian section in this report used the broad coding without these distinctions.
 
+## 53. Half-blind: a specialist's list on one side only (`run_half.py`)
+
+The runs with a specialist's list on both sides passed (sections 35, 46). The runs with none failed or nearly so (42 to 45). This is the case in between, and the one a real problem is most likely to offer: one language has been worked through by a specialist, the other has not.
+
+- **Greek:** only the 1,540 words marked as of substrate or unknown origin, as in section 35.
+- **Latin:** all 3,103 simple words not marked as Greek loans. Nothing is said about which of them are of unknown origin.
+- **Leftover:** Latin words that the model links to one of those Greek words at .5 or more, by a pair that does not fit the plain Greek loan pattern.
+
+The script was committed before it ran; an unused piece that could not work in this design was taken out before the first run (1f42655). Three checks, fixed beforehand, use marks that play no part in making the leftover.
+
+| Check | Result | Needed | Met |
+|---|---|---|---|
+| E1. Wigman's words with a Greek counterpart are over-represented in the leftover | 1 of 41, against 58 of 3,062 others; odds ratio 1.3, p = .55 | odds ratio 5, p below .01 | **no** |
+| E2. His words without one are not | 1 of 34, p = .48 | p above .05 | yes |
+| E4. Leftover words lack an Indo-European source in de Vaan more often than other tested words | 3 of 24 against 119 of 863; odds ratio 0.9, p = .66 | p below .01 | **no** |
+
+**It failed.** Of Wigman's 41 testable words, the model linked only four to any of the Greek words: *calx* and *lapis* (both then sorted as plain loans), *lilium* (in the leftover) and *merula* (with a wrong partner). In section 35, with the same Greek list, it linked 19.
+
+**Why the difference, and what it says about sections 35 and 46.** The model sets how readily it accepts a link from the two lists it is given. When both are a specialist's short lists, a large share of the possible pairs are real, the model learns that, and accepts pairs like *cupressus* and κυπάρισσος. When the Latin side is three thousand ordinary words, real pairs are rare, the model becomes strict, and the same pairs fall below one half. So the strong evidence in sections 35 and 46 came from giving the model two lists that a specialist had already narrowed to the right words. It measures that his two lists fit each other; it is not a detector that can be pointed at a whole vocabulary.
+
+The leftover of 59 words again holds a few pairs of the kind looked for (*scintilla* and σπινθήρ, *resina* and ῥητίνη, *silex* and χάλιξ, *ilex* and σμῖλαξ, *belua* and πέλωρ, *laridum* and λαρινός) among many that are chance or misfiled.
+
+**On the recheck still owed for sections 16 to 18 (issue #34).** Those sections compared long South Asian lists with Sumerian and Akkadian and found no pair above 1.5, against a level of 8.1 that the reviews have shown was too easy to reach. Filing each word under one meaning removes repeated counting, which can only lower such scores, and a stricter level can only confirm "nothing". No rerun is planned.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

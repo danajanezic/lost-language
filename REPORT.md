@@ -4710,6 +4710,31 @@ The positives, by what lies behind the shares:
 
 **Read with sections 196 and 203**: pair by pair, and counting every labelled layer of 40 words whatever its overlap, the method finds a common source in about half of the pairs, clearly more for a single recent source and large layers on both sides (Spanish with Spanish: 20 of 20), clearly less for reshaped ones (Chinese). The 82 per cent of section 203 was a count per list with up to four witnesses; this is the count per pair, and it is the lower and stricter of the two.
 
+## 207. A rule of size drawn from section 206 fails its prediction on the English pairs. Goal missed (`run_size_law.py`)
+
+Recounted from section 206's positive pairs by the smaller of the two labelled layers (`results/benchmark_labels_by_size.csv`, no new run), Chinese aside: 40 to 99 labelled loans, 4 of 22 pairs claimed; 100 to 199, 8 of 13; 200 and more, 21 of 21. That looked like a rule: how often a common source is found follows from the size of the smaller layer. If so it should predict other pairs from their label counts alone. Tested on the pairs of lists with 40 or more words labelled as borrowed directly from English (four lists, six pairs), the series' Spanish list given as known source, both directions. Rules and prediction committed and pushed first, the push checked (5b072a7); no restart.
+
+| Pair | Smaller layer (labelled English loans) | Candidates, each direction | Claimed |
+|---|---|---|---|
+| Hausa, Swahili | 80 | 75, 67 | yes |
+| Japanese, Swahili | 80 | 16, 18 | yes |
+| Hausa, Japanese | 95 | 13, 11 | yes |
+| Hausa, Hawaiian | 95 | 13, 4 | yes |
+| Hawaiian, Japanese | 123 | 16, 15 | yes |
+| Hawaiian, Swahili | 80 | 6, 5 | no |
+| predicted from the shares above | | | 1.5 of 6 |
+| found | | | **5 of 6** (needed within 3 of the prediction) |
+
+**Goal missed**: the prediction was wrong, on the low side. Five pairs lie in the band where section 206 found 18 per cent, and four of them are claimed.
+
+So there is no rule of size by label counts. Three things differ here from section 206's low band, and each is a reason:
+
+- English loans in these lists are recent and are the same few hundred words everywhere (radio, bicycle, school, doctor), so two lists with 80 each overlap far more than two lists with 80 Spanish or Russian words of different trades and centuries.
+- Hausa with Swahili (75 candidates) is not an English pair at all in the main: the two share a large Arabic layer, which the label count for English does not see. A pair's claim adds up every layer the two share (section 205).
+- The first-stage counts of sections 196 and 200, "words the tool lists against the source", measured overlap under shared meanings directly; label counts measure the size of a layer under any meaning. The first predicted outcomes in its own region; the second does not carry across sources.
+
+What stays true and has not been contradicted: both layers large in overlap means found (Spanish with Spanish 20 of 20; lists with 40 or more words against the source itself 24 of 24); below that, the outcome depends on how much of the two layers falls under the same meanings, which the size of the layers alone does not tell.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

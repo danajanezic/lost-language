@@ -1,0 +1,7 @@
+a,b,smaller,band,ab_z,ab_candidates,ba_z,ba_candidates,claimed
+Hausa,Hawaiian,95,40 to 99,5.3,13,5.7,4,True
+Hausa,Japanese,95,40 to 99,5.2,13,5.2,11,True
+Hausa,Swahili,80,40 to 99,20.7,75,21.8,67,True
+Hawaiian,Japanese,123,100 to 199,6.9,16,7.0,15,True
+Hawaiian,Swahili,80,40 to 99,4.2,6,5.0,5,False
+Japanese,Swahili,80,40 to 99,8.1,16,8.1,18,True

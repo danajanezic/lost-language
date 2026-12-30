@@ -4773,6 +4773,27 @@ Section 208's rule rests on loan labels, which only one collection has. For the 
 
 The stand-in is the weaker measure, for a reason that can be named: it counts a meaning only if each list's word is strong enough alone to be a candidate against Spanish, while two reshaped copies of one Spanish word can match each other better than either matches Spanish (Colorado with Mosetén: OVERLAP-S 5, eleven candidates at 11 deviations). The labelled count of section 208 has no such filter. So the general statement of section 208 stands as tested there, for the labelled collection; for the series it is supported at the ends only, and the series has no labels to test it properly.
 
+## 210. The conditional claim in a third collection never used before: 7 of 7, controls 0 of 7, but Arabic has only two families. Goal missed on that count (`run_northeuralex.py`)
+
+NorthEuraLex (107 lists of northern Eurasia in one phonetic transcription; lexibank/northeuralex at commit e9a8119, CC BY 4.0) had been used in no section and no development was done on it. It holds lists of Standard Arabic, Russian and Mandarin themselves. First stage: every list outside the source's family against the source list; a list qualifies with a claim and 40 candidates or more; the case of a family is its largest qualifying list, so the cases of one source are unrelated to each other. Second stage: each case against the other cases of its source, up to four, the source withheld. Controls: each case against four lists that share no source with it. Rules committed and pushed first, the push checked (370630f); no restart. About 300 runs.
+
+| Source | Cases (one per family; candidates against the source itself) | SAID with the source withheld | Controls SAID |
+|---|---|---|---|
+| Russian | Komi-Permyak 137, Itelmen 99, Sakha 79, Evenki 55, Ket 42 | **5 of 5**; four claim through every other case, Ket through three of four | 0 of 5 |
+| Arabic | Western Farsi 127, North Azerbaijani 84 | **2 of 2** (131 and 138 candidates with each other) | 0 of 2 |
+| Mandarin | none: the largest are Japanese 10; Korean 7; German 5 | | |
+| all | 7 | **7 of 7** (needed 80 per cent) | **0 of 7** (needed 0; at most 3 candidates in 28 runs) |
+
+**Goal missed** on its first check: Arabic needed cases from three families and has two. Qualifying lists for Arabic: Western Farsi (Indo-European) 127; North Azerbaijani (Turkic) 84; Northern Pashto (Indo-European) 77; Turkish (Turkic) 66; Northern Uzbek (Turkic) 61; they fall in two families.
+
+Read for what it shows:
+
+- **Russian, five unrelated families of Siberia** (Uralic, Chukotko-Kamchatkan, Turkic, Tungusic, Yeniseian), in a collection, a transcription and a set of lists that nothing in this report had touched: every case is found through the others with no Russian list given, 19 of 20 single runs, and nothing against Greenlandic, Basque, Tamil or Welsh. This is the cleanest out-of-sample pass of the claim so far, since nothing here was seen before the rules were fixed.
+- **Arabic** is found, but the pair is Persian with Azerbaijani, neighbours of which one is a donor to the other, as declared: their 130 common candidates are a shared layer, and how much of it is Arabic and how much Persian the run cannot say.
+- **Mandarin** yields no case: no list of another family shows 40 words against it. That agrees with sections 202 to 205 on old, reshaped layers and adds nothing new.
+
+**Where the claim stands after three collections.** Lists with a large layer of a common recent or medieval source, the source withheld, found through another such list: Russian in the series (sections 194, 201), Spanish in the series (200) and in the loanword database (202), Arabic, English and Russian by labels there (203), and now Russian in NorthEuraLex, without a miss among lists with large layers outside Chinese. Controls with no common source: none claimed in any of these tests under matched known sources. The failures are equally stable: Chinese (reshaped copies), middle-sized layers (about half), and no way to tell one source from several that share vocabulary.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

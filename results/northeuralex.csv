@@ -1,0 +1,15 @@
+kind,source,ranked,family,against_source,witnesses,single_claims,most_candidates,said
+case,Arabic,Western Farsi,Indo-European,127,North Azerbaijani:131*,1,131,True
+control,Arabic,Western Farsi,Indo-European,127,Kalaallisut:0 | Central Siberian Yupik:0 | Basque:1 | Welsh:0,0,1,False
+case,Arabic,North Azerbaijani,Turkic,84,Western Farsi:138*,1,138,True
+control,Arabic,North Azerbaijani,Turkic,84,Kalaallisut:0 | Central Siberian Yupik:0 | Basque:0 | Welsh:0,0,0,False
+case,Russian,Komi-Permyak,Uralic,137,Itelmen:32* | Sakha:37* | Evenki:27* | Ket:20*,4,37,True
+control,Russian,Komi-Permyak,Uralic,137,Kalaallisut:2 | Basque:1 | Tamil:0 | Welsh:2,0,2,False
+case,Russian,Itelmen,Chukotko-Kamchatkan,99,Komi-Permyak:37* | Sakha:24* | Evenki:29* | Ket:16*,4,37,True
+control,Russian,Itelmen,Chukotko-Kamchatkan,99,Kalaallisut:0 | Basque:0 | Tamil:0 | Welsh:0,0,0,False
+case,Russian,Sakha,Turkic,79,Komi-Permyak:38* | Itelmen:26* | Evenki:33* | Ket:13*,4,38,True
+control,Russian,Sakha,Turkic,79,Kalaallisut:0 | Basque:0 | Tamil:0 | Welsh:1,0,1,False
+case,Russian,Evenki,Tungusic,55,Komi-Permyak:28* | Itelmen:32* | Sakha:48* | Ket:9*,4,48,True
+control,Russian,Evenki,Tungusic,55,Kalaallisut:0 | Basque:0 | Tamil:0 | Welsh:0,0,0,False
+case,Russian,Ket,Yeniseian,42,Komi-Permyak:18* | Itelmen:21* | Sakha:7* | Evenki:9,3,21,True
+control,Russian,Ket,Yeniseian,42,Kalaallisut:1 | Basque:1 | Tamil:0 | Welsh:3,0,3,False

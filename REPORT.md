@@ -1692,6 +1692,23 @@ The shuffled check passed in all eighteen runs (no word listed).
 2. It lists every shared source together and cannot separate them.
 3. For old layers, where each borrower has reshaped the words for centuries, it lists almost nothing. That is the case of a truly lost language, and it is the same wall the Latin and Greek runs met in sections 42 to 54: the scorer needs words that are still close in sound, and it has no means of learning the regular sound changes that separate old loans.
 
+## 62. Development, not a test: learning the pair's own sound correspondences does not open up old layers (`adapt.py`, `run_adapt_dev.py`)
+
+Section 61 ended at a wall: old loans are too far apart in sound for a general table. The obvious repair is to learn the regular correspondences of the two languages from the data. `adapt.py` does this with cross-fitting: words of half the meanings whose match already beats chance are aligned, the table is moved towards the aligned sound pairs, and the adjusted table scores only the other half. This was tried openly on pairs already looked at, with three strengths of adjustment, as development. No goal was set and nothing here counts as a test.
+
+| Ranked against (withheld) | General table: list, from donor | Adapted (middle setting) | Shuffled list |
+|---|---|---|---|
+| Vietnamese, Japanese (Chinese) | 3, 1 | 5, 3 | 0 |
+| Japanese, Vietnamese (Chinese) | 3, 1 | 0 | 0 |
+| Swahili, Hausa (Arabic) | 41, 22 | 14, 10 | 0 |
+| Hausa, Swahili (Arabic) | 62, 31 | 49, 28 | 0 |
+| Ket, Sakha (Russian) | 0 | 0 | 0 |
+| Yaqui, Otomi (Spanish; recent layer, for comparison) | 97, 90 | 105, 98 | 0 |
+
+No setting lengthened the lists for the old layers; two got shorter. The recent layer gained a little. The reason is in the training counts: about 100 pairs per half pass the entry bar, and at that bar roughly half of them are chance matches, so the table is pulled towards noise as much as towards the real correspondences. Vietnamese and Japanese share 240 meanings with a Chinese word on both sides, and the search lists three: the two readings of the same Chinese word are simply not recognisably alike sound by sound (and tone, which the 38 broad sounds do not carry, does much of the work in Vietnamese).
+
+This idea is set down as not working in this form. It is not taken to a frozen test.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

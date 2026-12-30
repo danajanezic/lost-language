@@ -128,6 +128,17 @@ python ../src/run_step4.py 5 step4_blind_test.csv 2 test
 
 A clean copy of this repo gave the same answers as the saved results in every run compared (steps 2, 3, 4 and Greek, and Hungarian in step 1).
 
+### Compounds rebuilt sound by sound
+
+For a layer that came in as compounds and has since lost its resemblance (Chinese words in Japanese or Vietnamese), `find_pieces.py` adds a second kind of evidence: pieces that recur opposite each other. One of the two languages must mark its syllables. It reads languages of the loanword database by name:
+
+```
+python src/find_pieces.py <ids cldf folder> <out prefix> x x Japanese MandarinChinese        # the second language marks syllables
+python src/find_pieces.py <ids cldf folder> <out prefix> x x Vietnamese Japanese swap        # the first one does
+```
+
+It prints three lists (sound alone, pieces alone, both together). Tested as safe on sixteen pairs with nothing shared; its gain over sound alone was a fifth in the one blind test (sections 119 to 122).
+
 ## What's here
 
 | Path | What it is |

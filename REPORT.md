@@ -2063,7 +2063,9 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #61 | Section 81 reproduces (29 against 13 of 124) but rests on one split, a loose same-source match and no check of the partner; the cell code of sections 80 and 82 was not published; "always detected above forty" overstates 52 of 52 with reused languages | Section 90: row-wise sources, partner check, 20 splits (409 against 230; precision check missed at 80.3%); `check_truth.py` and `recount_same_source.py` published; wording changed to "52 of 52" | Unseen language pairs; blind judgments by a person; seeds split by etymon. (Section 89 repeated under the row-wise count with the partner check: section 91, unchanged) |
 
-Tickets of the phonology model (#3 and its parts #4 to #51) are handled one pull request at a time; #51 is answered by pull request #53.
+| #64 | Fresh reruns reproduce sections 77 to 111; section 91's 69.9% is 74.9% for Spanish-led pairs and 56.9% for the rest; the 86% label rate left out two pairs and does not show a common donor; section 111's 90.6% is a subset of the candidates and section 110 is not comparable | Section 117: every shared word filed under its own donor on all 79 pairs (Spanish 75%, Arabic 66%, Russian 63%, Chinese 12%; 66.5% of candidates tied to a true partner); section 111's heading and text corrected; README carries the by-donor figures | A donor dictionary for the Hungarian case assembled independently of the known loans: none at hand |
+
+Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #65, is answered by pull request #66 (merged).
 
 ## 75. A known source that borrowed from the unknown one hides it: the reviewer's hypothesis holds (`run_hides.py`, issue #52)
 

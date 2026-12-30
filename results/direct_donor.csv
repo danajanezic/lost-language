@@ -1,0 +1,14 @@
+ranked,witness,labelled,plain_z,plain_candidates,plain_labelled,plain_from_witness,plain_claimed,more_z,more_candidates,more_labelled,more_from_witness,more_claimed
+Japanese,MandarinChinese,670,22.9,46,41,39,True,22.9,46,41,39,True
+Vietnamese,MandarinChinese,419,25.4,35,28,28,True,25.4,35,28,28,True
+WhiteHmong,MandarinChinese,372,8.8,4,3,2,False,8.8,4,3,2,False
+Oroqen,MandarinChinese,64,7.0,11,10,10,True,7.0,11,10,10,True
+Thai,MandarinChinese,56,4.3,0,0,0,False,4.3,0,0,0,False
+CeqWong,Indonesian,361,54.0,191,169,168,True,54.0,219,194,194,True
+Malagasy,Indonesian,129,35.7,108,39,26,True,35.7,153,48,32,True
+Japanese,Indonesian,40,0.7,4,1,0,False,0.7,4,1,0,False
+Iraqw,Swahili,146,35.6,100,86,82,True,35.6,108,88,83,True
+Indonesian,Dutch,143,3.7,13,12,12,False,3.7,21,17,17,False
+Kanuri,Hausa,108,47.9,200,140,56,True,47.9,214,146,56,True
+Hausa,Kanuri,73,62.5,211,175,39,True,62.5,220,181,40,True
+Mapudungun,ImbaburaQuechua,47,24.3,82,70,10,True,24.3,93,77,9,True

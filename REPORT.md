@@ -3809,6 +3809,37 @@ What it shows. **One known source is enough for the false layers and costs the t
 
 So the practical rule is narrower than section 159's: give ONE widely borrowed language as known source, not several. It is a description of one benchmark, made after seeing sections 158 and 159, and is recorded as such; the tool's header gives it as a suggestion with that caveat.
 
+## 165. The recorded source itself as witness, pairs by rule: 9 of 13 claimed. Goal missed (`run_direct_donor.py`)
+
+Section 164 found that where the witness is the recorded source the tool keeps nearly every claim; those witnesses were European. The loanword database also holds lists of languages that are recorded sources of others. By rule, every pair in which 30 words or more of a ranked language (not Indo-European, not a creole) name the witness as their source: 13 pairs. English is the one known source; each pair plain and with `--more`. Rules committed first (4d14e2c).
+
+| Ranked, witness | Labelled from the witness | Deviations | Candidates plain / with `--more` | Of the plain candidates: any loan label / from the witness | Claimed |
+|---|---|---|---|---|---|
+| Ceq Wong, Indonesian | 361 | 54.0 | 191 / 219 | 169 / 168 | yes |
+| Iraqw, Swahili | 146 | 35.6 | 100 / 108 | 86 / 82 | yes |
+| Hausa, Kanuri | 73 | 62.5 | 211 / 220 | 175 / 39 | yes |
+| Kanuri, Hausa | 108 | 47.9 | 200 / 214 | 140 / 56 | yes |
+| Mapudungun, Imbabura Quechua | 47 | 24.3 | 82 / 93 | 70 / 10 | yes |
+| Malagasy, Indonesian | 129 | 35.7 | 108 / 153 | 39 / 26 | yes |
+| Japanese, Mandarin | 670 | 22.9 | 46 / 46 | 41 / 39 | yes |
+| Vietnamese, Mandarin | 419 | 25.4 | 35 / 35 | 28 / 28 | yes |
+| Oroqen, Mandarin | 64 | 7.0 | 11 / 11 | 10 / 10 | yes |
+| White Hmong, Mandarin | 372 | 8.8 | 4 / 4 | 3 / 2 | **no** |
+| Thai, Mandarin | 56 | 4.3 | 0 / 0 | | **no** |
+| Indonesian, Dutch | 143 | 3.7 | 13 / 21 | 12 / 12 | **no** (not detected) |
+| Japanese, Indonesian | 40 | 0.7 | 4 / 4 | 1 / 0 | **no** |
+
+**Goal missed**: Q1 9 of 13 claimed (needed 11); Q2 774 of 1,005 plain candidates labelled = 77% (needed 80%).
+
+Reading the misses and the label rate:
+
+- **Chinese did better than I declared it would**: Japanese and Vietnamese are claimed with 46 and 35 candidates, nine in ten of them labelled Chinese; White Hmong and Thai, with one-syllable words and tones the scorer does not see, are not. Out of 670 and 419 labelled Chinese words, 46 and 35 is a small part: claimed, and mostly not listed.
+- **Indonesian with Dutch is lost to the known source.** Twelve of its thirteen candidates are Dutch loans, yet the detector stays at 3.7: Dutch words that also resemble English are set aside, the cost that section 164 found for witnesses that only resemble the source, here hitting a witness that IS the source but is a close relative of the known one. One known source is not free when it is kin to the witness.
+- **Japanese with Indonesian** rests on labels that say "Malay" for a route of the words and is no real layer between the two lists.
+- **The label rate falls short through two declared causes.** Malagasy with Indonesian (39 of 108 labelled) are related languages and most of the list is inheritance. Hausa with Kanuri and Mapudungun with Quechua list words labelled as loans from a third source both sides took (Arabic, Spanish): 175 and 140 and 70 labelled, of which only 39, 56 and 10 from the witness. Without Malagasy the rate is 735 of 897 = 82%.
+
+So with pairs set by rule and the recorded source as witness: 9 of 13 overall, and 9 of 10 once the tone languages against Mandarin and the mislabelled pair are set apart, which is a reading after the fact and not a result. The miss stands.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

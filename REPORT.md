@@ -3201,6 +3201,21 @@ What is now on the lists, modern words gone (by eye; `results/old_layers_ids2_ca
 
 So the layer this report could not reach from section 92 on is listed after all: forty-two words of Finnish, nearly all right, with nothing listed in six controls. Three things made the difference, none of them a change to the method: a word list of ordinary size instead of 313 basic meanings; a reconstruction on the donor side; and the tool's own known-source option to clear away the modern layer. The share of right words is a reading by eye and stays uncounted until these lists have labels.
 
+## 135. The Finnish and Estonian lists against the labels there are: every covered candidate is a labelled loan (`describe_finnic_ids_labels.py`)
+
+A description, no goal set. Sections 132 and 134 could only read their lists by eye. A small part of them can be checked by rule: where a candidate, brought to ordinary spelling, is also a word of UraLex, UraLex's loan label applies.
+
+| Language, list | Candidates | Also in UraLex | Labelled loan | Labelled Germanic |
+|---|---|---|---|---|
+| Finnish, known sources set aside (section 134) | 42 | 4 | 4 | 4 |
+| Estonian, the same | 77 | 2 | 2 | 2 |
+| Finnish, plain (section 132) | 71 | 9 | 9 | 4 (the other five Baltic or older Indo-European) |
+| Estonian, plain | 126 | 6 | 6 | 2 |
+| For comparison: all words of the Finnish list that are in UraLex | | 258 | 78 (30%) | 36 (14%) |
+| All words of the Estonian list that are in UraLex | | 176 | 61 (35%) | 26 (15%) |
+
+The overlap is small, because the candidates are mostly outside basic vocabulary (which is the point of section 132). Where it exists it is unanimous: 15 of 15 covered candidates of the plain lists are labelled loans against a base rate of about a third, and all 6 covered candidates of the lists with modern sources set aside are labelled Germanic against a base rate of about one in seven. Six of six at one in seven is not chance, and it is the only part of the by-eye reading of section 134 that a rule can confirm with the data at hand.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

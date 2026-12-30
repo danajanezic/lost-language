@@ -1220,6 +1220,8 @@ The boxes of sections 42 to 44 leaked, so this design has no boxes for the words
 
 The split hardly matters: the area moves in the fourth decimal and p stays at .001. By the rule set beforehand the pass is stable. In plain terms the number is .65 and the bar was .65; two of the ten splits fall a hair under it. What is firm is that Wigman's words rank higher than other words (p = .001 every time) and that the top of the ranking is not where Greek's unknown layer sits (E3 fails every time).
 
+**Added after an independent rerun (issue #47).** The reviewer left out each of the 36 Wigman words in turn: the area then ranges from .640 to .664 and is below .65 in 21 of the 36 cases. So E1's pass depends on which single words are in the list, as well as on the split. For section 44 the reviewer found that counting each Greek word once, where several Latin words share it, moves E3 from p = .006 to p = .02; that section's E3 has since been withdrawn for another reason.
+
 **Reading across the four blind runs.** Wigman's words do stand out from ordinary Latin words, about as much in a ranking (section 45) as in a sorted leftover (section 44). What does not work is everything around them: the lists of what is already known are incomplete, so known inherited words and known loans crowd the top. The limit is the knowledge fed in, more than the scoring.
 
 ## 46. Section 35 again with one meaning per word (`run_recheck_medit.py`, issue #34)
@@ -1273,7 +1275,7 @@ Chains were built from the labelled loans of the World Loanword Database. A keep
 
 **The first goal failed.** The rule that the README's claims about three languages rest on calls more than one chain in five a source shared by all three. "Found" fires on 85% of chains, as expected, since two of the three pairs do share words.
 
-**A stricter rule, tested on the sets kept back.** In a chain the end languages share nothing, so a rule that asks every one of the three pairs to pass should reject chains. That was seen after the first run (3 of 60 chains, 14 of 22 true sets), so it was written down and committed, and then run on the 154 unused chains and 12 unused true sets. Goals: 10% of chains or fewer; 60% of true sets or more.
+**A stricter rule, tested on the sets kept back.** In a chain the end languages share nothing, so a rule that asks every one of the three pairs to pass should reject chains. That was seen after the first run (3 of 60 chains, 15 of 22 true sets; an earlier version of this section and the header of `run_chain2.py` say 14, which was a miscount by eye that a reviewer caught in issue #49), so it was written down and committed, and then run on the 154 unused chains and 12 unused true sets. Goals: 10% of chains or fewer; 60% of true sets or more.
 
 | | Sets | "Every pair" | "All three" (old rule) |
 |---|---|---|---|
@@ -1283,6 +1285,22 @@ Chains were built from the labelled loans of the World Loanword Database. A keep
 **One goal met, one missed by a little.** "Every pair" keeps most true sets and lets through 11% of chains against a bar of 10%. The old rule lets through 37%. Over all 214 chains: 70 (33%) for "all three", 20 (9%) for "every pair".
 
 The chains that fool even the stricter rule are not clean. Most have Seychelles Creole, Iraqw, Malagasy or Ceq Wong in them, and their donors carry each other's words: Swahili is full of Arabic and English, Malay of Arabic, and the "native" words of a French creole are French. So some end languages do share words by a third route. That is a fault of the controls, and it is also what real cases look like.
+
+**By middle language (added after issue #49).** The same nine languages serve as the middle of the chain in both runs, so the second run tests new combinations and not new bridges. The errors of the "every pair" rule cluster:
+
+| Middle language | First run: passed / chains | Second run: passed / chains |
+|---|---|---|
+| Seychelles Creole | 3 / 5 | 8 / 11 |
+| Archi | 0 / 3 | 3 / 9 |
+| Malagasy | 0 / 5 | 3 / 10 |
+| Japanese | 0 / 9 | 1 / 24 |
+| Kanuri | 0 / 4 | 1 / 14 |
+| Swahili | 0 / 4 | 1 / 14 |
+| Hausa | 0 / 12 | 0 / 18 |
+| Tarifiyt Berber | 0 / 10 | 0 / 38 |
+| Vietnamese | 0 / 8 | 0 / 16 |
+
+Seychelles Creole alone gives 11 of the 20 errors: 11 of its 16 chains pass. Without it the rule passes 9 of 198 chains (4.5%). That fits the explanation offered above, since a French creole's own vocabulary is French and reaches the French loans of the end languages by a route the chain was meant to exclude; but it is an explanation after the fact, and how the rule does with bridges it has never seen is untested. The cut at 8.1 was applied to scores as saved at one decimal; one true set shown at 8.1 is 8.06 in full and fails.
 
 **What changes.**
 

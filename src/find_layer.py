@@ -67,7 +67,7 @@ by how many of the pair's shared words each also holds; the true source came fir
 the layer held more than a dozen words. It can only rank lists that are given: if the true source is not among them, the nearest
 relative given comes first. Whether ANY given list accounts for the layer (sections 216 to 219, run_unexplained.py): take the best donor's share of the pair's shared
 words and set it beside what unrelated control lists reach on the same pair. With no holder of the words among the lists the share never
-passed .22 (102 pairs in four runs, mostly under .05). With the source or a carrier among them it was .37 to 1.0 when the donor lists
+passed .22 (102 pairs in four runs). With the source or a carrier among them it was .23 to 1.0 when the donor lists
 came from the pair's own collection (all but three of 71 pairs at .30 or more) and .18 to .44 when they came from another collection
 (Spanish), lower still for Arabic met through a modern standard list. No fixed line fits all of these: compare, do not threshold.
 The list that comes first is the one whose forms are nearest: for words that travelled, the carrier (Persian), not the origin (section 218).

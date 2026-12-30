@@ -1,0 +1,6 @@
+ranked,donor,witness,detected,candidates,with_C,found_C,without_C,found_notC
+Dutch,French,French,True,150,57,46,29,5
+English,French,French,True,318,111,87,57,11
+Malagasy,French,French,True,31,37,23,27,1
+Romanian,French,French,True,524,140,137,128,44
+SeychellesCreole,French,French,True,1168,84,78,27,11

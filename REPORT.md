@@ -2977,6 +2977,23 @@ A development look, no goal set, on pairs already seen. Review issue #39 left to
 
 Fewer loans on all four pairs and no gain in safety. Keeping the tone splits each syllable's occurrences over four or five tonal variants, and with two thousand words there are too few recurrences to afford that; the tone a borrowed syllable had in the source is in any case not kept by a borrower without tones. Tone stays out. This closes the open item under #39 for the one place it was thought likely to help.
 
+## 124. French as witness by pronunciation: Malagasy is repaired, the pooled check fails on the two languages that are themselves French or Romance. Goal missed (`run_condition4.py`)
+
+Section 97 left Malagasy with French under its bar (22 of 46, 48 percent) with French in ordinary spelling. As sections 98 and 99 did for English, the French list and the recorded French source words were turned into sounds (the rule-based converter of the epitran package). Rules committed first (1391df6); one failed start on a line lost in copying (4dcbfb3).
+
+| Ranked | Found, source on the list | Found, source not on the list |
+|---|---|---|
+| Malagasy | 23 of 37 (**62%**; spelled: 48%) | 1 of 27 |
+| English | 87 of 111 (78%) | 11 of 57 |
+| Dutch | 46 of 57 (81%) | 5 of 29 |
+| Romanian | 137 of 140 (98%) | 44 of 128 |
+| Seychelles Creole | 78 of 84 (93%) | 11 of 27 |
+| **All five** | **371 of 429 (86.5%)**, needed 70 | **72 of 268 (26.9%)**, at most 20 |
+
+**Goal missed** on the second check; the first is met and so is the third (every pair at 50 percent or more, Malagasy now among them). The words found although their recorded source is not on the list come mostly from Romanian (44) and Seychelles Creole (11): a Romance language and a French-based creole, whose inherited words fit French without being the loan the database records. The tool's instructions exclude related languages for that reason, and these two should not have been in the rule that chose the pairs (it took every borrower of French). Read after the run, and so not a check: without them the second figure is 17 of 113 (15 percent).
+
+What stands: pronouncing the witness repairs the Malagasy pair as it repaired the English ones, so three of the four pairs that failed in section 97 failed on spelling. Ket with Russian is the one left unexamined.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

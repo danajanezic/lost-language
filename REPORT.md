@@ -2554,6 +2554,23 @@ Section 97's failing pairs mostly had English or French in ordinary spelling as 
 
 So spelling was a real part of those failures (Hausa and Swahili more than double) but not all of it: even by sound, half of Hausa's and Hawaiian's English loans stay unlisted, which is reshaping by ear into a very different sound system. This table was not a pre-set check and should be read as description. Practical consequence, added to the tool's notes: give word lists in sounds, not in a spelling like English or French.
 
+## 99. Section 98 with its fault repaired: with sounds on both sides the condition holds for all five English pairs. Goal met (`run_condition3.py`)
+
+The rule that sorts loans by whether their source word is on the witness list now pronounces the source word with the same dictionary as the list. Candidate lists are those of section 98; only the sorting is new. Rules committed first (3a3e685).
+
+| Ranked | Found, source on the list | Found, source not on the list |
+|---|---|---|
+| Hausa | 27 of 48 (56%) | 0 of 13 |
+| Swahili | 28 of 38 (74%) | 0 of 7 |
+| Hawaiian | 65 of 95 (68%) | 1 of 30 |
+| Japanese | 67 of 79 (85%) | 0 of 9 |
+| Seychelles Creole | 25 of 30 (83%) | 2 of 34 |
+| **All five** | **212 of 290 (73.1%)**, needed 70 | **3 of 93 (3.2%)**, at most 20 |
+
+**Goal met**: Q1, Q2, and every pair at 50 percent or more (Q3). Hausa and Swahili, at 23 and 37 percent with English spelled (section 97), are at 56 and 74 with English pronounced. With sounds on both sides the split by condition is nearly total: three loans in four found where the source word is on the other list, almost none where it is not.
+
+Caveats: the candidate lists had been seen in section 98 (220 of 399 found), so only the sorting was blind; five pairs, one donor; Ket with Russian and Malagasy with French from section 97 remain under the bar and unexamined.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

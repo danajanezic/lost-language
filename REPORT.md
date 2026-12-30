@@ -3230,6 +3230,24 @@ Section 134's one false alarm passed the detector at 5.2 deviations with an empt
 
 Where the Finnic question stands after sections 132 to 136: with a word list of ordinary size, a reconstructed donor list and the modern sources set aside, the tool claims the Germanic layer for Finnish, Estonian and Northern Saami and lists 142 words; it claims nothing for 34 control runs (6 in section 134, 28 here); the six listed words that labels can check are all Germanic loans (section 135).
 
+## 137. The claim rule on another kind of data: 0 of 201 unrelated pairs claimed, 64 of 79 pairs with a shared layer claimed. Goal met (`run_claim_wold.py`)
+
+Section 136 tested the rule (a layer is claimed only if the detector fires and the candidate list holds ten words or more) on one kind of negative. Here it goes through the tool, as a user would run it, on the world loanword database: the 201 pairs of unrelated languages with no recorded common layer and no same-source loanword by rule, and the 79 pairs with 20 same-source shared words or more. English is the known source. Rules committed first (c4fa618).
+
+| | Result | Needed |
+|---|---|---|
+| Unrelated pairs claimed | **0 of 201** | at most 2% |
+| the detector alone on them | 1 (Hawaiian with White Hmong, 5.5 deviations, no candidate) | |
+| candidates over the 201 pairs | 78 in all; the longest list 4 words; 156 pairs list nothing | |
+| Pairs with a shared layer claimed | **64 of 79 = 81%** | at least 70% |
+| the detector alone on them | 69 | |
+
+**Goal met.** Not blind in part, as declared: an earlier detector had been run on all these pairs, and section 83 had found that 72% of the 79 listed ten words or more. The candidate lists of the negatives and the rule's outcome were new.
+
+The rule costs five true pairs that the detector alone has (lists of 0 to 8 words: Kanuri with Tarifiyt Berber, Ket with Kildin Saami, Ket with Sakha, Kalina with Yaqui, Japanese with Vietnamese) and removes the detector's one false alarm. Of the 15 pairs not claimed, eight involve Tarifiyt Berber or Yaqui against a distant language sharing Spanish or Arabic words, and two are the Japanese and Ket pairs already known as weak (sections 117, 125).
+
+Taken with section 136, the rule has now claimed nothing in 235 negative runs of two kinds (201 here, 28 there, 6 in section 134), where the detector alone fired three times. The summing step was started once with a wrong folder argument and stopped before reading any result; the runs themselves were not repeated.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

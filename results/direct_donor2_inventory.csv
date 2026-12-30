@@ -1,0 +1,29 @@
+ranked,witness,words,names,eligible
+Japanese,MandarinChinese,670,Chinese 670,True
+CeqWong,Indonesian,352,Malay 352,True
+Vietnamese,MandarinChinese,301,Chinese 301,True
+WhiteHmong,MandarinChinese,158,Chinese 158,True
+Iraqw,Swahili,146,Swahili 146,True
+Indonesian,Dutch,143,Dutch 143,True
+Malagasy,Indonesian,129,Malay 129,True
+Kanuri,Hausa,108,Hausa 108,True
+Hausa,Kanuri,73,Kanuri 73,True
+Oroqen,MandarinChinese,64,Chinese 64,True
+Mapudungun,ImbaburaQuechua,47,Quechua 47,True
+Thai,Indonesian,16,Malay 16,False
+MandarinChinese,Japanese,12,Japanese 12,False
+Japanese,Dutch,8,Dutch 8,False
+Swahili,Malagasy,8,Malagasy 8,False
+Wichi,ImbaburaQuechua,6,Quechua 6,False
+Sakha,MandarinChinese,4,Chinese 4,False
+Swahili,Indonesian,4,Malay 4,False
+Kalina,Dutch,3,Dutch 3,False
+Swahili,MandarinChinese,2,Chinese 2,False
+Thai,MandarinChinese,2,Chinese 2,False
+CeqWong,MandarinChinese,1,Chinese 1,False
+Indonesian,MandarinChinese,1,Mandarin Chinese 1,False
+Ket,MandarinChinese,1,Chinese 1,False
+Malagasy,Dutch,1,Dutch 1,False
+Swahili,Japanese,1,Japanese 1,False
+TarifiytBerber,Dutch,1,Dutch 1,False
+Yaqui,ImbaburaQuechua,1,Quechua 1,False

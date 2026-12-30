@@ -3755,6 +3755,20 @@ All four successes of section 155 used one witness, Ancient Aramaic. The reviewe
 
 Section 155's result depends on its witness. Against Akkadian only Persian is detected, and its eight candidates are right as far as I can judge (*tanur* with *tinūru* oven, *barq* with *berqu* lightning, *qabr* with *qabru* grave, *pil* with *pīru* elephant) but too few. Aramaic and Arabic are both West Semitic and their shared words are still close in sound; Akkadian stands a branch further off, lost several consonants, and its list is keyed to meanings by dictionary glosses. So "a relative of the source on the list" holds for a relative about as near as Aramaic is to Arabic, and not one step further. Section 155's heading claim (a distant relative can still show a layer) is to be read with that bound.
 
+## 162. How often does "the best of several witnesses" claim a layer where none is recorded? A recount of published runs
+
+A description from results already in the repository, no new run. The reviewer of issue #84 pointed out that taking any claim among several single-witness runs gives several chances and has no error rate of its own. The published control runs can be grouped by ranked language to give one.
+
+| Runs (source) | Ranked languages | Witnesses each | Ranked languages with ANY witness claimed |
+|---|---|---|---|
+| Unrelated pairs of the loanword database (section 137, `results/claim_wold.csv`) | 32 | 1 to 20, median 4.5 | **0** (27 of the 32 have three witnesses or more: 0 of 27; the detector alone fires for 1) |
+| Four Siberian languages against seven witnesses (section 136) | 4 | 7 | **0** |
+| Section 141's controls run singly (section 160) | 8 | 3 | **0** |
+| Benchmark negatives, colonial languages known (section 159) | 33 | 1 to 4 | **0** |
+| Benchmark negatives, no known source (section 158) | 33 | 1 to 4 | **3** (Indonesian, Iraqw, Yaqui: real loans through a third language) |
+
+Where the lists share nothing recorded and either lie far from the international vocabulary or have it set aside, the best of several witnesses claimed a layer for none of 77 ranked languages (dependent in part: the same languages recur across the rows). The only any-of-several claims are section 158's three, which are shared loanwords and not chance. This is a recount, not a permutation of the whole selection procedure, which the reviewer asked for and which remains to be done; but it bounds the worry: with the ten-word rule, several chances have not yet produced a single chance claim.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

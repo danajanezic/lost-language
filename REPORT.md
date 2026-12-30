@@ -2007,6 +2007,15 @@ The reviewer reproduced section 65 exactly and raised four points: one word of a
 - **Not done**: a holdout by language family. Nothing in the search is fitted to these languages, so there is no training set to hold out from; what the reviewer's point does bear on is the choice of design after sections 59 to 64, made on languages that are also among these 31. That stays a limit.
 - Two ranked languages list nothing against any witness (Gurindji, White Hmong); Thai and Oroqen list 1 and 3 words, none labelled.
 
+**Added: the holdout the reviewer asked for, in the one form the data allow.** Nothing in the search is fitted, but its design (the list rule, the tail fit) was chosen in sections 59 to 64 while looking at particular languages. Seven ranked languages had never been used in any pairing before section 65: Gawwada, Gurindji, Hup, Iraqw, Manange, Takia, Thai. Splitting section 73's unique words by that line (a split made after the results were in, from saved files):
+
+| Ranked languages | Unique words listed | With a loan label | Equal weight over languages with 10 or more |
+|---|---|---|---|
+| 7 never used before section 65 | 312 | 80.1% | 70.9% (4 languages) |
+| 24 used before | 1,096 | 90.1% | 91.8% (20 languages) |
+
+The never-used group is lower. Hup accounts for most of the gap (6 of 25; without it 85.0 percent of 287), and its unlabelled words are the Portuguese ones discussed above; Iraqw, Manange and Takia are at 84 to 90 percent. With four languages carrying the equal-weight figure this cannot separate "the design was tuned to the languages it was built on" from "one database entry lacks labels", and both may be true. The honest summary for a language the method has not seen is eight in ten, not nine in ten.
+
 ## 74. The open review issues: what has been taken up and what has not
 
 Independent reviews of this project are filed as issues in the repository. This section lists the ones still open, what each found, what was changed in response, and what was asked for and has not been done. "Done" means a section of this report answers it; it does not mean the reviewer has accepted the answer.
@@ -2031,7 +2040,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 | #40 | Planted loans should be aged; two controls were misdescribed | Section 50; wording fixed in section 47; note in section 50 that the false-alarm rate is 1 in 41 by design, so more null trials are not needed | |
 | #45 | The first blind test depends on the hash seed; only 53 residual words recur | Note in section 42; later scripts use no hash | A stable per-word seed and a seed panel for that script (the test failed either way) |
 | #47 | Repeated Greek counterparts weaken check E3 of section 44; section 45's result falls below its bar in 21 of 36 leave-one-out runs | Section 44's reading withdrawn earlier; note added to section 44 today; section 45 reported as "met by a hair" with the leave-one-out result | A permutation that keeps repeated counterparts together; splitting word families before partner selection. Both would refine tests whose readings are already withdrawn (sections 42 to 45 are reported as failed or as met by a hair and fragile), so they are left unless that line of work is taken up again |
-| #52 | Section 65 counted one word once per witness; equal-weight figure lower; tail not calibrated | Section 73: recount by unique word (88%), per language, shuffle calibration; section 75: Hausa as a known source does remove Kanuri's Arabic words | Holdout by language family (nothing is fitted, so nothing to hold out; design choices were made on the same languages) |
+| #52 | Section 65 counted one word once per witness; equal-weight figure lower; tail not calibrated | Section 73: recount by unique word (88%), per language, shuffle calibration; section 75: Hausa as a known source does remove Kanuri's Arabic words | A split by whether a language was used during design is added to section 73 (80% against 90%); a holdout by family proper is not possible with seven unused languages |
 
 Tickets of the phonology model (#3 and its parts #4 to #51) are handled one pull request at a time; #51 is answered by pull request #53.
 

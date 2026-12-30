@@ -1986,7 +1986,7 @@ Section 71's false layers were nursery words, two-sound pronouns and dialect var
 
 - Two detections in 22 is the rate at which the negative control gave false alarms (2 in 33). Telugu is also one of the two false alarms against a language of Chile, here and in section 71. The pairs behind its detections are not convincing by eye (Telugu *bʰudʑʌmu* against Akkadian *būd*, both "shoulder"; Telugu *tɕeʋi* against Elamite *siri*, "ear"). The Telugu detections are best taken as the detector's false-alarm rate showing on one word list, and the shoulder pair noted for anyone who wants to look.
 - **No South Asian language tested shows a layer shared with Akkadian or Elamite beyond what Indo-Aryan, Iranian and Arabic explain.** This agrees with the earlier sections, now from a detector whose controls passed on this very material and which saw the Indo-Aryan layer in all five positive controls.
-- What that does and does not rule out. The detector found old layers of about thirty shared words or more (section 68). It rules out a layer of that size among the roughly 700 to 950 meanings compared, in words the two sides kept recognisably alike. It does not rule out a handful of trade words, or words reshaped beyond recognition, or words in languages and meanings not in these lists. The Akkadian list is a general dictionary sample; the Mesopotamian words that specialists actually connect with Meluhha are few and mostly names of goods, which a meaning list of everyday vocabulary hardly contains.
+- What that does and does not rule out. The detector found old layers of about thirty shared words or more (section 68). It rules out a layer of that size (by section 82's recount: surely only at forty or more same-source words; at twenty, about an even chance) among the roughly 700 to 950 meanings compared, in words the two sides kept recognisably alike. It does not rule out a handful of trade words, or words reshaped beyond recognition, or words in languages and meanings not in these lists. The Akkadian list is a general dictionary sample; the Mesopotamian words that specialists actually connect with Meluhha are few and mostly names of goods, which a meaning list of everyday vocabulary hardly contains.
 
 ## 73. Section 65 recounted as review issue #52 asks: by unique word, by language, and against matched shuffles. Goal met (`run_loanfinder2.py`)
 
@@ -2195,7 +2195,7 @@ The pairs with different source words have median chance values of .29 to .39: t
 - **For the Arabic layer the strict list holds 12 to 14 of about 30 same-source pairs** in three of four runs, and 20 to 23 of them lie at .01 or less. That is far from "cannot be named": it is roughly four in ten named at the strict level. Swahili against Hausa (2 of 28) is the exception.
 - **Vietnamese and Japanese remains the hard case**: 63 same-source pairs, half of them at .01 or less, one on the strict list.
 - **Section 78 is withdrawn.** Its seeds were drawn from the "true pairs", so about three in four seeds were pairs of different words, and its "upper bound with all the answers" was trained mostly on wrong answers. Its conclusion that seeds and even the answers do not help does not follow. It has to be run again with same-source pairs.
-- **Section 76's table of detection by size of the shared layer** used the same inflated count. A "layer of thirty" there is nearer ten same-source words. The detector is more sensitive than that table says, by an amount not yet measured.
+- **Section 76's table of detection by size of the shared layer** used the same inflated count. A "layer of thirty" there is nearer ten same-source words. Whether the detector is more sensitive than that table says was then measured in section 82: it is not.
 - The goals of sections 59 to 67 and 69 were stated on the lists (share of listed words carrying the donor's label), not on these pair counts, so their outcomes stand; so do sections 65, 68's detections, 73, 75 and 77.
 
 ## 81. The seed experiment with pairs that are the same word: seeds help in 6 of 6 runs. Goal met (`run_seeds2.py`)
@@ -2221,6 +2221,21 @@ Section 78 is withdrawn because its seeds were mostly pairs of different words. 
 **Where the old-layer question now stands.** For an old layer of the Arabic kind (some thirty words shared by two borrowers, centuries old, reshaped but segment by segment): the layer is detected (section 68); without any help the strict list names about four in ten of the words that are really shared (section 80); with fifteen known pairs as seeds it names more of the rest (this section). For a layer of the Chinese kind in Vietnamese and Japanese, where syllables were rebuilt and tone carries the difference, it is detected and almost none of it can be named.
 
 Limits: one random split per run; the Arabic runs share Swahili; "same source word" rests on the database's source forms and a spelling comparison.
+
+## 82. The detector's sensitivity recounted by words that share a source word (`results/bulk_same_source.csv`)
+
+Section 80 said the detection-by-size table of section 76 used an inflated count and guessed the detector was more sensitive than it showed. Recounted here for the 658 pairs of sections 76 and 77, with the shared layer of a pair now defined as words of the ranked language whose recorded source word agrees with that of a witness word of the same meaning (spelling similarity .75 or more), words labelled English or Tok Pisin left out, and detection at the bar of 5 standard deviations. A descriptive recount of saved results, not a test.
+
+| Same-source shared words | 0 | 1 to 2 | 3 to 5 | 6 to 10 | 11 to 20 | 21 to 40 | over 40 |
+|---|---|---|---|---|---|---|---|
+| Pairs | 215 | 133 | 114 | 69 | 53 | 22 | 52 |
+| Detected | 2% | 5% | 4% | 13% | 38% | 68% | 100% |
+
+- **The guess in section 80 was wrong.** Counted properly, the detector is about as sensitive as section 76 said, not more: it needs some twenty or more shared words to detect a layer more often than not, and is sure only above forty. Layers of six to ten are caught one time in eight.
+- **With no same-source word at all it raises an alarm on 4 of 215 pairs (2 percent).** Two of the four are Sakha with Oroqen in both directions, which share Mongolic and Tungusic material under differing source spellings; the other two are Hawaiian against Mapudungun and against White Hmong.
+- **This count is cleaner than the label count but not clean.** It joins words through any shared source word, so it sees Russian and Spanish forms of one international word as shared (Kildin Saami with Otomi: 12), which the detector mostly does not pick up at this bar.
+
+For the Indus question the table gives the size of what section 72 could exclude: a layer of forty or more same-source words between a South Asian language and Akkadian or Elamite would have been detected; one of twenty would have been missed about as often as found; one of ten would almost certainly have been missed.
 
 ## Sources
 

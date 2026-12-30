@@ -9,7 +9,7 @@ ANSWERS
    pairs with nothing in common gave no list. Mostly recent, little-reshaped loans. The tool does not say where they came from.
  2 IS THERE A SHARED LAYER THAT THE KNOWN SOURCES DO NOT EXPLAIN? Printed as DETECTED or not detected. Words a known source explains are removed;
    the number of remaining words with a chance value of .01 or less is compared with 20 shuffles of the meanings; detected if above all 20 and more
-   than 5 standard deviations over their mean. Tested in sections 68, 76 and 77: at this bar an alarm on 4.7 percent of 300 pairs with no shared layer by the labels (most of those alarms being real sharing under two labels); about 89 percent of layers of thirty shared words or more detected (second look). With no KNOWN
+   than 5 standard deviations over their mean. Tested in sections 68, 76 and 77: at this bar an alarm on 4.7 percent of 300 pairs with no shared layer by the labels (most of those alarms being real sharing under two labels); by number of words sharing a source word (section 82): over forty, always detected; 21 to 40, two times in three; 11 to 20, 38 percent; ten or fewer, rarely. With no KNOWN
    file this answers only "is there a shared layer at all".
  3 CANDIDATES (<out>_candidates.csv). The unexplained words ranked by fit, cut where shuffled words scoring as high average a tenth of the list.
    NOT a tested result: in sections 63 to 69 such lists were between one-half and four-fifths right for old layers. Material for a specialist to sift.

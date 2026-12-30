@@ -4059,6 +4059,28 @@ What the repair does and does not do. The Azerbaijani letters matter: against Ar
 
 **What this changes in earlier sections.** Runs with the Azerbaijani list as ranked language or witness understated it: section 138 (Lezgian with Azerbaijani: claimed anyway), section 140 (Armenian with Azerbaijani: not detected at 4.5 deviations with 15 candidates; not rerun here), section 155 (Azerbaijani with Aramaic: 1 candidate, now 20, which would have made that section 5 of 7), and the Mapudungun and Shipibo-Conibo controls (still nothing). Runs with Daghestanian and Chechen lists (sections 141, 150, 155, 160, 163) read the palochka as *i*; by this test the effect on their verdicts should be small, and they have not been rerun. None of the claims that were made is known to depend on the fault. The older sections stand as run, with this note.
 
+## 177. More dropped letters repaired; they do not explain the Permic failures. Goal missed (`run_sym_fix.py`)
+
+After section 176 every list of the series with 800 forms or more (289 lists) was searched for letters that the shared cleaning step drops. Marks of aspiration, glottalisation, palatalisation and length are dropped by design. But some dropped letters are sounds: the vowel written ɩ (1,227 times in the Udmurt list, 1,055 in Komi, 746 in Jamaican Creole), the Greek letters φ δ ϑ ι and the thorn þ in several old lists (some 1,700 letters), ß, λ, and prenasalisation marks. Udmurt *vakɩt* "time" had been compared as "vakt". `find_layer.py` now gives each of them a sound (`SYM_FIX`, on by default; the self-test passes).
+
+Udmurt and Komi are the languages whose old Iranian words the tool never found (sections 134, 139), so the repair was put to that question, with the outcome left open beforehand. Each pair with the repair off and on, `--more`. Rules and repair committed first (71458ea).
+
+| Kind | Ranked, witness | Off: deviations, candidates | On: deviations, candidates, claimed |
+|---|---|---|---|
+| Iranian | Udmurt, Ossetic | 2.0, 3 | 3.4, 4, no |
+| Iranian | Komi, Ossetic | 0.2, 3 | 1.1, 2, no |
+| Iranian | Udmurt, Persian | 5.3, 10 (claimed) | 5.7, 7, no |
+| Iranian | Komi, Persian | 4.0, 0 | 4.6, 0, no |
+| kept | Udmurt, Russian | 67.8, 201 | 48.6, 205, yes |
+| kept | Komi, Russian | 40.8, 254 | 60.2, 261, yes |
+| 6 controls | | none claimed | none claimed (at most 2 candidates) |
+
+**Goal missed**: more candidates under the repair in 1 of the 4 Iranian pairs (needed 3), and none claimed (needed 1). Kept cases 2 of 2; controls 0 of 6.
+
+So the damaged vowel was **not** why the Iranian words of Udmurt and Komi are not found. With the words read correctly the deviations rise a little and the lists stay where they were: Udmurt against Persian lists the Tatar-borne words of section 139 (*kagaz, tušmon, vakɩt, adʸami, dunʸnʸe*), seven of them now instead of ten (the one claim without the repair rested on ten words, three of them matched in damaged form). The old layer is simply not visible to a same-meaning comparison against a modern Iranian list, as sections 134 and 139 concluded. The repair stays, because it reads the words as written; it is not a gain in what the tool finds.
+
+Taken with section 176: of the two reading faults found, the Azerbaijani one changed results (one miss became a claim), the palochka and the letters here did not.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

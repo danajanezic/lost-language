@@ -1,0 +1,13 @@
+kind,ranked,witness,off_compared,off_z,off_candidates,off_claimed,on_compared,on_z,on_candidates,on_claimed
+new case,Udmurt,Ossetic,1488,2.0,3,False,1495,3.4,4,False
+new case,Komi,Ossetic,1724,0.2,3,False,1736,1.1,2,False
+new case,Udmurt,Persian,1372,5.3,10,True,1378,5.7,7,False
+new case,Komi,Persian,1590,4.0,0,False,1601,4.6,0,False
+kept case,Udmurt,Russian,1501,67.8,201,True,1508,48.6,205,True
+kept case,Komi,Russian,1743,40.8,254,True,1755,60.2,261,True
+control,Hawaiian,Udmurt,2526,2.7,1,False,2536,1.9,0,False
+control,Maori,Komi,2132,3.2,1,False,2141,2.7,1,False
+control,Tlingit,Udmurt,1295,0.6,0,False,1300,0.5,0,False
+control,Seri,Komi,1257,-0.1,0,False,1264,0.6,0,False
+control,Guaraní,Komi,1888,1.1,0,False,1897,0.6,0,False
+control,Mapudungun,Udmurt,1351,1.9,3,False,1357,1.5,2,False

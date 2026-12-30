@@ -1632,6 +1632,38 @@ Three kinds of failure, each different:
 
 **Reading.** With the donor withheld and only two borrowers as witnesses, the method does produce words of the withheld donor at the top of its ranking in every one of fifteen runs. It does not yet meet a rule fixed beforehand, for two repairable reasons and one that is not: the chance value has a floor (repairable: a finer null), the list mixes every shared source (repairable only with a third witness or knowledge of the other sources, which section 58's first step supplies), and two witnesses never share more than part of the donor's words (not repairable; more witnesses help).
 
+## 60. Two repairs to the lost-donor search: the finer chance value helps, the third witness does not; goal missed again (`run_withheld3.py`)
+
+Section 59 named two repairs. Both were fixed and committed (fe7d4cd) before running. Repair 1 replaces the rank-based chance value, which could not go below about one in a thousand, with an exponential tail fitted to the top tenth of each word's scores against other meanings. Repair 2 judges each word against two other borrowers at once and requires it to fit both (combined value: the larger of the two, squared). The list rule and the 80 percent bar are those of section 59, plus a calibration check: with the witnesses' meanings shuffled the list must hold at most 5 words. The languages are those of section 59, in pairings not scored before.
+
+**Goal (9 of 11 runs meet all checks): missed, 6 of 11.**
+
+| Ranked language, against two witnesses (withheld) | List | From the donor | Shuffled list | Met | Single-witness lists, not counted |
+|---|---|---|---|---|---|
+| Yaqui, Wichí + Q'eqchi' (Spanish) | 82 | 82% | 0 | yes | 114 at 89%, 103 at 92% |
+| Otomi, Mapudungun + Imbabura Quechua | 66 | 62% | 0 | no | 33 at 97%, 81 at 88% |
+| Wichí, Otomi + Tzotzil | 39 | 85% | 0 | yes | 48 at 92%, 59 at 88% |
+| Mapudungun, Yaqui + Q'eqchi' | 68 | 88% | 0 | yes | 85 at 95%, 52 at 94% |
+| Imbabura Quechua, Tzotzil + Wichí | 51 | 82% | 0 | yes | 69 at 96%, 72 at 90% |
+| Q'eqchi', Mapudungun + Yaqui | 77 | 77% | 0 | no | 48 at 98%, 106 at 88% |
+| Tzotzil, Otomi + Imbabura Quechua | 58 | 84% | 0 | yes | 58 at 86%, 73 at 90% |
+| Sakha, Kildin Saami + Bezhta (Russian) | 60 | 93% | 0 | yes | 75 at 96%, 76 at 88% |
+| Ket, Kildin Saami + Bezhta | 11 | 64% | 0 | no | none, none |
+| Kildin Saami, Sakha + Ket | 27 | 67% | 0 | no | 87 at 77%, 6 at 100% |
+| Bezhta, Sakha + Ket | 20 | 55% | 0 | no | 71 at 77%, 4 at 50% |
+
+Harder set, apart (Arabic withheld): Swahili 82 words at 57%, Tarifiyt Berber 55 at 75%. The words that are not Arabic are mostly English, French and Spanish loans: a second shared source, as expected.
+
+**What the run shows.**
+
+- **The calibration check passed in all thirteen runs** (no word listed with shuffled meanings). The new chance value does not invent matches.
+- **Repair 1 did what it was for.** The single-witness lists, which section 59 could not always make, now exist in 20 of 22 cases, and in all fourteen Spanish cases they are 86 to 98 percent from the donor. These were printed alongside and do not count; they have been seen now and cannot serve as a test.
+- **Repair 2 made the lists worse, not better.** In every Spanish run the two-witness list is less pure than either single-witness list. The words it adds carry no loan label and are short native words (*ha*, *ka*, *tʼo*, *misi*). Requiring a moderate fit to both witnesses and squaring the value lets in words that resemble their counterparts weakly in two places; the squaring assumes the two values are independent, and for real meanings they are evidently not (nursery words and sound-imitating words resemble each other across unrelated languages). The shuffled check cannot catch this because shuffling removes the meaning link.
+- **Ket remains out of reach:** 95 Russian words, almost none recovered with any witness.
+- **A second shared source is not removed by a third witness** when that source is as widespread as the first (Georgian and Avar in Bezhta drop out with distant witnesses only partly; English in Africa not at all).
+
+So the state of the lost-donor case is: one witness with the finer chance value gives lists that looked 86 to 98 percent right on Spanish, but that was not the counted check; the counted checks of sections 59 and 60 were all missed. The single-witness rule has to be tested as its own frozen rule on pairings not yet scored, of which few are left in this database.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

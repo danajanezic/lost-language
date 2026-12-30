@@ -3216,6 +3216,20 @@ A description, no goal set. Sections 132 and 134 could only read their lists by 
 
 The overlap is small, because the candidates are mostly outside basic vocabulary (which is the point of section 132). Where it exists it is unanimous: 15 of 15 covered candidates of the plain lists are labelled loans against a base rate of about a third, and all 6 covered candidates of the lists with modern sources set aside are labelled Germanic against a base rate of about one in seven. Six of six at one in seven is not chance, and it is the only part of the by-eye reading of section 134 that a rule can confirm with the data at hand.
 
+## 136. A layer counts only with a list: no claim on 28 fresh controls. Goal met (`run_old_layers_ids3.py`)
+
+Section 134's one false alarm passed the detector at 5.2 deviations with an empty candidate list. The rule drawn from it: a layer is claimed only if the detector fires and the candidate list holds ten words or more. Tested on 28 runs never made before: Nenets, Selkup, Khanty and Mansi, each against Latvian, Sanskrit, Avestan, Persian, reconstructed Proto-Germanic, Old Norse and Gothic, with Russian, French and Spanish as known sources. Rules committed first (93842aa).
+
+| | Result |
+|---|---|
+| Controls claimed by the rule | **0 of 28** (needed 0) |
+| Controls passing the detector alone | 1 (Mansi with Persian, 5.6 deviations, no candidate) |
+| Candidates over all 28 runs | 10 (the longest list 6 words) |
+
+**Goal met.** The detector alone fires once more on a pair that lists nothing; the rule claims nothing in 28 runs. Applied to section 134 it keeps four of the five detections (Finnish, Estonian and Northern Saami with Proto-Germanic at 42, 77 and 23 words; Estonian with Latvian at 43) and drops Finnish with Lithuanian (6 words) together with the false alarm. `find_layer.py` now states the claim on its last line and returns it as `claimed`; the self-test is unaffected.
+
+Where the Finnic question stands after sections 132 to 136: with a word list of ordinary size, a reconstructed donor list and the modern sources set aside, the tool claims the Germanic layer for Finnish, Estonian and Northern Saami and lists 142 words; it claims nothing for 34 control runs (6 in section 134, 28 here); the six listed words that labels can check are all Germanic loans (section 135).
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

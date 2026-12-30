@@ -1,0 +1,29 @@
+kind,ranked,witness,with_counterpart,detected,z,strict_list,candidates,by_rule
+control,Nenets,Latvian,1290,False,0.4,0,0,False
+control,Nenets,Sanskrit,1242,False,1.3,0,0,False
+control,Nenets,Avestan,619,False,1.1,0,1,False
+control,Nenets,Persian,1205,False,0.7,0,0,False
+control,Nenets,Proto-Germanic,1028,False,0.8,0,0,False
+control,Nenets,Old Norse,911,False,1.1,0,0,False
+control,Nenets,Gothic,812,False,1.2,0,1,False
+control,Selkup,Latvian,1220,False,-0.0,4,0,False
+control,Selkup,Sanskrit,1179,False,-0.6,0,0,False
+control,Selkup,Avestan,600,False,-1.0,0,0,False
+control,Selkup,Persian,1140,False,3.8,0,0,False
+control,Selkup,Proto-Germanic,977,False,-1.2,0,0,False
+control,Selkup,Old Norse,870,False,1.2,0,0,False
+control,Selkup,Gothic,785,False,-0.3,0,1,False
+control,Khanty,Latvian,1395,False,2.5,2,0,False
+control,Khanty,Sanskrit,1332,False,-1.1,0,0,False
+control,Khanty,Avestan,666,False,2.0,0,0,False
+control,Khanty,Persian,1279,False,0.7,0,0,False
+control,Khanty,Proto-Germanic,1105,False,2.9,0,0,False
+control,Khanty,Old Norse,994,False,0.5,0,0,False
+control,Khanty,Gothic,876,False,4.0,0,6,False
+control,Mansi,Latvian,1458,False,3.4,2,0,False
+control,Mansi,Sanskrit,1401,False,4.7,0,0,False
+control,Mansi,Avestan,705,False,-0.5,0,0,False
+control,Mansi,Persian,1338,True,5.6,0,0,False
+control,Mansi,Proto-Germanic,1155,False,1.7,0,0,False
+control,Mansi,Old Norse,1045,False,2.7,0,1,False
+control,Mansi,Gothic,906,False,2.0,0,0,False

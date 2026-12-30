@@ -4189,6 +4189,32 @@ Section 182's short lists pair words that differ by an ending (Armenian *žamana
 
 Cheaper ends do not help: at .3 one pair gains four words and five lose, and with free ends nearly everything is lost, because any short word then fits inside many long ones and the chance values rise for every pair. The setting stays at .6 and no test follows. The short lists of the absent-source case are not short because of endings.
 
+## 184. An absent source through two unrelated borrowers, eight fresh pairs: 4 of 8. Goal missed by one (`run_two_borrowers_fresh.py`)
+
+The eight pairs of sections 140, 178 and 182 are by now well known, so the case was put to eight pairs never run before. The common source is Arabic, with the Persian and Turkic words that travelled with it; no Semitic, Persian or Turkic donor list is given. Known sources: English and Russian. Rules committed first (5c51950); no restart.
+
+| Pair | Deviations | Candidates | Claimed |
+|---|---|---|---|
+| Hausa, Kumyk | 11.8 | 14 | yes |
+| Hausa, Andi | 4.7 | 11 | no (detector under 5) |
+| Hausa, Nogai | 6.2 | 7 | no (under ten candidates) |
+| Hausa, Chechen | 4.3 | 3 | no |
+| Ossetic, Andi | 9.2 | 30 | yes |
+| Ossetic, Rutul | 13.3 | 40 | yes |
+| Ossetic, Archi | 8.3 | 29 | yes |
+| Armenian (Western), Chechen | 3.6 | 1 | no |
+| 10 controls | at most 2.2 | at most 2 | none |
+
+**Goal missed**: 4 of 8 claimed (needed 5); controls 0 of 10.
+
+It is the same count as on the old pairs, now blind, and two things in it are worth keeping.
+
+The Hausa lists are the cleanest picture of the lost-language case in this report. Hausa is spoken in West Africa and Kumyk, Andi and Nogai in the Caucasus; they have never been in contact and no Arabic list was given. What the tool lists between them is Arabic: olive, world, pen, religion, soul, poet, adultery, demon, hell, book, teacher (with Kumyk); Tuesday, Thursday, law, omen (with Andi); Friday, hell, world, religion, pen (with Nogai). Of the 14 words with Kumyk, 12 are Arabic words in both languages; "pumpkin" and "fault" are doubtful. Two of the three other Hausa pairs fail the claim by a narrow margin on one of its two conditions, with lists that are just as right.
+
+The Ossetic claims are sound as claims of a shared layer but mixed as to source: Arabic and Persian words (religion, world, hour, cotton, elephant, heaven, merchant, rice), Turkic ones, and recent Russian words that the known-source step did not set aside (*вентилятор*, *континент*, *ручка*), because it removes a word only when its match to the Russian list is itself significant.
+
+Over both sets the absent-source case stands at 8 of 16 pairs claimed and 0 of 20 controls. Where it fails it fails silently and on the safe side: a short, mostly correct list and no claim.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

@@ -174,5 +174,6 @@ One line per run, as issue #38 asks. This log starts at section 34. Earlier runs
 | 2026-12-30 | 181 | run_tail2.py | 2ec78b2 (no restart) | relatedness warning at z of 2.0 or more (basic against other meanings, outside the candidates): 0 of 12 unrelated flagged; 6 of 12 related flagged | MISSED: 1 of 12; 5 of 12 | over three sets 1 of 36 and 19 of 36; not added to the tool |
 | 2026-12-30 | 182 | run_two_borrowers_more.py | e00769a (no restart) | section 140's cases with the learning step: 5 of 8 claimed; 0 of 10 controls | MISSED: 4 of 8 (short lists unchanged; long ones longer); 0 of 10 | not blind |
 | 2026-12-30 | 183 | dev_ends.py, find_layer.py (ENDS named, value unchanged) | development, no rules | none (development): end cost .6, .3, 0 on section 140's cases and controls | cases claimed 4, 3, 0; controls 0 each | negative; setting stays .6; no test follows |
+| 2026-12-30 | 184 | run_two_borrowers_fresh.py | 5c51950 (no restart) | absent source (Arabic) through two unrelated borrowers, eight pairs never run: 5 of 8 claimed; 0 of 10 controls | MISSED by one: 4 of 8 (two more fail one of the two conditions narrowly); 0 of 10 | blind; with sections 140 and 178: 8 of 16 pairs, 0 of 20 controls |
 
 Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39, 46 and 55 as the tested list; 42 to 45, 53 and 54 as an after-check only.

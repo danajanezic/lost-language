@@ -1,0 +1,19 @@
+kind,ranked,witness,with_counterpart,detected,z,strict_list,candidates,claimed
+case,Hausa,Kumyk,1665,True,11.8,1,14,True
+case,Hausa,Chechen,1663,False,4.3,1,3,False
+case,Hausa,Andi,1669,False,4.7,1,11,False
+case,Hausa,Nogai,1665,True,6.2,2,7,False
+case,Ossetic,Andi,2353,True,9.2,64,30,True
+case,Ossetic,Rutul,2352,True,13.3,44,40,True
+case,Ossetic,Archi (variety 1),2341,True,8.3,60,29,True
+case,Armenian (Western variety),Chechen,1812,False,3.6,0,1,False
+control,Hawaiian,Kumyk,2535,False,1.1,0,0,False
+control,Maori,Chechen,2134,False,0.7,0,2,False
+control,Tlingit,Andi,1292,False,0.5,0,0,False
+control,Seri,Nogai,1262,False,0.4,0,0,False
+control,Mapudungun,Rutul,1353,False,1.8,0,2,False
+control,Tongan,Archi (variety 1),1699,False,-0.1,1,1,False
+control,Central Thai,Hausa,1709,False,2.0,0,0,False
+control,Guaraní,Ossetic,1880,False,0.9,0,1,False
+control,Nenets,Hausa,1256,False,1.1,0,0,False
+control,Selkup,Andi,1212,False,2.2,4,0,False

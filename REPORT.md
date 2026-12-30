@@ -3106,6 +3106,26 @@ The false alarm of section 116 falls to 0.8 deviations when either of its two me
 
 Pronouncing French gained five words and lost three among those whose source stays on the list; nine words left the "source on list" group because the pronounced source no longer matches a pronounced entry by the rule. The rise from 48 to 62 percent is therefore mostly a change of denominator. **Section 124's statement that pronunciation repairs the Malagasy pair is withdrawn**, and with it section 125's count of three pairs traced to spelling by test: the two English pairs are (section 99), Malagasy is not shown, Ket is traced by a look (section 125).
 
+## 131. The leave-one-meaning-out rule for family-level detection, tested: safe on ten controls, and the Finnic layer does not survive it. Goal missed (`run_family_loo.py`)
+
+The rule proposed in section 130: a family-level layer is detected only if section 116's statistic detects it and still does with any one of its well-fitting meanings left out. Rules committed first (709b00b).
+
+| Kind | Group, donor-side lists | Meanings at 2.5 or more | Deviations | Lowest with one left out | Detected by the rule |
+|---|---|---|---|---|---|
+| case | Saami with Swedish, Old Norse | 9 | 11.1 | 8.0 | **yes** (9 of 9) |
+| case | Finnic with Proto-Germanic, Gothic | 3 | 6.2 | 2.5 | no (0 of 3) |
+| control | Volga and Permic with Basque, Hausa | 2 | not defined (every shuffle gave 0) | 1.9 | no (plain rule: yes) |
+| control | nine others | 0 to 2 | −0.6 to 4.4 | | no |
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 both cases detected by the rule | 2 | 1 of 2, missed |
+| Q2 controls detected by the rule | 0 of 10 | 0 of 10, met (the plain rule alarms on one) |
+
+**Goal missed** on Q1. The rule does what it was proposed for: ten fresh controls are quiet under it, where the plain rule alarms again on a pair of meanings (and its deviations are not even defined when every shuffle gives zero). And it gives the honest verdict on the layer this part of the report has circled since section 92: the old Germanic layer of Finnic rests, at family level, on three meanings, and falls under the bar when any one of them is removed. The Scandinavian layer of Saami, recent and large, passes with room to spare.
+
+Family-level detection with this rule is safe (0 of 10 here; it would also have cleared section 116's seven) and sees the layers the tool already sees. It does not reach the old one.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

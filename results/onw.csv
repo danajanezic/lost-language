@@ -1,0 +1,12 @@
+kind,ranked,words,detected,z,candidates,cand_loan,cand_group,group_loans,found
+Finnic,Standard Finnish,359,False,2.9,2,2,2,42,2
+Finnic,Karelian Proper,405,False,3.1,0,0,0,36,0
+Finnic,Veps,335,False,3.2,0,0,0,27,0
+Finnic,Ingrian,369,False,0.2,0,0,0,39,0
+Finnic,Western Votic,397,False,3.3,0,0,0,36,0
+Finnic,Standard Estonian,370,False,1.6,0,0,0,41,0
+Finnic,Võro South Estonian,373,False,2.3,0,0,0,42,0
+Finnic,Courland Livonian,358,False,1.7,0,0,0,29,0
+control,Nganasan,370,False,0.7,0,0,0,0,0
+control,Tundra Nenets,291,False,1.6,3,0,0,0,0
+control,Selkup,307,False,0.3,0,0,0,0,0

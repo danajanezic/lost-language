@@ -2670,6 +2670,21 @@ A description, no goal set. The Hungarian dataset gives 455 reconstructed West O
 
 Reading: about one source in ten still stands in a living Turkic list under the same meaning; at most another one in ten shows up under a different meaning (24 or 25 percent against 5 to 15 by chance); the remaining three quarters or more are not recognisably in a list of two thousand everyday words at all. So for this layer the missing data is chiefly vocabulary, not meaning: the sources are words for things a two-thousand-word list does not cover, or words the living languages have replaced or changed past this scorer's reach. Allowing other meanings (sections 100, 101) could at best have reached the second tenth.
 
+## 107. A larger glossed donor vocabulary as witness: worse, not better. Goal missed (`run_onw.py`)
+
+Section 106 pointed at vocabulary size. The English Wiktionary's Old Norse vocabulary (4,974 glossed words, github.com/loanwordbank/wiktionary_cldf) was used as witness: a word got every UraLex meaning named in its gloss, which gave 1,482 words in 2,057 word-meaning rows over 272 meanings, about seven or eight candidate words per meaning instead of one or two. Tool unchanged, eight Finnic languages, rules committed first (cdd3426).
+
+| Check | Needed | Result | Section 92 (Old Norse, 1,442 words) | Section 102 (reconstructed) |
+|---|---|---|---|---|
+| Q1 detected | 4 of 8 | **0 of 8**, missed | 1 of 8 | 2 of 8 |
+| Q2 controls | 0 of 3 | 0 of 3, met | | 0 of 3 |
+| Q3 Germanic loans named | 25% | **0.7%** (2 of 292), missed | 1.3% | 2.6% |
+| Q4 candidates that are loans | 70% | 2 of 2 | 8 of 10 | 27 of 28 |
+
+**Goal missed**, and the result is the weakest of the three witnesses. More candidate words per meaning make a real match have to beat more chance matches, and the old loans do not fit well enough to pay that price. So "more donor vocabulary" is not by itself the answer either: the extra words have to be the right ones (the sources), in a form close to the borrowed one (section 102 did best because reconstruction brings the forms closer), and tied to the right meaning.
+
+The three attempts at this layer with new witness data (sections 92, 102, 107) agree: it stays at one to three percent of its words.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

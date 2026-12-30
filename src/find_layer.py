@@ -12,7 +12,7 @@ ANSWERS
  2 IS THERE A SHARED LAYER THAT THE KNOWN SOURCES DO NOT EXPLAIN? Printed as DETECTED or not detected. Words a known source explains are removed;
    the number of remaining words with a chance value of .01 or less is compared with 20 shuffles of the meanings
    (among the words that have a counterpart, so that as many words are compared under the shuffle as for real; issue #58); detected if above all 20 and more
-   than 5 standard deviations over their mean. Tested in sections 68, 76 and 77: at this bar an alarm on 4.7 percent of 300 pairs with no shared layer by the labels (most of those alarms being real sharing under two labels); by number of words sharing a source word (section 82): over forty, always detected; 21 to 40, two times in three; 11 to 20, 38 percent; ten or fewer, rarely. With no KNOWN
+   than 5 standard deviations over their mean. Tested in sections 68, 76 and 77: at this bar an alarm on 4.7 percent of 300 pairs with no shared layer by the labels (most of those alarms being real sharing under two labels); by number of words sharing a source word (section 82): over forty, 52 of 52 pairs detected; 21 to 40, two times in three; 11 to 20, 38 percent; ten or fewer, rarely. With no KNOWN
    file this answers only "is there a shared layer at all".
  3 CANDIDATES (<out>_candidates.csv). The unexplained words ranked by fit, cut where shuffled words scoring as high average a tenth of the list.
    Tested in sections 88 and 89: with nothing shared the list is nearly empty (about one false word in ten cases); on 79 pairs with a shared

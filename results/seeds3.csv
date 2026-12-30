@@ -1,0 +1,7 @@
+recipient,witness,withheld,true_pairs,held_total,unseeded_found,seeded_found,splits_ahead,splits_behind,seeded_words,seeded_donor
+Swahili,Hausa,Arabic,28,280,23,29,6,6,71,63
+Hausa,Swahili,Arabic,29,300,42,107,16,2,213,212
+Kanuri,Swahili,Arabic,32,320,113,127,14,6,389,235
+Swahili,Kanuri,Arabic,32,320,44,123,20,0,225,207
+Vietnamese,Japanese,Chinese,63,640,8,16,7,0,16,16
+Japanese,Vietnamese,Chinese,62,620,0,7,5,0,7,7

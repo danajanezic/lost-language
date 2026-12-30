@@ -2061,6 +2061,8 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #58 | The tool's detector shuffled over words without a counterpart, so its null was too low; both Telugu detections of section 72 vanish when the compared words are held fixed | Section 86: shuffle fixed in `find_layer.py`; South Asia run again with clean controls (0 of 33) and no detection (0 of 22) | (Many shuffles per pair for the strict list: section 87, 9 lists in 2,000 shuffled searches. Calibration of the candidate list: section 88, 0.09 false candidates per case) |
 
+| #61 | Section 81 reproduces (29 against 13 of 124) but rests on one split, a loose same-source match and no check of the partner; the cell code of sections 80 and 82 was not published; "always detected above forty" overstates 52 of 52 with reused languages | Section 90: row-wise sources, partner check, 20 splits (409 against 230; precision check missed at 80.3%); `check_truth.py` and `recount_same_source.py` published; wording changed to "52 of 52" | Unseen language pairs; blind judgments by a person; seeds split by etymon |
+
 Tickets of the phonology model (#3 and its parts #4 to #51) are handled one pull request at a time; #51 is answered by pull request #53.
 
 ## 75. A known source that borrowed from the unknown one hides it: the reviewer's hypothesis holds (`run_hides.py`, issue #52)
@@ -2233,7 +2235,7 @@ Section 80 said the detection-by-size table of section 76 used an inflated count
 | Pairs | 215 | 133 | 114 | 69 | 53 | 22 | 52 |
 | Detected | 2% | 5% | 4% | 13% | 38% | 68% | 100% |
 
-- **The guess in section 80 was wrong.** Counted properly, the detector is about as sensitive as section 76 said, not more: it needs some twenty or more shared words to detect a layer more often than not, and is sure only above forty. Layers of six to ten are caught one time in eight.
+- **The guess in section 80 was wrong.** Counted properly, the detector is about as sensitive as section 76 said, not more: it needs some twenty or more shared words to detect a layer more often than not; above forty it detected all 52 pairs, which are ordered pairs with languages reused and so are not 52 independent cases. Layers of six to ten are caught one time in eight.
 - **With no same-source word at all it raises an alarm on 4 of 215 pairs (2 percent).** Two of the four are Sakha with Oroqen in both directions, which share Mongolic and Tungusic material under differing source spellings; the other two are Hawaiian against Mapudungun and against White Hmong.
 - **This count is cleaner than the label count but not clean.** It joins words through any shared source word, so it sees Russian and Spanish forms of one international word as shared (Kildin Saami with Otomi: 12), which the detector mostly does not pick up at this bar.
 
@@ -2377,6 +2379,33 @@ The tool's candidate list had been called untested. Section 88 showed it stays e
 - For the Arabic layer one candidate in five carries no loan label or another donor's; for Spanish and Russian about one in eight.
 
 **Consequence for the earlier sections.** Sections 63 and 69 judged lists made in this way to be "a third to a half right" or "two-thirds right" for old layers. Those figures counted a listed word as right only if it carried the withheld donor's label, on runs where English had not always been removed, and compared against counts of shared words that section 80 showed to be inflated. Measured as here, the candidate list is 81 to 88 percent loans and names about seven in ten of the words two languages really share. The tool's note is changed accordingly: the candidate list is now a tested output for layers that both languages kept roughly sound for sound, and remains weak for layers rebuilt syllable by syllable.
+
+## 90. The seed experiment with a reviewer's corrections: the gain holds over 20 splits; the precision check is missed (`run_seeds3.py`, issue #61)
+
+The reviewer reproduced section 81 exactly and asked for four things, all taken up here and committed before running (0ddae47): a true pair must share a source word in rows that both name the withheld donor; a held-out pair counts as found only if the search also picked the right partner; 20 random splits per run instead of one; and the precision of the short lists reported. The code of the descriptive checks of sections 80 and 82 is now in the repository as `check_truth.py` and `recount_same_source.py`, as asked.
+
+| Ranked against (withheld) | Held-out pairs over 20 splits | Found unseeded | Found seeded | Splits with seeded ahead / behind | Seeded lists: words, donor-labelled |
+|---|---|---|---|---|---|
+| Swahili, Hausa (Arabic) | 280 | 23 | 29 | 6 / 6 | 71, 63 |
+| Hausa, Swahili | 300 | 42 | 107 | 16 / 2 | 213, 212 |
+| Kanuri, Swahili | 320 | 113 | 127 | 14 / 6 | 389, 235 |
+| Swahili, Kanuri | 320 | 44 | 123 | 20 / 0 | 225, 207 |
+| Vietnamese, Japanese (Chinese) | 640 | 8 | 16 | 7 / 0 | 16, 16 |
+| Japanese, Vietnamese | 620 | 0 | 7 | 5 / 0 | 7, 7 |
+
+| Check | Needed | Result |
+|---|---|---|
+| R1 runs where the seeded search finds more, summed over splits | 5 of 6 | **6 of 6** |
+| R2 seeded against unseeded, all runs and splits | 1.5 times | **1.78 times** (409 against 230, of 2,480) |
+| R3 words on the seeded lists that carry the withheld donor's label | 85% | **80.3%** (740 of 921) |
+
+**R1 and R2 met, R3 missed. Goal missed.**
+
+- **The gain from seeds is real and survives the corrections**: with the right partner required and 20 splits, seeds find 1.78 times as many held-out pairs. It is strong in two runs (Hausa against Swahili, Swahili against Kanuri: ahead in 36 of 40 splits), modest in Kanuri against Swahili, and absent in Swahili against Hausa (ahead in 6 splits, behind in 6). Section 81's "6 of 6" from one split overstated how uniform it is.
+- **The precision check fails on one run.** Kanuri's seeded lists hold 389 words of which 235 are labelled Arabic; the others are largely the words Kanuri has from Hausa, which Swahili also has from Arabic. They are the same words by another route (section 75), and the donor label counts them as wrong. Without that run the share is 505 of 532 (95 percent); that is a figure after the fact.
+- For Vietnamese and Japanese the seeds lift recovery from 8 to 23 of 1,260. Everything listed is Chinese, and almost nothing is listed.
+
+Two of the reviewer's points are not met by this run: the pairs are still three language pairs in two directions with Swahili in four of six runs, and no judgments were made blind by a person. "Found" remains a match against the database's source words.
 
 ## Sources
 

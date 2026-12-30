@@ -3669,6 +3669,40 @@ On ten labelled pairs with a shared layer and ten negative pairs of the loanword
 
 No difference worth a test. The score is already divided by the shorter word's score against itself, which takes out most of the effect of length at the level of the single word; what section 156 found lives in the count over the whole list, not in the single chance values. Not pursued.
 
+## 158. A benchmark set by rule: 26 of 29 positives claimed, candidates 84% labelled, but 3 of 72 negatives claimed. Goal missed by one pair (`run_benchmark.py`)
+
+Since section 132 every test of the tool across families used pairs I chose. Here the pairs follow from a rule: each of the 33 languages of the loanword database that is neither Indo-European nor a creole, against the series' lists of Spanish, Russian, Sanskrit and Persian (132 pairs), with the database's own labels deciding what each pair is: 30 or more words with a source of the witness's kind make a positive, none a negative. Words of the "Modern world" field are left out; no known source is given. Rules committed first (bad2984).
+
+| Check | Result | Needed |
+|---|---|---|
+| Q1 positives claimed | **26 of 29 = 90%** | 80%: met |
+| Q2 negatives claimed | **3 of 72 = 4.2%** (the detector alone: 7) | at most 3%: **missed by one pair** |
+| Q3 candidates in the positives with a loan label | **1,847 of 2,209 = 84%** | 80%: met |
+
+**Goal missed on Q2.**
+
+By the number of labelled words:
+
+| Labelled words of the witness's kind | Pairs | Claimed | Detector alone |
+|---|---|---|---|
+| 0 | 72 | 3 (4%) | 7 |
+| 1 to 9 | 23 | 4 (17%) | 4 |
+| 10 to 29 | 8 | 1 (12%) | 2 |
+| 30 to 99 | 12 | 9 (75%) | 10 |
+| 100 or more | 17 | 17 (100%) | 17 |
+
+The three positives missed: Swahili and Manange against Sanskrit (their Indic words are Hindi and Nepali, far from Sanskrit in sound) and Malagasy against Spanish (French words; 8 candidates, all labelled).
+
+**The three "negatives" claimed are not chance layers.** Their candidates are real loanwords, labelled as such in the database (14 of 19, 16 of 19, 11 of 12), which reached the ranked language through a language the keyword rule did not count, the weak spot declared beforehand:
+
+- Iraqw with Persian: *kitabu* with *ketāb*, *sabuni* with *sābun*, *kalamu* with *qalam*, *dini* with *din*, *sukari* with *šekar*: Arabic words that Iraqw took from Swahili, and Persian has too.
+- Yaqui with Russian: *pantaronim* with *pantalony*, *lampa* with *lampa*, *altar* with *altar'*, *bino* with *vino*, *ejtatua* with *statuja*: Yaqui's Spanish words against the Latin and French words of Russian.
+- Indonesian with Russian: *bambu* with *bambuk*, *lampu* with *lampa*, *sekolah* with *škola*, *serdadu* with *soldat*, *sop* with *sup*: Indonesian's Dutch and Portuguese words against the same stock in Russian.
+
+The same holds for the claims in the band of 1 to 9 labelled words (Hawaiian, Takia and Kildin Saami with Spanish: English and Russian loans of Latin stock). So the tool did what its header says, "the two lists share a layer", every time; what failed is my rule for what counts as no layer, because Europe's learned words have travelled into the lists on both sides. Counted as missed all the same: the rule was fixed before the run.
+
+What this benchmark shows that the hand-picked tests could not: with pairs set by rule, a layer of 30 labelled words or more is claimed nine times in ten, 100 or more always (16 of 16), and five candidates in six are labelled loans. And it shows the limit of "negative": between lists that both carry international vocabulary, a shared layer of 10 to 30 words is the normal state, not a false alarm, and the tool cannot say that it came through a third language.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

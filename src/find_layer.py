@@ -86,11 +86,12 @@ def load(path):
     for n,c in enumerate(d.meaning): o[c].append(n)
     return d,A,la,o
 ROUNDS=1
+ENDS=.6      # cost of an unmatched sound at a word's end, as a share of its cost inside the word (development setting; see dev_ends.py)
 KNOWN_COVER=False  # True: a word whose meaning a known list does not have is set aside too (it cannot be judged against that list)
 KNOWN_LEVEL=.05  # a word is set aside if its chance value against a known list is at most this, divided by the number of known lists
 def main(fa,fb,known,out,quiet=False,more=False):
     if M not in R2.TAB: R2.TAB[M]=R2.train_table(T.MODEL[M])
-    P_,g_=R2.TAB[M][0],R2.TAB[M][1]; selfs=lambda X,lx: np.array([S2.score(X[n,:lx[n]],X[n,:lx[n]],P_,g_,.6) for n in range(len(lx))]); zmat=lambda RA,rl,A,la: S2.simmat(RA,rl,A,la,P_,g_,.6).astype(float)/np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6)
+    P_,g_=R2.TAB[M][0],R2.TAB[M][1]; selfs=lambda X,lx: np.array([S2.score(X[n,:lx[n]],X[n,:lx[n]],P_,g_,ENDS) for n in range(len(lx))]); zmat=lambda RA,rl,A,la: S2.simmat(RA,rl,A,la,P_,g_,ENDS).astype(float)/np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6)
     Da,RA,rl,_=load(fa); Db,A,la,o=load(fb); con=Da.meaning.values; Z=zmat(RA,rl,A,la); p,best=AD.chance(Z,con,o); L,m=AD.bh(p); Da['chance_value']=p; Da['counterpart']=[Db.form[j] if j>=0 else '' for j in best]
     Z2=None
     bestL=np.array(best).copy()
@@ -103,7 +104,7 @@ def main(fa,fb,known,out,quiet=False,more=False):
                     for x,y in S2.align(RA[n,:rl[n]],A[bestL[n],:la[bestL[n]]],Pm,g_):
                         if x>=0 and y>=0: C[x,y]+=1
                 q=(C+50.*e0)/(C.sum()+50.); Pm=np.clip(P_+np.log(q/e0),-4,5)
-            den=np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6); Z2=S2.simmat(RA,rl,A,la,Pm,g_,.6).astype(float)/den; p2,b2=AD.chance(Z2,con,o); L2,_=AD.bh(p2)
+            den=np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6); Z2=S2.simmat(RA,rl,A,la,Pm,g_,ENDS).astype(float)/den; p2,b2=AD.chance(Z2,con,o); L2,_=AD.bh(p2)
             for n in L2:
                 if n not in set(L): bestL[n]=b2[n]; L=np.array(sorted(set(L)|set(L2)),dtype=int)
     Da['row']=np.arange(len(Da)); Da['chance_value_seeded']=p2 if Z2 is not None else np.nan; Da['counterpart_seeded']=[Db.form[j] if j>=0 else '' for j in b2] if Z2 is not None else ''

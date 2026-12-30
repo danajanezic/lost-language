@@ -4170,6 +4170,25 @@ Section 178's four misses list the right words but fewer than the ten a claim ne
 
 The reason is in how the step works: it learns from a strict first list and starts only when that list has ten words, so it lengthens lists that were already long enough and leaves the short ones exactly as they were. The four misses are short at the first step, not at the second. What they list is right as far as it goes (Armenian with Avar: *zaman* time, *pampa* cotton, *darman* medicine; Basque with Albanian: wheel, helmet, rye, flower from Latin), which is the same picture as section 140: with two borrowers and no source, a handful of shared words is found and a handful is not enough to claim.
 
+## 183. Development: cheaper word ends make the absent-source case worse (`dev_ends.py`, no goal)
+
+Section 182's short lists pair words that differ by an ending (Armenian *žamanak* with Avar *заман*). The scorer charges an unmatched sound at a word's end six tenths of its cost inside the word. If endings are what hides the pairs, a cheaper end should lengthen the lists. The eight cases and ten controls of section 140 were run at .6 (as now), .3 and 0. Development on known pairs, no goal; the setting is now a named constant of the tool (`ENDS`, unchanged at .6; self-test passes).
+
+| Candidates | .6 | .3 | 0 |
+|---|---|---|---|
+| Hungarian, Romanian | 12 | 10 | 3 |
+| Hungarian, Albanian | 11 | 5 | 1 |
+| Armenian, Avar | 4 | 4 | 0 |
+| Armenian, Lezgian | 7 | 8 | 7 |
+| Armenian, Azerbaijani | 18 | 22 | 3 |
+| Basque, Albanian | 6 | 5 | 0 |
+| Basque, Welsh | 0 | 0 | 0 |
+| Basque, Breton | 25 | 21 | 0 |
+| cases claimed | 4 | 3 | 0 |
+| controls claimed (of 10) | 0 | 0 | 0 |
+
+Cheaper ends do not help: at .3 one pair gains four words and five lose, and with free ends nearly everything is lost, because any short word then fits inside many long ones and the chance values rise for every pair. The setting stays at .6 and no test follows. The short lists of the absent-source case are not short because of endings.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

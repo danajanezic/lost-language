@@ -1,0 +1,55 @@
+ends,kind,ranked,witness,z,candidates,claimed
+0.6,case,Hungarian,Romanian,6.0,12,True
+0.6,case,Hungarian,Albanian (Tosk variety),5.6,11,True
+0.6,case,Armenian (Eastern variety),Avar,2.5,4,False
+0.6,case,Armenian (Eastern variety),Lezgian,3.0,7,False
+0.6,case,Armenian (Eastern variety),Azerbaijani,8.7,18,True
+0.6,case,Basque,Welsh,4.1,0,False
+0.6,case,Basque,Breton,9.1,25,True
+0.6,case,Basque,Albanian (Tosk variety),3.4,6,False
+0.6,control,Hawaiian,Hungarian,3.8,0,False
+0.6,control,Maori,Armenian (Eastern variety),2.2,0,False
+0.6,control,Tlingit,Basque,-0.9,0,False
+0.6,control,Seri,Avar,0.3,0,False
+0.6,control,Mapudungun,Welsh,-1.6,0,False
+0.6,control,Tongan,Albanian (Tosk variety),-0.7,2,False
+0.6,control,Central Thai,Lezgian,3.0,2,False
+0.6,control,Guaraní,Hungarian,0.7,0,False
+0.6,control,Nenets,Basque,1.5,0,False
+0.6,control,Selkup,Armenian (Eastern variety),1.9,0,False
+0.3,case,Hungarian,Romanian,5.3,10,True
+0.3,case,Hungarian,Albanian (Tosk variety),4.0,5,False
+0.3,case,Armenian (Eastern variety),Avar,2.3,4,False
+0.3,case,Armenian (Eastern variety),Lezgian,2.8,8,False
+0.3,case,Armenian (Eastern variety),Azerbaijani,9.6,22,True
+0.3,case,Basque,Welsh,3.2,0,False
+0.3,case,Basque,Breton,6.9,21,True
+0.3,case,Basque,Albanian (Tosk variety),4.4,5,False
+0.3,control,Hawaiian,Hungarian,4.9,0,False
+0.3,control,Maori,Armenian (Eastern variety),1.5,0,False
+0.3,control,Tlingit,Basque,-0.5,0,False
+0.3,control,Seri,Avar,1.9,0,False
+0.3,control,Mapudungun,Welsh,-1.2,0,False
+0.3,control,Tongan,Albanian (Tosk variety),0.2,1,False
+0.3,control,Central Thai,Lezgian,2.2,1,False
+0.3,control,Guaraní,Hungarian,2.0,0,False
+0.3,control,Nenets,Basque,0.0,0,False
+0.3,control,Selkup,Armenian (Eastern variety),2.0,0,False
+0.0,case,Hungarian,Romanian,7.6,3,False
+0.0,case,Hungarian,Albanian (Tosk variety),2.5,1,False
+0.0,case,Armenian (Eastern variety),Avar,0.7,0,False
+0.0,case,Armenian (Eastern variety),Lezgian,1.4,7,False
+0.0,case,Armenian (Eastern variety),Azerbaijani,6.0,3,False
+0.0,case,Basque,Welsh,3.5,0,False
+0.0,case,Basque,Breton,6.5,0,False
+0.0,case,Basque,Albanian (Tosk variety),4.0,0,False
+0.0,control,Hawaiian,Hungarian,1.4,0,False
+0.0,control,Maori,Armenian (Eastern variety),0.9,0,False
+0.0,control,Tlingit,Basque,-0.2,0,False
+0.0,control,Seri,Avar,-0.6,0,False
+0.0,control,Mapudungun,Welsh,-0.3,0,False
+0.0,control,Tongan,Albanian (Tosk variety),-1.2,1,False
+0.0,control,Central Thai,Lezgian,-0.8,0,False
+0.0,control,Guaraní,Hungarian,-0.5,0,False
+0.0,control,Nenets,Basque,0.0,0,False
+0.0,control,Selkup,Armenian (Eastern variety),0.8,0,False

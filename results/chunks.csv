@@ -1,0 +1,8 @@
+kind,ranked,witness,sound,sound_chinese,pieces,pieces_chinese,both,both_chinese
+test,Japanese,Vietnamese,10,5,48,31,61,41
+test,WhiteHmong,MandarinChinese,5,2,32,1,36,9
+test,WhiteHmong,Vietnamese,1,0,53,8,47,8
+test,Thai,Vietnamese,14,0,97,0,110,0
+control,Swahili,MandarinChinese,0,0,2,0,2,0
+control,Hausa,Vietnamese,5,0,22,0,19,0
+control,ImbaburaQuechua,MandarinChinese,0,0,8,0,4,0

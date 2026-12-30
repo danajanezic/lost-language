@@ -2862,6 +2862,39 @@ Development looks, no goal set, on the layer section 117 leaves at 12 percent. J
 
 Seeding from candidates is safe here (nothing listed under shuffled meanings) and adds about a fifth where there are forty seeds, but the layer stays far out of reach: 48 of Japanese's 670 Chinese words even with Mandarin itself as the second list. These words were taken from Middle Chinese a thousand years and more ago and both sides have since rebuilt every syllable (Japanese *koku* beside Mandarin *guó*); what is left in common is thinner than a table of sound-for-sound correspondences learned from forty pairs can recover. Not adopted into the tool: too little gain to justify a second way of seeding without a test of its own.
 
+## 119. A second kind of evidence, recurring pieces instead of sound: it reaches the Chinese layer but also fires where there is none. Goal missed (`run_chunks.py`)
+
+**Why sound cannot do it** (`dev_chinese_oracle.py`, a look). True pairs by rule: 221 Japanese words whose recorded Chinese source is the Mandarin word of the same meaning. The tool lists 30 of them. A table of sound correspondences learned from the true pairs themselves (other folds) lists none for Japanese and 32 of 134 for Vietnamese (general table: 21). So here, unlike in sections 97 to 112, the source is on the list and the word is still not found: Japanese *sekai* and Mandarin *shìjiè* are the same word and share almost no sound.
+
+**The idea** (`dev_chunks.py`, `dev_chunks2.py`, looks). Such words were borrowed as compounds of the same pieces, and the pieces recur: where Mandarin has the syllable *jiè*, Japanese words of the same meaning tend to hold *kai*. A ranked word fits a witness word if it can be cut into one stretch of sounds per witness syllable so that every stretch-syllable pair recurs in other word pairs more often than chance (the weakest piece counts). No sound similarity is used. On the two development pairs, added to the sound evidence:
+
+| Ranked, witness | True pairs listed, sound alone | Pieces alone | Both together | Candidates (Chinese-labelled), both |
+|---|---|---|---|---|
+| Japanese, Mandarin | 41 of 222 | 24 | **78** | 137 (100) |
+| Vietnamese, Mandarin | 19 of 134 | 7 | **36** | 82 (49) |
+
+Words listed only with the pieces include *meirei* with mìnglìng, *shinzō* with xīnzàng, *sensō* with zhànzhēng, *kaihō* with jiěfàng, and Vietnamese *quốc gia* with guójiā, *tôn giáo* with zōngjiào.
+
+**The test**, on pairs not used in development, rules committed first (4ff4e45):
+
+| Kind | Ranked, witness | Sound alone: candidates (Chinese-labelled) | Both together |
+|---|---|---|---|
+| test | Japanese, Vietnamese | 10 (5) | 61 (**41**) |
+| test | White Hmong, Mandarin | 5 (2) | 36 (9) |
+| test | White Hmong, Vietnamese | 1 (0) | 47 (8) |
+| test | Thai, Vietnamese | 14 (0) | 110 (0) |
+| control | Swahili, Mandarin | 0 | 2 |
+| control | Hausa, Vietnamese | 5 | 19 |
+| control | Imbabura Quechua, Mandarin | 0 | 4 |
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 Chinese-labelled words listed, both over sound | 1.5 times | 8.3 times (58 against 7), met |
+| Q2 Chinese-labelled share of the candidates | 60% | **22.8%** (58 of 254), missed |
+| Q3 candidates in the three controls | at most 10 | **25**, missed |
+
+**Goal missed.** For Japanese with Vietnamese, the pair where sound finds five Chinese words, the pieces bring the list to 61 words of which 41 are Chinese loans (two thirds): the first time this project lists a layer rebuilt syllable by syllable with the donor absent. But the same evidence lists 19 words for Hausa with Vietnamese, which share nothing, and 110 for Thai with Vietnamese with no Chinese-labelled word among them. What recurs is not only borrowed pieces. Any two languages build many words from the same parts in the same order (*twelve* from *ten* and *two*, *granddaughter* from *grandchild* and *girl*), and the pieces of such words recur opposite each other without any borrowing; Thai and Vietnamese also share calqued compounds. As it stands the evidence tells "built alike", which includes borrowed compounds but is wider. It needs a way to set aside pieces that are simply each other's translations before it can serve; not added to the tool.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

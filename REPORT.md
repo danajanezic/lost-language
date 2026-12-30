@@ -1041,6 +1041,8 @@ Three things keep this modest:
 
 **Where the Mediterranean case stands.** Sections 35, 37 and 39 pass rules fixed before each run; sections 36 and 38 do not. Every control stayed silent in every run. The words that carry the result are ones a specialist had already picked out.
 
+**Added after an independent rerun (issue #42).** The reviewer counted the fresh links and found six distinct Latin forms before the loan screen and six after it: the screen removes none of them, so the pass comes from the count alone and the screen adds nothing here. Four of five dictionary-marked loans in the same list also fall below the fit line. A low fit score therefore does not separate these words from ordinary loans, and this section shows retrieval on a list a specialist selected, nothing about a separate source. The numbers in this note are the reviewer's, not recomputed here.
+
 ## 40. The same rule on a fresh Latin list: no replication (`run_medit6.py`)
 
 Sections 35 to 39 all leaned on Wigman's list. This run took a list that had not been looked at: the 104 Latin words whose etymology Lewis & Short itself calls doubtful, unknown, uncertain or obscure, without Wigman's words and without marked Greek loans. The rule of section 39 was applied unchanged. Goal, written beforehand: the list is supported.
@@ -1192,6 +1194,8 @@ The leftover is no richer in words without an Indo-European source than the inhe
 | E3 (p below .01) | odds ratio 2.3, p = .006: met | odds ratio 1.8, p = .041: **not met** |
 
 **E3 no longer passes, so by the rule set beforehand the reading above does not stand.** The stricter line calls fewer pairs inherited, more inherited words spill into the leftover (the numerals *triginta*, *sexaginta*, *octoginta* among them), and both signals shrink to about p = .04. What is left is a tendency in the expected direction, not a result. Section 44's sentence "this is the first blind run with a real signal" was too strong.
+
+**Added after an independent rerun (issue #47).** Several Latin words in the residue share one Greek counterpart. Counting each Greek headword once per class, the reviewer gets 44 of 69 against 43 of 92 for check E3 (p = .023), and leaving out the six headwords that occur in both classes 42 of 63 against 41 of 86 (p = .016). The direction stays; the pass at .01 does not. E3 here should be read as not met once repeated counterparts are allowed for. The numbers in this note are the reviewer's, not recomputed here.
 
 ## 45. Fourth blind test: ranking instead of sorting (`run_blind4.py`)
 
@@ -1983,6 +1987,31 @@ The reviewer reproduced section 65 exactly and raised four points: one word of a
 - **The name rule**: all 65 exclusions are printed in `results/loanfinder2_audit.csv`. Sixty are the two fixed ones (Mandarin and Indonesian never ranked). The five by name are Hausa and Kanuri in both directions, Swahili against Iraqw, Japanese against Mandarin and Malagasy against Swahili; each matches the language's real name in the witness's labels. No false match.
 - **Not done**: a holdout by language family. Nothing in the search is fitted to these languages, so there is no training set to hold out from; what the reviewer's point does bear on is the choice of design after sections 59 to 64, made on languages that are also among these 31. That stays a limit.
 - Two ranked languages list nothing against any witness (Gurindji, White Hmong); Thai and Oroqen list 1 and 3 words, none labelled.
+
+## 74. The open review issues: what has been taken up and what has not
+
+Independent reviews of this project are filed as issues in the repository. This section lists the ones still open, what each found, what was changed in response, and what was asked for and has not been done. "Done" means a section of this report answers it; it does not mean the reviewer has accepted the answer.
+
+| Issue | Main finding | Taken up | Not done |
+|---|---|---|---|
+| #1, #2, #6, #10, #14 | The early shared-source results support detection of a shared layer more than support by every recipient | Sections 9 to 20 and the "every pair" rule of section 48; README no longer claims support by all recipients | A donor-form reconstruction (#3, being built ticket by ticket in `src/phono_attestation.py`) |
+| #16 | Only 187 of 415 links in the dated benchmarks are labelled on both sides | Stated in the benchmark sections | A full audit of the South Asian labels |
+| #19, #23 | Hash order changed filter decisions; one control did not replicate | Hash dependence removed from later scripts; reruns in sections 20 and 21 | |
+| #25 | Twenty planted concepts do not bound the number of shared words | Section 22 reworded; aged planting in section 50 | |
+| #30 | Donor choice and loan age are confounded in section 25 | Stated as a limit | A design that separates them |
+| #33, #42 | The Mediterranean result does not show a lost source; the loan screen removes none of the six forms | README softened; note added to section 39 today | A new list chosen without knowledge of Greek counterparts; matched irregular known loans |
+| #34 | One pair can count several times; the 8.1 level was not set for single lists | One meaning per word and size-matched random lists from section 38 on; rechecks in sections 46, 49, 51 | Rechecks of sections 16 to 18 by the new rule (argued, not rerun) |
+| #35, #41 | The go-between filter also removes old contact; it cannot show a route | Section 47 withdraws the route claim | Dated known loans under the same removal; equal-size random removals |
+| #36, #49 | Chains of borrowing fool the three-language rule; the stricter rule misses its 10% bar on held-out chains (17 of 154); the same nine middle languages recur | Section 48; pilot count corrected to 15 of 22 | A test with middle languages held out: the database has no further bridge languages |
+| #37 | Turner's "unknown origin" list was mostly Munda and non-Aryan notes | List split; recheck in section 49 | A blind audit of overlapping labels |
+| #38 | Rules should be committed before running | Done from section 42 on; every run logged in `TESTS.md` | |
+| #39 | Retroflex, breathy and long sounds are dropped | Section 52: retroflex agreement is real, but adding it did not improve matching beyond chance variation | Tone, which sections 62 and 68 suggest matters for Chinese loans |
+| #40 | Planted loans should be aged; two controls were misdescribed | Section 50; wording fixed in section 47 | More than five null trials (the reviewer notes 1 of 5 gives little precision) |
+| #45 | The first blind test depends on the hash seed; only 53 residual words recur | Note in section 42; later scripts use no hash | A stable per-word seed and a seed panel for that script (the test failed either way) |
+| #47 | Repeated Greek counterparts weaken check E3 of section 44; section 45's result falls below its bar in 21 of 36 leave-one-out runs | Section 44's reading withdrawn earlier; note added to section 44 today; section 45 reported as "met by a hair" with the leave-one-out result | A permutation that keeps repeated counterparts together; splitting word families before partner selection |
+| #52 | Section 65 counted one word once per witness; equal-weight figure lower; tail not calibrated | Section 73: recount by unique word (88%), per language, shuffle calibration | Holdout by language family (nothing is fitted, so nothing to hold out; design choices were made on the same languages) |
+
+Tickets of the phonology model (#3 and its parts #4 to #51) are handled one pull request at a time; #51 is answered by pull request #53.
 
 ## Sources
 

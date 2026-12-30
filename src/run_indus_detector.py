@@ -22,7 +22,7 @@ python run_indus_detector.py <ids cldf folder> <out folder/prefix> <southasia fo
 import sys; _a=sys.argv[1:]; _oi=_a[1]; _sa=_a[2]; _ids=_a[0]
 import find_layer as F
 from find_layer import *
-import southasia as SA, run_withheld as H, realdata as D
+import southasia as SA, realdata as D
 from paths import EXT
 RANKED=['Tamil','Telugu','Kannada','Kurux','Brahui','Kharia','Santali','Mundari','Burushaski','Nihali','Sanskrit']
 if __name__=='__main__':

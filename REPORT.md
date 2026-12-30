@@ -4386,6 +4386,27 @@ Five of the eight lists that the absent-source runs missed show fewer than ten c
 
 Counted after the fact with a fairer definition (a case is a list the tool claims against the source itself; that leaves 10 of the 16): 7 of the 10 were found without the source, and of the 6 that are not cases one (Itonama) was found all the same, its six words being right. This is a description of runs already seen, not a test. The test it calls for: choose the ranked lists by that definition before any absent-source run, then run the absent-source procedure blind.
 
+## 193. Cases chosen by what the lists show: 13 of 14 found without the source, but 2 of 23 controls flagged. Goal missed (`run_visible_cases.py`)
+
+The test section 192 called for. A pool of 23 lists of the Americas, none used before as a ranked list with these witnesses. Stage 1: each against Spanish itself; a list is a case if the tool claims a layer. Stage 2: each case against four unrelated borrowers one by one, Spanish not given; a layer is SAID if some witness gives a claim (section 190) or ten or more words are confirmed by two witnesses (section 191). Controls: all 23 lists against four lists of the Caucasus, same rule. Rules committed and pushed first, the push checked (6753e9e); no restart. 170 runs.
+
+| | Result |
+|---|---|
+| cases by stage 1 | 14 of 23 (needed 8) |
+| cases SAID without the source | **13 of 14** (needed three quarters) |
+| by a single-witness claim | 11 of 14 |
+| by two-witness confirmation | 13 of 14 |
+| controls SAID | **2 of 23** (needed 0): Mosetén and Sanapaná, each with exactly ten words confirmed by two witnesses |
+| controls with a single-witness claim | 0 of 23 lists (0 of 92 runs; at most 4 candidates) |
+
+**Goal missed**, on the control side: the two-witness part of the rule flagged two control lists at its line of ten. Section 191 had named that margin as thin (highest control then 8), and it did not hold.
+
+What the run shows beyond its verdict:
+
+- **With cases defined by the lists, the absent-source case is found far more often than the six in ten of the earlier sets.** Every case but one (the Nahuatl list, a case by seven candidates at 4.2 deviations) was found without the source. The earlier sets were diluted by lists with nothing to find (section 192).
+- **The single-witness part alone would have met the goal:** 11 of 14 (79 per cent) with no control among 23 lists and 92 runs. It was not the declared rule, so this is a count after the fact; it is the rule to test next, alone.
+- **The two-witness count is not safe at ten.** Its control values run from 1 to 10 here (median 3). It finds two more cases than single claims do, and it costs two false flags. It stays a reading aid and is not joined to the claim.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

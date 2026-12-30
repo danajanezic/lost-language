@@ -1,0 +1,38 @@
+kind,ranked,single_claims,most_candidates,confirmed_by_two,said
+case,Panare,1,8,15,True
+case,Nahuatl (Sierra de Zacapoaxtla variety),0,2,5,False
+case,Chatino (Zacatepec variety),3,22,23,True
+case,Cayapa,2,30,37,True
+case,Colorado,2,9,11,True
+case,Epena,1,7,11,True
+case,Puinave,0,7,12,True
+case,Yanomámi,1,10,12,True
+case,Cofán,3,23,26,True
+case,Siona,0,11,16,True
+case,Trinitario,3,12,17,True
+case,Mosetén,4,38,37,True
+case,Yaminahua,3,22,34,True
+case,Sanapaná (Enlhet dialect),2,26,22,True
+control,Panare,0,0,4,False
+control,Nahuatl (Sierra de Zacapoaxtla variety),0,2,3,False
+control,Chatino (Zacatepec variety),0,3,3,False
+control,Seri,0,0,4,False
+control,Cayapa,0,2,7,False
+control,Colorado,0,0,3,False
+control,Epena,0,0,6,False
+control,Puinave,0,2,3,False
+control,Yaruro,0,1,5,False
+control,Yanomámi,0,4,5,False
+control,Cofán,0,0,4,False
+control,Waorani,0,1,2,False
+control,Siona,0,1,1,False
+control,Tuyuca,0,0,4,False
+control,Goajiro,0,1,3,False
+control,Trinitario,0,1,3,False
+control,Mosetén,0,3,10,True
+control,Chácobo,0,0,2,False
+control,Yaminahua,0,1,6,False
+control,Sanapaná (Enlhet dialect),0,1,10,True
+control,Lengua,0,0,4,False
+control,Maca,0,1,3,False
+control,Nivaclé,0,1,1,False

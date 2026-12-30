@@ -4315,6 +4315,28 @@ So pooling does not help; it loses two cases that one of its own members finds (
 
 What does better is the plain thing: try several other borrowers one by one. That found 6 of 8 here. Three cautions on that number. It is a reported count, not a tested goal, and the controls were not run witness by witness, so its false-claim rate under four tries is not measured in this run (section 162 measured none in 77 for a similar count under the old rule). Four of the single claims stand at the edge of the present rule (4.0 to 4.1 deviations, or exactly seven candidates). And Wichí with Toba, the longest list, pairs two neighbours of the Chaco, whose shared words may be local and not Spanish.
 
+## 190. Four witnesses tried one by one, with controls run the same way: 4 of 8. Goal missed (`run_any_witness.py`)
+
+Section 189 left "some single witness claims" at 6 of 8 as a reported count without controls. Here it is tested as a rule on eight ranked lists not used before as ranked lists: a list is said to hold a layer from an absent source if at least one of four unrelated witnesses gives a claim. The controls are the same lists against the four witnesses of the other group, one by one. Rules committed and pushed first, the push checked (6c9dffd); no restart. 64 runs.
+
+| Ranked list (absent source) | Witnesses claiming, of 4 | Most candidates with one witness | Largest deviation |
+|---|---|---|---|
+| Chipaya (Spanish) | 1 | 11 | 6.6 |
+| Itonama (Spanish) | 1 | 7 | 5.6 |
+| Páez (Spanish) | 2 | 24 | 7.1 |
+| Erzya Mordvin (Russian) | 4 | 30 | 11.0 |
+| Tacana (Spanish) | 0 | 7 | 5.1 |
+| Cayuvava (Spanish) | 0 | 5 | 4.1 |
+| Ayoreo (Spanish) | 0 | 5 | 4.7 |
+| Mansi (Russian) | 0 | 7 | 3.9 |
+| the 8 lists as controls | 0 each (0 of 32 runs) | at most 2 | at most 3.6 |
+
+**Goal missed**: 4 of 8 lists claimed by some witness (needed 6); no control list claimed by any of its four witnesses.
+
+The control side holds again, now under four tries a list: 0 of 32 runs, at most two candidates. The case side gives the same half as every set since section 178. Two of the four misses stand at the line on one condition and under it on the other (Tacana: seven candidates in one run, more than five deviations in another, never both; Mansi: seven candidates at 3.9 deviations).
+
+**The lost-language case after six sets** (sections 178, 184, 186, 188, 189, 190; 48 ranked lists or pairs, 66 control lists or pairs): claimed 4, 6, 6, 3, 6 and 4 of 8 by the present rule, 29 of 48; no control claimed. The one set that met its goal (section 186) is the one where the shared layer is largest on both sides. The answer to the question this project started from is therefore a qualified one, and it has not changed in six sets: given two word lists of unrelated languages that borrowed from a source of which no list exists, the tool has never claimed a layer between lists that share none, and it claims the layer in about six cases out of ten, the ones where both lists hold at least a dozen or so of the source's words under the same meanings. Loosening the claim, the learning step, cheaper word ends, pooling witnesses and trying several witnesses have each been tried on it (sections 182, 183, 185, 189, 190) and none moves it past that.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

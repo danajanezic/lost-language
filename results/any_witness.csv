@@ -1,0 +1,65 @@
+kind,ranked,witness,z,candidates,claimed,claimed_strict
+case,Tacana,Mapudungun,3.9,7,False,False
+case,Tacana,Yagua,3.5,7,False,False
+case,Tacana,Toba,2.6,3,False,False
+case,Tacana,Guaraní,5.1,0,False,False
+case,Chipaya,Mapudungun,6.6,11,True,True
+case,Chipaya,Yagua,6.6,0,False,False
+case,Chipaya,Toba,2.8,3,False,False
+case,Chipaya,Guaraní,1.9,0,False,False
+case,Itonama,Mapudungun,5.6,4,False,False
+case,Itonama,Yagua,0.8,4,False,False
+case,Itonama,Toba,4.5,7,True,False
+case,Itonama,Guaraní,2.1,3,False,False
+case,Cayuvava,Mapudungun,2.1,5,False,False
+case,Cayuvava,Yagua,3.9,0,False,False
+case,Cayuvava,Toba,2.0,1,False,False
+case,Cayuvava,Guaraní,4.1,5,False,False
+case,Páez,Mapudungun,7.1,24,True,True
+case,Páez,Yagua,6.1,18,True,True
+case,Páez,Toba,2.2,8,False,False
+case,Páez,Guaraní,1.8,3,False,False
+case,Ayoreo,Mapudungun,1.9,5,False,False
+case,Ayoreo,Yagua,2.5,3,False,False
+case,Ayoreo,Toba,-0.6,3,False,False
+case,Ayoreo,Guaraní,4.7,2,False,False
+case,Mansi,Chechen,3.9,5,False,False
+case,Mansi,Lak,3.1,2,False,False
+case,Mansi,Avar,3.3,7,False,False
+case,Mansi,Kumyk,2.1,6,False,False
+case,Erzya Mordvin,Chechen,9.2,16,True,True
+case,Erzya Mordvin,Lak,11.0,16,True,True
+case,Erzya Mordvin,Avar,10.3,23,True,True
+case,Erzya Mordvin,Kumyk,9.7,30,True,True
+control,Tacana,Chechen,2.9,0,False,False
+control,Tacana,Lak,1.5,0,False,False
+control,Tacana,Avar,0.6,1,False,False
+control,Tacana,Kumyk,0.3,1,False,False
+control,Chipaya,Chechen,-1.2,0,False,False
+control,Chipaya,Lak,3.6,2,False,False
+control,Chipaya,Avar,-0.1,0,False,False
+control,Chipaya,Kumyk,-0.1,2,False,False
+control,Itonama,Chechen,0.5,0,False,False
+control,Itonama,Lak,2.8,0,False,False
+control,Itonama,Avar,2.0,0,False,False
+control,Itonama,Kumyk,-1.0,0,False,False
+control,Cayuvava,Chechen,1.5,0,False,False
+control,Cayuvava,Lak,0.5,0,False,False
+control,Cayuvava,Avar,0.2,0,False,False
+control,Cayuvava,Kumyk,0.0,0,False,False
+control,Páez,Chechen,-1.1,0,False,False
+control,Páez,Lak,1.4,2,False,False
+control,Páez,Avar,0.0,0,False,False
+control,Páez,Kumyk,-0.8,1,False,False
+control,Ayoreo,Chechen,0.6,0,False,False
+control,Ayoreo,Lak,-0.4,0,False,False
+control,Ayoreo,Avar,-0.5,0,False,False
+control,Ayoreo,Kumyk,2.3,0,False,False
+control,Mansi,Mapudungun,3.6,0,False,False
+control,Mansi,Yagua,-1.9,0,False,False
+control,Mansi,Toba,-0.2,0,False,False
+control,Mansi,Guaraní,0.5,0,False,False
+control,Erzya Mordvin,Mapudungun,2.8,0,False,False
+control,Erzya Mordvin,Yagua,1.5,0,False,False
+control,Erzya Mordvin,Toba,1.6,0,False,False
+control,Erzya Mordvin,Guaraní,3.0,0,False,False

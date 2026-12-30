@@ -2075,7 +2075,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #90 | Sections 156 to 159 reproduce (342 rows). The cost of known sources depends on how a positive is defined: regrouped by words whose source name equals the witness exactly, pairs with 30 or more keep 17 of 18 claims under known sources, pairs below lose 5 of 8 (Hup's 83 labels are all Portuguese, Hausa's and Kanuri's all Arabic); 2 of 17 pairs with 100 broad labels or more are also lost, against the tool's "under about a hundred words". The label rate does not show the witness as donor. The second setting was chosen after the first. Length correction: do not apply a blanket correction; median ratio of matched to plain deviations is 0.79, four of 19 rise | Accepted. The tool's header and section 159 are reworded (see the note under section 159). Section 164: each known source alone, positives split by whether the witness is the recorded source (a description). Section 167: the rates resampled by recipient. **Not done:** frozen evaluations with curated language identities and source-word matches; separate calibration of detector and list on untouched cases |
 
-| #96 | Sections 160 to 167 reproduce (seven tables). Japanese with Indonesian entered section 165 through a substring collision: its 40 labels are all "Proto-Malayo-Polynesian", matched by the unanchored pattern `Malay`; without it the count is 9 of 12, still short. Label counts do not verify a proposed word pair. Indonesian with Dutch: only English as known source removes the claim (106 candidates with none, 68 and 71 with Hawaiian or Swahili known, 13 with English). The 0-to-0 bootstrap range cannot show zero risk; paired by recipient, known sources change positives claimed by -37 to -7.5 points. Section 161's miss against Akkadian may be coverage and gloss quality, not distance | Accepted; notes added under sections 161 and 165 (below). Section 170: explicit alias map, inventory published before scoring, rerun (9 of 11, goal missed). **Not done:** a review of the alias map by someone else; (section 172 gives the matched-coverage comparison of the Akkadian and Aramaic witnesses); (section 171 gives the length-preserving permutation for section 163: 0 and 0 of 32); fresh recipients for the known-source policy |
+| #96 | Sections 160 to 167 reproduce (seven tables). Japanese with Indonesian entered section 165 through a substring collision: its 40 labels are all "Proto-Malayo-Polynesian", matched by the unanchored pattern `Malay`; without it the count is 9 of 12, still short. Label counts do not verify a proposed word pair. Indonesian with Dutch: only English as known source removes the claim (106 candidates with none, 68 and 71 with Hawaiian or Swahili known, 13 with English). The 0-to-0 bootstrap range cannot show zero risk; paired by recipient, known sources change positives claimed by -37 to -7.5 points. Section 161's miss against Akkadian may be coverage and gloss quality, not distance | Accepted; notes added under sections 161 and 165 (below). Section 170: explicit alias map, inventory published before scoring, rerun (9 of 11, goal missed). **Not done:** a review of the alias map by someone else; (section 172 gives the matched-coverage comparison of the Akkadian and Aramaic witnesses); (section 171 gives the length-preserving permutation for section 163: 0 and 0 of 32); fresh recipients for the known-source policy (none with labels are left; section 173 tests the frozen policy on fresh witnesses: 6 of 11 positives, 0 of 41 negatives) |
 
 Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #97, is answered by pull request #98 (open).
 
@@ -3964,6 +3964,35 @@ A description, no goal. Section 161 put the miss against Akkadian down to its gr
 | Candidates in all | 62 | 38 | 35 | 8 |
 
 The reviewer was right that coverage matters: on Akkadian's meanings Aramaic loses two of its three claims, both of which had stood at the ten-word edge (Armenian 11, Hausa 10). It is not the whole story: at the same meanings and the same number of words per meaning, Aramaic still lists 35 candidates where Akkadian lists 8, and still claims Persian with 24. What makes up that remaining gap, the Akkadian list's keying by dictionary glosses or Akkadian's distance from Arabic, this comparison cannot separate. Section 161's sentence about distance is withdrawn in favour of this: **against Akkadian the layers are not found; about a third of the shortfall is the list's coverage, and the rest is unexplained between gloss quality and distance.**
+
+## 173. The one-known-source policy, frozen, on fresh witnesses: no negative claimed, but 6 of 11 positives. Goal missed (`run_policy_fresh.py`, review issues #90, #96)
+
+Sections 158 to 164 arrived after the fact at a policy: give one widely borrowed language as known source. Here it is fixed beforehand (English known; Spanish when English is the witness) and tested where it has not been: the series' lists of English, French, Portuguese, Avar and Latin as witnesses against the 33 recipients. Positives need 30 words or more whose source name equals the witness's; negatives need no source row of the witness's kin or carriers at all (a loose exclusion list, so that doubtful pairs are not called negative). The inventory of all 165 pairs was committed before scoring (4b1fc9f): 11 positives, 41 negatives, 113 in between. Rules: 1173f90.
+
+| Check | Result | Needed |
+|---|---|---|
+| Q1 positives claimed | **6 of 11 = 55%** | 85%: missed |
+| Q2 negatives claimed | **0 of 41**; the detector alone fired on none | at most 3%: met |
+
+| Positive (ranked, witness) | Words naming the witness | Deviations | Candidates | Claimed |
+|---|---|---|---|---|
+| Bezhta, Avar | 261 | 83.1 | 301 | yes |
+| Archi, Avar | 80 | 40.4 | 146 | yes |
+| Takia, English | 198 | 19.9 | 79 | yes |
+| Hawaiian, English | 152 | 13.8 | 12 | yes |
+| Japanese, English | 113 | 9.5 | 38 | yes |
+| Hup, Portuguese | 83 | 10.8 | 18 | yes |
+| Hausa, English | 68 | 5.3 | 7 | no |
+| Malagasy, French | 67 | 6.6 | 9 | no |
+| Swahili, English | 53 | 5.6 | 6 | no |
+| Kanuri, English | 46 | 6.5 | 3 | no |
+| Gurindji, English | 34 | 2.5 | 0 | no |
+
+**Goal missed on Q1.** The safety half holds on fresh witnesses: 41 pairs, no claim, no detection. The sensitivity half does not: every positive of 83 words or more is claimed, none under 70. Four of the five misses are detected and stop short of ten candidates.
+
+Two things are confounded in the misses, and this run does not separate them. The layers are small (34 to 68 words). And four of the five have English as witness, whose list in the series is in ordinary English spelling, not in sounds: a borrower's *naif* or *buk* is compared with the letters of "knife" and "book". The tool's header has warned since section 91 that it compares sounds and that a list in spelling costs it; Hawaiian, with 152 English words, lists only 12. French is in spelling too (Malagasy, 9 candidates).
+
+So, for the policy: with one known source the tool has now claimed nothing in 41 fresh negative pairs, and it finds layers of about 80 words and up when the witness is the source. Below that, and against lists in conventional spelling, it mostly detects and does not list ten words.
 
 ## Sources
 

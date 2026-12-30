@@ -23,7 +23,7 @@ EXTRA=dict(Dutch='Indo-European',English='Indo-European',Romanian='Indo-European
 fam=lambda l: R2.FAM.get(l) or EXTRA.get(l) or l
 def run(a):
     name,ls,keeps,sd=a; R2.LEAVE=list(ls); ms=[np.isin(R2.lang(l)['kind'],k) for l,k in zip(ls,keeps)]; pr=[R2.Pair(TAB,x,y,mx,my,sd,NP) for (x,mx),(y,my) in itertools.combinations(list(zip(ls,ms)),2)]; z,zp,zl=SU.evidence(TAB,pr,NP); R2.RAW.clear()
-    return dict(kind=name,langs='+'.join(ls),donors='+'.join(sorted({d for k in keeps for d in k if d!='native'})),pooled=round(float(z),2),weakest_language=round(float(min(zl.values())),2),ends=round(float(zp[f'{pr[1].a}~{pr[1].b}']),2),pairs=' '.join(f'{v:.1f}' for v in zp.values()))
+    return dict(kind=name,langs='+'.join(ls),donors='+'.join(sorted({d for k in keeps for d in k if d!='native'})),pooled=round(float(z),2),weakest_language=round(float(min(zl.values())),2),ends=round(float(zp[f'{pr[0].a}~{pr[0].b}']),2),pairs=' '.join(f'{v:.1f}' for v in zp.values()))
 if __name__=='__main__':
     R2.TAB[TAB]=R2.train_table(Q.TRAIN); R2.rates(); R2.LM[TAB]=R2.train_links(TAB,Q.TRAIN); R2.RAW.clear(); ls=sorted(set(R1.F.Language_ID)); big=collections.defaultdict(dict)
     for l in ls:

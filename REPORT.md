@@ -2071,7 +2071,9 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #77 | Sections 132 to 140 reproduce field for field. The ten-candidate rule improves specificity; evidence for a common historical donor stays limited. The 79 positives and 201 negatives of section 137 share languages (dependent observations). In section 140 two of three hits share one ranked language, and the gap to section 137 cannot be put down to age alone. Section 135 joins spellings without meanings, pools homonyms, covers 6 of 119 candidates, and its checked-in table was not made by its script. Sensitivity of the minimum list length (8, 10, 12, 13) changes the Indo-Iranian and old-source counts | Section 144: label count redone with concept agreement and written by its script (5 of 5 Germanic with modern sources set aside, 14 of 14 loans plain; one earlier match dropped); wording of sections 137 and 140 narrowed as asked. Sections 141 and 143 were run after the review and partly answer the call for a count by rule. Section 150: 19 language-disjoint pairs with related controls; the relative minimum reported beside the standing rule (goal missed on the related controls). **Not done:** a blind audit of the unmatched candidates |
 
-Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #78, is answered by pull request #79 (open).
+| #84 | Sections 141 to 155 reproduce (South Asia, section 153, could not be rerun: the Jambu forms file is a large-file pointer). Section 141's 7 of 8 is reached equally by running each witness alone and taking any claim, so no gain from merging is shown, and the tool's "7 of 8 against 3 of 8" compares two different panels. Any-of-three has three chances and needs its own calibration. Direct contact or relatedness may contribute. All four successes of section 155 use one witness (Aramaic). Related-language claims are ambiguous | Section 160: the single runs repeated here (11 of 24 pairs, 7 of 8 groups by any-of-three, controls 0 of 24), the claim of a gain from merging withdrawn in the report, the README and the tool's header. **Not done:** identical frozen groups for both approaches with a prespecified single witness and the whole selection rerun under permutation; blind check of each candidate's source; independently chosen witnesses for section 155; making the Jambu file obtainable (its licence is unclear, section 71) |
+
+Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #85, is answered by pull request #86 (open).
 
 ## 75. A known source that borrowed from the unknown one hides it: the reviewer's hypothesis holds (`run_hides.py`, issue #52)
 
@@ -3718,6 +3720,23 @@ Section 158's three claimed "negatives" were loans that came through a third lan
 **Goal missed on Q1.** The two runs are the two ends of one trade. Without known sources the tool claims nine layers in ten and also the international vocabulary that lists share through third languages. With the three colonial languages set aside it claims nothing at all where the labels say nothing is there (0 of 72, and the detector alone is silent too), and loses the smaller and the mediated layers: Hup, Kalina, Indonesian, Japanese and Malagasy against Spanish (their Romance words are Portuguese or French and largely the same words English has), and Hausa and Kanuri against Persian (9 and 8 candidates, where 13 and 14 stood: part of their Arabic words are also in Spanish).
 
 Neither setting meets both goals; which one a user wants depends on the question. To ask "is there ANY shared layer" run without known sources and read the list. To ask "is there a layer BEYOND the languages everyone borrowed from" give those languages as known sources and accept that layers under about a hundred words may be lost. That choice is now stated in the tool's header.
+
+## 160. Correction after review issue #84: merging witnesses is not shown to beat running them one by one (`run_merged_vs_single.py`)
+
+Section 141 reported that a ranked language against three other borrowers in ONE list was claimed in 7 of 8 groups, and I set that beside section 140's 3 of 8 for single pairs and wrote, in the report, the README and the tool's header, that merging "reaches an absent source far better than one borrower alone". The reviewer of issue #84 ran section 141's own 24 ranked-witness pairs one by one. I repeated that here.
+
+| On section 141's eight groups | Result |
+|---|---|
+| Single case pairs claimed | 11 of 24 |
+| Groups in which any of the three single pairs is claimed | **7 of 8**, the same seven as the merged list; Welsh missed by both |
+| Single control pairs claimed | 0 of 24 (the detector alone: 0) |
+| Groups claimed by the third-listed witness alone | 4 of 8 |
+
+**The claim of a gain from merging is withdrawn.** Sections 140 and 141 used different panels; on the same panel the merged list and "any of three" agree group for group. What section 141 shows is that its eight panels carry a shared signal that single comparisons also find. Section 143 had already shown, by rule, that merging adds little (8 groups against 6) and can hide a witness's signal.
+
+Three further cautions from the same review, all accepted. Taking the best of three single runs has three chances at a claim and has not been calibrated (the 24 single controls here are clean, which is some evidence and not a calibration). In two groups a witness is related to the ranked language (Komi with Hungarian, both Uralic: 20 candidates at 14.8 deviations, where inheritance and the common Slavic words cannot be told apart), and Romanian with Hungarian is direct contact. And section 155's four successes all rest on one witness list.
+
+The tool's header now says: compare the ranked language with other borrowers of the source, in one list or one by one; the two gave the same verdicts where both were tried.
 
 ## Sources
 

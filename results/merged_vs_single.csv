@@ -1,0 +1,49 @@
+kind,ranked,witness,group,z,detected,candidates,claimed
+case,Chechen,Armenian (Eastern variety),0,6.6,True,1,False
+case,Chechen,Albanian (Tosk variety),0,3.0,False,6,False
+case,Chechen,Udmurt,0,7.4,True,20,True
+control,Hawaiian,Armenian (Eastern variety),0,2.1,False,1,False
+control,Hawaiian,Albanian (Tosk variety),0,-0.2,False,1,False
+control,Hawaiian,Udmurt,0,-0.9,False,0,False
+case,Lak,Armenian (Eastern variety),1,5.2,True,3,False
+case,Lak,Albanian (Tosk variety),1,10.4,True,12,True
+case,Lak,Mari,1,6.1,True,19,True
+control,Maori,Armenian (Eastern variety),1,2.2,False,0,False
+control,Maori,Albanian (Tosk variety),1,0.4,False,0,False
+control,Maori,Mari,1,1.4,False,0,False
+case,Mari,Armenian (Eastern variety),2,2.0,False,4,False
+case,Mari,Albanian (Tosk variety),2,0.7,False,3,False
+case,Mari,Avar,2,12.3,True,25,True
+control,Tongan,Armenian (Eastern variety),2,1.5,False,0,False
+control,Tongan,Albanian (Tosk variety),2,-0.7,False,2,False
+control,Tongan,Avar,2,1.6,False,0,False
+case,Albanian (Tosk variety),Armenian (Eastern variety),3,2.7,False,0,False
+case,Albanian (Tosk variety),Lezgian,3,8.6,True,24,True
+case,Albanian (Tosk variety),Mari,3,1.0,False,0,False
+control,Tlingit,Armenian (Eastern variety),3,0.3,False,0,False
+control,Tlingit,Lezgian,3,-0.4,False,0,False
+control,Tlingit,Mari,3,1.8,False,0,False
+case,Dargwa,Armenian (Eastern variety),4,9.3,True,16,True
+case,Dargwa,Romanian,4,-0.9,False,2,False
+case,Dargwa,Udmurt,4,5.4,True,25,True
+control,Seri,Armenian (Eastern variety),4,-1.1,False,0,False
+control,Seri,Romanian,4,0.3,False,0,False
+control,Seri,Udmurt,4,1.0,False,1,False
+case,Komi,Hungarian,5,14.8,True,20,True
+case,Komi,Romanian,5,5.7,True,16,True
+case,Komi,Albanian (Tosk variety),5,6.5,True,1,False
+control,Mapudungun,Hungarian,5,0.8,False,0,False
+control,Mapudungun,Romanian,5,-0.4,False,0,False
+control,Mapudungun,Albanian (Tosk variety),5,-2.6,False,0,False
+case,Romanian,Hungarian,6,8.3,True,17,True
+case,Romanian,Komi,6,11.3,True,20,True
+case,Romanian,Estonian,6,4.4,False,1,False
+control,Guaraní,Hungarian,6,0.2,False,0,False
+control,Guaraní,Komi,6,0.5,False,0,False
+control,Guaraní,Estonian,6,-0.9,False,0,False
+case,Welsh,Basque,7,2.4,False,0,False
+case,Welsh,Albanian (Tosk variety),7,3.1,False,0,False
+case,Welsh,Hungarian,7,2.9,False,0,False
+control,Central Thai,Basque,7,-0.1,False,0,False
+control,Central Thai,Albanian (Tosk variety),7,2.5,False,0,False
+control,Central Thai,Hungarian,7,0.7,False,0,False

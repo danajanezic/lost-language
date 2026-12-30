@@ -30,9 +30,10 @@ COLUMNS of both files: row (the word's place in A.csv after unusable forms are d
 general table; counterpart_seeded and chance_value_seeded from the table learned with --more (empty without it); winning_pass (which of the two
 is the stronger); evidence = -log10 of the smaller chance value, empty for words a known source explains. The candidates are the words with
 evidence, sorted by evidence from high to low, equal values in row order, cut where shuffled words scoring as high are a tenth (review issue #70).
-When the source is on no list, put SEVERAL unrelated borrowers into one witness file: that reaches an absent source far better than one
-borrower alone (7 of 8 against 3 of 8, sections 140, 141), PROVIDED they borrowed from the same source: a witness that did not only
-adds chance partners and can hide what another witness shows (section 143). When unsure, run each witness alone as well.
+When the source is on no list, compare the ranked language with OTHER BORROWERS of that source. Several of them may go into one witness
+file or be run one by one: on the one panel where both were done the two gave the same verdicts (7 of 8 groups; sections 141, 160),
+and a witness that does not carry the source can hide what another shows (section 143). Taking the best of several single runs
+gives several chances; its error rate has not been calibrated.
 KNOWN SOURCES are a choice (sections 158, 159). Without them the tool claims nine layers in ten and also the international words two
 lists share through third languages. With the languages everyone borrowed from given as known sources it claimed none of 72 pairs
 without a layer, and lost layers under about a hundred words (20 of 29 claimed).

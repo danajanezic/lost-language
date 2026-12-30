@@ -1,0 +1,16 @@
+kind,source,ranked,witnesses,single_claims,most_candidates,said
+case,Spanish,Yaqui,ImbaburaQuechua:85* Mapudungun:49* ZinacantanTzotzil:58* Wichi:74*,4,85,True
+control,Spanish,Yaqui,Japanese:0,0,0,False
+case,Spanish,ImbaburaQuechua,Yaqui:71* Mapudungun:78* ZinacantanTzotzil:49* Wichi:47*,4,78,True
+control,Spanish,ImbaburaQuechua,Japanese:1,0,1,False
+case,Spanish,Mapudungun,Yaqui:52* ImbaburaQuechua:82* ZinacantanTzotzil:31* Wichi:33*,4,82,True
+control,Spanish,Mapudungun,Japanese:2,0,2,False
+case,Spanish,ZinacantanTzotzil,Yaqui:58* ImbaburaQuechua:55* Mapudungun:37* Wichi:45*,4,58,True
+control,Spanish,ZinacantanTzotzil,Japanese:1,0,1,False
+case,Spanish,Wichi,Yaqui:71* ImbaburaQuechua:44* Mapudungun:29* ZinacantanTzotzil:44*,4,71,True
+control,Spanish,Wichi,Japanese:0,0,0,False
+case,Spanish,Otomi,Yaqui:61* ImbaburaQuechua:47* Mapudungun:21* ZinacantanTzotzil:34*,4,61,True
+control,Spanish,Otomi,Japanese:1,0,1,False
+case,Spanish,Qeqchi,Yaqui:68* ImbaburaQuechua:39* Mapudungun:34* Wichi:34*,4,68,True
+control,Spanish,Qeqchi,Japanese:4,0,4,False
+control,Chinese,Japanese,Yaqui:1 ImbaburaQuechua:1 Mapudungun:0 ZinacantanTzotzil:0,0,1,False

@@ -4576,6 +4576,30 @@ The claim as section 200 stated it does not hold here. Five lists with 20 to 30 
 
 **The claim, corrected a second time**: it holds, so far without exception, when the ranked list too holds a large layer (40 words or more against the source) and the witnesses do; below that it depends on how alike the two lists' borrowed vocabularies are, which cannot be known in advance. This form has not been tested as such: the count above was made after seeing all three runs, and a test of it needs lists not used here.
 
+## 202. The corrected claim in another collection: Spanish 7 of 7 with every witness; Chinese has one case only. Goal missed on the old source (`run_conditional_wold.py`)
+
+Section 201 left the claim as: when the ranked list and the witnesses each hold a large layer of one source (40 words or more against the source itself), at least one witness gives a claim with the source withheld. That form was counted after the fact and needed other lists. Here they are the lists of the World Loanword Database, used in none of sections 194, 200 or 201, with a recent source (Spanish) and an old one (Chinese, with Mandarin standing for it in the first stage). Rules committed and pushed first, the push checked (24929cd); no restart.
+
+| | Spanish | Chinese |
+|---|---|---|
+| cases by stage 1 (claimed, 40 candidates or more) | 7 lists of 6 families: Yaqui 196, Imbabura Quechua 193, Mapudungun 113, Tzotzil 104, Wichí 97, Otomi 92, Q'eqchi' 74 | **1**: Japanese 46 (needed 3 of 3 families) |
+| cases SAID with the source withheld | **7 of 7**; all four witnesses claim in every case (28 of 28 runs; 21 to 85 candidates) | none to run |
+| controls (cases of one source against cases of the other) | 0 of 7 (at most 4 candidates) | 0 of 1 |
+
+**Goal missed**, on the first check for the old source: only one list holds 40 words against Mandarin (the next: Japanese 46; Vietnamese 35; Oroqen 11; WhiteHmong 4; Archi 2; Wichi 1). The possibility was declared before the run: Mandarin has changed too much since the loans were made to stand for their source, so the old-source half could not be set up.
+
+**The recent half is the cleanest result the claim has had.** Seven lists that no earlier test of it used, six families from Mexico to Chile, sounds instead of spellings: every one is found through every one of four other borrowers, Spanish never on the table, and nothing is claimed against Japanese. With sections 194, 200 and 201, lists with a large layer are now found in 24 of 24, of which these 7 were tested under the form fixed in advance.
+
+**For the old source, six runs after the test** (description, not a test: the borrowers of Chinese against each other, Mandarin withheld):
+
+| Ranked, witness | Deviations | Candidates | Claimed |
+|---|---|---|---|
+| Vietnamese, Japanese | 16.6 | 13 | **yes** |
+| Japanese, Vietnamese | 9.7 | 4 | no |
+| Japanese or Vietnamese with Thai or Hmong | at most 7.7 | at most 1 | no |
+
+Vietnamese against Japanese lists thirteen words, and they are the Chinese-character vocabulary the two share: *độc* with *doku* "poison", *địa ngục* with *jigoku* "hell", *âm nhạc* with *ongaku* "music", *nông dân* with *nōmin* "farmer", *đồng* with *dō* "copper", *vũ khí* with *buki* "weapons", *bộ phận* with *bubun* "part", *phá hoại* with *hakai* "destroy" (the forms are the database's transcriptions, given here in their usual spellings). No Chinese list was given. Part of these are modern compounds coined in Japan from Chinese elements and taken into Vietnamese through Chinese, so the layer is old in its material and partly recent in its words. The other direction lists four and claims nothing, which shows again that a claim depends on which list is ranked. One pair, seen after the test: it is an example that an old layer can be found without its source, not a measurement.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

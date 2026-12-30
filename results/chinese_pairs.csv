@@ -1,0 +1,7 @@
+ranked,witness,z,candidates,claimed
+Japanese,Vietnamese,9.7,4,False
+Vietnamese,Japanese,16.6,13,True
+Japanese,Thai,1.2,1,False
+Vietnamese,Thai,7.7,1,False
+Japanese,WhiteHmong,-1.0,0,False
+Vietnamese,WhiteHmong,1.3,1,False

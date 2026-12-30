@@ -2009,9 +2009,25 @@ Independent reviews of this project are filed as issues in the repository. This 
 | #40 | Planted loans should be aged; two controls were misdescribed | Section 50; wording fixed in section 47 | More than five null trials (the reviewer notes 1 of 5 gives little precision) |
 | #45 | The first blind test depends on the hash seed; only 53 residual words recur | Note in section 42; later scripts use no hash | A stable per-word seed and a seed panel for that script (the test failed either way) |
 | #47 | Repeated Greek counterparts weaken check E3 of section 44; section 45's result falls below its bar in 21 of 36 leave-one-out runs | Section 44's reading withdrawn earlier; note added to section 44 today; section 45 reported as "met by a hair" with the leave-one-out result | A permutation that keeps repeated counterparts together; splitting word families before partner selection |
-| #52 | Section 65 counted one word once per witness; equal-weight figure lower; tail not calibrated | Section 73: recount by unique word (88%), per language, shuffle calibration | Holdout by language family (nothing is fitted, so nothing to hold out; design choices were made on the same languages) |
+| #52 | Section 65 counted one word once per witness; equal-weight figure lower; tail not calibrated | Section 73: recount by unique word (88%), per language, shuffle calibration; section 75: Hausa as a known source does remove Kanuri's Arabic words | Holdout by language family (nothing is fitted, so nothing to hold out; design choices were made on the same languages) |
 
 Tickets of the phonology model (#3 and its parts #4 to #51) are handled one pull request at a time; #51 is answered by pull request #53.
+
+## 75. A known source that borrowed from the unknown one hides it: the reviewer's hypothesis holds (`run_hides.py`, issue #52)
+
+Section 67 saw Kanuri's list vanish once Hausa was given as a known source, and guessed why. The reviewer asked for the comparison with coverage held fixed and only the exclusion step varied. Rules committed first (450c516). Kanuri, Arabic withheld, Swahili as witness; only the 1,531 Kanuri words whose meaning both English and Hausa cover are used in both arms.
+
+| | Arm 1: exclude what English explains | Arm 2: exclude what English or Hausa explains |
+|---|---|---|
+| Words kept | 1,375 | 1,187 |
+| Arabic-labelled words kept | 175 | 105 |
+| List against Swahili | 27 words, 19 Arabic | 0 words |
+
+Adding Hausa sets aside 42 percent of Kanuri's Arabic-labelled words (73 of 175), 7 percent of its words with no loan label (73 of 1,071), and 73 percent of its words labelled as loans from Hausa (59 of 81), which is what the step is for. For 54 of the 73 Arabic words removed, Hausa itself has an Arabic loan for the same meaning.
+
+**Both checks met:** Arabic words are removed at 6.1 times the rate of unlabelled words (3 needed), and the list loses all its Arabic words.
+
+So the mechanism is confirmed with coverage fixed: Hausa "explains" Kanuri's Arabic words because Hausa carries the same Arabic words. For a lost language this is a practical rule about the method's use: a neighbour that may have borrowed from the same unknown source must not be given as a known source; it belongs among the witnesses.
 
 ## Sources
 

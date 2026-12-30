@@ -14,7 +14,7 @@ ANSWERS
  3 CANDIDATES (<out>_candidates.csv). The unexplained words ranked by fit, cut where shuffled words scoring as high average a tenth of the list.
    NOT a tested result: in sections 63 to 69 such lists were between one-half and four-fifths right for old layers. Material for a specialist to sift.
 What the tool cannot do (sections 59 to 69): name the source; list the words of an old, reshaped layer with any certainty; see a layer when a
-"known" source itself borrowed from the unknown one."""
+"known" source itself borrowed from the unknown one (section 75: give such a neighbour as B, never as KNOWN)."""
 import sys; _a=sys.argv[1:]; _o=_a[1]
 import run_standins as T
 from run_standins import C,R2

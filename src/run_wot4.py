@@ -11,6 +11,8 @@ CHECKS Q1 at least 70 percent of the loans whose meaning has a source entry are 
        Q2 of the candidates whose counterpart is a source entry, at least 80 percent are loans.
        Q3 the layer is DETECTED.
 GOAL: all three. Seen before: section 110's outcome and its list of uncounted candidates, which showed the spelling difference this run corrects.
+RESTART: the first run compared accented letters stored in two different Unicode forms, so most loans went unrecognised (41 found in the list;
+its figures, 23 of 34 and 22 of 55, are void). Both spellings are now brought to one form (NFC) first; nothing else changed.
 python run_wot4.py <ids cldf folder> <out prefix> <dataset cldf folder> x"""
 import sys,os; _ids,_out,_wot=sys.argv[1:4]
 import find_layer as FL
@@ -24,7 +26,7 @@ if __name__=='__main__':
     I=pd.read_csv(_ids+'/forms.csv',dtype=str,usecols=['Language_ID','Parameter_ID','Form']); il=pd.read_csv(_ids+'/languages.csv',dtype=str); ip=pd.read_csv(_ids+'/parameters.csv',dtype=str).set_index('ID').Concepticon_ID; I['c']=I.Parameter_ID.map(ip); I=I.dropna()
     W=pd.read_csv(_wot+'/forms.csv',dtype=str); pc=pd.read_csv(_wot+'/parameters.csv',dtype=str).set_index('ID').Concepticon_ID
     import re
-    nz=lambda w: re.sub(r'(?<![gntl])y','j',str(w).lower().strip().replace('cz','cs')); clean=lambda v: re.sub(r'[^a-záéíóöőúüű]','',str(v).lower().split()[0]) if str(v).strip() else ''
+    import unicodedata as UD; nz=lambda w: re.sub(r'(?<![gntl])y','j',UD.normalize('NFC',str(w)).lower().strip().replace('cz','cs')); clean=lambda v: re.sub(r'[^a-záéíóöőúüű]','',UD.normalize('NFC',str(v)).lower().split()[0]) if str(v).strip() else ''
     loans={clean(v) for v in W[W.Language_ID=='H'].Value.dropna()}-{''}
     tmp=os.path.dirname(os.path.abspath(_out))+'/wot4_tmp/'; os.makedirs(tmp,exist_ok=True); h=I[I.Language_ID==il[il.Name=='Hungarian'].ID.iloc[0]]; ra=pd.DataFrame(dict(form=h.Form.map(nz).map(hu),meaning=h.c,id=h.Form.map(nz))).dropna(); fa=tmp+'hu.csv'; ra.to_csv(fa,index=False)
     s=W[W.Language_ID=='WOT']; ws=pd.DataFrame(dict(form=s.Form,meaning=s.Parameter_ID.map(pc))).dropna().drop_duplicates(); x=I[I.Language_ID==il[il.Name=='Nogai'].ID.iloc[0]]; wd=pd.DataFrame(dict(form=x.Form,meaning=x.c)).dropna(); wb=pd.concat([ws,wd],ignore_index=True); fb=tmp+'wit.csv'; wb.to_csv(fb,index=False); wm=set(ws.meaning); srcforms=set(ws.form)

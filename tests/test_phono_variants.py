@@ -5,7 +5,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
-from phono_variants import etymon_ids_for_record, members_of_etymon  # noqa: E402
+from phono_variants import confirmed_groups, etymon_ids_for_record, members_of_etymon  # noqa: E402
 
 _REV = "0000000000000000000000000000000000000000"
 R1 = "wold:" + _REV + ":Alphish-7-12-1"
@@ -230,6 +230,82 @@ class MembersOfEtymon(unittest.TestCase):
         self.assertIsInstance(got, frozenset)
         self.assertEqual(sets, before)
         self.assertEqual(list(sets), list(before))
+
+
+class ConfirmedGroups(unittest.TestCase):
+    def test_worked_example(self):
+        got = confirmed_groups(EXAMPLE_SETS)
+        self.assertEqual(got, {K: frozenset({R1, R2, R3}), M: frozenset({R4})})
+        self.assertIsInstance(got, dict)
+        for members in got.values():
+            self.assertIsInstance(members, frozenset)
+
+    def test_empty_input_gives_empty_dict(self):
+        self.assertEqual(confirmed_groups({}), {})
+
+    def test_conflict_only_and_unassigned_only_inputs_give_no_groups(self):
+        self.assertEqual(confirmed_groups({R1: frozenset({K, M}), R2: frozenset({M, K})}), {})
+        self.assertEqual(confirmed_groups({R5: frozenset()}), {})
+        self.assertEqual(confirmed_groups({R5: frozenset(), R6: frozenset({K, M})}), {})
+
+    def test_etymon_named_only_by_conflicts_gets_no_entry(self):
+        sets = {R1: frozenset({K}), R6: frozenset({K, M})}
+        got = confirmed_groups(sets)
+        self.assertEqual(got, {K: frozenset({R1})})
+        self.assertNotIn(M, got)
+
+    def test_singleton_groups_are_kept(self):
+        sets = {R1: frozenset({K}), R4: frozenset({M}), R2: frozenset({"ety:Q"})}
+        got = confirmed_groups(sets)
+        self.assertEqual(got, {K: frozenset({R1}), M: frozenset({R4}), "ety:Q": frozenset({R2})})
+
+    def test_no_group_is_empty(self):
+        for sets in (EXAMPLE_SETS, {}, {R6: frozenset({K, M})}, {R1: frozenset({K})}):
+            with self.subTest(n=len(sets)):
+                for members in confirmed_groups(sets).values():
+                    self.assertTrue(members)
+
+    def test_groups_are_disjoint_and_hold_exactly_the_resolved_records(self):
+        got = confirmed_groups(EXAMPLE_SETS)
+        seen = [r for members in got.values() for r in members]
+        self.assertEqual(len(seen), len(set(seen)))
+        self.assertEqual(set(seen), {R1, R2, R3, R4})
+        self.assertNotIn(R5, seen)
+        self.assertNotIn(R6, seen)
+
+    def test_agrees_with_members_of_etymon(self):
+        got = confirmed_groups(EXAMPLE_SETS)
+        for etymon_id in (K, M, "ety:ZZZZ"):
+            with self.subTest(etymon=etymon_id):
+                members = members_of_etymon(etymon_id, EXAMPLE_SETS)
+                if members:
+                    self.assertEqual(got[etymon_id], members)
+                else:
+                    self.assertNotIn(etymon_id, got)
+
+    def test_labels_are_opaque(self):
+        sets = {"a": frozenset({"ety:K7Q2"}), "A": frozenset({"ety:k7q2"}),
+                "b": frozenset({" ety:K7Q2"}), "c": frozenset({"ety:K7Q2"}), "": frozenset({""})}
+        self.assertEqual(confirmed_groups(sets), {
+            "ety:K7Q2": frozenset({"a", "c"}), "ety:k7q2": frozenset({"A"}),
+            " ety:K7Q2": frozenset({"b"}), "": frozenset({""})})
+
+    def test_order_independent(self):
+        items = list(EXAMPLE_SETS.items())
+        want = confirmed_groups(EXAMPLE_SETS)
+        for order in (items[::-1], items[2:] + items[:2]):
+            with self.subTest(first=order[0][0]):
+                self.assertEqual(confirmed_groups(dict(order)), want)
+
+    def test_input_unchanged_and_result_is_new(self):
+        sets = dict(EXAMPLE_SETS)
+        before = dict(sets)
+        got = confirmed_groups(sets)
+        self.assertEqual(sets, before)
+        self.assertEqual(list(sets), list(before))
+        self.assertIsNot(got, sets)
+        got[K] = frozenset()
+        self.assertEqual(confirmed_groups(sets)[K], frozenset({R1, R2, R3}))
 
 
 if __name__ == "__main__":

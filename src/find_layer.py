@@ -9,7 +9,7 @@ ANSWERS
    pairs with nothing in common gave no list. Mostly recent, little-reshaped loans. The tool does not say where they came from.
  2 IS THERE A SHARED LAYER THAT THE KNOWN SOURCES DO NOT EXPLAIN? Printed as DETECTED or not detected. Words a known source explains are removed;
    the number of remaining words with a chance value of .01 or less is compared with 20 shuffles of the meanings; detected if above all 20 and more
-   than 4 standard deviations over their mean. Tested in sections 68 and 76: 91 percent of layers of thirty shared words or more detected; an alarm on about 7 percent of pairs with none by the labels. With no KNOWN
+   than 5 standard deviations over their mean. Tested in sections 68, 76 and 77: at this bar an alarm on 4.7 percent of 300 pairs with no shared layer by the labels (most of those alarms being real sharing under two labels); about 89 percent of layers of thirty shared words or more detected (second look). With no KNOWN
    file this answers only "is there a shared layer at all".
  3 CANDIDATES (<out>_candidates.csv). The unexplained words ranked by fit, cut where shuffled words scoring as high average a tenth of the list.
    NOT a tested result: in sections 63 to 69 such lists were between one-half and four-fifths right for old layers. Material for a specialist to sift.
@@ -37,7 +37,7 @@ def main(fa,fb,known,out,quiet=False):
     keep&=~expl; r01=int((p[keep]<=.01).sum()); sc=np.where(keep,-np.log10(np.clip(p,1e-300,1)),np.nan); s01=[]; sh=[]
     for s in range(20):
         ps,_=AD.chance(Z,np.random.default_rng(s).permutation(con),o); s01.append(int((ps[keep&~np.isnan(ps)]<=.01).sum())); sh.append(np.where(keep,-np.log10(np.clip(ps,1e-300,1)),np.nan))
-    s01=np.array(s01); z=(r01-s01.mean())/max(s01.std(ddof=1),1e-9); det=bool(r01>s01.max() and z>4)
+    s01=np.array(s01); z=(r01-s01.mean())/max(s01.std(ddof=1),1e-9); det=bool(r01>s01.max() and z>5)
     idx=np.nonzero(~np.isnan(sc))[0]; od=idx[np.argsort(-sc[idx],kind='stable')]; S=np.sort(np.concatenate([x[~np.isnan(x)] for x in sh])); kb=0
     for k in range(1,len(od)+1):
         if (len(S)-np.searchsorted(S,sc[od[k-1]],side='left'))/20<=.10*k: kb=k

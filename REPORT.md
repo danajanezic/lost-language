@@ -2078,6 +2078,27 @@ Detection by size of the true shared layer (pairs between the two classes were r
 
 **Reading.** On pairs chosen by rule the detector finds nine in ten layers of thirty shared words or more and about half of those between eleven and twenty. Its alarms on "empty" pairs run at 7 percent by the labels, and most of those alarms point at layers that are real but reach the two languages under different labels. For a lost-language question that is the right behaviour (the detector reports sharing whatever the route), but it also means a detection says "these two share words no given source explains", never "from one lost donor". Section 68's 0 in 10 was a small hand-picked sample and understated the alarm rate.
 
+## 77. The detector at a stricter bar on negative pairs not yet run: 4.7 percent alarms, goal met (`run_bulk3.py`)
+
+A second look at section 76's saved results showed that with the bar at 5 standard deviations instead of 4 the alarms there would have been 9 of 200 and the positives 68 of 76. A bar chosen on those results had to be tried on pairs they did not include. Committed before running (843846d): bar 5; Mandarin and Indonesian not used on either side; no pair in which one language is named in five or more of the other's labels; 300 negative pairs drawn at random from the 585 that section 76 had not run.
+
+**Check: at most 5 percent detected. Result: 14 of 300, 4.7 percent. Goal met**, narrowly.
+
+The fourteen, read afterwards:
+
+- Hup against Mapudungun, Wichí, Yaqui and Tzotzil (four runs): Hup's Portuguese words against the others' Spanish words. Real sharing under two labels.
+- Bezhta against Swahili, Tarifiyt Berber and Kanuri (three runs): Arabic words that Bezhta has through Avar. Likewise Swahili against Ceq Wong (Arabic through Malay) and against Gawwada (Arabic through Amharic or Oromo is likely).
+- Vietnamese against Thai: both hold old Chinese loans, labelled in one and mostly not in the other.
+- Four with no such reading: Hawaiian against Mapudungun and against White Hmong, Yaqui against Kanuri, Ceq Wong against Tzotzil (5.5 to 6.8 standard deviations).
+
+So about four alarms in 300 (1.3 percent) have no shared material behind them that can be named; the other ten are layers the labels file under different donors.
+
+**Sensitivity at this bar cannot be tested afresh**, since section 76 used every positive pair. Its second-look figure is 68 of 76 (89 percent) for layers of thirty shared words or more.
+
+The tool `find_layer.py` now uses this bar; its self-test still passes (12.4 and 2.0 standard deviations in its two detection cases).
+
+**The detector's tested state, sections 68, 76, 77:** on pairs chosen by rule it raises an alarm on under 5 percent of pairs with no shared layer by the labels, and most of those alarms are real sharing by another route; it finds about nine in ten layers of thirty or more shared words, about half of those between eleven and twenty, and it fails on Hmong.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

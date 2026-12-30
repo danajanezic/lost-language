@@ -2627,6 +2627,21 @@ A dataset never opened here records about 500 Hungarian words borrowed from West
 
 Two side observations. The layer the tool detects here is not the old Turkic one: its candidates are mostly modern international words shared through Russian (*krokodil*, *delfin*, *bambusz*), with a few old Turkic words among them (*árpa* "barley", *balta* "axe", *szakáll* "beard", *oroszlán* "lion"); only 8 of 102 candidates are loans of the dataset. And the condition rule compares a reconstructed notation with Cyrillic spelling, so some sources counted as absent may be present.
 
+## 104. Section 103 with enough words: on a 1,200-year-old layer the condition again decides. Goal met, narrowly (`run_wot2.py`)
+
+The dataset's own modern Hungarian words (250 not already in the list) were added to the Hungarian list of section 103, giving 286 West Old Turkic loans among 1,961 words. Witnesses, tool, condition and checks unchanged; rules committed first (c7dada0).
+
+| Witness | Found, source on the witness list | Found, source not on it | Layer detected |
+|---|---|---|---|
+| Azerbaijani | 5 of 9 | 2 of 154 | yes |
+| Kumyk | 12 of 18 | 4 of 146 | yes |
+| Nogai | 17 of 21 | 3 of 143 | yes |
+| **Pooled** | **34 of 48 (70.8%)**, needed 70 | **9 of 443 (2.0%)**, at most 20 | 3 of 3 |
+
+**Goal met**, by a hair on Q1 and on few words; the three rows share the same Hungarian words, so 48 is not 48 independent trials. Read with sections 97 and 99 it is the same picture on a new dataset and a layer more than a thousand years old: where the living witness still has the source word under the same meaning, about seven loans in ten are listed; where it has not, about one in fifty.
+
+The second number matters as much as the first. The condition holds for only 48 of 491 loan-and-witness cases, one in ten. So against living Turkic languages of another branch, nine tenths of this old layer are out of reach before any scoring begins, which is the Finnic case of sections 92 to 102 again, now counted by rule. (As in section 103, the rule compares reconstructed notation with Cyrillic spelling and may undercount sources that are present; and the enlarged list favours detection.)
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

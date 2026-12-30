@@ -1,0 +1,4 @@
+witness,words,detected,z,candidates,cand_dataset_loans,with_C,found_C,without_C,found_notC,examples
+Azerbaijani,1955,True,14.1,37,7,9,5,154,2,bambusz:бамбук lámpa:лампа lagúna:лагун delfin:делфин batátasz:батат óceán:океан kolbász:колбаса árpa:арпа árpa:арпа balta:балта pálma:палма szakáll:саггал
+Kumyk,1955,True,20.7,51,18,18,12,146,4,krokodil:кракадил papagáy:попугай kontinens:континент árpa:арпа árpa:арпа delfin:делфин oroszlán:арслан oroszlán:арслан bambusz:бамбук iskola:школа szakáll:сакъал szakáll:сакъал
+Nogai,1955,True,16.2,60,22,21,17,143,3,krokodil:крокодил lagúna:лагуна árpa:арпа árpa:арпа oroszlán:арслан oroszlán:арслан delfin:дельфин papagáy:попугай kontinens:континент szakáll:сакал szakáll:сакал bambusz:бамбук

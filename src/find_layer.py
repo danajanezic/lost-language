@@ -54,8 +54,10 @@ Sanskrit is claimed, section 138).
 The standard deviations printed for answer 2 run HIGH by about a fifth to a half: the shuffle ignores that short words go with frequent
 meanings in both lists (section 156). Near the bar of 5 the figure is weak by itself; the candidate list is what carries a claim.
 If all 20 shuffles give the same count (tiny lists) no deviation can be stated: z is empty, 'zero_variance' is set and nothing is detected.
-A layer is claimed only if answer 2 says DETECTED and the candidate list holds ten words or more (returned as 'claimed'): on 28 controls the
-detector alone fired once, the rule never (section 136).
+A layer is CLAIMED ('claimed') when answer 2 stands at more than 4 standard deviations and the candidate list holds seven words or more
+(section 185: none of 60 fresh controls; adopted there). The earlier, stricter rule is returned beside it as 'claimed_strict': answer 2
+says DETECTED (more than 5 deviations and above every shuffle) and ten candidates or more (section 136: on 28 controls the detector alone
+fired once, that rule never). The two differ only between those lines (Ossetic with Tsakhur, section 186: 4.5 deviations, 26 candidates).
 A candidate list of one or two words is no finding: pairs with their meanings shuffled give such a list in about one run in six (section 128).
 What decides its reach (sections 92 to 114): a word is listed when its source, or the other borrower's copy of it, stands on the other list in sounds
 under the same meaning; then layers over a thousand years old are listed like recent ones (sections 97, 99, 104, 110, 111). Where the sources have
@@ -88,6 +90,7 @@ def load(path):
     for n,c in enumerate(d.meaning): o[c].append(n)
     return d,A,la,o
 ROUNDS=1
+SEED_CROSS=False   # development switch (dev_seed_cross.py): start the learning step from the words at chance value .01 or less, but score each half of the meanings with a table learned from the other half only
 SEED_LOOSE=False   # UNSAFE, kept for the record only (section 204): starting the learning step from the words at chance value .01 or less made it claim 2 of 112 control pairs and lengthened control lists from 4 words to 14. Do not turn on.
 CLAIM_Z=4.; CLAIM_N=7   # a layer is claimed at more than CLAIM_Z deviations and CLAIM_N candidates or more (section 185; before: detected, i.e. more than 5 and above every shuffle, and ten: section 136, kept as claimed_strict)
 def _claim(z,Cd): return bool(z==z and z>CLAIM_Z and len(Cd)>=CLAIM_N)
@@ -101,6 +104,23 @@ def main(fa,fb,known,out,quiet=False,more=False):
     Z2=None
     bestL=np.array(best).copy()
     for _round in range(ROUNDS if more else 0):
+        if more and len(L)<10 and SEED_CROSS:
+            _seed=np.nonzero(np.nan_to_num(p,nan=2.)<=.01)[0]
+            if len(_seed)>=15:
+                import zlib as _zl
+                fa_=np.bincount(np.concatenate([RA[n,:rl[n]] for n in range(len(rl))]),minlength=S2.K0)+1.; fb_=np.bincount(np.concatenate([A[n,:la[n]] for n in range(len(la))]),minlength=S2.K0)+1.; E=np.outer(fa_/fa_.sum(),fb_/fb_.sum()); e0=E*np.exp(P_); e0/=e0.sum()
+                fold=np.array([_zl.crc32(str(m).encode())%2 for m in con]); den=np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6); Z2=np.zeros((len(rl),len(la)))
+                for _f in (0,1):
+                    Pm=P_.copy()
+                    for _ in range(3):
+                        C=np.zeros((S2.K0,S2.K0))
+                        for n in _seed:
+                            if fold[n]==_f: continue
+                            for x,y in S2.align(RA[n,:rl[n]],A[bestL[n],:la[bestL[n]]],Pm,g_):
+                                if x>=0 and y>=0: C[x,y]+=1
+                        q=(C+50.*e0)/(C.sum()+50.); Pm=np.clip(P_+np.log(q/e0),-4,5)
+                    _r=np.nonzero(fold==_f)[0]; Z2[_r]=S2.simmat(RA[_r],rl[_r],A,la,Pm,g_,ENDS).astype(float)/den[_r]
+                p2,b2=AD.chance(Z2,con,o)
         if more and len(L)<10 and SEED_LOOSE:
             _seed=np.nonzero(np.nan_to_num(p,nan=2.)<=.01)[0]
             if len(_seed)>=15: L=np.array(sorted(set(L)|set(_seed)),dtype=int)

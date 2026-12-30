@@ -1,5 +1,6 @@
 """Self-test of find_layer.py: a software check that the tool gives, from plain CSV files, what the sections it rests on found. Not a new scientific
 test: all three cases were seen before. Expectations fixed here before the first run of the tool:
+  S7 the claim rule holds at its boundaries and the stricter rule is returned beside it (review #110)
   S1 Yaqui with Imbabura Quechua: borrowed list of 50 words or more, at least 80 percent labelled loans (section 61: 126 words, 90 percent Spanish)
   S2 Swahili with Hausa, English known: layer DETECTED (section 68)
   S3 Otomi with Ket, English known: not detected, borrowed list under 10 words (section 68)
@@ -35,4 +36,7 @@ if __name__=='__main__':
     pd.DataFrame(dict(form=['pata','kilo','mesa'],meaning=['1','2','3'])).to_csv(_t+'_tinyA.csv',index=False); pd.DataFrame(dict(form=['pata','zzur','lomi'],meaning=['1','2','3'])).to_csv(_t+'_tinyB.csv',index=False)
     r6=F.main(_t+'_tinyA.csv',_t+'_tinyB.csv',[],_t+'_s6',quiet=True); ok.append(r6['zero_variance'] and np.isnan(r6['z']) and not r6['detected'] and not r6['claimed'] and not r0['zero_variance'])
     print(f'S6 three-word lists: zero_variance {r6["zero_variance"]}, z {r6["z"]}, detected {r6["detected"]}, claimed {r6["claimed"]} -> {"pass" if ok[-1] else "FAIL"}')
+    c=F._claim; many=list(range(26)); b7=(c(4.01,list(range(7))),c(4.0,list(range(7))),c(4.01,list(range(6))),c(float('nan'),many),c(4.5,many),c(9.0,[]))
+    ok.append(b7==(True,False,False,False,True,False) and F.CLAIM_Z==4. and F.CLAIM_N==7 and 'claimed_strict' in r0 and r0['claimed_strict']==bool(r0['detected'] and len(r0['candidates'])>=10) and r0['claimed']==c(r0['z'],r0['candidates']))
+    print(f'S7 claim rule at its lines (more than 4 deviations, seven candidates; review #110): {b7}; both rules returned and consistent with their definitions -> {"pass" if ok[-1] else "FAIL"}')
     print('SELF-TEST',"PASSED" if all(ok) else "FAILED")

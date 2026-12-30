@@ -2845,6 +2845,23 @@ The reviewer's reruns reproduce sections 77 to 111 and raise two points of readi
 
 Not done from the reviewer's list: a donor dictionary assembled independently of the known loans for the Hungarian case. None is at hand; the nearest, living Turkic lists, is sections 103 and 104.
 
+## 118. The Chinese layer with self-seeding: a fifth more words, still under a tenth of the layer (`dev_chinese_more.py`, `dev_seed_from_candidates.py`)
+
+Development looks, no goal set, on the layer section 117 leaves at 12 percent. Japanese has 670 words labelled as Chinese loans, Vietnamese 419, White Hmong 371.
+
+- With `--more` as published nothing changes: for these pairs the strict list holds at most three words, and the tool seeds only from a strict list of ten or more.
+- Seeding from the candidate list instead, where the strict list is too short:
+
+| Ranked, witness | Candidates (Chinese-labelled), plain | Seeded from the candidates | Same with the witness's meanings shuffled |
+|---|---|---|---|
+| Japanese, Mandarin | 46 (39) | 56 (48) | 1 |
+| Vietnamese, Mandarin | 35 (28) | 42 (35); 45 (38) after three rounds | 0 |
+| Vietnamese, Japanese | 13 (12) | 14 (13) | 0 |
+| Japanese, Vietnamese | 4 (4) | 4 (4) | 0 |
+| White Hmong, Mandarin | 4 (2) | 4 (2) | 0 |
+
+Seeding from candidates is safe here (nothing listed under shuffled meanings) and adds about a fifth where there are forty seeds, but the layer stays far out of reach: 48 of Japanese's 670 Chinese words even with Mandarin itself as the second list. These words were taken from Middle Chinese a thousand years and more ago and both sides have since rebuilt every syllable (Japanese *koku* beside Mandarin *guó*); what is left in common is thinner than a table of sound-for-sound correspondences learned from forty pairs can recover. Not adopted into the tool: too little gain to justify a second way of seeding without a test of its own.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

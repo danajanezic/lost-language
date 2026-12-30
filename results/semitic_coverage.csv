@@ -1,0 +1,21 @@
+kind,ranked,witness,with_counterpart,z,detected,strict_list,candidates,claimed,void
+case,Armenian (Eastern variety),Ancient Aramaic,1706,7.7,True,0,11,True,False
+case,Armenian (Eastern variety),Aramaic on the meanings of Akkadian,1192,4.0,False,0,2,False,False
+case,Armenian (Eastern variety),"Aramaic, meanings and words per meaning matched",1192,5.0,True,1,3,False,False
+case,Armenian (Eastern variety),Akkadian,1221,2.9,False,0,0,False,False
+case,Persian,Ancient Aramaic,1520,10.9,True,0,31,True,False
+case,Persian,Aramaic on the meanings of Akkadian,1101,9.6,True,0,27,True,False
+case,Persian,"Aramaic, meanings and words per meaning matched",1101,8.4,True,0,24,True,False
+case,Persian,Akkadian,1122,8.6,True,0,8,False,False
+case,Azerbaijani,Ancient Aramaic,1574,9.9,True,0,1,False,False
+case,Azerbaijani,Aramaic on the meanings of Akkadian,1086,7.4,True,0,0,False,False
+case,Azerbaijani,"Aramaic, meanings and words per meaning matched",1086,8.6,True,0,0,False,False
+case,Azerbaijani,Akkadian,1110,2.2,False,0,0,False,False
+case,Avar,Ancient Aramaic,1410,1.8,False,0,9,False,False
+case,Avar,Aramaic on the meanings of Akkadian,980,0.7,False,0,6,False,False
+case,Avar,"Aramaic, meanings and words per meaning matched",980,0.1,False,0,5,False,False
+case,Avar,Akkadian,1003,3.0,False,0,0,False,False
+case,Hausa,Ancient Aramaic,1558,9.8,True,0,10,True,False
+case,Hausa,Aramaic on the meanings of Akkadian,1088,7.3,True,0,3,False,False
+case,Hausa,"Aramaic, meanings and words per meaning matched",1088,7.8,True,0,3,False,False
+case,Hausa,Akkadian,1108,3.5,False,0,0,False,False

@@ -1,0 +1,48 @@
+group,ranked,witness,candidates,claimed,a_reading,a_best,a_present,a_held,a_share,a_explained,b_reading,b_best,b_present,b_held,b_share,b_explained,control
+1 Russian,Komi-Permyak,Itelmen,32,True,True,Russian,20.0,18.0,0.9,True,True,Basque,20.0,0.0,0.0,False,0.0
+1 Russian,Komi-Permyak,Sakha,37,True,True,Russian,19.0,16.0,0.84,True,True,Basque,19.0,0.0,0.0,False,0.05
+1 Russian,Komi-Permyak,Evenki,27,True,True,Russian,13.0,10.0,0.77,True,True,Basque,13.0,0.0,0.0,False,0.0
+1 Russian,Komi-Permyak,Ket,20,True,True,Russian,14.0,11.0,0.79,True,True,Basque,14.0,0.0,0.0,False,0.07
+1 Russian,Itelmen,Komi-Permyak,37,True,True,Russian,23.0,18.0,0.78,True,True,Basque,23.0,0.0,0.0,False,0.04
+1 Russian,Itelmen,Sakha,24,True,True,Russian,18.0,18.0,1.0,True,True,Basque,18.0,0.0,0.0,False,0.06
+1 Russian,Itelmen,Evenki,29,True,True,Russian,18.0,18.0,1.0,True,True,Basque,18.0,0.0,0.0,False,0.0
+1 Russian,Itelmen,Ket,16,True,True,Russian,10.0,8.0,0.8,True,True,Basque,10.0,0.0,0.0,False,0.0
+1 Russian,Sakha,Komi-Permyak,38,True,True,Russian,22.0,16.0,0.73,True,True,Basque,22.0,0.0,0.0,False,0.05
+1 Russian,Sakha,Itelmen,26,True,True,Russian,18.0,16.0,0.89,True,True,Hausa,18.0,1.0,0.06,False,0.0
+1 Russian,Sakha,Evenki,33,True,True,Russian,25.0,14.0,0.56,True,True,Basque,25.0,0.0,0.0,False,0.0
+1 Russian,Sakha,Ket,13,True,True,Russian,8.0,7.0,0.88,True,True,Basque,8.0,0.0,0.0,False,0.12
+1 Russian,Evenki,Komi-Permyak,28,True,True,Russian,15.0,9.0,0.6,True,True,Basque,15.0,0.0,0.0,False,0.0
+1 Russian,Evenki,Itelmen,32,True,True,Russian,21.0,20.0,0.95,True,True,Basque,21.0,0.0,0.0,False,0.0
+1 Russian,Evenki,Sakha,48,True,True,Russian,37.0,21.0,0.57,True,True,Basque,37.0,0.0,0.0,False,0.0
+1 Russian,Evenki,Ket,9,True,True,Russian,6.0,5.0,0.83,True,True,Basque,6.0,0.0,0.0,False,0.0
+1 Russian,Ket,Komi-Permyak,18,True,True,Russian,13.0,11.0,0.85,True,True,Basque,13.0,0.0,0.0,False,0.0
+1 Russian,Ket,Itelmen,21,True,True,Bulgarian,10.0,7.0,0.7,True,True,Basque,10.0,0.0,0.0,False,0.0
+1 Russian,Ket,Sakha,7,True,True,Russian,5.0,5.0,1.0,True,True,Basque,5.0,0.0,0.0,False,0.0
+1 Russian,Nivkh,Nanai,19,True,True,Russian,14.0,11.0,0.79,True,True,Basque,14.0,0.0,0.0,False,0.0
+1 Russian,Nivkh,Northern Yukaghir,9,True,True,Russian,7.0,6.0,0.86,True,True,Basque,7.0,0.0,0.0,False,0.0
+1 Russian,Nanai,Northern Yukaghir,11,True,True,Russian,8.0,7.0,0.88,True,True,Basque,8.0,0.0,0.0,False,0.0
+1 Russian,Nanai,Buryat,25,True,True,Russian,15.0,3.0,0.2,True,True,Basque,15.0,0.0,0.0,False,0.0
+1 Russian,Northern Yukaghir,Buryat,8,True,True,Russian,5.0,3.0,0.6,True,True,Basque,5.0,0.0,0.0,False,0.0
+1 Russian,Aleut,Nivkh,10,True,True,Russian,7.0,7.0,1.0,True,True,Basque,7.0,0.0,0.0,False,0.0
+1 Russian,Tundra Nenets,Kalmyk,8,True,True,Russian,6.0,6.0,1.0,True,True,Basque,6.0,0.0,0.0,False,0.0
+1 Russian,Tundra Nenets,Central Siberian Yupik,13,True,True,Russian,8.0,8.0,1.0,True,True,Basque,8.0,0.0,0.0,False,0.0
+1 Russian,Kalmyk,Central Siberian Yupik,9,True,True,Russian,7.0,7.0,1.0,True,True,Basque,7.0,0.0,0.0,False,0.0
+1 Russian,Central Siberian Yupik,Tundra Nenets,13,True,True,Russian,9.0,8.0,0.89,True,True,Basque,9.0,0.0,0.0,False,0.0
+2 older layer,Lezgian,Hindi,21,True,True,Persian,13.0,10.0,0.77,True,True,Basque,13.0,0.0,0.0,False,0.0
+2 older layer,Lezgian,Burushaski,14,True,True,Persian,9.0,5.0,0.56,True,True,Basque,9.0,0.0,0.0,False,0.0
+2 older layer,Lezgian,Northern Uzbek,75,True,True,Azerbaijani,40.0,30.0,0.75,True,True,Hausa,40.0,1.0,0.03,False,0.0
+2 older layer,Lezgian,Northern Pashto,63,True,True,Persian,33.0,18.0,0.55,True,True,Hausa,33.0,1.0,0.03,False,0.0
+2 older layer,Avar,Hindi,17,True,True,Azerbaijani,12.0,7.0,0.58,True,True,Hausa,12.0,1.0,0.08,False,0.0
+2 older layer,Avar,Northern Uzbek,50,True,True,Azerbaijani,29.0,19.0,0.66,True,True,Hausa,28.0,2.0,0.07,False,0.0
+2 older layer,Avar,Northern Pashto,33,True,True,Persian,15.0,11.0,0.73,True,True,Hausa,15.0,2.0,0.13,False,0.0
+2 older layer,Dargwa,Hindi,18,True,True,Persian,11.0,7.0,0.64,True,True,Basque,10.0,0.0,0.0,False,0.0
+2 older layer,Dargwa,Northern Uzbek,39,True,True,Azerbaijani,21.0,13.0,0.62,True,True,Basque,21.0,0.0,0.0,False,0.0
+2 older layer,Dargwa,Northern Pashto,46,True,True,Persian,20.0,13.0,0.65,True,True,Basque,20.0,0.0,0.0,False,0.0
+2 older layer,Lak,Hindi,28,True,True,Azerbaijani,18.0,7.0,0.39,True,True,Hausa,18.0,1.0,0.06,False,0.0
+2 older layer,Lak,Northern Uzbek,37,True,True,Azerbaijani,20.0,12.0,0.6,True,True,Basque,20.0,0.0,0.0,False,0.0
+2 older layer,Lak,Northern Pashto,29,True,True,Persian,17.0,9.0,0.53,True,True,Hausa,17.0,1.0,0.06,False,0.0
+2 older layer,Chechen,Northern Uzbek,22,True,True,Azerbaijani,13.0,4.0,0.31,True,True,Basque,12.0,0.0,0.0,False,0.0
+2 older layer,Tsez,Hindi,13,True,True,Azerbaijani,10.0,6.0,0.6,True,True,Basque,10.0,0.0,0.0,False,0.0
+2 older layer,Tsez,Burushaski,8,True,False,,,,,,False,,,,,,0.0
+2 older layer,Tsez,Northern Uzbek,33,True,True,Azerbaijani,17.0,8.0,0.47,True,True,Hausa,17.0,3.0,0.18,True,0.0
+2 older layer,Tsez,Northern Pashto,24,True,True,Azerbaijani,12.0,7.0,0.58,True,True,Hausa,12.0,2.0,0.17,True,0.0

@@ -5046,6 +5046,30 @@ Standing: within one collection, or across collections that share an alphabet, t
 
 Correction, from a second description after the test (`src/describe_donor_coverage.py`, four pairs, not a test). The script is not the cause: the same Cyrillic lists read well against the series' Russian list, which is in Latin letters. The cause is coverage. NorthEuraLex's Russian list has 975 entries against the series' 1,698, and most of the shared words of these pairs have meanings it does not contain at all: 6 of 25 present for Andi and Komi, 1 of 12 for Botlikh and Komi, 6 of 19 for Bezhta and Erzya, 2 of 17 for Chamalal and Erzya. A donor list cannot hold a word under a meaning it lacks, so the share was bounded near zero before any comparison. The title's "Cyrillic spelling against sounds" and the sentence "across scripts it failed outright" are withdrawn. The share should be counted over the shared words whose meaning the donor list contains, and withheld when those are too few; that rule is not yet frozen or tested. The same look showed that, among the few meanings present, several shared words are not Russian words at all (Andi "egg" and "Saturday", for example), so "the source is Russian" is not true of every shared word of these pairs.
 
+## 222. Explained or not, counted over the meanings the donor list contains: goal met across collections
+
+Script `src/run_margin3.py`, table `results/margin3.csv`. Rules committed and pushed before the run (commit 5d3ce58, checked against the remote).
+
+Section 221 failed because the donor list lacked most of the meanings. Rule frozen here: a donor's share is counted only over the shared words whose meaning its list contains (under 5 such words: no reading); a pair is "explained" by a set of donor lists if the best share in the set is at least .15 above the best control list's share and worth at least two words more. The crossing was turned round: ranked pairs from NorthEuraLex (sounds), donor lists from the series (spelling), which are the longer lists.
+
+| Group | Claimed pairs with a reading | Source offered: explained | Source not offered: not explained |
+|---|---|---|---|
+| 1. Russian layers (29 pairs) | 29 | 29 of 29 | 29 of 29 |
+| 2. The older layer of section 218 (18 pairs) | 17 | 17 of 17 | 15 of 17 |
+| Together | 46 | 46 of 46 (needed 85%) | 44 of 46 = 96% (needed 85%) |
+
+Goal met. The shares barely touch: with the source offered .20 to 1.0 in group 1 (median .85) and .31 to .77 in group 2; without it at most .06 in group 1 and at most .18 in group 2; control lists at most .12. The best candidate was Russian itself on 28 of 29 pairs of group 1 (Bulgarian once). In group 2 it was Azerbaijani on 10 and Persian on 7, which again names a carrier of the layer, not its origin.
+
+The two misses are both Tsez pairs where Hausa held 2 and 3 words (shares .17 and .18). I declared beforehand that Hausa holds Arabic words and might truly hold part of this layer; I have not checked the words. One pair (Tsez and Burushaski, 8 shared words) gave no reading because no donor list contained 5 of the meanings.
+
+Limits, plainly:
+- The pairs are not new. All 47 were claimed before within NorthEuraLex; only the donor lists, the crossing and the rule are new. The rule itself came from failures on other pairs (sections 219 to 221).
+- The 47 pairs rest on about 25 ranked lists and two layers, so they are far from 47 independent cases.
+- The count leaves out the shared words whose meaning the donor list lacks: 2 to 35 words per pair, 8 or 9 at the median. The reading is about the rest only.
+- Section 221's failed group (series pairs, NorthEuraLex donors) has not been rerun under this rule. With 1 to 6 meanings present per pair on the four pairs I looked at, most would give no reading.
+
+Where the reading of a claimed layer now stands: named (sections 214, 215, 219), not explained by lists that do not hold it (every run since section 216, apart from single words and lists that turned out to be carriers), and explained by a list that holds it when counted over the meanings that list contains (this section; sections 216, 218 within one collection).
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

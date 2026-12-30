@@ -70,6 +70,9 @@ words and set it beside what unrelated control lists reach on the same pair. Wit
 passed .22 (102 pairs in four runs). With the source or a carrier among them it was .23 to 1.0 when the donor lists
 came from the pair's own collection (all but three of 71 pairs at .30 or more) and .18 to .44 when they came from another collection
 (Spanish), lower still for Arabic met through a modern standard list. No fixed line fits all of these: compare, do not threshold.
+Count the share only over the shared words whose meaning the donor list contains (a short donor list otherwise looks empty: section 221),
+and call the layer explained when the best donor is .15 and two words above the best control list: 46 of 46 pairs with a holder offered and
+44 of 46 without, across two collections (section 222, run_margin3.py; pairs seen before, two layers).
 The list that comes first is the one whose forms are nearest: for words that travelled, the carrier (Persian), not the origin (section 218).
 What the tool cannot do (sections 59 to 69): name a source that is not among the lists given; list the words of an old, reshaped layer with any certainty; see a layer when a
 "known" source itself borrowed from the unknown one (section 75: give such a neighbour as B, never as KNOWN)."""

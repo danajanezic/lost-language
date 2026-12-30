@@ -3026,6 +3026,22 @@ On Ket it does by itself what rewriting the lateral did by hand (33), and it tak
 
 **Goal missed**, so soft seeding does not replace hard seeding in the tool. On pairs whose layer is already well found it adds 362 candidates of which 83 are labelled loans: learning from near-fits loosens the table as much as it sharpens it when there is nothing systematic left to learn. It stays safe under shuffling. The gain is specific to pairs where a regular difference hides part of the layer (a transcription mismatch, an old sound change with the sources on the list), and nothing here tells such a pair from the others in advance. It is kept as a separate file for that use, with its development figures marked as such.
 
+## 127. Soft seeding on the Germanic layer of Finnic: it needs something to start from, and without that it trains on noise (`dev_soft_finnic.py`)
+
+A development look, no goal set. Soft seeding lifted the old Turkic layer of Hungarian from 56 to 76 percent (section 126). The Germanic words of Finnic also differ from their sources by regular substitutions, so it was tried there, against reconstructed Proto-Germanic (section 102) and Gothic (section 114), eight Finnic languages pooled, with three Samoyedic languages as controls.
+
+| Witness | Seeding | Candidates | Labelled loans among them | Germanic loans found | Candidates in the 3 controls |
+|---|---|---|---|---|---|
+| Proto-Germanic | none, or soft with the tool's rule that ten words must be listed first | 28 | 27 | 7 of 269 | 3 |
+| Proto-Germanic | soft, allowed to start without a list, one round | 84 | 51 | 10 | 6 |
+| Proto-Germanic | the same, three rounds | 117 | 67 | 15 | 31 |
+| Gothic | none | 28 | 26 | 6 of 182 | 0 |
+| Gothic | soft, allowed to start without a list, three rounds | 131 | 89 | 19 | 27 |
+
+Under the tool's rule the seeding never starts here: no Finnic language has ten listed words to learn from. Let loose without that rule it does find a few more Germanic loans (7 to 15, 6 to 19), but the lists fill with other words and the controls, which share nothing with Germanic, get lists of their own (3 to 31, 0 to 27). With no solid core, the table learns from chance resemblances and then finds more of them. The rule that seeding needs a list to start from is what keeps it honest, and the Finnic layer does not supply one.
+
+This is the difference from Hungarian once more: there the reconstructed sources gave fifty sure words to learn from, here the witness lists give three or four.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

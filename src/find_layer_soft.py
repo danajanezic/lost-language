@@ -42,7 +42,7 @@ def load(path):
     o=collections.defaultdict(list)
     for n,c in enumerate(d.meaning): o[c].append(n)
     return d,A,la,o
-ROUNDS=1; SOFT=0
+ROUNDS=1; SOFT=0; ANY=False
 def main(fa,fb,known,out,quiet=False,more=False):
     if M not in R2.TAB: R2.TAB[M]=R2.train_table(T.MODEL[M])
     P_,g_=R2.TAB[M][0],R2.TAB[M][1]; selfs=lambda X,lx: np.array([S2.score(X[n,:lx[n]],X[n,:lx[n]],P_,g_,.6) for n in range(len(lx))]); zmat=lambda RA,rl,A,la: S2.simmat(RA,rl,A,la,P_,g_,.6).astype(float)/np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6)
@@ -50,7 +50,7 @@ def main(fa,fb,known,out,quiet=False,more=False):
     Z2=None
     bestL=np.array(best).copy()
     for _round in range(ROUNDS if more else 0):
-        if more and len(L)>=10:
+        if more and (len(L)>=10 or (SOFT and ANY and np.nansum(np.clip(1.-np.nan_to_num(p,nan=1.)/SOFT,0,None))>=10)):
             fa_=np.bincount(np.concatenate([RA[n,:rl[n]] for n in range(len(rl))]),minlength=S2.K0)+1.; fb_=np.bincount(np.concatenate([A[n,:la[n]] for n in range(len(la))]),minlength=S2.K0)+1.; E=np.outer(fa_/fa_.sum(),fb_/fb_.sum()); e0=E*np.exp(P_); e0/=e0.sum(); Pm=P_.copy()
             pcur=np.nan_to_num(p,nan=1.) if Z2 is None else np.fmin(np.nan_to_num(p,nan=1.),np.nan_to_num(p2,nan=1.)); SS=[(n,1.-pcur[n]/SOFT) for n in range(len(rl)) if pcur[n]<=SOFT and bestL[n]>=0] if SOFT else [(n,1.) for n in L]
             for _ in range(3):

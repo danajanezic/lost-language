@@ -380,3 +380,28 @@ def required_top_level_keys_present(record):
     if not isinstance(record, Mapping):
         return False
     return all(key in record for key in _REQUIRED_TOP_LEVEL_KEYS)
+
+
+def attestation_structure_valid(record):
+    """True if one `record` is structurally consistent under the contract
+    (docs/phono/attestation.md): all six existing checks pass on it (ticket #78).
+
+    required_top_level_keys_present   every required top-level key is there
+    record_identity_location_valid    identity, pinned dataset and revision, language, row
+                                      number and source file
+    form_text_fields_valid            form, value, segments, original_script with their states
+    parameter_fields_and_join_valid   the parameter text fields and the join label
+    annotation_fields_valid           borrowed, calqued, age, loan, cognacy, comment
+    source_row_collection_valid       the source-row state, container, order and entries
+
+    Each check is applied as it stands; none is relaxed, extended or replaced, and a single
+    failing check gives False. A `record` that is not a mapping gives False. Keys the checks do
+    not use are ignored. This says only that the parts fit the contract's structure: no rule
+    tied to one dataset is added, no other record is looked at, nothing is normalized or
+    changed, and no file is read."""
+    return (required_top_level_keys_present(record)
+            and record_identity_location_valid(record)
+            and form_text_fields_valid(record)
+            and parameter_fields_and_join_valid(record)
+            and annotation_fields_valid(record)
+            and source_row_collection_valid(record))

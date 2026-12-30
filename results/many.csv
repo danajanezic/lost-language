@@ -1,0 +1,8 @@
+recipient,witnesses,withheld,kept,target_kept,listed,listed_target,share,singles,M1,M2
+Swahili,Hausa+Kanuri+TarifiytBerber+Archi,Arabic,1537,339,75,55,0.733,Hausa 44 at 0.55 | Kanuri 36 at 0.83 | TarifiytBerber 71 at 0.79 | Archi 5 at 0.80,True,False
+Hausa,Swahili+TarifiytBerber+Archi,Arabic,1432,165,40,28,0.7,Swahili 40 at 0.70 | TarifiytBerber 28 at 0.64 | Archi 5 at 0.60,True,False
+Kanuri,Swahili+TarifiytBerber+Archi,Arabic,1381,175,35,22,0.629,Swahili 39 at 0.69 | TarifiytBerber 9 at 0.67 | Archi 2 at 0.00,True,False
+Archi,Swahili+Hausa+Kanuri+TarifiytBerber,Arabic,1113,54,18,9,0.5,Swahili 9 at 0.33 | Hausa 9 at 0.33 | Kanuri 4 at 0.50 | TarifiytBerber 15 at 0.40,False,False
+Japanese,Vietnamese+WhiteHmong,Chinese,1824,610,1,1,1.0,Vietnamese 1 at 1.00 | WhiteHmong 0 at 0.00,False,True
+Vietnamese,Japanese+WhiteHmong,Chinese,1377,397,5,4,0.8,Japanese 25 at 0.88 | WhiteHmong 0 at 0.00,False,True
+WhiteHmong,Japanese+Vietnamese,Chinese,1333,343,1,0,0.0,Japanese 1 at 0.00 | Vietnamese 0 at 0.00,False,False

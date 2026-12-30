@@ -1881,6 +1881,28 @@ Sections 61 to 67 kept arriving at the same place: for an old layer no single wo
 | Is there a shared layer that no known source explains? | Detected for old layers, no false alarms | 68 (met, 20 runs) |
 | Which words belong to that old layer? | Not reliably: clean but very short lists, or long lists a third to a half right | 61, 63, 66, 67 (missed) |
 
+## 69. Which words belong to an old layer: adding evidence over several witnesses. Goal missed, 0 of 7 (`run_many.py`)
+
+The one honest way to get more evidence per word is more witnesses. Each word's chance values against every witness that has its meaning were combined by Fisher's method. So as not to assume the witnesses independent (the fault of section 60), the list was cut by repeating the whole search 20 times with the ranked language's meanings shuffled: the list is the longest top of the real ranking for which shuffled words scoring as high average at most 10 percent of its length. English was removed first as the known source. Rules committed before running (1c77631). Checks: at least 20 words, at least 80 percent from the withheld donor; goal 5 of 7 runs.
+
+| Ranked against (withheld) | List | From the withheld donor | Best single witness, same rule, not counted |
+|---|---|---|---|
+| Swahili, four witnesses (Arabic) | 75 | 73% | Kanuri 36 at 83%; Tarifiyt 71 at 79% |
+| Hausa, three (Arabic) | 40 | 70% | Swahili 40 at 70% |
+| Kanuri, three (Arabic) | 35 | 63% | Swahili 39 at 69% |
+| Archi, four (Arabic) | 18 | 50% | Tarifiyt 15 at 40% |
+| Japanese, two (Chinese) | 1 | | 1 |
+| Vietnamese, two (Chinese) | 5 | 80% | Japanese 25 at 88% |
+| White Hmong, two (Chinese) | 1 | | 1 |
+
+**No run met both checks.**
+
+- **More witnesses did not buy certainty.** For the three African languages the combined list is about as long and about as pure as the best single witness. The words that are not Arabic are partly other loans (Hausa words in Kanuri, French in Hausa, Avar and Persian in Archi) and partly native words with no label.
+- **A witness with nothing to say does harm.** Vietnamese against Japanese alone gives 25 words at 88 percent; adding White Hmong, which shares no recoverable signal with either, cuts that to 5. Adding evidence only helps when every witness carries some.
+- **The shuffle-based cut gives longer lists than the formula used before** (Swahili against Hausa: 44 words here, 3 in section 67). Its promise of nine in ten is not kept on the labels (55 to 83 percent for the Arabic lists). Part of that gap is other shared sources, which shuffling cannot see; part is unlabelled words that may or may not be loans.
+
+After this run the question "which words belong to the old layer" has been tried six ways (sections 61, 62, 63, 66, 67, 69) and no frozen goal for it has been met. The best that can be handed over for an old layer remains: a firm statement that the layer exists (section 68), and a candidate list of some dozens of words of which roughly two in three are right.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

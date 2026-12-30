@@ -4485,6 +4485,25 @@ A correction to this script's own header, which was frozen with it: it says that
 
 **The reach, with two draws together** (sections 196 and 197, 60 pairs, present rule): smaller side under 15, 0 of 12; larger, 25 of 48: 14 of 34 where the smaller side is 15 to 39, and 11 of 14 where it is 40 or more. The middle band is where pairs are lost, and neither rule moves it much: the pairs missed in this draw list none to six words, which is what two lists of a thousand meanings share of a layer of twenty or thirty.
 
+## 198. Distinct candidate words across four small witnesses: 17 of 20, but one control of 20 flagged. Goal missed (`run_union.py`)
+
+A third way to use several witnesses, after pooling (section 189) and two-witness agreement (sections 191, 193, 195): run each witness alone and count the distinct ranked words that are candidates against any of them. Different witnesses show different words of a layer, so the union can be long where every single list is short. Development on section 190's saved lists: cases 10 to 53 distinct words, controls 0 to 4; rule frozen at eight. Tested in the hard regime on purpose: the 20 pool lists as ranked lists, each with four witnesses drawn from the 11 pool lists that show only 7 to 20 words against Spanish itself; controls against four lists of the Caucasus or Uralic. Rules committed and pushed first, the push checked (7972f33); no restart. 160 runs.
+
+| | Ranked lists (of 20) | Controls (of 20) |
+|---|---|---|
+| a layer said by the union rule (eight distinct words) | **17** (needed 14) | **1** (needed 0) |
+| a claim from some single witness | 12 | 0 |
+| distinct words | 7 to 44 | 0 to 10: 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 3, 3, 4, 4, 4, 5, 7, 7, 10 |
+
+**Goal missed** on the control side: the Nahuatl list reaches ten distinct words against Mari, Kumyk, Chechen and Erzya Mordvin. They are chance pairs, not shared words (*ti-* with Mari *təy* "thou", *te-tat* with Erzya *tʸetʸa* "father", a few long Nahuatl forms with prefixes matched in part); two further controls stand at seven. The development controls (0 to 4) were too few to show this tail.
+
+What the run shows:
+
+- With small witnesses, where single pairs mostly fail, the union finds 17 of 20 lists against 12 by single claims. The gain is real and is the largest any use of several witnesses has given.
+- It is not safe at eight. Each candidate list allows chance words up to a tenth of its length, but a list of three or four words is mostly rounding, and four such lists add their chance words. A line high enough to clear the controls seen here (above ten) would leave 13 of 20, one more than single claims, which is no gain worth a second rule.
+
+So the count is kept as a description to read beside the single claims (the script prints it and the words), with this run's control tail stated, and no rule is added to the tool. The middle band of section 196 stays where it was.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

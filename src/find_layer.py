@@ -86,6 +86,8 @@ def load(path):
     for n,c in enumerate(d.meaning): o[c].append(n)
     return d,A,la,o
 ROUNDS=1
+CLAIM_Z=4.; CLAIM_N=7   # a layer is claimed at more than CLAIM_Z deviations and CLAIM_N candidates or more (section 185; before: detected, i.e. more than 5 and above every shuffle, and ten: section 136, kept as claimed_strict)
+def _claim(z,Cd): return bool(z==z and z>CLAIM_Z and len(Cd)>=CLAIM_N)
 ENDS=.6      # cost of an unmatched sound at a word's end, as a share of its cost inside the word (development setting; see dev_ends.py)
 KNOWN_COVER=False  # True: a word whose meaning a known list does not have is set aside too (it cannot be judged against that list)
 KNOWN_LEVEL=.05  # a word is set aside if its chance value against a known list is at most this, divided by the number of known lists
@@ -128,6 +130,6 @@ def main(fa,fb,known,out,quiet=False,more=False):
     if not quiet:
         print(f'A: {len(rl)} words, {int((~np.isnan(p)).sum())} with a counterpart in B'); print(f'1 BORROWED WORDS: {len(L)} listed -> {out}_borrowed.csv'+('' if len(L)>=10 else '   (fewer than 10: treat as no finding)'))
         print(f'2 SHARED LAYER NOT EXPLAINED BY {len(known)} KNOWN SOURCE(S): {"DETECTED" if det else "not detected"}   (words explained and removed {int(expl.sum())}; at .01: {r01} words, shuffled mean {s01.mean():.1f}, highest {s01.max()}, {z:.1f} standard deviations)'+('   ZERO VARIANCE: every shuffle gave the same count, so no deviation can be stated and nothing is detected' if zv else ''))
-        print(f'3 CANDIDATES: {len(Cd)} -> {out}_candidates.csv'); print('A LAYER IS CLAIMED' if det and len(Cd)>=10 else 'NO LAYER IS CLAIMED (answer 2 must say DETECTED and answer 3 must hold ten words or more: sections 134, 136)')
-    return dict(borrowed=L,detected=det,claimed=bool(det and len(Cd)>=10),z=float(z),zero_variance=zv,candidates=Cd,data=Da)
+        print(f'3 CANDIDATES: {len(Cd)} -> {out}_candidates.csv'); print('A LAYER IS CLAIMED' if _claim(z,Cd) else f'NO LAYER IS CLAIMED (a claim needs more than {CLAIM_Z:g} standard deviations in answer 2 and {CLAIM_N} candidates or more in answer 3: sections 136, 185)')
+    return dict(borrowed=L,detected=det,claimed=_claim(z,Cd),claimed_strict=bool(det and len(Cd)>=10),z=float(z),zero_variance=zv,candidates=Cd,data=Da)
 if __name__=='__main__': main(_a[2],_a[3],[x for x in _a[4:] if x!='--more'],_o,more='--more' in _a[4:])

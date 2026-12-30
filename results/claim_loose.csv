@@ -1,0 +1,61 @@
+kind,ranked,witness,z,detected,candidates,claimed,loose
+control,Movima,Khwarshi (Kwantlada dialect),-0.7,False,0,False,False
+control,Sirionó,Kumyk,0.3,False,0,False,False
+control,Colorado,Dargwa (Urakhi dialect),-0.0,False,0,False,False
+control,Chácobo,Tsova-Tush,2.6,False,0,False,False
+control,Wichí,Lak,-1.0,False,0,False,False
+control,Shipibo-Conibo,Dargwa (Kadar dialect),1.1,False,0,False,False
+control,Chorote,Dargwa (Gapshima Shukti dialect),6.2,True,0,False,False
+control,Tuamotuan,Kumyk (Kajtak Tumenler dialect),-0.2,False,0,False,False
+control,Aymara,Avar (Andalal dialect),1.1,False,0,False,False
+control,Maca,Dargwa (Gubden dialect),-1.8,False,0,False,False
+control,Guaraní,Andi,1.2,False,0,False,False
+control,Panare,Archi (variety 1),-1.0,False,0,False,False
+control,Cayuvava,Budukh,-0.3,False,3,False,False
+control,Tacana,Avar (Batlukh dialect),0.3,False,0,False,False
+control,Jamaican Creole (Limonese Creole dialect),Khwarshi (Khwarshi dialect),-0.2,False,1,False,False
+control,Araona,Tsakhur,0.6,False,1,False,False
+control,Siona,Kumyk (Karabudakhkent dialect),0.9,False,0,False,False
+control,Marquesan,Tsez (Mokok dialect),-1.0,False,0,False,False
+control,Lengua,Udi,-0.4,False,0,False,False
+control,Seri,Erzya Mordvin,-1.3,False,0,False,False
+control,Mosetén,Rutul (Ikhrek dialect),2.0,False,0,False,False
+control,Cofán,Mansi,1.0,False,0,False,False
+control,Mapudungun,Avar (Khunzakh dialect),2.4,False,0,False,False
+control,Wai Wai,Lezgi (Mikrakh dialect),-0.6,False,0,False,False
+control,Puinave,Nogai,2.9,False,0,False,False
+control,Cayapa,Dargwa (Usisha dialect),1.7,False,0,False,False
+control,Nivaclé,Hunzib,2.9,False,0,False,False
+control,Wayampi,Estonian,0.2,False,0,False,False
+control,Kaingáng,Chechen,2.5,False,0,False,False
+control,Ignaciano,Azerbaijani,1.7,False,3,False,False
+control,Epena,Kumyk (Dorgeli dialect),0.1,False,0,False,False
+control,Sanapaná (Enlhet dialect),Tsez (Sagada dialect),1.4,False,0,False,False
+control,Yaruro,"Bezhta (Tlyadal dialect, Karauzek subdialect)",1.8,False,0,False,False
+control,Sanapaná (Angaité dialect),Dargwa (Khajdak dialect),1.1,False,0,False,False
+control,Mocoví,Avar,2.4,False,0,False,False
+control,Maori,Dargwa (Chirag dialect),2.6,False,0,False,False
+control,Wapishana,Botlikh,0.9,False,0,False,False
+control,Ayoreo,Rutul (Mukhrek) dialect,1.2,False,1,False,False
+control,Yagua,Khwarshi (Inkhokvari dialect),2.4,False,0,False,False
+control,Tlingit,"Dargwa (Tsudakhar dialect, Tanty subdialect)",3.2,False,0,False,False
+control,Cavineña,Kumyk (Kajtak dialect),0.7,False,0,False,False
+control,Northern Haida,Dargwa (Kubachi dialect),2.7,False,0,False,False
+control,Rapa Nui,Dargwa (Megeb dialect),3.9,False,2,False,False
+control,Yaminahua,Chechen (Akkin dialect),0.5,False,0,False,False
+control,Waorani,Lak (Balkhar dialect),-1.6,False,0,False,False
+control,Páez,Khinalug,1.6,False,1,False,False
+control,Chatino (Zacatepec variety),Dargwa (Mekegi dialect),-0.8,False,0,False,False
+control,Hawaiian,Kumyk (Ter Bragun dialect),0.5,False,0,False,False
+control,Pilagá,Dargwa,-1.1,False,0,False,False
+control,Tongan,Avar (Zakataly dialect),1.0,False,0,False,False
+control,Negerhollands,Rutul (Shinaz dialect),0.5,False,2,False,False
+control,Toba,Azerbaijani (Terekeme dialect),2.4,False,0,False,False
+control,Nahuatl (Sierra de Zacapoaxtla variety),Godoberi,1.3,False,1,False,False
+control,Chiriguano,Avar (Kusur dialect),0.2,False,0,False,False
+control,Catuquina,Bezhta,2.6,False,5,False,False
+control,Chipaya,Dargwa (Sirkhi dialect),2.6,False,0,False,False
+control,Tuyuca,Bezhta (Khasharkhota dialect),1.9,False,0,False,False
+control,Waurá,Avar (Karakh dialect),-0.5,False,0,False,False
+control,Aguaruna,Karata,2.6,False,0,False,False
+control,Rotuman,Karata (Tokitin dialect),1.5,False,0,False,False

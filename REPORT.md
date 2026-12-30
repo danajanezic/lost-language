@@ -4215,6 +4215,24 @@ The Ossetic claims are sound as claims of a shared layer but mixed as to source:
 
 Over both sets the absent-source case stands at 8 of 16 pairs claimed and 0 of 20 controls. Where it fails it fails silently and on the safe side: a short, mostly correct list and no claim.
 
+## 185. A looser claim rule holds on 60 fresh controls and is adopted. Goal met (`run_claim_loose.py`)
+
+Sections 178 and 184 show pairs that fail the claim narrowly with correct lists. The claim rule of section 136 asks for "detected" (more than 5 deviations and a count above every shuffle) and ten candidates. Pooled after the fact over the saved result tables of this report (186 case rows, 333 control rows, repeats included), a looser rule, **more than 4 deviations and seven candidates or more**, claims 110 cases against 100 and still no control; two control rows stand near its edge (six candidates at 4.8 and at 4.0 deviations). Since the risk is on the control side, it was tested there: 60 pairs drawn with a fixed seed, a list of the Americas or the Pacific against a list of the Caucasus, Turkic or Uralic, known sources English and Spanish. Rules committed first (da0e0a6); no restart.
+
+| | Result |
+|---|---|
+| pairs | 60 |
+| claimed by the present rule | 0 |
+| claimed by the looser rule | 0 |
+| candidates per pair | none in 50 pairs, one in 5, two in 2, three in 2, five in 1 |
+| deviations | median 1.1; largest 6.2 (with no candidate) |
+
+**Goal met**: neither rule claims any of the 60.
+
+As declared, the looser rule is now the tool's claim (`CLAIM_Z`, `CLAIM_N`; the old one is still returned as `claimed_strict`; self-test passes). What it changes in recent tables, counted after the fact and therefore not a test: the fresh absent-source pairs of section 184 go from 4 to 6 of 8 (Hausa with Andi and with Nogai join, both with Arabic lists), the old pairs of section 178 stay at 4 of 8, section 179 stays at 5 of 7, and none of their 28 controls is claimed.
+
+Two cautions. The controls of this run are far apart by design; pairs from one region that share a few international words are a harder control and are only represented in the pooled count. And no blind set of cases has been run under the new rule yet: that test is owed before the gain is counted as shown.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

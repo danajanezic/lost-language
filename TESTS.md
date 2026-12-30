@@ -35,5 +35,6 @@ One line per run, as issue #38 asks. This log starts at section 34. Earlier runs
 | 2026-12-30 | 52 | run_features.py | 2619ac2 (pushed before the run) | do retroflex and length agree in known Dravidian loans (issue #39) | retroflex yes (log-odds 1.26 and 1.12), length no | issue #39 |
 | 2026-12-30 | 52 | run_features2.py | f4278f8 (pushed before the run) | does a retroflex term improve detection of Dravidian loans on a held-out half | no: best weight on the training half was 0 | first feature run |
 | 2026-12-30 | 44 | run_blind3b.py | 7cdd844 (pushed before the run) | section 44 with the inherited words split before the pattern is learned (issue #45); the reading stands if E2 and E3 are met again | E3 not met (p = .041), E1 not met (p = .045), E2 met: the reading does not stand | issue #45 |
+| 2026-12-30 | 52 | run_features3.py | c7afbaa (pushed before the run) | retroflex consonants as sounds of their own in the alignment; same task and halves | +.008 on the test half, interval -.002 to +.019: does not pass the rule | step 2 |
 
 Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39 and 46 as the tested list; 42 to 45 as an after-check only.

@@ -1421,7 +1421,17 @@ Retroflexion is kept in these loans far more often than chance. Vowel length is 
 
 **It did not help.** On the training half every positive weight made things slightly worse (.680 at 0, falling to .661 at the largest), so the weight chosen was zero. The likely reason: about four in ten Sanskrit words and nearly half of Tamil words have a retroflex consonant, so a bare "both have one" also rewards chance matches of ordinary words, and with several Tamil candidates per word one of them usually agrees.
 
-**What this settles and what it does not.** Retroflexion carries real information in known loans, but a crude yes-or-no term added on top of the present scorer does not turn it into better detection. To use it, the scorer would have to align retroflex consonants with each other, position by position, which is the feature-based sound model planned under issue #3. Length looks not worth the trouble for these loans. Every South Asian section in this report used the broad coding without these distinctions.
+**Step 3: retroflex consonants inside the alignment (`run_features3.py`).** The crude term of step 2 ignored where in the word the consonant sits. Here ṭ, ḍ, ṇ and ḷ become sounds of their own in the alignment. Each starts as a copy of its plain partner in the learned table, with a bonus when retroflex meets retroflex and a cost when retroflex meets plain. Bonus and cost were chosen on the training half from a grid fixed beforehand; the same words and halves as in step 2. Committed (c7afbaa) before it ran.
+
+| | Area under the curve, test half |
+|---|---|
+| Base scorer | .691 |
+| Retroflex in the alignment (bonus 2, cost 0) | .699 |
+| Difference (95% interval) | +.008 (-.002 to +.019) |
+
+**A small gain in the right direction, not enough to pass the rule.** The interval includes zero. The training half chose the largest bonus on the grid and no cost, so a wider grid might do a little better, but the grid was fixed beforehand and a gain of under one point would not change any result in this report.
+
+**What this settles and what it does not.** Retroflexion carries real information in known loans, but a crude yes-or-no term added on top of the present scorer does not turn it into better detection. Aligning retroflex consonants with each other position by position (step 3) gains under one point. If the feature-based sound model planned under issue #3 is to pay off, it will have to be through more than this one feature. Length looks not worth the trouble for these loans. Every South Asian section in this report used the broad coding without these distinctions.
 
 ## Sources
 

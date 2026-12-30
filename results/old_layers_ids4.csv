@@ -1,0 +1,25 @@
+kind,ranked,witness,with_counterpart,detected,z,strict_list,candidates,claimed,void
+case,Armenian (Eastern variety),Persian,1695,True,16.2,1,29,True,False
+case,Albanian (Tosk variety),Latin,1943,True,9.6,123,3,False,False
+case,Welsh,Latin,2075,True,11.0,174,17,True,False
+case,Breton,Latin,1746,True,17.1,211,21,True,False
+case,Romanian,Old Church Slavonic,1112,True,25.2,107,72,True,False
+case,Hungarian,Old Church Slavonic,1114,True,15.7,35,36,True,False
+case,Lezgian,Azerbaijani,1811,True,82.7,356,313,True,False
+case,Avar,Persian,1384,True,16.9,50,52,True,False
+case,Romani,Modern Greek,1718,True,9.7,47,26,True,False
+unrelated,Hawaiian,Persian,2361,False,2.4,0,4,False,False
+unrelated,Maori,Latin,2128,False,0.8,0,0,False,False
+unrelated,Tongan,Old Church Slavonic,1185,False,1.7,0,0,False,False
+unrelated,Mapudungun,Azerbaijani,1327,False,0.0,0,0,False,False
+unrelated,Seri,Persian,1168,False,1.0,0,0,False,False
+unrelated,Tlingit,Latin,1302,False,-1.5,0,0,False,False
+unrelated,Central Thai,Old Church Slavonic,1128,False,0.6,0,0,False,False
+unrelated,Guaraní,Modern Greek,1914,False,0.5,0,4,False,False
+unrelated,Shipibo-Conibo,Azerbaijani,1279,False,0.9,0,1,False,False
+related,Lithuanian,Sanskrit,1826,True,16.6,0,22,True,False
+related,Old Irish,Sanskrit,1320,False,1.1,0,1,False,False
+related,Welsh,Sanskrit,2009,False,4.7,0,0,False,False
+related,Albanian (Tosk variety),Sanskrit,1859,False,3.0,0,0,False,False
+related,Latvian,Ancient Greek,1631,True,6.5,6,0,False,False
+related,Armenian (Eastern variety),Old Irish,1253,False,1.7,0,0,False,False

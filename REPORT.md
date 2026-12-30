@@ -3248,6 +3248,34 @@ The rule costs five true pairs that the detector alone has (lists of 0 to 8 word
 
 Taken with section 136, the rule has now claimed nothing in 235 negative runs of two kinds (201 here, 28 there, 6 in section 134), where the detector alone fired three times. The summing step was started once with a wrong folder argument and stopped before reading any result; the runs themselves were not repeated.
 
+## 138. Old layers outside Uralic: 8 of 9 claimed, none of 9 unrelated controls, 1 of 6 related controls. Goal met (`run_old_layers_ids4.py`)
+
+Every counted success with an old layer so far was Uralic. This run takes 24 pairs never run before, from the series' word lists, with English and Spanish as known sources and the claim rule of section 136. Rules committed first (eab8aba).
+
+| Case | Deviations | Candidates | Claimed |
+|---|---|---|---|
+| Armenian with Persian | 16.2 | 29 | yes |
+| Albanian with Latin | 9.6 | 3 | **no** |
+| Welsh with Latin | 11.0 | 17 | yes |
+| Breton with Latin | 17.1 | 21 | yes |
+| Romanian with Old Church Slavonic | 25.2 | 72 | yes |
+| Hungarian with Old Church Slavonic | 15.7 | 36 | yes |
+| Lezgian with Azerbaijani | 82.7 | 313 | yes |
+| Avar with Persian | 16.9 | 52 | yes |
+| Romani with Modern Greek | 9.7 | 26 | yes |
+
+| Check | Result | Needed |
+|---|---|---|
+| Q1 cases claimed | **8 of 9** | two thirds |
+| Q2 unrelated controls claimed (Hawaiian, Maori, Tongan, Mapudungun, Seri, Tlingit, Central Thai, Guarani, Shipibo-Conibo against the same witnesses) | **0 of 9** (no detection; longest list 4 words) | 0 |
+| Q3 distantly related controls claimed | **1 of 6**: Lithuanian with Sanskrit (16.6 deviations, 22 words) | at most 1 |
+
+**Goal met.** What the lists hold, read by eye (there are no labels for these lists, so this is no count): Hungarian's 36 are the textbook Slavic loans (*barázda, medve, lapát, szomszéd, király, péntek, széna, szolga, patak, tiszta*); Armenian's 29 are Iranian loans and words that travelled with Persian (*panir, hazar, žamanak, dašt, nav, axor̃*); Romani's 26 are its Greek layer (*luludži, kokalo, drom, efta, paraštuyi*); Welsh's 17 are mostly Latin loans (*ffenestr, llusern, diawl, poen, llafur, disgybl, torf*) with two or three inherited words among them (*ieuanc* with *iuvenis*, *heddiw* with *hodie*). Albanian with Latin is detected but lists three words (*argjend, rrotë, shigjetë*): the Latin layer of Albanian is large but worn down too far in sound for the general table.
+
+The one claimed control shows the limit that Q3 was there to find. Lithuanian with Sanskrit lists *naktìs* with *nakta-*, *vil̃kas* with *vṛka-*, *ugnìs* with *agni-*, *aštuonì* with *aṣṭan-*: inherited words, not loans. **Between related languages the tool cannot tell a borrowed layer from common inheritance; a claim there means "shared vocabulary beyond chance", and the five Indo-European cases above are safe only because their lists can be read.** The other five related pairs, more worn apart, claim nothing (Latvian with Ancient Greek passes the detector at 6.5 with an empty list, the pattern the claim rule exists for).
+
+Where old layers stand: with the source or a close relative on the list, the tool has now claimed 12 of 18 old or middle-aged layers in two families' worth of settings (4 of 9 Uralic cases in section 134 under the rule, 8 of 9 here) and none of 244 unrelated controls (sections 134, 136, 137 and here). Not reached: layers whose source has no relative on any list (sections 93 to 109), layers worn down in sound (Albanian, the Iranian words of Permic), and layers too small for the list (Erzya with Baltic).
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

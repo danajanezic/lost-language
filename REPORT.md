@@ -2276,6 +2276,32 @@ In section 83 the same pair could do well in one direction and badly in the othe
 
 **Y1 missed; goal missed.** The doubling costs more than the second look gains: the list gets shorter and cleaner (94 percent), and the pairs it was meant to rescue are not rescued (Swahili against Hausa 1 of 28, Kanuri against Tarifiyt Berber 0 of 15). Pairs listing ten words or more fall from 72 to 68 percent. The one-sided value of section 83 stays the method's rule; the two-sided one is an option for a user who wants a shorter list with fewer errors.
 
+## 85. The strict list as its own seeds: recall rises from 59 to 69 percent, precision falls just under its bar; goal missed (`run_selfseed.py`)
+
+Section 81 showed that true pairs given as seeds help. Section 62 had failed to learn a pair's correspondences from the data, using a noisy set of pairs. The strict list is a clean set, so here the search seeds itself: step 1 is section 83's search; if it lists ten pairs or more, the table is adjusted from them as seeds were in section 81 and the search is run again; the final list is everything listed in either step. Same 79 pairs; committed first (f5cfbfc).
+
+| Check | Needed | Self-seeded | Section 83 |
+|---|---|---|---|
+| Z1 pooled recall | 62% | **69.2%** (2,209 of 3,193) | 59.0% |
+| Z2 listed words with a loan label | 88% | **87.4%** (2,730 of 3,123) | 90.4% |
+| Z3 listed with shuffled meanings, 20 pairs | at most 1% of real | **0** against 1,236 | |
+
+**Z1 and Z3 met, Z2 missed by 0.6 of a point. Goal missed.**
+
+| Shared donor | Median recall, self-seeded | Section 83 |
+|---|---|---|
+| Spanish (52 pairs) | 77% | 62% |
+| Russian (14) | 60% | 52% |
+| Arabic (10) | 65% | 52% |
+| Chinese (2) | 1% | 1% |
+
+- **Self-seeding finds a sixth more of the shared words**: 326 more than section 83 across the pairs. For the Arabic layer: Kanuri with Swahili 20 of 33 (15 before), Swahili with Kanuri 18 of 32 (13), Hausa with Swahili 17 of 29 (12).
+- **The words it adds are less clean than the words it starts from.** The second step adds 558 listings, of which 410 carry a loan label (73 percent), against 90 percent for step 1. That pulls the whole list to 87.4.
+- **It cannot start where step 1 lists nothing**: Swahili against Hausa stays at 3 words, Vietnamese and Japanese at 0 and 1. The share of pairs listing ten words or more is unchanged at 72 percent.
+- With shuffled meanings the whole procedure lists nothing, so the second step does not invent matches.
+
+The gain in recall is real and the loss in precision is small, but the bar for precision was set beforehand and was not met. Self-seeding is recorded as an option that trades three points of precision for ten of recall, not as the method's rule.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

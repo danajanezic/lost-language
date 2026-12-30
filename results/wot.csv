@@ -1,0 +1,4 @@
+witness,words,detected,z,candidates,cand_dataset_loans,with_C,found_C,without_C,found_notC,examples
+Azerbaijani,1705,True,6.9,31,2,3,2,33,0,bambusz:бамбук lámpa:лампа lagúna:лагун delfin:делфин batátasz:батат óceán:океан kolbász:колбаса árpa:арпа balta:балта pálma:палма szakáll:саггал sok:чох
+Kumyk,1705,True,16.9,33,3,4,2,32,1,krokodil:кракадил papagáy:попугай kontinens:континент árpa:арпа delfin:делфин oroszlán:арслан bambusz:бамбук iskola:школа szakáll:сакъал batátasz:батат szappan:сапун balta:балта
+Nogai,1705,True,12.6,38,3,4,3,32,0,krokodil:крокодил lagúna:лагуна árpa:арпа oroszlán:арслан delfin:дельфин papagáy:попугай kontinens:континент szakáll:сакал bambusz:бамбук udvar:азбар kókuszdió:кокос batátasz:батат

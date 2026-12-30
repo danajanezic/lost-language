@@ -2613,6 +2613,20 @@ Section 101 ended on the need for a reconstructed dictionary of the donor side. 
 
 Why the reconstruction did not do more: it mends the sound side (\*kambaz is closer to *kampa* than Old Norse *kambr*) but not the meaning side. A lemma only gets the meanings its living descendants still have in a 1,300-meaning list, and section 96's missing sources (\*magô, \*hlaibaz, \*skadwaz with their old meanings) are attached to "maw", "loaf" and "shadow" or to nothing, not to *belly*, *bake* and *shade*. A donor dictionary with the reconstructed meanings themselves, which this file lacks, is the piece still missing.
 
+## 103. A blind old layer with recorded sources, West Old Turkic loans in Hungarian: same direction, too few words to count. Goal missed (`run_wot.py`)
+
+A dataset never opened here records about 500 Hungarian words borrowed from West Old Turkic some 1,200 to 1,500 years ago, with their reconstructed sources (Róna-Tas and Berta; github.com/loanwordbank/ronataswestoldturkic, CC BY 4.0). Hungarian from the Intercontinental Dictionary Series (spelling turned into sounds) was ranked against Azerbaijani, Kumyk and Nogai, living Turkic languages of another branch than the donor. Rules committed first (9846d93).
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 loans whose source is on the witness list, found | 70% | 63.6% (7 of 11), missed |
+| Q2 loans whose source is not, found | at most 20% | 1.0% (1 of 97), met |
+| Q3 layer detected with each witness | 3 of 3 | 3 of 3, met |
+
+**Goal missed** on Q1, on eleven words. The test turned out too small to decide anything: only 36 of the dataset's loans are in the 1,700-word Hungarian list at all, and for nine in ten of those the living Turkic languages' word of the same meaning does not match the reconstructed source by the rule. The direction is the one of sections 97 and 99 (7 of 11 against 1 of 97), no more can be said.
+
+Two side observations. The layer the tool detects here is not the old Turkic one: its candidates are mostly modern international words shared through Russian (*krokodil*, *delfin*, *bambusz*), with a few old Turkic words among them (*árpa* "barley", *balta* "axe", *szakáll* "beard", *oroszlán* "lion"); only 8 of 102 candidates are loans of the dataset. And the condition rule compares a reconstructed notation with Cyrillic spelling, so some sources counted as absent may be present.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

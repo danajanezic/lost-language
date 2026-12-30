@@ -2053,7 +2053,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 | #36, #49 | Chains of borrowing fool the three-language rule; the stricter rule misses its 10% bar on held-out chains (17 of 154); the same nine middle languages recur | Section 48; pilot count corrected to 15 of 22; errors by middle language and a cluster interval (3 to 27%) added to section 48 | A test with middle languages held out: the database has no further bridge languages |
 | #37 | Turner's "unknown origin" list was mostly Munda and non-Aryan notes | List split; recheck in section 49 | A blind audit of overlapping labels |
 | #38 | Rules should be committed before running | Done from section 42 on; every run logged in `TESTS.md` | |
-| #39 | Retroflex, breathy and long sounds are dropped | Section 52: retroflex agreement is real, but adding it did not improve matching beyond chance variation | Tone, which sections 62 and 68 suggest matters for Chinese loans |
+| #39 | Retroflex, breathy and long sounds are dropped | Section 52: retroflex agreement is real, but adding it did not improve matching beyond chance variation | Tone was tried in the recurring-pieces evidence and made it worse (section 123) |
 | #40 | Planted loans should be aged; two controls were misdescribed | Section 50; wording fixed in section 47; note in section 50 that the false-alarm rate is 1 in 41 by design, so more null trials are not needed | |
 | #45 | The first blind test depends on the hash seed; only 53 residual words recur | Note in section 42; later scripts use no hash | A stable per-word seed and a seed panel for that script (the test failed either way) |
 | #47 | Repeated Greek counterparts weaken check E3 of section 44; section 45's result falls below its bar in 21 of 36 leave-one-out runs | Section 44's reading withdrawn earlier; note added to section 44 today; section 45 reported as "met by a hair" with the leave-one-out result | A permutation that keeps repeated counterparts together; splitting word families before partner selection. Both would refine tests whose readings are already withdrawn (sections 42 to 45 are reported as failed or as met by a hair and fragile), so they are left unless that line of work is taken up again |
@@ -2962,6 +2962,20 @@ The method of sections 119 to 121 was written out as one script, `find_pieces.py
 **Goal missed** on Q1. Blind, the gain is a fifth, not the half seen in development on Japanese with Mandarin. What the test does confirm: the pieces by themselves, using no sound resemblance and no donor list, name 15 Vietnamese words of which 13 are Chinese loans; added to the sound evidence they bring 6 more Chinese words at no cost in cleanliness (77 percent against 73); and sixteen controls in two tests (sections 121 and this one) stay quiet.
 
 So the standing of this second kind of evidence is: safe, real, and small. It moves the Chinese layer from about an eighth of its words to somewhat more, where one side marks syllables and the words came in as compounds; it does not turn that layer into one the method lists.
+
+## 123. Telling syllables apart by tone as well: worse on every pair (`dev_pieces_tone.py`)
+
+A development look, no goal set, on pairs already seen. Review issue #39 left tone open; the scorer drops it, and section 74 noted that it might matter for Chinese loans. The recurring-pieces evidence is the natural place to try it, since a Mandarin syllable with its tone is a narrower thing than the syllable alone.
+
+| Ranked, witness | Both together, candidates (Chinese-labelled): without tone | With tone |
+|---|---|---|
+| Japanese, Mandarin | 94 (75) | 85 (67) |
+| Vietnamese, Mandarin | 57 (43) | 49 (38) |
+| Japanese, Vietnamese | 23 (14) | 16 (9) |
+| Vietnamese, Japanese (swapped) | 43 (33) | 40 (30) |
+| Otomi, Mandarin (control) | 7 (0) | 9 (0) |
+
+Fewer loans on all four pairs and no gain in safety. Keeping the tone splits each syllable's occurrences over four or five tonal variants, and with two thousand words there are too few recurrences to afford that; the tone a borrowed syllable had in the source is in any case not kept by a borrower without tones. Tone stays out. This closes the open item under #39 for the one place it was thought likely to help.
 
 ## Sources
 

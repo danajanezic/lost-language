@@ -3566,6 +3566,32 @@ With Akkadian withheld (B), Sumerian against the three others is detected (7.5 d
 
 Ancient Aramaic with Akkadian is claimed on 200 words, mostly common Semitic inheritance (*kalbā* with *kalbu*, *leššānā* with *lišānu*, *dmā* with *dāmu*) with the Akkadian loans among them (*paššūrā, paḥḥārā, tarnāgūltā*): the related-language case again.
 
+## 153. The South Asia question again, now against Sumerian and a merged Mesopotamian list: controls hold, nothing claimed; and section 152 repeated with a slip corrected (`run_indus4.py`, `run_near_east.py`)
+
+**The question.** Section 86 ran eleven South Asian languages against Akkadian and Elamite one at a time and found nothing. Since then the project has a Sumerian list in which the tool demonstrably finds real ancient loans (section 152), the claim rule, `--more`, and the practice of putting several witnesses into one list. Sumer is where the Indus cities traded. Rules committed first (c67eefd; a pattern slip corrected in 5839c53 before the first run).
+
+| | Needed | Result |
+|---|---|---|
+| Positive controls: Tamil, Telugu, Kannada, Kharia, Santali against Sanskrit | 4 of 5 claimed | **5 of 5** |
+| Negative controls: the 11 languages against Mapudungun, Yaqui, Hawaiian | at most 1 of 33 claimed | **0 of 33** (the detector alone: 0) |
+| Question: the 11 languages against Sumerian, plain and with `--more` | | **0 of 22 claimed, 0 detected**; highest Nihali at 3.3 deviations with one candidate |
+| Question: the 11 against Sumerian, Akkadian and Elamite in one list, plain and with `--more` | | **0 of 22 claimed, 0 detected**; highest Kurux at 4.2 deviations with no candidate |
+
+The controls hold, so the question runs may be read: **no layer is shared between these eleven South Asian word lists and Sumerian, or the three Mesopotamian lists together, beyond what the known sources explain.** In 44 question runs the tool lists four words in all. The reading of sections 72 and 86 stands and now includes Sumerian. Its limit is the one stated in section 82 and seen again in section 152's withheld-source run: the tool needs some tens of recognisable words under the same meaning, so this excludes a broad everyday layer and says nothing about a handful of trade terms, about words whose meanings drifted, or about a source that left its words in languages not on these lists.
+
+**Section 152 repeated with a slip corrected.** While writing the script above I found that `run_near_east.py`, as run for section 152, had a doubled backslash in the pattern that strips bracketed remarks from dictionary guide words and meaning names; it stripped nothing, so fewer words were keyed to meanings than intended (Sumerian 1,643 rows instead of 1,943, Akkadian 1,038 instead of 1,318). The repeat, with rules and goals unchanged (3a7d559):
+
+| Run | Section 152 as run | Repeat |
+|---|---|---|
+| Sumerian, Akkadian | 11.6 deviations, 48 candidates, claimed | **17.6 deviations, 71 candidates, claimed** |
+| Elamite, Akkadian | 3.1, 4, no | 3.2, 7, no |
+| Hittite, Akkadian | 0.0, 0, no | -0.2, 0, no |
+| Sumerian against Elamite, Hittite, Aramaic (Akkadian withheld; reported) | 7.5, 7, no | 11.1, 9, no |
+| Elamite against Sumerian, Hittite, Aramaic (reported) | 3.0, 0, no | 6.5, 0, no |
+| Controls claimed | 0 of 12 | 0 of 12 (at most 2 candidates) |
+
+The verdict is the same: goal missed at 1 of 3, controls clean. Sumerian with Akkadian is stronger with the fuller lists. Sumerian with Akkadian withheld now stands at nine words, one short of a claim.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

@@ -1,0 +1,83 @@
+kind,more,ranked,witness,detected,z,candidates,claimed
+positive control,False,Tamil,Sanskrit,True,6.83,14,True
+positive control,False,Telugu,Sanskrit,True,25.12,49,True
+positive control,False,Kannada,Sanskrit,True,21.97,61,True
+positive control,False,Kharia,Sanskrit,True,11.75,31,True
+positive control,False,Santali,Sanskrit,True,6.41,19,True
+negative control,False,Tamil,Mapudungun,False,0.85,2,False
+negative control,False,Telugu,Mapudungun,False,1.64,0,False
+negative control,False,Kannada,Mapudungun,False,0.93,1,False
+negative control,False,Kurux,Mapudungun,False,1.83,0,False
+negative control,False,Brahui,Mapudungun,False,0.16,0,False
+negative control,False,Kharia,Mapudungun,False,-0.97,2,False
+negative control,False,Santali,Mapudungun,False,-0.55,0,False
+negative control,False,Mundari,Mapudungun,False,-0.34,1,False
+negative control,False,Burushaski,Mapudungun,False,-0.43,1,False
+negative control,False,Nihali,Mapudungun,False,1.44,0,False
+negative control,False,Sanskrit,Mapudungun,False,2.08,0,False
+negative control,False,Tamil,Yaqui,False,-0.1,1,False
+negative control,False,Telugu,Yaqui,False,-0.02,0,False
+negative control,False,Kannada,Yaqui,False,0.09,1,False
+negative control,False,Kurux,Yaqui,False,-1.4,0,False
+negative control,False,Brahui,Yaqui,False,-0.08,0,False
+negative control,False,Kharia,Yaqui,False,2.55,2,False
+negative control,False,Santali,Yaqui,False,0.37,0,False
+negative control,False,Mundari,Yaqui,False,-0.35,0,False
+negative control,False,Burushaski,Yaqui,False,0.58,0,False
+negative control,False,Nihali,Yaqui,False,2.74,0,False
+negative control,False,Sanskrit,Yaqui,False,3.91,0,False
+negative control,False,Tamil,Hawaiian,False,0.27,1,False
+negative control,False,Telugu,Hawaiian,False,0.68,1,False
+negative control,False,Kannada,Hawaiian,False,-0.07,1,False
+negative control,False,Kurux,Hawaiian,False,-0.71,0,False
+negative control,False,Brahui,Hawaiian,False,0.73,0,False
+negative control,False,Kharia,Hawaiian,False,-1.49,0,False
+negative control,False,Santali,Hawaiian,False,2.26,1,False
+negative control,False,Mundari,Hawaiian,False,-0.3,0,False
+negative control,False,Burushaski,Hawaiian,False,0.76,2,False
+negative control,False,Nihali,Hawaiian,False,2.27,0,False
+negative control,False,Sanskrit,Hawaiian,False,1.52,2,False
+question,False,Tamil,Sumerian,False,0.18,0,False
+question,True,Tamil,Sumerian,False,0.18,0,False
+question,False,Telugu,Sumerian,False,1.18,0,False
+question,True,Telugu,Sumerian,False,1.18,0,False
+question,False,Kannada,Sumerian,False,1.4,0,False
+question,True,Kannada,Sumerian,False,1.4,0,False
+question,False,Kurux,Sumerian,False,0.48,0,False
+question,True,Kurux,Sumerian,False,0.48,0,False
+question,False,Brahui,Sumerian,False,-0.13,1,False
+question,True,Brahui,Sumerian,False,-0.13,1,False
+question,False,Kharia,Sumerian,False,-0.3,0,False
+question,True,Kharia,Sumerian,False,-0.3,0,False
+question,False,Santali,Sumerian,False,0.34,0,False
+question,True,Santali,Sumerian,False,0.34,0,False
+question,False,Mundari,Sumerian,False,-0.11,1,False
+question,True,Mundari,Sumerian,False,-0.11,1,False
+question,False,Burushaski,Sumerian,False,1.71,0,False
+question,True,Burushaski,Sumerian,False,1.71,0,False
+question,False,Nihali,Sumerian,False,3.3,1,False
+question,True,Nihali,Sumerian,False,3.3,1,False
+question,False,Sanskrit,Sumerian,False,-1.4,0,False
+question,True,Sanskrit,Sumerian,False,-1.4,0,False
+question,False,Tamil,Mesopotamia,False,-1.18,0,False
+question,True,Tamil,Mesopotamia,False,-1.18,0,False
+question,False,Telugu,Mesopotamia,False,-0.09,0,False
+question,True,Telugu,Mesopotamia,False,-0.09,0,False
+question,False,Kannada,Mesopotamia,False,0.94,0,False
+question,True,Kannada,Mesopotamia,False,0.94,0,False
+question,False,Kurux,Mesopotamia,False,4.23,0,False
+question,True,Kurux,Mesopotamia,False,4.23,0,False
+question,False,Brahui,Mesopotamia,False,0.84,0,False
+question,True,Brahui,Mesopotamia,False,0.84,0,False
+question,False,Kharia,Mesopotamia,False,-1.34,0,False
+question,True,Kharia,Mesopotamia,False,-1.34,0,False
+question,False,Santali,Mesopotamia,False,0.7,0,False
+question,True,Santali,Mesopotamia,False,0.7,0,False
+question,False,Mundari,Mesopotamia,False,-1.32,0,False
+question,True,Mundari,Mesopotamia,False,-1.32,0,False
+question,False,Burushaski,Mesopotamia,False,-1.73,0,False
+question,True,Burushaski,Mesopotamia,False,-1.73,0,False
+question,False,Nihali,Mesopotamia,False,0.9,1,False
+question,True,Nihali,Mesopotamia,False,0.9,1,False
+question,False,Sanskrit,Mesopotamia,False,1.11,0,False
+question,True,Sanskrit,Mesopotamia,False,1.11,0,False

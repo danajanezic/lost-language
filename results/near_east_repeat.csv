@@ -1,0 +1,20 @@
+kind,ranked,witness,with_counterpart,z,detected,strict_list,candidates,claimed,void
+A,Sumerian,Akkadian,1709,17.6,True,64,71,True,False
+A,Elamite,Akkadian,595,3.2,False,0,7,False,False
+A,Hittite,Akkadian,797,-0.2,False,0,0,False,False
+A reported,Ancient Aramaic,Akkadian,1111,57.4,True,263,230,True,False
+B reported,Sumerian,Elamite + Hittite + Ancient Aramaic,1880,11.1,True,0,9,False,False
+B reported,Elamite,Sumerian + Hittite + Ancient Aramaic,766,6.5,True,0,0,False,False
+B reported,Hittite,Sumerian + Elamite + Ancient Aramaic,1078,3.1,False,0,0,False,False
+control,Hawaiian,Akkadian,1538,0.5,False,0,0,False,False
+control,Maori,Akkadian,1356,0.2,False,0,0,False,False
+control,Tlingit,Akkadian,819,-0.6,False,0,0,False,False
+control,Seri,Akkadian,724,-1.2,False,0,1,False,False
+control,Guaraní,Akkadian,1030,1.5,False,0,0,False,False
+control,Mapudungun,Akkadian,734,-1.3,False,0,0,False,False
+control,Hawaiian,Elamite + Hittite + Ancient Aramaic,2433,3.4,False,0,2,False,False
+control,Maori,Elamite + Hittite + Ancient Aramaic,2058,1.8,False,0,0,False,False
+control,Tlingit,Sumerian + Hittite + Ancient Aramaic,1249,-1.3,False,0,0,False,False
+control,Seri,Sumerian + Hittite + Ancient Aramaic,1202,0.3,False,0,0,False,False
+control,Guaraní,Sumerian + Elamite + Ancient Aramaic,1798,-2.8,False,0,0,False,False
+control,Mapudungun,Sumerian + Elamite + Ancient Aramaic,1293,2.2,False,0,1,False,False

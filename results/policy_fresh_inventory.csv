@@ -1,0 +1,166 @@
+ranked,witness,words,excluded_kind,class
+Archi,English,0,0,negative
+Archi,French,0,0,negative
+Archi,Portuguese,0,0,negative
+Archi,Avar,80,250,positive
+Archi,Latin,0,0,negative
+Bezhta,English,0,2,in between
+Bezhta,French,1,2,in between
+Bezhta,Portuguese,0,2,in between
+Bezhta,Avar,261,395,positive
+Bezhta,Latin,1,2,in between
+CeqWong,English,1,1,in between
+CeqWong,French,0,2,in between
+CeqWong,Portuguese,0,2,in between
+CeqWong,Avar,0,1,in between
+CeqWong,Latin,0,2,in between
+Gawwada,English,3,4,in between
+Gawwada,French,2,6,in between
+Gawwada,Portuguese,0,6,in between
+Gawwada,Avar,0,1,in between
+Gawwada,Latin,0,6,in between
+Gurindji,English,34,35,positive
+Gurindji,French,0,35,in between
+Gurindji,Portuguese,0,35,in between
+Gurindji,Avar,0,0,negative
+Gurindji,Latin,0,35,in between
+Hausa,English,68,90,positive
+Hausa,French,20,90,in between
+Hausa,Portuguese,0,90,in between
+Hausa,Avar,0,211,in between
+Hausa,Latin,2,90,in between
+Hawaiian,English,152,153,positive
+Hawaiian,French,1,153,in between
+Hawaiian,Portuguese,0,153,in between
+Hawaiian,Avar,0,0,negative
+Hawaiian,Latin,0,153,in between
+Hup,English,0,0,negative
+Hup,French,0,83,in between
+Hup,Portuguese,83,83,positive
+Hup,Avar,0,0,negative
+Hup,Latin,0,83,in between
+ImbaburaQuechua,English,0,0,negative
+ImbaburaQuechua,French,0,334,in between
+ImbaburaQuechua,Portuguese,1,334,in between
+ImbaburaQuechua,Avar,0,0,negative
+ImbaburaQuechua,Latin,0,334,in between
+Indonesian,English,25,126,in between
+Indonesian,French,16,89,in between
+Indonesian,Portuguese,28,89,in between
+Indonesian,Avar,0,140,in between
+Indonesian,Latin,13,89,in between
+Iraqw,English,0,0,negative
+Iraqw,French,0,0,negative
+Iraqw,Portuguese,0,0,negative
+Iraqw,Avar,0,0,negative
+Iraqw,Latin,0,0,negative
+Japanese,English,113,128,positive
+Japanese,French,4,124,in between
+Japanese,Portuguese,4,124,in between
+Japanese,Avar,0,4,in between
+Japanese,Latin,27,124,in between
+Kalina,English,0,108,in between
+Kalina,French,22,139,in between
+Kalina,Portuguese,4,139,in between
+Kalina,Avar,0,0,negative
+Kalina,Latin,0,139,in between
+Kanuri,English,46,61,positive
+Kanuri,French,13,61,in between
+Kanuri,Portuguese,0,61,in between
+Kanuri,Avar,0,203,in between
+Kanuri,Latin,2,61,in between
+Ket,English,0,0,negative
+Ket,French,0,0,negative
+Ket,Portuguese,0,0,negative
+Ket,Avar,0,96,in between
+Ket,Latin,0,0,negative
+KildinSaami,English,0,91,in between
+KildinSaami,French,0,1,in between
+KildinSaami,Portuguese,0,1,in between
+KildinSaami,Avar,0,211,in between
+KildinSaami,Latin,1,1,in between
+Malagasy,English,25,93,in between
+Malagasy,French,67,93,positive
+Malagasy,Portuguese,1,93,in between
+Malagasy,Avar,0,14,in between
+Malagasy,Latin,0,93,in between
+Manange,English,8,8,in between
+Manange,French,0,8,in between
+Manange,Portuguese,0,8,in between
+Manange,Avar,0,0,negative
+Manange,Latin,0,8,in between
+MandarinChinese,English,1,1,in between
+MandarinChinese,French,0,1,in between
+MandarinChinese,Portuguese,0,1,in between
+MandarinChinese,Avar,0,2,in between
+MandarinChinese,Latin,0,1,in between
+Mapudungun,English,0,0,negative
+Mapudungun,French,0,203,in between
+Mapudungun,Portuguese,1,203,in between
+Mapudungun,Avar,0,0,negative
+Mapudungun,Latin,0,203,in between
+Oroqen,English,0,0,negative
+Oroqen,French,0,0,negative
+Oroqen,Portuguese,0,0,negative
+Oroqen,Avar,0,10,in between
+Oroqen,Latin,0,0,negative
+Otomi,English,0,0,negative
+Otomi,French,0,221,in between
+Otomi,Portuguese,0,221,in between
+Otomi,Avar,0,0,negative
+Otomi,Latin,0,221,in between
+Qeqchi,English,0,0,negative
+Qeqchi,French,0,172,in between
+Qeqchi,Portuguese,1,172,in between
+Qeqchi,Avar,0,0,negative
+Qeqchi,Latin,0,172,in between
+Sakha,English,0,0,negative
+Sakha,French,0,0,negative
+Sakha,Portuguese,0,0,negative
+Sakha,Avar,0,254,in between
+Sakha,Latin,0,0,negative
+Swahili,English,53,58,positive
+Swahili,French,2,80,in between
+Swahili,Portuguese,22,80,in between
+Swahili,Avar,0,402,in between
+Swahili,Latin,1,80,in between
+Takia,English,198,213,positive
+Takia,French,0,210,in between
+Takia,Portuguese,2,210,in between
+Takia,Avar,0,0,negative
+Takia,Latin,0,210,in between
+TarifiytBerber,English,0,34,in between
+TarifiytBerber,French,17,103,in between
+TarifiytBerber,Portuguese,0,103,in between
+TarifiytBerber,Avar,0,704,in between
+TarifiytBerber,Latin,17,103,in between
+Thai,English,26,27,in between
+Thai,French,1,28,in between
+Thai,Portuguese,2,28,in between
+Thai,Avar,0,2,in between
+Thai,Latin,0,28,in between
+Vietnamese,English,3,12,in between
+Vietnamese,French,9,12,in between
+Vietnamese,Portuguese,0,12,in between
+Vietnamese,Avar,0,0,negative
+Vietnamese,Latin,0,12,in between
+WhiteHmong,English,0,2,in between
+WhiteHmong,French,2,2,in between
+WhiteHmong,Portuguese,0,2,in between
+WhiteHmong,Avar,0,0,negative
+WhiteHmong,Latin,0,2,in between
+Wichi,English,0,0,negative
+Wichi,French,0,169,in between
+Wichi,Portuguese,2,169,in between
+Wichi,Avar,0,0,negative
+Wichi,Latin,0,169,in between
+Yaqui,English,1,1,in between
+Yaqui,French,0,368,in between
+Yaqui,Portuguese,1,368,in between
+Yaqui,Avar,0,6,in between
+Yaqui,Latin,0,368,in between
+ZinacantanTzotzil,English,1,1,in between
+ZinacantanTzotzil,French,0,222,in between
+ZinacantanTzotzil,Portuguese,0,222,in between
+ZinacantanTzotzil,Avar,0,0,negative
+ZinacantanTzotzil,Latin,0,222,in between

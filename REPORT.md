@@ -1740,6 +1740,33 @@ This idea is set down as not working in this form. It is not taken to a frozen t
 
 So the old-layer case moves from "nothing" to "a long candidate list that is a third to a half right, with odds the method cannot yet state reliably". That is material a specialist could sift, and it is not a result the method can vouch for by itself.
 
+## 64. Comparing like with like (word class): little changes; goal missed, 5 of 12, split cleanly by donor (`run_class.py`)
+
+Section 63's lists held many unlabelled native words although shuffling meanings listed nothing. One explanation was that a verb is compared with a verb for the same meaning while its chance value is taken against all words, mostly nouns, so shared verb shapes inflate the match. The repair, committed before running (cc6ffbb): take each word's chance value against the witness's words of the same word class, and shuffle inside the class. It was tried with the strict list rule of section 61 on twelve runs of pairings never scored.
+
+**Goal (9 of 12): missed, 5 of 12.**
+
+| Ranked against (withheld) | Donor words among ranked | List | From the donor | Met | Old chance value, not counted |
+|---|---|---|---|---|---|
+| Archi, Sakha (Russian) | 54 of 1,170 | 32 | 84% | yes | 29, 86% |
+| Sakha, Archi | 241 | 32 | 88% | yes | 31, 94% |
+| Archi, Kildin Saami (Russian) | 59 of 1,207 | 33 | 85% | yes | 31, 84% |
+| Kildin Saami, Archi | 184 | 29 | 93% | yes | 31, 87% |
+| Swahili, Japanese (English) | 77 | 15 | 87% | yes | 8, 100% |
+| Japanese, Swahili | 115 | 0 | | no | 0 |
+| Hawaiian, Japanese (English) | 176 | 1 | | no | 1 |
+| Japanese, Hawaiian | 116 | 0 | | no | 0 |
+| Hawaiian, Hausa (English) | 157 | 0 | | no | 3 |
+| Hausa, Hawaiian | 91 | 0 | | no | 0 |
+| Hawaiian, Swahili (English) | 163 | 0 | | no | 0 |
+| Swahili, Hawaiian | 74 | 0 | | no | 1 |
+
+- **The word-class repair is not the answer.** New and old lists are nearly the same in every run. The explanation it rested on is not supported as the main cause, and the repair is not kept.
+- **All four Russian runs pass, including a thin layer.** Archi has 54 to 59 Russian words among about 1,200, under 5 percent, and with Russian withheld the search lists about 30 words at 84 to 85 percent right. This is the first counted pass on a layer that thin.
+- **Hawaiian defeats the search.** English words in Hawaiian are rebuilt to fit eight consonants and open syllables; no list of any use comes out in six runs. Japanese behaves alike. This is the reshaping problem of old layers appearing in a recent one: what matters is how far the borrower has rebuilt the word, not how long ago.
+
+**The lost-donor case after six frozen tests (sections 59 to 64).** No goal was met. Counting runs of the single-witness search with the strict list rule by donor: Spanish 10 of 12, Russian 4 of 4 in this section (1 of 4 in section 59 with the coarser chance value), Malay 0 of 2, English through Hawaiian or Japanese 1 of 8. The method lists a withheld donor's words reliably when the borrowers kept them close to their source, down to a layer of 5 percent, and fails when either borrower rebuilds words heavily.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

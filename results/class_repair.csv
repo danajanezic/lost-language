@@ -1,0 +1,13 @@
+recipient,witness,withheld,ranked,listed,listed_target,share,shuffled_list,old_listed,old_share,L1,L2,C
+Hawaiian,Japanese,English,1403,1,1,1.0,0,1,1.0,False,True,True
+Japanese,Hawaiian,English,2006,0,0,0.0,0,0,0.0,False,False,True
+Hawaiian,Hausa,English,1364,0,0,0.0,0,3,0.667,False,False,True
+Hausa,Hawaiian,English,1587,0,0,0.0,0,0,0.0,False,False,True
+Hawaiian,Swahili,English,1367,0,0,0.0,0,0,0.0,False,False,True
+Swahili,Hawaiian,English,1723,0,0,0.0,0,1,1.0,False,False,True
+Japanese,Swahili,English,2032,0,0,0.0,0,0,0.0,False,False,True
+Swahili,Japanese,English,1779,15,13,0.867,0,8,1.0,True,True,True
+Archi,Sakha,Russian,1170,32,27,0.844,0,29,0.862,True,True,True
+Sakha,Archi,Russian,1446,32,28,0.875,0,31,0.935,True,True,True
+Archi,KildinSaami,Russian,1207,33,28,0.848,0,31,0.839,True,True,True
+KildinSaami,Archi,Russian,1287,29,27,0.931,0,31,0.871,True,True,True

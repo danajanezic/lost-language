@@ -3898,6 +3898,25 @@ The borrowed layers keep 49% to 74% of their candidates, the inherited sets 10% 
 
 So this provision does not solve the related-language problem either. It is useful one way: with the ranked language's closest relative known, the list that remains is much richer in borrowed words where the layer is borrowed (Romanian against Old Church Slavonic with Latin known keeps 74 of 114), and that is how the header now suggests using it, as a filter for reading, not as a verdict.
 
+## 169. Setting the relative's words aside more freely does not separate inheritance from borrowing either (`dev_known_level.py`, `dev_known_level2.py`, development)
+
+A development look on section 168's seventeen pairs, no goal, recorded so that it is not tried again. Section 168's relative took out too little inheritance because the tool sets a word aside only at a chance value of .05 against the known list. Two things were loosened: the level (.2, .5, and 1.0, which sets aside every word the relative's list has a counterpart for), and, in a second look, words whose meaning the relative's list lacks were set aside as well.
+
+| Setting | Inherited pairs still claimed, of 9 | Borrowed layers still claimed, of 8 |
+|---|---|---|
+| level .05 (the tool's; section 168) | 7 | 8 |
+| level .2 | 6 | 8 |
+| level .5 | 4 | 8 |
+| level 1.0 | 2 | 6 |
+| level .2, uncovered meanings set aside | 6 | 8 |
+| level .5, uncovered meanings set aside | 4 | 7 |
+
+No setting takes the inherited claims away while keeping the borrowed ones. Three inherited pairs resist every reasonable level: Avestan with Sanskrit (Persian is two thousand years younger than Avestan and too changed to vouch for its words: 115 candidates left at level .5), and the two Polynesian pairs (62 and 42 left even with uncovered meanings removed: the sister lists spell the same words differently enough, in vowel length and glottal stops, that the sister does not vouch for them). At the level that removes nearly all inheritance (1.0), Romanian's Slavic layer goes too (74 words to 1), because Latin's list has some word for almost every meaning.
+
+The tool keeps its level of .05. The two settings exist in `find_layer.py` as named constants with their defaults unchanged (the self-test passes), so that a reader can repeat this.
+
+**Where the related-language question stands after sections 138, 149, 150, 168 and this one:** the tool cannot separate inheritance from borrowing by the share of basic meanings, by a relative as known source at any strictness, or by a minimum list size. Between related languages its claim means shared vocabulary, and a human reading of the list, helped by the relative filter, has to do the rest.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

@@ -1,0 +1,18 @@
+kind,ranked,witness,known,z_0.2,cand_0.2,claimed_0.2,z_0.5,cand_0.5,claimed_0.5
+inherited,Lithuanian,Sanskrit,Latvian,6.3,9,False,1.0,0,False
+inherited,Old Norse,Gothic,Old English,19.3,29,True,12.2,15,True
+inherited,Avestan,Sanskrit,Persian,45.1,166,True,38.7,115,True
+inherited,Latin,Sanskrit,Italian,6.3,11,True,5.4,7,False
+inherited,Ancient Greek,Sanskrit,Modern Greek,7.8,11,True,4.9,8,False
+inherited,Hawaiian,Maori,Marquesan,36.3,93,True,25.2,62,True
+inherited,Maori,Rapa Nui,Tuamotuan,23.5,68,True,22.3,42,True
+inherited,Finnish,Hungarian,Estonian,2.8,7,False,1.9,3,False
+inherited,Finnish,Mansi,Estonian,3.7,6,False,1.7,2,False
+borrowed,Middle English,French,Old English,60.0,211,True,57.2,123,True
+borrowed,Irish,Old English,Old Irish,7.8,16,True,9.0,13,True
+borrowed,Polish,Middle High German,Old Church Slavonic,14.3,30,True,8.5,15,True
+borrowed,Serbo-Croatian,Italian,Old Church Slavonic,9.2,19,True,6.8,9,False
+borrowed,Romanian,Old Church Slavonic,Latin,26.3,64,True,20.2,39,True
+borrowed,Romani,Modern Greek,Sanskrit,9.8,30,True,7.2,16,True
+borrowed,Welsh,Latin,Old Irish,21.5,48,True,14.6,28,True
+borrowed,Breton,Latin,Old Irish,21.7,58,True,13.6,31,True

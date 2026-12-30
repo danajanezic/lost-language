@@ -2725,7 +2725,7 @@ Q1 is the finding. Nine in ten words of a layer older than a millennium are list
 
 Caveats: the witness holds only words that were in fact borrowed, which no real donor dictionary would, and 250 of the loans were added to the Hungarian list from the dataset (section 104); both make the task easier than a natural one. The reconstructions were made by scholars who knew the Hungarian words, so they are not independent of them.
 
-## 111. Section 110 without its crutches: 56 percent of the old layer listed, 91 percent of the list right. Goal missed on recall (`run_wot4.py`)
+## 111. Section 110 without its crutches: 56 percent of the old layer listed; of the candidates matched to a source entry, 91 percent right (of all candidates, 54 percent are loans of the dataset). Goal missed on recall (`run_wot4.py`)
 
 Three things made section 110 easier than a real case; all three were removed. The Hungarian list is the plain series list, nothing added (1,710 words, 123 of them West Old Turkic loans by the dataset). The witness is the 275 reconstructed sources plus the whole Nogai list (2,031 other Turkic words), so a source is one donor-side entry in eight. Loans are recognised after bringing the series spelling to the modern one. Rules committed first (ea16155); one restart (80b706c): the first run compared accented letters stored in two Unicode forms, recognised only 41 loans, and is void. The same fault explains most of section 110's uncounted candidates.
 
@@ -2736,6 +2736,8 @@ Three things made section 110 easier than a real case; all three were removed. T
 | Q3 layer detected | yes | yes | yes | yes |
 
 **Goal missed** on Q1. The honest size of section 110's result is therefore this: on a natural word list, against a donor-side dictionary in which the true sources are a minority, the unchanged tool lists somewhat more than half of a layer 1,200 to 1,500 years old and nine in ten of what it attributes to that layer are right. That is four to five times what a living relative of the donor gives (12 percent), and far from the one to three percent of the Finnic layers. The loss against section 110 (89 to 56) is the price of the longer witness: with eight candidate words per meaning instead of one, the worn pairs (*borjú* with buraγu, *gyűrű* with ǰürüγ, *tyúk* with tiγuk, *szőlő* with čeleγ) no longer stand out from chance.
+
+Added after review (issue #64): the 90.6 percent is 48 of the 53 candidates whose counterpart is one of the reconstructed sources. The list has 94 candidates in all; 51 of them (54.3 percent) are loans of the dataset by the spelling rule, the others being matched to Nogai words, among them the modern international words of section 103. And the 88.8 percent of section 110 rests on a different word list and denominator and is not comparable with the 56.2 here.
 
 So for old layers the method's reach is set by two things that can now be put in numbers on one dataset: whether the donor's word is on the other list with its meaning (12 percent of the layer reachable through a living relative, all of it through the reconstruction), and how much the borrower has worn the word down (about half the layer survives that against a realistic list, nine tenths against a list of sources only).
 
@@ -2818,6 +2820,30 @@ Section 115's look, as a test on other cases. Statistic and bar fixed beforehand
 **Goal missed**: two of three cases detected (met), but one of seven controls as well (needed none). The false alarm rests on two meanings, one of them *mother*, the nursery word that resembles itself across the world; with shuffled counts this near zero the five-deviation bar can be passed by two words, so the bar that serves the tool on hundreds of words is too weak at family level. The cases that passed do so on five and ten meanings, and P3's are the pronouns and numerals of section 94 again, which are not loans.
 
 Family-level pooling is therefore not a detector as it stands. The honest content of sections 115 and 116: a reconstruction on the donor side shows the Germanic layers of Finnic and Saami clearly above chance (6.8 and 12.5 deviations on 4 and 10 meanings), and nothing else here is safely told from a chance resemblance or two.
+
+## 117. Review issue #64: the candidate list by donor, word by word, on all 79 pairs. Goal missed on Chinese, as expected (`run_candidates5.py`)
+
+The reviewer's reruns reproduce sections 77 to 111 and raise two points of reading. The second (section 111's 90.6 percent is a subset; section 110 is not comparable) is corrected in section 111's heading and text above. The first: section 91's 69.9 percent falls to 56.9 outside Spanish-led pairs, the 86 percent label rate left out two pairs with nothing shared by the strict count, and a loan label does not show a common donor. The evaluation asked for was frozen (392524f) and run: every shared word filed under its own donor, candidates counted over all 79 pairs.
+
+| Donor of the shared word | Shared words | Found with a true partner | |
+|---|---|---|---|
+| Spanish | 2,202 | 1,650 | 74.9% |
+| Russian | 378 | 238 | 63.0% |
+| Arabic | 337 | 222 | 65.9% |
+| Chinese | 125 | 15 | 12.0% |
+| French, Portuguese | 22 | 16 | |
+| **All but Spanish** | 862 | 491 | **57.0%** |
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 shared words not from Spanish found | 55% | 57.0%, met |
+| Q2 no donor with 100 words or more under 50% | none | Chinese at 12%, **missed** |
+| Q3 candidates with a true same-source partner, all 79 pairs | 50% | **66.5%** (2,141 of 3,221), met |
+| Q4 candidates with any loan label, all 79 pairs | 80% | 86.1%, met |
+
+**Goal missed** on Q2, the Chinese layer of sections 83 and 89. The reviewer's reading stands and is now in numbers by word: the "seven in ten" of sections 89 and 91 is a Spanish figure (75 percent); for Russian and Arabic layers it is 63 and 66; for Chinese words in Vietnamese and Japanese 12. Two thirds of all candidates are tied to a true same-source partner, which is the share for which a common donor is shown; another fifth carry a loan label without that; the two pairs with nothing shared by this count give 123 candidates, 109 of them labelled loans (Tarifiyt Berber with Bezhta: Arabic words that Bezhta's source rows file under Avar).
+
+Not done from the reviewer's list: a donor dictionary assembled independently of the known loans for the Hungarian case. None is at hand; the nearest, living Turkic lists, is sections 103 and 104.
 
 ## Sources
 

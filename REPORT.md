@@ -4523,6 +4523,26 @@ The idea fails, and in an instructive way: the controls stand as far above their
 
 A recount from section 198's saved candidate lists, after the fact, asked whether leaving out the meanings most open to such resemblance (kin terms, *thou* and other pronouns, *cat*, *breast*, *yes*, sounds such as *snore* and *spit*) would lower the controls' floor enough to allow a lower line for a claim. It does not: of the 80 control pairs the longest list falls from five words to four, while the 80 case pairs lose about a sixth of their words too, among them real loans under those meanings (*miši* "cat" is a word that travelled with Spanish across the continent). A line of five words outside those meanings would claim 34 case pairs against 27 at seven of any meaning, with the nearest control one word away. That margin is the same thin one as in sections 197 and 198, so no rule is built on it.
 
+## 200. The conditional claim, stated in full and tested in the Americas: 18 of 20, controls 0 of 27. Goal met (`run_conditional.py`)
+
+**The claim**, as sections 194 to 196 leave it: if a ranked list holds a layer of at least 15 words that the tool lists against the source itself, and four unrelated lists that each hold a large layer of the same source (40 words or more) are tried one by one with the source withheld, at least one of them gives a claim; and lists that share no source get no claim.
+
+Section 194 tested it on Russian in the Caucasus. This is the second region, Spanish in the Americas, with everything fixed beforehand: the four witnesses by their size against Spanish itself and their families (Cayapa 99, Mosetén 76, Páez 64, Sanapaná 54), the pool of 27 other lists, the case definition (claimed against Spanish and 15 candidates or more), and controls of every pool list against Chechen, Komi, Kumyk and Archi one by one. Rules committed and pushed first, the push checked (b9e8ce3); no restart. 215 runs.
+
+| | Result |
+|---|---|
+| cases by stage 1 | 20 of 27 (17 to 72 candidates against Spanish itself) |
+| cases SAID with Spanish withheld | **18 of 20 = 90 per cent** (needed 80) |
+| witnesses claiming, per case said | one to four; three or four in 15 cases |
+| the two misses | Cayuvava (17 against Spanish; at most 7 candidates with a witness) and Guaraní (17; 12 candidates with one witness, under four deviations) |
+| control lists SAID | **0 of 27** (0 of 108 runs; at most 6 candidates) |
+
+**Goal met.** Both misses stand at the lower edge of the case definition.
+
+**The claim now stands tested in two regions with two sources**: 22 of 22 (Russian, Caucasus lists through Uralic ones, section 194) and 18 of 20 (Spanish, lists of the Americas through four others), 40 of 42 together; no control list claimed among 49 in 196 runs. The limits declared with it remain: within each region the lists share their loanwords and are not independent cases; about a third of this section's case pairs had been run before in some direction; both sources are recent and well attested; and the conditions cannot be checked for a source that is really lost, so in real use a claim means "these two lists share a layer whose source is not on the table" and the absence of a claim means nothing (section 195).
+
+Stated without the conditions, the lost-language case stays at what sections 178 to 198 measured: about half of historically plausible pairs, depending on the size of the smaller layer.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

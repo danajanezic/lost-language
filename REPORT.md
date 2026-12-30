@@ -4727,9 +4727,9 @@ Recounted from section 206's positive pairs by the smaller of the two labelled l
 
 **Goal missed**: the prediction was wrong, on the low side. Five pairs lie in the band where section 206 found 18 per cent, and four of them are claimed.
 
-So there is no rule of size by label counts. Three things differ here from section 206's low band, and each is a reason:
+So there is no rule of size by label counts. Three things differ here from section 206's low band. They are offered as likely reasons; only the second can be read off the table, and none was tested:
 
-- English loans in these lists are recent and are the same few hundred words everywhere (radio, bicycle, school, doctor), so two lists with 80 each overlap far more than two lists with 80 Spanish or Russian words of different trades and centuries.
+- English loans in these lists are recent and are probably much the same words everywhere (the words of schools, offices and machines), so two lists with 80 each overlap far more than two lists with 80 Spanish or Russian words of different trades and centuries.
 - Hausa with Swahili (75 candidates) is not an English pair at all in the main: the two share a large Arabic layer, which the label count for English does not see. A pair's claim adds up every layer the two share (section 205).
 - The first-stage counts of sections 196 and 200, "words the tool lists against the source", measured overlap under shared meanings directly; label counts measure the size of a layer under any meaning. The first predicted outcomes in its own region; the second does not carry across sources.
 

@@ -307,3 +307,34 @@ def source_row_collection_valid(record):
     if record["source_rows_state"] != _MATCHED:
         return True
     return source_rows_in_file_order(rows) and all(source_row_entry_valid(e) for e in rows)
+
+
+_IDENTITY_LOCATION_KEYS = ("record_id", "dataset", "revision", "form_row_id", "language_id",
+                           "form_row_number", "source_file")
+
+
+def record_identity_location_valid(record):
+    """True if the identity and source location of one `record` hold together. All seven keys
+    must be present: `record_id`, `dataset`, `revision`, `form_row_id`, `language_id`,
+    `form_row_number` and `source_file`, and each component check must pass:
+
+    record_id_valid(record)                       the four identity fields agree
+    dataset_revision_valid(dataset, revision)     the pair is one of the two pinned ones
+    language_id_valid(language_id)                a usable language ID
+    record_number_valid(form_row_number)          a logical record number (a bool is not one)
+    source_file_valid(source_file)                exactly "cldf/forms.csv"
+
+    The checks are independent: an identity that is consistent but names an unpinned revision
+    gives False, and so does any other single failure. `form_row_id` stays opaque: it is not
+    parsed, trimmed or normalized and may hold colons. A record that is not a mapping, or that
+    lacks a key, gives False. Other fields are ignored. Nothing is normalized or changed, no file
+    is opened, and no other record is looked at."""
+    if not isinstance(record, Mapping):
+        return False
+    if any(key not in record for key in _IDENTITY_LOCATION_KEYS):
+        return False
+    return (record_id_valid(record)
+            and dataset_revision_valid(record["dataset"], record["revision"])
+            and language_id_valid(record["language_id"])
+            and record_number_valid(record["form_row_number"])
+            and source_file_valid(record["source_file"]))

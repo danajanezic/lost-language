@@ -20,6 +20,7 @@ from phono_attestation import form_text_fields_valid as ft  # noqa: E402
 from phono_attestation import annotation_fields_valid as af  # noqa: E402
 from phono_attestation import parameter_text_fields_valid as pt  # noqa: E402
 from phono_attestation import source_row_collection_valid as sc  # noqa: E402
+from phono_attestation import record_identity_location_valid as il  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -900,6 +901,92 @@ class SourceRowCollection(unittest.TestCase):
             want = ok(record) and (record["source_rows_state"] != "matched"
                                    or (fo(rows) and all(ev(e) for e in rows)))
             self.assertIs(sc(record), want)
+
+
+_WOLD_REV = "1df62b9bdc7292b35982aea49b4d5bd1951f6f3e"
+_IDS_REV = "94d9982f2a2e3b2f8b4c352109a3e642c441d6e6"
+
+
+def _ident(ds="wold", row="Swahili-1-1-1", **changes):
+    revision = _WOLD_REV if ds == "wold" else _IDS_REV
+    record = {"dataset": ds, "revision": revision, "form_row_id": row,
+              "record_id": ds + ":" + revision + ":" + row, "language_id": "Swahili",
+              "form_row_number": 12, "source_file": "cldf/forms.csv"}
+    for key, value in changes.items():
+        if value is KeyError:
+            record.pop(key)
+        else:
+            record[key] = value
+    return record
+
+
+class RecordIdentityAndLocation(unittest.TestCase):
+    KEYS = ("record_id", "dataset", "revision", "form_row_id", "language_id", "form_row_number",
+            "source_file")
+
+    def test_both_datasets(self):
+        self.assertIs(il(_ident()), True)
+        self.assertIs(il(_ident("ids", "26-1-100-1", language_id="26", form_row_number=1)), True)
+
+    def test_opaque_row_id_with_colons_is_kept(self):
+        for row in ("a:b:c", "wold:x", ":", " 7 ", "ids:" + _IDS_REV + ":1", "Otomi-12-3:1"):
+            with self.subTest(row=row):
+                self.assertIs(il(_ident(row=row)), True)
+                self.assertIs(il(_ident("ids", row)), True)
+
+    def test_each_missing_key(self):
+        for key in self.KEYS:
+            with self.subTest(key=key):
+                self.assertIs(il(_ident(**{key: KeyError})), False)
+
+    def test_consistent_identity_with_invalid_revision(self):
+        for dataset, revision in (("wold", _IDS_REV), ("ids", _WOLD_REV), ("wold", _WOLD_REV[:12]),
+                                  ("wold", _WOLD_REV.upper()), ("ids", "main"), ("wold", _WOLD_REV + "0")):
+            with self.subTest(dataset=dataset, revision=revision):
+                record = _ident(dataset, revision=revision,
+                                record_id=dataset + ":" + revision + ":" + "Swahili-1-1-1")
+                self.assertIs(rv(record), True)
+                self.assertIs(il(record), False)
+
+    def test_identity_failing_alone(self):
+        for change in ({"record_id": "wold:" + _WOLD_REV + ":other"}, {"record_id": ""},
+                       {"form_row_id": "Swahili-1-1-2"}, {"form_row_id": ""}, {"form_row_id": 5},
+                       {"record_id": "wold:" + _WOLD_REV + ": Swahili-1-1-1"}, {"dataset": "WOLD"}):
+            with self.subTest(change=repr(change)[:50]):
+                self.assertIs(il(_ident(**change)), False)
+
+    def test_language_id_failing_alone(self):
+        for value in ("", "   ", None, 26, ["Swahili"], b"Swahili"):
+            with self.subTest(value=repr(value)):
+                self.assertIs(il(_ident(language_id=value)), False)
+
+    def test_row_number_failing_alone(self):
+        for value in (True, False, 0, -1, 1.0, "12", None, [12]):
+            with self.subTest(value=repr(value)):
+                self.assertIs(il(_ident(form_row_number=value)), False)
+        self.assertIs(il(_ident(form_row_number=1)), True)
+
+    def test_source_file_failing_alone(self):
+        for value in ("forms.csv", "./cldf/forms.csv", "cldf/forms.csv ", "CLDF/forms.csv",
+                      "cldf\\forms.csv", "cldf/borrowings.csv", None, b"cldf/forms.csv", 1):
+            with self.subTest(value=repr(value)):
+                self.assertIs(il(_ident(source_file=value)), False)
+
+    def test_unrelated_fields_are_ignored(self):
+        self.assertIs(il(_ident(form="", form_state="nonsense", source_rows="x", parameter_join=None,
+                                extra=object())), True)
+
+    def test_not_a_mapping(self):
+        for v in (None, [], "record", 3, tuple(_ident().items()), {}):
+            with self.subTest(v=repr(v)[:30]):
+                self.assertIs(il(v), False)
+
+    def test_nothing_is_changed(self):
+        for record in (_ident(), _ident(row=" a:b "), _ident(form_row_number=True),
+                       _ident(source_file=KeyError)):
+            before = copy.deepcopy(record)
+            il(record)
+            self.assertEqual(record, before)
 
 
 if __name__ == "__main__":

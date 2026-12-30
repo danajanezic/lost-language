@@ -5,7 +5,7 @@ halves by a fixed hash; each half is scored with a table learned from the seed w
 half has no reason to recur in the other; a real correspondence does. Printed for the 12 ordered pairs among Japanese, Vietnamese,
 White Hmong and Oroqen and for 12 controls: plain --more and with the switch. No goal.
 python dev_seed_cross.py <tmp folder with the exported lists (w_<name>.csv)> <out prefix> x x"""
-import sys,os; _t,_out=sys.argv[1:3]; sys.argv=['x','/root/claude-science-work/claude-042486f3/.cache/span/ids/cldf/',_out,'x','x']
+import sys,os; _t,_out=sys.argv[1:3]; _ids=sys.argv[5] if len(sys.argv)>5 else os.environ.get('IDS_CLDF','/root/claude-science-work/claude-042486f3/.cache/span/ids/cldf/'); sys.argv=['x',_ids,_out,'x','x']  # IDS folder: fifth argument or IDS_CLDF (review #112)
 import find_layer as FL
 import pandas as pd
 if __name__=='__main__':

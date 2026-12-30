@@ -11,7 +11,9 @@ CHECKS Q1 at least 85 percent of the pairs agree with the rule. Q2 of the pairs 
   Q3 of the pairs with OVERLAP under 15 at most 5 percent are claimed. GOAL all three.
 Declared: the threshold was chosen on section 206's pairs; the lists are all known, the pairs are not; a claimed pair with low OVERLAP
 may still be a real layer that the labels miss (unlabelled or differently labelled loans), and is counted against the rule all the same.
-python run_overlap_rule.py <ids cldf folder> <out prefix> <wold cldf folder> <results folder>"""
+python run_overlap_rule.py <ids cldf folder> <out prefix> <wold cldf folder> <results folder>
+UNIT (review #113): the overlap counts distinct (meaning, source) pairs, not meanings. Counted once per meaning, 5 of the 73 counts differ and none crosses 30 (the reviewer's recount, not rerun here).
+"""
 import sys,os,itertools; _ids,_out,_wold,_res=sys.argv[1:5]
 import find_layer as FL
 import numpy as np,pandas as pd, realdata as D

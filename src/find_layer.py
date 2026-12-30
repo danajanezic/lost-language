@@ -27,7 +27,8 @@ def load(path):
     for n,c in enumerate(d.meaning): o[c].append(n)
     return d,A,la,o
 def main(fa,fb,known,out,quiet=False):
-    R2.TAB[M]=R2.train_table(T.MODEL[M]); P_,g_=R2.TAB[M][0],R2.TAB[M][1]; selfs=lambda X,lx: np.array([S2.score(X[n,:lx[n]],X[n,:lx[n]],P_,g_,.6) for n in range(len(lx))]); zmat=lambda RA,rl,A,la: S2.simmat(RA,rl,A,la,P_,g_,.6).astype(float)/np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6)
+    if M not in R2.TAB: R2.TAB[M]=R2.train_table(T.MODEL[M])
+    P_,g_=R2.TAB[M][0],R2.TAB[M][1]; selfs=lambda X,lx: np.array([S2.score(X[n,:lx[n]],X[n,:lx[n]],P_,g_,.6) for n in range(len(lx))]); zmat=lambda RA,rl,A,la: S2.simmat(RA,rl,A,la,P_,g_,.6).astype(float)/np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6)
     Da,RA,rl,_=load(fa); Db,A,la,o=load(fb); con=Da.meaning.values; Z=zmat(RA,rl,A,la); p,best=AD.chance(Z,con,o); L,m=AD.bh(p); Da['chance_value']=p; Da['counterpart']=[Db.form[j] if j>=0 else '' for j in best]
     Da.iloc[L][['form','meaning','counterpart','chance_value']].to_csv(out+'_borrowed.csv',index=False)
     keep=~np.isnan(p); expl=np.zeros(len(rl),bool)

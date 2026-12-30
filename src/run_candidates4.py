@@ -9,11 +9,12 @@ CHECKS Q1 pooled, candidates of the seeded version that carry a loan label: at l
        Q2 the seeded version lists at least 5 percent more loan-labelled candidates than the plain one.
        Q3 with shuffled meanings the seeded version lists, over all pairs, at most 2 percent of what it lists for real.
 GOAL: all three; if met, the tool's --more will apply to the candidate list as well. If not, the tool stays as it is.
+RESTART: the first start failed on the order of two import lines before anything ran; the order was swapped, nothing else.
 python run_candidates4.py <ids cldf folder> <out prefix> x x     (run where bulk_same_source.csv is)"""
 import sys,os; _or=sys.argv[2]
+import find_layer as FL, find_layer_dev as FD
 import run_withheld as H
 from run_withheld import *
-import find_layer as FL, find_layer_dev as FD
 if __name__=='__main__':
     P=pd.read_csv(EXT+'wold/parameters.csv',dtype=str).set_index('ID'); Wall=pd.read_csv(EXT+'wold/forms.csv',dtype=str); Ball=pd.read_csv(EXT+'wold/borrowings.csv',dtype=str)
     d=pd.read_csv('bulk_same_source.csv'); d=d[d.same_source>=20].drop_duplicates(['ranked','witness']); print(len(d),'pairs',flush=True); tmp=os.path.dirname(os.path.abspath(_or))+'/cand4_tmp/'; os.makedirs(tmp,exist_ok=True); done={}

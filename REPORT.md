@@ -1386,6 +1386,32 @@ One random list reached 15.6 against Mundari, again far above the old level of 8
 
 The recheck owed under issue #34 is now done for sections 27 to 30 and 35. Sections 16 to 18 (trade words against Mesopotamia) remain; they found nothing under the old, too generous level, so a recheck could only confirm that.
 
+## 52. Would retroflex consonants and vowel length help? (`run_features.py`, `run_features2.py`, issue #39)
+
+The scorer reduces every word to 38 broad sounds, so Sanskrit *daṇḍá* and a word *danda* look the same to it. A reviewer asked for retroflex, breathy and long sounds to be kept apart (issue #39). Before rebuilding the scorer, two runs measured whether that would pay. Both scripts were committed before they ran.
+
+**Step 1: do the dropped distinctions agree in known loans?** Pairs: Sanskrit words that Turner derives from Dravidian, linked by the present scorer to a Tamil word or a Proto-Dravidian form. Rule fixed beforehand: a feature is worth building in if its log-odds of agreeing, against chance pairings of the same words, is at least 0.5 with a 95% interval above zero, for both partners.
+
+| Partner | Feature | Linked pairs | Agree | Agree by chance | Log-odds (95% interval) | Worth building |
+|---|---|---|---|---|---|---|
+| Tamil | Retroflex consonant present | 83 | 78% | 51% | 1.26 (0.75 to 1.85) | yes |
+| Proto-Dravidian | Retroflex consonant present | 42 | 76% | 51% | 1.12 (0.46 to 2.01) | yes |
+| Tamil | First vowel long | 83 | 54% | 54% | 0.01 (-0.37 to 0.40) | no |
+| Proto-Dravidian | First vowel long | 42 | 67% | 60% | 0.28 (-0.21 to 0.91) | no |
+
+Retroflexion is kept in these loans far more often than chance. Vowel length is not. Breathy consonants could not be tested, since Dravidian has none.
+
+**Step 2: does using it make the scorer better at a task with a known answer?** Task: tell Turner's Dravidian words from 2,000 other Sanskrit words by how well each one's best Tamil match of the same meaning fits. A term was added to the fit: plus *w* if the two words agree in having a retroflex consonant, minus *w* if not. *w* was chosen on a random half of the words and tested on the other half. Rule: the term helps if the test half improves, with its interval above zero.
+
+| | Area under the curve |
+|---|---|
+| Base scorer, test half (89 Dravidian words, 780 others) | .692 |
+| With the retroflex term | .692 (the best *w* on the training half was 0) |
+
+**It did not help.** On the training half every positive weight made things slightly worse (.680 at 0, falling to .661 at the largest), so the weight chosen was zero. The likely reason: about four in ten Sanskrit words and nearly half of Tamil words have a retroflex consonant, so a bare "both have one" also rewards chance matches of ordinary words, and with several Tamil candidates per word one of them usually agrees.
+
+**What this settles and what it does not.** Retroflexion carries real information in known loans, but a crude yes-or-no term added on top of the present scorer does not turn it into better detection. To use it, the scorer would have to align retroflex consonants with each other, position by position, which is the feature-based sound model planned under issue #3. Length looks not worth the trouble for these loans. Every South Asian section in this report used the broad coding without these distinctions.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

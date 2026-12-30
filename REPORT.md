@@ -2584,6 +2584,20 @@ A development look, no goal set, on the Germanic layer of Finnic. Sections 96 to
 
 Nothing. The top of the ranking is Estonian, Veps and Livonian words ending in consonant groups (*harv*, *lind*, *jalg*, *järv*): words shaped like Germanic words, which South American and Pacific words are not. Without the meaning to pin the comparison, the search measures how alike two languages' word shapes are, and that swamps the few real sources. So the same-meaning rule cannot simply be dropped; reaching sources that changed meaning would need meanings on the donor side and a measured notion of which meanings are near each other, with controls whose word shapes resemble the donor's.
 
+## 101. Allowing donor words of near meanings, nearness measured from the data: no gain (`dev_nearmeaning.py`)
+
+A development look, no goal set, on the Germanic layer of Finnic; the middle road between the same-meaning rule and section 100's free search. Two meanings count as near if one word covers both in languages of several families of the Intercontinental Dictionary Series (Indo-European and Uralic left out), so the comparison stays pinned to meaning and the chance level stays that of the donor's own lists. A meaning's evidence is its best fit among the donor words of its own and near meanings, corrected for their number.
+
+| Rule | Near meanings per meaning | Ranking quality (.50 chance) | Germanic-loan meanings in the top 20 / 40 (of 50 in 264) |
+|---|---|---|---|
+| Same meaning only | 0 | .588 | 8 / 11 |
+| Near if shared in 8 families or more | 0.8 | .581 | 8 / 10 |
+| Near if shared in 3 families or more | 2.8 | .551 | 7 / 12 |
+
+No gain; the wider the net, the worse. The matches it adds are the expected ones (*hen* with *rooster*, *borrow* with *lend*, *man* with *person*), all of them loans the same-meaning rule already finds, while the sources named in section 96 ("taste" for *sweet*, "protection" for *shadow*, "loaf" for *bake*) are not near meanings by this measure, or are not in the lists at all.
+
+This was the last route that the available data offers for this layer. Sections 92 to 101 together: an old layer's words can be listed where their sources still stand under the same meaning in a list given in sounds (sections 97, 99), and not otherwise; for the Germanic and Baltic layers of Finnic that is about one word in five. Going further needs data of another kind: a reconstructed or etymological dictionary of the donor side.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

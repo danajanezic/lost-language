@@ -16,6 +16,7 @@ CHECKS
     are on the candidate list.
 GOAL: all four. These are old loans in basic vocabulary (Germanic and Baltic words in Finnic are two thousand years old or more), the kind the
 earlier sections say the tool is weak on; a miss on Q4 would confirm that on new data, a pass would contradict it.
+RESTART: the first run stopped at the seventh pair on a counting line that failed for an empty candidate list; that line was fixed, nothing else.
 python run_uralex.py <ids cldf folder> <out prefix> <uralex cldf folder> x"""
 import sys,os; _ids,_out,_ur=sys.argv[1],sys.argv[2],sys.argv[3]
 import find_layer as FL
@@ -38,7 +39,7 @@ if __name__=='__main__':
         for a,w in ps:
             r=FL.main(rank(a),W[w][0],[],tmp+'o',quiet=True); Da=r['data']; C=Da.iloc[r['candidates']]; lab=C.id.map(lambda x: don.get(x,'')); g=GRP.get(w,()); ing=lambda s: any(k in s for k in g)
             own=Da[Da.id.map(lambda x: ing(don.get(x,''))) & Da.meaning.isin(W[w][1])]; found=own.id.isin(set(C.id)).sum()
-            out.append(dict(kind=kind,ranked=l[a],witness=w,words=len(Da),detected=bool(r['detected']),z=round(r['z'],1),candidates=len(C),cand_loan=int((lab!='').sum()),cand_group=int(lab.map(ing).sum()),group_loans=len(own),found=int(found),strict_list=len(r['borrowed'])))
+            out.append(dict(kind=kind,ranked=l[a],witness=w,words=len(Da),detected=bool(r['detected']),z=round(r['z'],1),candidates=len(C),cand_loan=sum(1 for x in lab if x),cand_group=sum(1 for x in lab if ing(x)),group_loans=len(own),found=int(found),strict_list=len(r['borrowed'])))
             print(out[-1],flush=True)
     o=pd.DataFrame(out); o.to_csv(_out+'_uralex.csv',index=False); P=o[o.kind=='pair']; K=o[o.kind=='control']
     q1=P.detected.mean(); q2=K.detected.mean(); q3=P.cand_loan.sum()/max(P.candidates.sum(),1); q4=P.found.sum()/max(P.group_loans.sum(),1)

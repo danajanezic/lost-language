@@ -2198,6 +2198,30 @@ The pairs with different source words have median chance values of .29 to .39: t
 - **Section 76's table of detection by size of the shared layer** used the same inflated count. A "layer of thirty" there is nearer ten same-source words. The detector is more sensitive than that table says, by an amount not yet measured.
 - The goals of sections 59 to 67 and 69 were stated on the lists (share of listed words carrying the donor's label), not on these pair counts, so their outcomes stand; so do sections 65, 68's detections, 73, 75 and 77.
 
+## 81. The seed experiment with pairs that are the same word: seeds help in 6 of 6 runs. Goal met (`run_seeds2.py`)
+
+Section 78 is withdrawn because its seeds were mostly pairs of different words. Here a true pair must share its recorded source word (section 80). Rules committed first (d36bb0e): half of the true pairs, drawn at random, are seeds; the table is adjusted from them exactly as before; the seed words are removed; the search is run with and without the adjusted table on the same remaining words. Goal: the seeded list holds more of the held-out true pairs in at least 4 of 6 runs, and every seeded list of ten words or more is at least 80 percent donor-labelled.
+
+| Ranked against (withheld) | Seeds | Held-out true pairs | On the unseeded list | On the seeded list | Seeded list, donor-labelled | Upper bound: table adjusted on all true pairs |
+|---|---|---|---|---|---|---|
+| Swahili, Hausa (Arabic) | 14 | 14 | 2 | **4** | 8 words, 100% | 18 of 28 |
+| Hausa, Swahili | 14 | 15 | 6 | **11** | 19 words, 100% | 19 of 29 |
+| Kanuri, Swahili | 16 | 16 | 3 | **4** | 9 words, 67% | 19 of 32 |
+| Swahili, Kanuri | 16 | 16 | 1 | **6** | 9 words, 100% | 21 of 32 |
+| Vietnamese, Japanese (Chinese) | 31 | 32 | 1 | **2** | 2 words | 4 of 63 |
+| Japanese, Vietnamese | 31 | 31 | 0 | **2** | 2 words | 16 of 62 |
+
+**More held-out true pairs with seeds in 6 of 6 runs; the one seeded list of ten or more is 100 percent donor-labelled. Goal met.**
+
+- **This reverses section 78, and the reversal is the correction of section 80 at work.** With seeds that really are the same word in both languages, the table learns something that carries to words it has not seen. For the Arabic layer, fourteen to sixteen seeds roughly double what is found (25 of 61 held-out pairs against 12 without seeds, over the four runs).
+- **The gain is modest and in two runs it is a single word.** The goal asked only for "more", and that is what was shown. Over six runs: 29 of 124 held-out pairs with seeds, 13 without.
+- **The upper bound is no longer near zero.** A table adjusted on all the true pairs puts about 60 percent of the Arabic pairs on the strict list (18 to 21 of about 30). For Vietnamese and Japanese it stays low (4 and 16 of about 62): there the sound table is the limit, as section 78 claimed for everything and wrongly.
+- So the statement at the end of section 78, that the present design has reached its ceiling for old layers, holds for the Chinese layer in Vietnamese and Japanese and does not hold for the Arabic layer.
+
+**Where the old-layer question now stands.** For an old layer of the Arabic kind (some thirty words shared by two borrowers, centuries old, reshaped but segment by segment): the layer is detected (section 68); without any help the strict list names about four in ten of the words that are really shared (section 80); with fifteen known pairs as seeds it names more of the rest (this section). For a layer of the Chinese kind in Vietnamese and Japanese, where syllables were rebuilt and tone carries the difference, it is detected and almost none of it can be named.
+
+Limits: one random split per run; the Arabic runs share Swahili; "same source word" rests on the database's source forms and a spelling comparison.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

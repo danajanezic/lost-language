@@ -2150,6 +2150,25 @@ This closes a question the project has circled since section 61. The failure to 
 
 Limit that remains: the seeds and the halves were drawn once.
 
+## 79. Does an old loan still look foreign in its own language? No: goal missed, 0 of 8 (`run_foreign.py`)
+
+Section 78 left one kind of evidence untried: borrowed words often keep sound sequences that are rare in the borrowing language, which is independent of any witness. Rule committed first (272950f): score each word by how rare its neighbouring sound pairs are among the language's other words; keep the most foreign-looking fifth as candidates; search only those against the witness and apply the list rule among them. Goal: 20 words or more at 80 percent from the withheld donor in 4 of the 8 old-layer runs.
+
+| Ranked against (withheld) | Donor's share of all kept words | Donor's share of the candidates | List among candidates, from donor | Without narrowing |
+|---|---|---|---|---|
+| Swahili, Hausa (Arabic) | 22.1% | 21.8% | 8, 6 | 3 |
+| Hausa, Swahili | 11.5% | 10.8% | 10, 8 | 19 |
+| Kanuri, Swahili | 12.7% | 15.9% | 14, 11 | 27 |
+| Swahili, Kanuri | 22.1% | 21.8% | 5, 5 | 23 |
+| Vietnamese, Japanese (Chinese) | 28.8% | 29.0% | 10, 9 | 1 |
+| Japanese, Vietnamese | 33.4% | 46.6% | 1 | 0 |
+| White Hmong, Vietnamese | 25.7% | 19.1% | 0 | 0 |
+| Vietnamese, White Hmong | 28.8% | 29.0% | 0 | 0 |
+
+**No run met the goal.** The second and third columns say why: in six of eight runs the donor's words are no commoner among the foreign-looking fifth than in the vocabulary at large. Arabic words in Swahili and Chinese words in Vietnamese have been reshaped to the sound patterns of the language that took them; that is what an old loan is. Only Japanese shows an effect (47 against 33 percent), and it gives no list. Narrowing to a set that is not enriched only throws words away.
+
+With this, the attempts to name the words of an old layer stand at eight (sections 61, 62, 63, 66, 67, 69, 78, 79), none meeting a goal fixed beforehand.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

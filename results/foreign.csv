@@ -1,0 +1,9 @@
+recipient,witness,withheld,kept,share_kept,candidates,share_candidates,listed,listed_target,share,plain_listed,F1,F2
+Swahili,Hausa,Arabic,1537,0.221,308,0.218,8,6,0.75,3,False,False
+Hausa,Swahili,Arabic,1432,0.115,287,0.108,10,8,0.8,19,False,True
+Kanuri,Swahili,Arabic,1381,0.127,277,0.159,14,11,0.786,27,False,False
+Swahili,Kanuri,Arabic,1537,0.221,308,0.218,5,5,1.0,23,False,True
+Vietnamese,Japanese,Chinese,1377,0.288,276,0.29,10,9,0.9,1,False,True
+Japanese,Vietnamese,Chinese,1824,0.334,365,0.466,1,1,1.0,0,False,True
+WhiteHmong,Vietnamese,Chinese,1333,0.257,267,0.191,0,0,0.0,0,False,False
+Vietnamese,WhiteHmong,Chinese,1377,0.288,276,0.29,0,0,0.0,0,False,False

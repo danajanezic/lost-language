@@ -4,6 +4,8 @@ test: all three cases were seen before. Expectations fixed here before the first
   S2 Swahili with Hausa, English known: layer DETECTED (section 68)
   S3 Otomi with Ket, English known: not detected, borrowed list under 10 words (section 68)
   S4 Kanuri with Swahili: with --more the borrowed list is longer than without and contains it (section 85); added with the option
+  S5 same two runs: evidence equals the stronger of the two exported chance values, sorting by evidence (ties in row order) gives exactly the
+     emitted candidates, and winning_pass names the stronger score (review issue #70); added with the export
 python test_find_layer.py <ids cldf folder> <out prefix> x x"""
 import sys; _t=sys.argv[2]
 import find_layer as F
@@ -19,4 +21,13 @@ if __name__=='__main__':
     r=F.main(f['Swahili'],f['Hausa'],[f['English']],_t+'_s2',quiet=True); ok.append(r['detected']); print(f'S2 Swahili with Hausa, English known: {"DETECTED" if r["detected"] else "not detected"} ({r["z"]:.1f} sd), candidates {len(r["candidates"])} -> {"pass" if ok[-1] else "FAIL"}')
     r=F.main(f['Otomi'],f['Ket'],[f['English']],_t+'_s3',quiet=True); ok.append((not r['detected']) and len(r['borrowed'])<10); print(f'S3 Otomi with Ket, English known: {"DETECTED" if r["detected"] else "not detected"} ({r["z"]:.1f} sd), borrowed list {len(r["borrowed"])} -> {"pass" if ok[-1] else "FAIL"}')
     f.update({l:export(l) for l in ('Kanuri',)}); r0=F.main(f['Kanuri'],f['Swahili'],[],_t+'_s4a',quiet=True); r1=F.main(f['Kanuri'],f['Swahili'],[],_t+'_s4b',quiet=True,more=True); ok.append(len(r1['borrowed'])>len(r0['borrowed'])>=10 and set(r0['borrowed'])<=set(r1['borrowed'])); print(f'S4 Kanuri with Swahili, --more: {len(r0["borrowed"])} words without, {len(r1["borrowed"])} with, first list contained in second -> {"pass" if ok[-1] else "FAIL"}')
+    import numpy as np
+    def audit(tag,r):
+        """the exported columns must reproduce the emitted candidate list (review issue #70)"""
+        c=pd.read_csv(_t+tag+'_candidates.csv'); d=r['data']; e=d.evidence.values; lg=lambda q: -np.log10(np.clip(q.astype(float),1e-300,1)); best=np.fmax(lg(d.chance_value.values),lg(d.chance_value_seeded.values) if d.chance_value_seeded.notna().any() else np.nan)
+        has=~np.isnan(e); a1=bool(np.allclose(e[has],best[has])); order=d[has].sort_values(['evidence','row'],ascending=[False,True],kind='stable').row.values[:len(c)]
+        a2=list(order)==list(c.row.values)==list(d.row.values[r['candidates']]); a3=bool(((d.winning_pass=='seeded').values==(d.chance_value_seeded.fillna(2.).values<d.chance_value.fillna(2.).values)).all())
+        sw=int(((d.counterpart_seeded!=d.counterpart)&(d.winning_pass=='seeded')).iloc[r['candidates']].sum()); return a1 and a2 and a3,len(c),int((c.winning_pass=='seeded').sum()),sw
+    g0=audit('_s4a',r0); g1=audit('_s4b',r1); ok.append(g0[0] and g1[0] and g0[2]==0 and g1[2]>0)
+    print(f'S5 exported scores reproduce the candidate lists: plain {g0[1]} candidates; --more {g1[1]} candidates, {g1[2]} won by the seeded score, {g1[3]} of them with another partner -> {"pass" if ok[-1] else "FAIL"}')
     print('SELF-TEST',"PASSED" if all(ok) else "FAILED")

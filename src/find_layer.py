@@ -26,6 +26,10 @@ ANSWERS
    layer it named 70 percent of the words the two languages share and 86 percent of the candidates were loans. That holds where both languages
    kept the words roughly sound for sound (Spanish, Russian, Arabic layers); for layers rebuilt syllable by syllable (Chinese words in Vietnamese
    and Japanese) it names one word in ten. Longer and a little less clean than list 1.
+COLUMNS of both files: row (the word's place in A.csv after unusable forms are dropped), form, meaning; counterpart and chance_value from the
+general table; counterpart_seeded and chance_value_seeded from the table learned with --more (empty without it); winning_pass (which of the two
+is the stronger); evidence = -log10 of the smaller chance value, empty for words a known source explains. The candidates are the words with
+evidence, sorted by evidence from high to low, equal values in row order, cut where shuffled words scoring as high are a tenth (review issue #70).
 What decides its reach (sections 92 to 114): a word is listed when its source, or the other borrower's copy of it, stands on the other list in sounds
 under the same meaning; then layers over a thousand years old are listed like recent ones (sections 97, 99, 104, 110, 111). Where the sources have
 dropped out of the other list (old Germanic words in Finnic against any Germanic list) it names one to three words in a hundred.
@@ -61,12 +65,14 @@ def main(fa,fb,known,out,quiet=False,more=False):
             den=np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6); Z2=S2.simmat(RA,rl,A,la,Pm,g_,.6).astype(float)/den; p2,b2=AD.chance(Z2,con,o); L2,_=AD.bh(p2)
             for n in L2:
                 if n not in set(L): bestL[n]=b2[n]; L=np.array(sorted(set(L)|set(L2)),dtype=int)
-    Da.iloc[L][['form','meaning','counterpart','chance_value']].to_csv(out+'_borrowed.csv',index=False)
+    Da['row']=np.arange(len(Da)); Da['chance_value_seeded']=p2 if Z2 is not None else np.nan; Da['counterpart_seeded']=[Db.form[j] if j>=0 else '' for j in b2] if Z2 is not None else ''
     keep=~np.isnan(p); expl=np.zeros(len(rl),bool)
     for k in known:
         Dk,KA,kl,ko=load(k); pk,_=AD.chance(zmat(RA,rl,KA,kl),con,ko); expl|=(pk<=.05/len(known))
     keep&=~expl; r01=int((p[keep]<=.01).sum()); sc=np.where(keep,-np.log10(np.clip(p,1e-300,1)),np.nan); s01=[]; sh=[]
     if Z2 is not None: sc=np.fmax(sc,np.where(keep,-np.log10(np.clip(p2,1e-300,1)),np.nan))
+    Da['evidence']=sc; Da['winning_pass']=np.where((Da.chance_value_seeded.fillna(2.)<Da.chance_value.fillna(2.)).values,'seeded','plain'); COLS=['row','form','meaning','counterpart','chance_value','counterpart_seeded','chance_value_seeded','winning_pass','evidence']
+    Da.iloc[L][COLS].to_csv(out+'_borrowed.csv',index=False)
     elig=np.nonzero(~np.isnan(p))[0]
     for s in range(20):
         c2=con.copy(); c2[elig]=con[elig][np.random.default_rng(s).permutation(len(elig))]; ps,_=AD.chance(Z,c2,o); s01.append(int((ps[keep&~np.isnan(ps)]<=.01).sum())); sh.append(np.where(keep,-np.log10(np.clip(ps,1e-300,1)),np.nan))
@@ -75,7 +81,7 @@ def main(fa,fb,known,out,quiet=False,more=False):
     idx=np.nonzero(~np.isnan(sc))[0]; od=idx[np.argsort(-sc[idx],kind='stable')]; S=np.sort(np.concatenate([x[~np.isnan(x)] for x in sh])); kb=0
     for k in range(1,len(od)+1):
         if (len(S)-np.searchsorted(S,sc[od[k-1]],side='left'))/20<=.10*k: kb=k
-    Cd=od[:kb]; Da.iloc[Cd][['form','meaning','counterpart','chance_value']].to_csv(out+'_candidates.csv',index=False)
+    Cd=od[:kb]; Da.iloc[Cd][COLS].to_csv(out+'_candidates.csv',index=False)
     if not quiet:
         print(f'A: {len(rl)} words, {int((~np.isnan(p)).sum())} with a counterpart in B'); print(f'1 BORROWED WORDS: {len(L)} listed -> {out}_borrowed.csv'+('' if len(L)>=10 else '   (fewer than 10: treat as no finding)'))
         print(f'2 SHARED LAYER NOT EXPLAINED BY {len(known)} KNOWN SOURCE(S): {"DETECTED" if det else "not detected"}   (words explained and removed {int(expl.sum())}; at .01: {r01} words, shuffled mean {s01.mean():.1f}, highest {s01.max()}, {z:.1f} standard deviations)')

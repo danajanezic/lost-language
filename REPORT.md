@@ -3488,6 +3488,25 @@ A description, no goal. Section 147 left the added words unread. Here they are, 
 
 Two readings. For Albanian the learning does what was hoped: it recovers a worn Latin layer the general table could not see, and all eight additions are of that layer. For Welsh and Breton about two thirds of the additions are loans and about a quarter are inherited cognates, more than in the plain lists: Welsh and Latin are related, the learned correspondences are those of the loans AND of the common inheritance, and so the learning step makes section 138's warning about related languages weigh heavier, not lighter. Between unrelated languages that cost does not arise.
 
+## 149. Inherited or borrowed? The share of basic meanings: 12 of 18. Goal missed (`run_inherited_or_borrowed.py`)
+
+Between related languages the tool cannot tell a borrowed layer from common inheritance (section 138). The rule tried: languages keep their basic words and borrow the rest, so compare the share of basic meanings (Swadesh 207 and Leipzig-Jakarta, 226 concepts) among the candidates with their share among all compared words. Development on section 138's nine claimed pairs gave eight borrowed layers at ratios 0.00 to 0.80 and Lithuanian with Sanskrit at 2.21; rule fixed from that (1.0 or less borrowed, 1.5 or more inherited). Tested on 24 other pairs; rules committed first (58ce702).
+
+| Truth | Valid pairs | Called right | No call | Wrong |
+|---|---|---|---|---|
+| Borrowed layers | 9 | **9** (ratios 0.14 to 0.92) | 0 | 0 |
+| Inherited sets | 9 | **3** (Hawaiian with Maori 1.52, Tongan with Rapa Nui 1.69, Finnish with Mansi 1.65) | 3 (Latin with Sanskrit 1.43, Avestan with Sanskrit 1.07, Finnish with Hungarian 1.10) | 3 (Ancient Greek with Sanskrit 0.60, Old Norse with Gothic 0.97, Gothic with Ancient Greek 0.00) |
+
+**Goal missed**: 12 of 18 right (needed 80%), 3 wrong (at most 2).
+
+The rule holds on one side only. Every borrowed layer has a ratio under 1, as in development (17 of 17 over both). But an inherited set does not reliably sit above 1:
+
+- **Close relatives share everything**, basic or not: Old Norse with Gothic lists 184 words at a ratio of 0.97, Avestan with Sanskrit 254 at 1.07.
+- **Distant relatives keep cognates outside the basic lists too.** Ancient Greek with Sanskrit lists *naus* with *nau-* (ship), *zugon* with *yuga-* (yoke), *arktos* with *ṛkṣa-* (bear), *tektōn* with *takṣan-* (carpenter), *osteon* with *asthi-* (bone): inherited beyond doubt, and mostly not "basic" by the lists.
+- **One case was mislabelled by me in part**: Gothic with Ancient Greek lists ten words of which two are Greek loans in the Gothic Bible (*paraskaiwe, sabbato*) beside inherited ones; with ten words the ratio means little.
+
+What can be said: **a ratio of 1.5 or more has so far always been inheritance (4 of 4), and a ratio under 1 is what a borrowed layer looks like but does not exclude inheritance.** That is a one-sided hint, not a test, and it is not put into the tool.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

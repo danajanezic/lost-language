@@ -1,0 +1,25 @@
+truth,ranked,witness,z,candidates,basic_share_candidates,basic_share_all,ratio,call,right
+borrowed,Finnish,Swedish,18.8,47,0.021,0.136,0.16,borrowed,True
+borrowed,Estonian,Latvian,24.4,45,0.044,0.129,0.34,borrowed,True
+borrowed,Komi,Russian,33.6,175,0.034,0.142,0.24,borrowed,True
+borrowed,Mari,Russian,26.2,98,0.061,0.147,0.42,borrowed,True
+borrowed,Udmurt,Russian,48.8,138,0.072,0.151,0.48,borrowed,True
+borrowed,Chechen,Russian,8.3,26,0.038,0.139,0.28,borrowed,True
+borrowed,Hungarian,German,3.4,7,0.0,0.138,0.0,void,False
+borrowed,Northern Saami,Swedish,16.5,51,0.059,0.145,0.4,borrowed,True
+borrowed,Basque,Spanish,22.6,104,0.135,0.146,0.92,borrowed,True
+borrowed,Basque,Latin,12.6,47,0.021,0.149,0.14,borrowed,True
+borrowed,Central Thai,Sanskrit,7.7,3,0.333,0.148,2.26,void,False
+borrowed,Hungarian,Latin,3.2,5,0.0,0.142,0.0,void,False
+inherited,Latin,Sanskrit,13.1,19,0.211,0.147,1.43,no call,False
+inherited,Ancient Greek,Sanskrit,10.4,23,0.087,0.145,0.6,borrowed,False
+inherited,Gothic,Sanskrit,6.6,0,,0.187,,void,False
+inherited,Avestan,Sanskrit,69.7,254,0.283,0.264,1.07,no call,False
+inherited,Old Norse,Gothic,53.3,184,0.19,0.196,0.97,borrowed,False
+inherited,Hawaiian,Maori,64.5,488,0.295,0.194,1.52,inherited,True
+inherited,Tongan,Rapa Nui,48.8,178,0.326,0.193,1.69,inherited,True
+inherited,Finnish,Hungarian,11.5,20,0.15,0.136,1.1,no call,False
+inherited,Finnish,Mansi,7.8,20,0.25,0.151,1.65,inherited,True
+inherited,Lithuanian,Latin,17.2,8,0.375,0.138,2.73,void,False
+inherited,Gothic,Ancient Greek,6.9,10,0.0,0.186,0.0,borrowed,False
+inherited,Lithuanian,Ancient Greek,7.6,6,0.667,0.14,4.77,void,False

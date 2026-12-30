@@ -21,6 +21,7 @@ from phono_attestation import annotation_fields_valid as af  # noqa: E402
 from phono_attestation import parameter_text_fields_valid as pt  # noqa: E402
 from phono_attestation import source_row_collection_valid as sc  # noqa: E402
 from phono_attestation import record_identity_location_valid as il  # noqa: E402
+from phono_attestation import parameter_fields_and_join_valid as pfj  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -987,6 +988,95 @@ class RecordIdentityAndLocation(unittest.TestCase):
             before = copy.deepcopy(record)
             il(record)
             self.assertEqual(record, before)
+
+
+def _pfull(join="matched", **changes):
+    record = _params(parameter_join=join)
+    if join in ("no_row", "several_rows", "no_parameter_id"):
+        record.update(parameter_name=None, parameter_name_state="join_failed",
+                      concepticon_id=None, concepticon_id_state="join_failed")
+    if join == "no_parameter_id":
+        record.update(parameter_id=None, parameter_id_state="blank")
+    for key, value in changes.items():
+        if value is KeyError:
+            record.pop(key)
+        else:
+            record[key] = value
+    return record
+
+
+class ParameterFieldsAndJoin(unittest.TestCase):
+    def test_matched(self):
+        self.assertIs(pfj(_pfull()), True)
+        self.assertIs(pfj(_pfull(concepticon_id=None, concepticon_id_state="blank")), True)
+        self.assertIs(pfj(_pfull(parameter_name=None, parameter_name_state="blank",
+                                 concepticon_id=None, concepticon_id_state="blank")), True)
+        self.assertIs(pfj(_pfull(concepticon_id=None, concepticon_id_state="column_absent")), True)
+        self.assertIs(pfj(_pfull(parameter_name=None, parameter_name_state="not_fetched",
+                                 concepticon_id=None, concepticon_id_state="not_fetched")), True)
+
+    def test_the_three_failed_joins(self):
+        for join in ("no_row", "several_rows", "no_parameter_id"):
+            with self.subTest(join=join):
+                self.assertIs(pfj(_pfull(join)), True)
+        self.assertIs(pfj(_pfull("no_row", parameter_id="9-999")), True)
+
+    def test_inconsistent_states_with_valid_text_pairs(self):
+        cases = (_pfull("no_row", parameter_name="world", parameter_name_state="present"),
+                 _pfull("several_rows", concepticon_id=None, concepticon_id_state="blank"),
+                 _pfull("no_parameter_id", parameter_name=None, parameter_name_state="column_absent"),
+                 _pfull("matched", parameter_name=None, parameter_name_state="join_failed"),
+                 _pfull("matched", concepticon_id=None, concepticon_id_state="join_failed"),
+                 _pfull("matched", parameter_name=None, parameter_name_state="join_failed",
+                        concepticon_id=None, concepticon_id_state="join_failed"))
+        for record in cases:
+            with self.subTest(join=record["parameter_join"], name=record["parameter_name_state"]):
+                self.assertIs(pt(record), True)
+                self.assertIs(pj(record), False)
+                self.assertIs(pfj(record), False)
+
+    def test_invalid_text_with_consistent_join_states(self):
+        cases = (_pfull(parameter_name=""), _pfull(parameter_name="   "), _pfull(concepticon_id=965),
+                 _pfull(parameter_id=None), _pfull(parameter_id_state="unknown"),
+                 _pfull(concepticon_id=None), _pfull("no_row", parameter_name="world"),
+                 _pfull("several_rows", concepticon_id="965"), _pfull("no_row", parameter_id=""),
+                 _pfull("no_parameter_id", parameter_id="1-100"))
+        for record in cases:
+            with self.subTest(record=repr(sorted(record.items()))[:70]):
+                self.assertIs(pj(record), True)
+                self.assertIs(pt(record), False)
+                self.assertIs(pfj(record), False)
+
+    def test_unknown_or_malformed_join_label(self):
+        for join in ("", "Matched", "joined", "join_failed", None, 1, ["matched"]):
+            with self.subTest(join=repr(join)):
+                self.assertIs(pfj(_pfull(parameter_join=join)), False)
+
+    def test_missing_fields(self):
+        for key in ("parameter_join", "parameter_id", "parameter_id_state", "parameter_name",
+                    "parameter_name_state", "concepticon_id", "concepticon_id_state"):
+            with self.subTest(key=key):
+                self.assertIs(pfj(_pfull(**{key: KeyError})), False)
+
+    def test_not_a_mapping(self):
+        for v in (None, [], "matched", 3, tuple(_pfull().items()), {}):
+            with self.subTest(v=repr(v)[:30]):
+                self.assertIs(pfj(v), False)
+
+    def test_unrelated_fields_are_ignored(self):
+        self.assertIs(pfj(_pfull(form="", form_state="nonsense", source_rows="x", extra=object(),
+                                 record_id=None)), True)
+
+    def test_nothing_is_changed(self):
+        for record in (_pfull(), _pfull("no_row"), _pfull(parameter_name=""), _pfull(parameter_join=None)):
+            before = copy.deepcopy(record)
+            pfj(record)
+            self.assertEqual(record, before)
+
+    def test_is_exactly_both_helpers(self):
+        for record in (_pfull(), _pfull("several_rows"), _pfull("matched", parameter_name_state="join_failed"),
+                       _pfull(concepticon_id=""), _pfull(parameter_join="other"), {}):
+            self.assertIs(pfj(record), pt(record) and pj(record))
 
 
 if __name__ == "__main__":

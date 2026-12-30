@@ -4615,7 +4615,7 @@ Section 202 could not define cases for an old source. The World Loanword Databas
 
 **Goal missed by its own rule**: the share of cases is met; one control is claimed.
 
-That control is a fault of the design, mine, and not a false claim. Seychelles Creole is a French creole; its everyday words are French, and Spanish loans in Yaqui, Quechua and Tzotzil are the cognates of those French words. The two sides do share a source at one remove (Latin, through French on one side and Spanish on the other), and the tool says so. The list should not have been set against Spanish borrowers as a control. The other 16 controls hold (at most 4 candidates). The rule was frozen with that control in it, so the verdict stands as missed.
+That control is a fault of the design, mine, and by every sign not a false claim. Seychelles Creole is a French creole; its everyday words are French, and Spanish loans in Yaqui, Quechua and Tzotzil would be the cognates of those French words. (The run did not save the candidate words of control pairs, so this reading rests on what the lists are, not on the words themselves.) The two sides do share a source at one remove (Latin, through French on one side and Spanish on the other), and the tool says so. The list should not have been set against Spanish borrowers as a control. The other 16 controls hold (at most 4 candidates). The rule was frozen with that control in it, so the verdict stands as missed.
 
 What the run adds:
 
@@ -4623,7 +4623,7 @@ What the run adds:
 - **English and Russian: 10 of 10**, added to Spanish (sections 200, 202) and Russian in the other collection (section 194).
 - **Chinese: 1 of 4, although it has by far the largest labelled layers** (674 in Japanese). Size by labels is not enough. The Chinese words reached Japanese, Vietnamese, Hmong and Oroqen at different times, from different Chinese varieties, and were reshaped by four very different sound systems; under one meaning the lists hold different Chinese words, or the same word in forms the general sound table does not connect (Mandarin *xué*, Japanese *gaku*, Vietnamese *học*). This is the "old, reshaped layer" that the tool's own header has listed as out of reach since section 69, now measured: the limit is not age as such (Arabic is found) but how far the copies have drifted apart.
 
-**Where the conditional claim stands.** Lists with a large layer of a common source, source withheld, one of up to four other borrowers claiming: Russian 22 of 22 and 7 of 7 (sections 194, 201), Spanish 6 of 6 and 7 of 7 (200, 202), and here Arabic 3 of 3, English 5 of 5, Russian 5 of 5, Chinese 1 of 4. Five sources, two collections; every source but Chinese without a miss among lists with large layers. No list pair without a common source has been claimed in any of these tests.
+**Where the conditional claim stands.** Lists with a large layer of a common source, source withheld, one of up to four other borrowers claiming: Russian 4 of 4 and 7 of 7 (sections 194, 201) and Spanish 6 of 6 (section 200), those three counted after the fact in section 201; Spanish 7 of 7 tested (section 202); and here, with cases by labels, Arabic 3 of 3, English 5 of 5, Russian 5 of 5, Chinese 1 of 4. Five sources, two collections; every source but Chinese without a miss among lists with large layers. No list pair without a common source has been claimed in any of these tests.
 
 ## Sources
 

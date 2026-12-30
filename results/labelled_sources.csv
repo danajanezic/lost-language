@@ -1,0 +1,35 @@
+kind,source,ranked,labelled,witnesses,single_claims,most_candidates,said
+case,Arabic,Swahili,386,Kanuri:36* Archi:14*,2,36,True
+control,Arabic,Swahili,386,Yaqui:1 ImbaburaQuechua:0 Mapudungun:0 ZinacantanTzotzil:0,0,1,False
+case,Arabic,Kanuri,188,Swahili:37* Archi:0,1,37,True
+control,Arabic,Kanuri,188,Yaqui:1 ImbaburaQuechua:4 Mapudungun:1 ZinacantanTzotzil:0,0,4,False
+case,Arabic,Archi,62,Swahili:10* Kanuri:5,1,10,True
+control,Arabic,Archi,62,Yaqui:0 ImbaburaQuechua:0 Mapudungun:2 ZinacantanTzotzil:0,0,2,False
+case,Chinese,Japanese,674,Vietnamese:4 WhiteHmong:0 Oroqen:0,0,4,False
+control,Chinese,Japanese,674,Yaqui:1 ImbaburaQuechua:1 Mapudungun:0 ZinacantanTzotzil:0,0,1,False
+case,Chinese,Vietnamese,302,Japanese:13* WhiteHmong:1 Oroqen:4,1,13,True
+control,Chinese,Vietnamese,302,Yaqui:0 ImbaburaQuechua:1 Mapudungun:0 ZinacantanTzotzil:2,0,2,False
+case,Chinese,WhiteHmong,158,Japanese:1 Vietnamese:0 Oroqen:0,0,1,False
+control,Chinese,WhiteHmong,158,Yaqui:0 ImbaburaQuechua:0 Mapudungun:0 ZinacantanTzotzil:0,0,0,False
+case,Chinese,Oroqen,63,Japanese:0 Vietnamese:0 WhiteHmong:0,0,0,False
+control,Chinese,Oroqen,63,Yaqui:3 ImbaburaQuechua:2 Mapudungun:0 ZinacantanTzotzil:0,0,3,False
+case,English,Hawaiian,201,Japanese:24* Hausa:4 SeychellesCreole:26* Swahili:8*,3,26,True
+control,English,Hawaiian,201,Yaqui:0 ImbaburaQuechua:0 Mapudungun:0 ZinacantanTzotzil:0,0,0,False
+case,English,Japanese,123,Hawaiian:24* Hausa:12* SeychellesCreole:25* Swahili:22*,4,25,True
+control,English,Japanese,123,Yaqui:1 ImbaburaQuechua:1 Mapudungun:0 ZinacantanTzotzil:0,0,1,False
+case,English,Hausa,95,Hawaiian:16* Japanese:18* SeychellesCreole:26* Swahili:85*,4,85,True
+control,English,Hausa,95,Yaqui:2 ImbaburaQuechua:3 Mapudungun:0 ZinacantanTzotzil:1,0,3,False
+case,English,SeychellesCreole,94,Hawaiian:9* Japanese:22* Hausa:19* Swahili:36*,4,36,True
+control,English,SeychellesCreole,94,Yaqui:10* ImbaburaQuechua:7* Mapudungun:5 ZinacantanTzotzil:8*,3,10,True
+case,English,Swahili,80,Hawaiian:7* Japanese:27* Hausa:80* SeychellesCreole:57*,4,80,True
+control,English,Swahili,80,Yaqui:1 ImbaburaQuechua:0 Mapudungun:0 ZinacantanTzotzil:0,0,1,False
+case,Russian,Sakha,284,KildinSaami:42* Ket:14* Bezhta:46* Archi:21*,4,46,True
+control,Russian,Sakha,284,Yaqui:0 ImbaburaQuechua:0 Mapudungun:0 ZinacantanTzotzil:0,0,0,False
+case,Russian,KildinSaami,241,Sakha:55* Ket:11* Bezhta:26* Archi:17*,4,55,True
+control,Russian,KildinSaami,241,Yaqui:2 ImbaburaQuechua:2 Mapudungun:0 ZinacantanTzotzil:0,0,2,False
+case,Russian,Ket,108,Sakha:0 KildinSaami:8* Bezhta:3 Archi:1,1,8,True
+control,Russian,Ket,108,Yaqui:0 ImbaburaQuechua:0 Mapudungun:4 ZinacantanTzotzil:0,0,4,False
+case,Russian,Bezhta,100,Sakha:39* KildinSaami:31* Ket:5,2,39,True
+control,Russian,Bezhta,100,Yaqui:1 ImbaburaQuechua:0 Mapudungun:0 ZinacantanTzotzil:0,0,1,False
+case,Russian,Archi,60,Sakha:12* KildinSaami:13* Ket:1,2,13,True
+control,Russian,Archi,60,Yaqui:0 ImbaburaQuechua:0 Mapudungun:2 ZinacantanTzotzil:0,0,2,False

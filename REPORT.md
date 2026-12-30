@@ -4600,6 +4600,31 @@ Section 201 left the claim as: when the ranked list and the witnesses each hold 
 
 Vietnamese against Japanese lists thirteen words, and they are the Chinese-character vocabulary the two share: *độc* with *doku* "poison", *địa ngục* with *jigoku* "hell", *âm nhạc* with *ongaku* "music", *nông dân* with *nōmin* "farmer", *đồng* with *dō* "copper", *vũ khí* with *buki* "weapons", *bộ phận* with *bubun* "part", *phá hoại* with *hakai* "destroy" (the run printed the database's transcriptions; the usual spellings given here are my rendering of them and were not checked against a dictionary). No Chinese list was given. Part of these are modern compounds coined in Japan from Chinese elements and taken into Vietnamese through Chinese, so the layer is old in its material and partly recent in its words. The other direction lists four and claims nothing, which shows again that a claim depends on which list is ranked. One pair, seen after the test: it is an example that an old layer can be found without its source, not a measurement.
 
+## 203. Four other sources, cases defined by the database's loan labels: 14 of 17, and one "control" that is a true claim. Goal missed by its rule (`run_labelled_sources.py`)
+
+Section 202 could not define cases for an old source. The World Loanword Database labels each loan with its source, so here a case is a list with 40 or more words labelled as borrowed directly from the source, with no source list and no use of the tool. Four sources not tested before in this form: Arabic and Chinese (old; no Arabic list exists in the data at all), English and Russian. Each case is run against the other cases of the same source from other families, one by one, the source never given; controls against four lists with large Spanish layers. Rules committed and pushed first, the push checked (b0c4d9b); no restart.
+
+| Source | Cases (labelled loans) | SAID without the source | Witnesses claiming |
+|---|---|---|---|
+| Arabic | Swahili 386, Kanuri 188, Archi 62 | **3 of 3** | Swahili and Kanuri find each other (36, 37 candidates); Archi is claimed with Swahili (10) |
+| English | Hawaiian 201, Japanese 123, Hausa 95, Seychelles Creole 94, Swahili 80 | **5 of 5** | three or four of four each |
+| Russian | Sakha 284, Kildin Saami 241, Ket 108, Bezhta 100, Archi 60 | **5 of 5** | Ket by one witness (8 candidates), the others by two to four |
+| Chinese | Japanese 674, Vietnamese 302, White Hmong 158, Oroqen 63 | **1 of 4** | only Vietnamese, through Japanese (13) |
+| all | 17 | **14 of 17 = 82 per cent** (needed 80) | |
+| controls | 17 | **1 SAID** (needed 0) | Seychelles Creole against Yaqui, Imbabura Quechua and Tzotzil (10, 7, 8 candidates) |
+
+**Goal missed by its own rule**: the share of cases is met; one control is claimed.
+
+That control is a fault of the design, mine, and not a false claim. Seychelles Creole is a French creole; its everyday words are French, and Spanish loans in Yaqui, Quechua and Tzotzil are the cognates of those French words. The two sides do share a source at one remove (Latin, through French on one side and Spanish on the other), and the tool says so. The list should not have been set against Spanish borrowers as a control. The other 16 controls hold (at most 4 candidates). The rule was frozen with that control in it, so the verdict stands as missed.
+
+What the run adds:
+
+- **Arabic, an old source of which no list exists here: 3 of 3.** Swahili in East Africa, Kanuri by Lake Chad and Archi in Dagestan are found to share a layer pairwise, and the claim is made without any Semitic list. With sections 184 and 186 (Hausa against the Caucasus) this is the lost-language case in the plain sense, and it has now worked in three separate sets of lists.
+- **English and Russian: 10 of 10**, added to Spanish (sections 200, 202) and Russian in the other collection (section 194).
+- **Chinese: 1 of 4, although it has by far the largest labelled layers** (674 in Japanese). Size by labels is not enough. The Chinese words reached Japanese, Vietnamese, Hmong and Oroqen at different times, from different Chinese varieties, and were reshaped by four very different sound systems; under one meaning the lists hold different Chinese words, or the same word in forms the general sound table does not connect (Mandarin *xué*, Japanese *gaku*, Vietnamese *học*). This is the "old, reshaped layer" that the tool's own header has listed as out of reach since section 69, now measured: the limit is not age as such (Arabic is found) but how far the copies have drifted apart.
+
+**Where the conditional claim stands.** Lists with a large layer of a common source, source withheld, one of up to four other borrowers claiming: Russian 22 of 22 and 7 of 7 (sections 194, 201), Spanish 6 of 6 and 7 of 7 (200, 202), and here Arabic 3 of 3, English 5 of 5, Russian 5 of 5, Chinese 1 of 4. Five sources, two collections; every source but Chinese without a miss among lists with large layers. No list pair without a common source has been claimed in any of these tests.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

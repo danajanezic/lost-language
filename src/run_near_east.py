@@ -11,6 +11,8 @@ series' meanings where the dictionary's guide word equals a meaning's name (the 
 Every run with --more (recommended for old layers, section 147). Claim = detected and ten candidates or more.
 CHECKS Q1 at least 2 of the 3 runs of A claimed. Q2 none of the 12 controls claimed. GOAL both.
 A run with fewer than 300 ranked words that have a counterpart is void.
+REPEAT with one slip corrected (section 153): the pattern that strips bracketed remarks from guide words and meaning names had a doubled
+backslash and stripped nothing, so fewer words were keyed to meanings than intended. Rules and goals unchanged; both runs are reported.
 python run_near_east.py <ids cldf folder> <out prefix> <data/external folder> x"""
 import sys,os,json,re,collections; _ids,_out,_ext=sys.argv[1:4]
 import find_layer as FL
@@ -18,7 +20,7 @@ import numpy as np,pandas as pd
 if __name__=='__main__':
     I=pd.read_csv(_ids+'/forms.csv',dtype=str,usecols=['Language_ID','Parameter_ID','Form']); il=pd.read_csv(_ids+'/languages.csv',dtype=str); ipar=pd.read_csv(_ids+'/parameters.csv',dtype=str); ip=ipar.set_index('ID').Concepticon_ID; nm=ipar.drop_duplicates('Concepticon_ID').set_index('Concepticon_ID').Concepticon_Gloss
     tmp=os.path.dirname(os.path.abspath(_out))+'/ne_tmp/'; os.makedirs(tmp,exist_ok=True); out=[]; rows=[]
-    g=lambda x: re.sub(r'\\(.*?\\)|^the |^to ','',str(x).lower()).strip(); M=collections.defaultdict(set)
+    g=lambda x: re.sub(r'\(.*?\)|^the |^to ','',str(x).lower()).strip(); M=collections.defaultdict(set)
     for r in ipar.dropna(subset=['Concepticon_ID']).itertuples():
         for p in re.split('[,/;]',str(r.Name).lower()):
             if g(p): M[g(p)].add(r.Concepticon_ID)

@@ -2801,6 +2801,24 @@ A development look, no goal set. The eight Finnic languages were pooled by meani
 
 Pooled over the family the layer is visible: more well-fitting meanings than any of twenty shuffles, five to seven standard deviations over them, where single Finnic languages mostly stayed under the tool's bar (sections 102, 114). All listed meanings carry a loan label (*navel* and *and* Germanic; *sea*, *seed* Baltic by UraLex; *name* Indo-European). But the list that survives an honest cut is three or four meanings out of some fifty with a Germanic loan. Detection of an old layer, yes, with a family on one side and a reconstruction on the other; a list of its words, no.
 
+## 116. Family-level detection on other old layers: two of three seen, but one control alarms. Goal missed (`run_family_detect.py`)
+
+Section 115's look, as a test on other cases. Statistic and bar fixed beforehand (6b18529): meanings scoring 2.5 or more against the same count for meanings paired at random; detected if above all twenty shuffles and more than five standard deviations over their mean.
+
+| Case | Meanings | Real | Shuffled mean (highest) | Standard deviations | Detected | Best meanings |
+|---|---|---|---|---|---|---|
+| P1 Finnic with Lithuanian, Latvian | 264 | 4 | 0.6 (3) | 3.6 | no | navel, forest, fox, neck |
+| P2 Saami with Proto-Germanic, Gothic | 246 | 10 | 0.65 (2) | 12.5 | **yes** | salt, name, grass, salty, sea, moon, grind |
+| P3 Volga and Permic with four Indo-Iranian lists | 266 | 5 | 0.45 (2) | 6.6 | **yes** | dry, name, ten, who, thou |
+| Controls: Finnic, Saami with Hawaiian and Maori, with Aymara and Thai (4) | | 0 or 1 | | −0.4 to 1.5 | no | |
+| Control: Volga and Permic with Hawaiian, Maori | 259 | 2 | 0.35 (3) | 2.2 | no | mother, drink |
+| Control: Volga and Permic with Aymara, Thai | 266 | 2 | 0.15 (1) | 5.0 | **yes** | mother, fat |
+| Control: Samoyedic with Proto-Germanic, Gothic | 244 | 3 | 0.5 (3) | 3.0 | no | back, name, and |
+
+**Goal missed**: two of three cases detected (met), but one of seven controls as well (needed none). The false alarm rests on two meanings, one of them *mother*, the nursery word that resembles itself across the world; with shuffled counts this near zero the five-deviation bar can be passed by two words, so the bar that serves the tool on hundreds of words is too weak at family level. The cases that passed do so on five and ten meanings, and P3's are the pronouns and numerals of section 94 again, which are not loans.
+
+Family-level pooling is therefore not a detector as it stands. The honest content of sections 115 and 116: a reconstruction on the donor side shows the Germanic layers of Finnic and Saami clearly above chance (6.8 and 12.5 deviations on 4 and 10 meanings), and nothing else here is safely told from a chance resemblance or two.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

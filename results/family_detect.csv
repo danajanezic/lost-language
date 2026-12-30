@@ -1,0 +1,11 @@
+kind,group,witnesses,meanings,real,shuffled_mean,shuffled_max,z,detected,top
+P1,Finnic,Lithuanian+Latvian,264,4,0.6,3,3.6,False,NAVEL FOREST FOX NECK
+P2,Saami,Proto-Germanic+Gothic,246,10,0.65,2,12.5,True,SALT NAME GRASS SALTY SEA MOON GRIND SHELL AND GREEN
+P3,Volga-Permic,Sanskrit+Avestan+Persian+Ossetic,266,5,0.45,2,6.6,True,DRY NAME TEN WHO THOU
+control,Finnic,Hawaiian+Maori,256,1,0.45,4,0.6,False,MOTHER
+control,Finnic,Aymara+Central Thai,264,1,0.3,1,1.5,False,MOTHER
+control,Saami,Hawaiian+Maori,257,0,0.2,2,-0.4,False,BORE
+control,Saami,Aymara+Central Thai,263,0,0.15,1,-0.4,False,FOG
+control,Volga-Permic,Hawaiian+Maori,259,2,0.35,3,2.2,False,MOTHER DRINK
+control,Volga-Permic,Aymara+Central Thai,266,2,0.15,1,5.0,True,MOTHER FAT (ORGANIC SUBSTANCE)
+control,Samoyedic,Proto-Germanic+Gothic,244,3,0.5,3,3.0,False,BACK NAME AND

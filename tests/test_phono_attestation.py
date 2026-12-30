@@ -1556,5 +1556,93 @@ class DatasetAnnotationStates(unittest.TestCase):
             self.assertEqual(record, before)
 
 
+
+from phono_attestation import dataset_original_script_state_compatible  # noqa: E402
+
+_SCALAR_STATES = ("present", "blank", "column_absent", "not_fetched", "join_failed")
+
+
+class DatasetOriginalScriptState(unittest.TestCase):
+    def test_every_scalar_state_for_both_datasets(self):
+        expected = {"wold": {"present", "blank"}, "ids": {"column_absent"}}
+        for dataset, good in expected.items():
+            for state in _SCALAR_STATES:
+                with self.subTest(dataset=dataset, state=state):
+                    record = {"dataset": dataset, "original_script_state": state}
+                    self.assertIs(dataset_original_script_state_compatible(record), state in good)
+
+    def test_missing_keys_fail(self):
+        for record in ({}, {"dataset": "wold"}, {"dataset": "ids"},
+                       {"original_script_state": "blank"},
+                       {"original_script_state": "column_absent"},
+                       {"dataset": "wold", "original_script": "x"},
+                       {"dataset": "wold", "Original_script_state": "blank"}):
+            with self.subTest(record=record):
+                self.assertFalse(dataset_original_script_state_compatible(record))
+
+    def test_malformed_labels_fail(self):
+        class Label(str):
+            pass
+        for bad in (None, 0, True, b"blank", ["blank"], ("blank",), Label("blank"), "", "Blank",
+                    "blank ", " present", "matched", "lookup_empty", "table_not_fetched",
+                    "column absent", "absent"):
+            for dataset in ("wold", "ids"):
+                with self.subTest(dataset=dataset, state=repr(bad)):
+                    self.assertFalse(dataset_original_script_state_compatible(
+                        {"dataset": dataset, "original_script_state": bad}))
+        self.assertFalse(dataset_original_script_state_compatible(
+            {"dataset": "ids", "original_script_state": Label("column_absent")}))
+
+    def test_unknown_or_malformed_datasets_fail(self):
+        class Name(str):
+            pass
+        for dataset in ("", "WOLD", "Ids", " wold", "ids ", "uralex", None, 0, b"wold", ["ids"],
+                        Name("wold"), Name("ids")):
+            for state in _SCALAR_STATES:
+                with self.subTest(dataset=repr(dataset), state=state):
+                    self.assertFalse(dataset_original_script_state_compatible(
+                        {"dataset": dataset, "original_script_state": state}))
+
+    def test_non_mappings_fail(self):
+        for value in (None, "", "wold", 0, 1.5, True, [], ["dataset", "original_script_state"],
+                      ("wold", "blank"), {"dataset", "original_script_state"},
+                      [("dataset", "wold"), ("original_script_state", "blank")]):
+            with self.subTest(value=type(value).__name__):
+                self.assertFalse(dataset_original_script_state_compatible(value))
+
+    def test_values_and_unrelated_fields_are_ignored(self):
+        # The text need not fit its state here, and no other state or field is read.
+        self.assertTrue(dataset_original_script_state_compatible(
+            {"dataset": "wold", "original_script_state": "present", "original_script": None,
+             "form_state": "join_failed", "cognacy_state": "present", "revision": 3,
+             "note": object()}))
+        self.assertTrue(dataset_original_script_state_compatible(
+            {"dataset": "ids", "original_script_state": "column_absent",
+             "original_script": "ถ้วย", "borrowed_state": "present",
+             "source_rows_state": "matched"}))
+        self.assertFalse(dataset_original_script_state_compatible(
+            {"dataset": "ids", "original_script_state": "blank", "original_script": None}))
+        self.assertFalse(dataset_original_script_state_compatible(
+            {"dataset": "wold", "original_script_state": "column_absent", "original_script": None}))
+
+    def test_complete_fixture_records(self):
+        self.assertTrue(dataset_original_script_state_compatible(_wold_record()))
+        self.assertTrue(dataset_original_script_state_compatible(_ids_record()))
+
+    def test_is_not_part_of_other_checks(self):
+        crossed = _changed(_ids_record, original_script_state="blank")
+        self.assertTrue(attestation_structure_valid(crossed))
+        self.assertTrue(dataset_lookup_state_compatible(crossed))
+        self.assertTrue(dataset_annotation_states_compatible(crossed))
+        self.assertFalse(dataset_original_script_state_compatible(crossed))
+
+    def test_input_is_left_alone(self):
+        for make in (_wold_record, _ids_record):
+            record = make()
+            before = copy.deepcopy(record)
+            dataset_original_script_state_compatible(record)
+            self.assertEqual(record, before)
+
+
 if __name__ == "__main__":
     unittest.main()

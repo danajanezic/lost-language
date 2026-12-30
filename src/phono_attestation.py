@@ -475,3 +475,33 @@ def dataset_annotation_states_compatible(record):
         if key not in record or type(record[key]) is not str or record[key] not in states:
             return False
     return True
+
+
+_ORIGINAL_SCRIPT_STATES_BY_DATASET = {
+    "wold": _PRESENT_OR_BLANK,
+    "ids": frozenset(("column_absent",)),
+}
+
+
+def dataset_original_script_state_compatible(record):
+    """True if `dataset` and `original_script_state` of one `record` go together as the
+    contract and the headers of the pinned `forms.csv` files say (docs/phono/attestation.md;
+    ticket #85):
+
+    dataset "wold"   original_script_state "present" or "blank" (the column exists)
+    dataset "ids"    original_script_state "column_absent"
+
+    Anything else gives False: a record that is not a mapping, either key missing, a value that
+    is not exactly a str, an unknown dataset, or any other state for that dataset
+    ("column_absent", "not_fetched" or "join_failed" for wold; "present", "blank",
+    "not_fetched" or "join_failed" for ids). Only these two labels are compared.
+    `original_script` itself and every other field are not looked at. Nothing is normalized or
+    changed, no file is read, and no other check calls this one."""
+    if not isinstance(record, Mapping):
+        return False
+    if "dataset" not in record or "original_script_state" not in record:
+        return False
+    dataset, state = record["dataset"], record["original_script_state"]
+    if type(dataset) is not str or type(state) is not str:
+        return False
+    return state in _ORIGINAL_SCRIPT_STATES_BY_DATASET.get(dataset, ())

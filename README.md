@@ -28,7 +28,7 @@ Tested with rules and goals fixed beforehand. The method was not told the hidden
 
 Claude judged the links and picks, not a specialist. Earlier versions of this page said the method found 57 of 60 sets of three. That rule could also count sets where only two languages shared a source.
 
-Sections 9 to 54 of [REPORT.md]. [TESTS.md](TESTS.md) logs every run from section 34 on(REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
+Sections 9 to 55 of [REPORT.md]. [TESTS.md](TESTS.md) logs every run from section 34 on(REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
 
 ## One language at a time
 
@@ -51,6 +51,23 @@ Full results, with failures and limits, are in [REPORT.md](REPORT.md). The figur
 **Several languages.** Words with the same meaning are compared across unrelated languages. The likeness has to beat the same comparison with the meanings shuffled. Which sounds replace each other in borrowed words is learned from other, known donors.
 
 **One language.** Each word is broken into its consonants, vowels, syllable count and closed syllables. A native sound pattern is learned from words known to be native. The method then looks for groups of words that fit some other shared pattern better, and compares the evidence for zero, one, two or more such groups. Before it reports anything, it runs the same search on native words it already knows, and the finding has to beat that.
+
+## Checking two lists of your own
+
+The one thing the method does reliably is to check whether two word lists fit each other beyond chance. `src/check_lists.py` does that for lists you supply.
+
+```bash
+python ../src/check_lists.py ../data/external/ids/ myrun A.csv B.csv POOL.csv
+```
+
+- `A.csv`: the short list under suspicion, for instance words of one language that a specialist thinks come from an unknown source.
+- `B.csv`: the list to compare with, from another language.
+- `POOL.csv`: ordinary words of A's language, at least three times as many as A. Random lists are drawn from it to set the chance level.
+- Each file has the columns `form` (broad phonetic spelling or scholarly transliteration) and `gloss` (a short English meaning).
+
+It prints the evidence, the same figure for 40 random lists, whether A is supported (above all 40), and the word pairs it links. Tried on the Latin and Greek lists of section 46 it gives 28.8 against a highest random list of 2.8, and 0.7 against 3.4 for the Latin words without Greek counterparts.
+
+What a "supported" means and does not mean: the two lists fit each other. It does not show a lost language, or which way the words travelled, and the tool cannot find such words in a whole vocabulary (sections 42 to 54). It is reliable with about twenty shared words in a list of a hundred and misses about half the time with five to ten (section 50).
 
 ## Running it
 

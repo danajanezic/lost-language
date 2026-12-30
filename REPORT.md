@@ -2059,7 +2059,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 | #47 | Repeated Greek counterparts weaken check E3 of section 44; section 45's result falls below its bar in 21 of 36 leave-one-out runs | Section 44's reading withdrawn earlier; note added to section 44 today; section 45 reported as "met by a hair" with the leave-one-out result | A permutation that keeps repeated counterparts together; splitting word families before partner selection. Both would refine tests whose readings are already withdrawn (sections 42 to 45 are reported as failed or as met by a hair and fragile), so they are left unless that line of work is taken up again |
 | #52 | Section 65 counted one word once per witness; equal-weight figure lower; tail not calibrated | Section 73: recount by unique word (88%), per language, shuffle calibration; section 75: Hausa as a known source does remove Kanuri's Arabic words | A split by whether a language was used during design is added to section 73 (80% against 90%); a holdout by family proper is not possible with seven unused languages |
 
-| #58 | The tool's detector shuffled over words without a counterpart, so its null was too low; both Telugu detections of section 72 vanish when the compared words are held fixed | Section 86: shuffle fixed in `find_layer.py`; South Asia run again with clean controls (0 of 33) and no detection (0 of 22) | Calibration of the tool's candidate list; more than one shuffle per pair for the strict list |
+| #58 | The tool's detector shuffled over words without a counterpart, so its null was too low; both Telugu detections of section 72 vanish when the compared words are held fixed | Section 86: shuffle fixed in `find_layer.py`; South Asia run again with clean controls (0 of 33) and no detection (0 of 22) | Calibration of the tool's candidate list. (Many shuffles per pair for the strict list: done in section 87, 9 lists in 2,000 shuffled searches) |
 
 Tickets of the phonology model (#3 and its parts #4 to #51) are handled one pull request at a time; #51 is answered by pull request #53.
 
@@ -2323,6 +2323,20 @@ The gain in recall is real and the loss in precision is small, but the bar for p
 The controls hold cleanly this time, where section 72's negative control sat at its limit, and no question run is detected. The two Telugu detections of section 72 were products of the fault, as the reviewer showed. Section 72's reading (no layer shared between these South Asian languages and Akkadian or Elamite beyond what known sources explain) stands, now without the two exceptions that had to be argued away, and with the bound of section 82 on what "no layer" can exclude.
 
 Still open from the reviewer's note: the candidate list of the tool is cut by the same shuffles and its calibration has not been checked on its own; and one shuffle per pair (section 73) does not establish the error rate of the strict list in general.
+
+## 87. The strict list under many shuffles: it almost never lists anything when nothing is shared. Goal met (`run_calib.py`, issue #58)
+
+Section 73 shuffled each pair once. The reviewer noted that one draw per pair cannot establish the list rule's error rate. Here 100 pairs drawn at random from the 841 are each shuffled 20 times (the witness's meanings permuted among themselves, so the same ranked words have a counterpart as for real). With meanings shuffled every pair is a pair with nothing shared, and the list rule promises a list in at most one such case in ten. Committed first (d80909f).
+
+| Check | Needed | Result |
+|---|---|---|
+| C1 shuffled searches in which any word is listed | at most 10% | **0.45%** (9 of 2,000) |
+| C2 words listed per shuffled search, against words listed per real pair | at most 10% | **0.15%** (0.005 against 3.25) |
+| C3 the worst single pair | at most 6 of its 20 shuffles | **3 of 20** (Hawaiian against Oroqen, one word each time) |
+
+**Goal met.** The rule is far on the safe side: a list appears in one shuffled search in two hundred where it is allowed one in ten, and the largest shuffled list has two words. So the tail fit of the chance value, which the reviewer rightly asked to have checked, errs towards caution; the price is paid in recall (section 83), not in false listings.
+
+What this does not show: shuffling destroys every link between meaning and sound. Resemblances that are real but are not loans (sound-imitating words, nursery words) survive in the real data and are not counted here; they are part of the one listed word in ten that carries no loan label.
 
 ## Sources
 

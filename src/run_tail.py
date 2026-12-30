@@ -5,8 +5,10 @@ basic meanings (Swadesh 207 and Leipzig-Jakarta, UraLex flags) and once over all
 languages with a borrowed layer: .64 to 1.08 (12 pairs). Related languages: 1.14 to 1.56 in 10 of 12 (Avestan with Sanskrit .99, Finnish with
 Hungarian 1.03). Rule fixed from that: RATIO above 1.10 = RELATED (a claim there may be inheritance), otherwise NOT SHOWN RELATED.
 It needs no claim, so every pair is valid. Tested on 24 pairs not used in development or in section 138.
-UNRELATED, with a known borrowed layer (ranked, witness): Lak, Dargwa, Ingush, Bezhta, Khanty, Erzya Mordvin with Russian; Aymara, Imbabura
-  Quechua, Otomi, Mapudungun, Guarani, Yaqui with Spanish.
+UNRELATED, with a known borrowed layer (ranked, witness): Lak, Dargwa, Ingush, Bezhta, Khanty, Erzya Mordvin with Russian; Aymara, Nahuatl
+  (Sierra de Zacapoaxtla), Moseten, Mapudungun, Guarani, Wichi with Spanish.
+  RESTART: the first start named Imbabura Quechua, Otomi and Yaqui, which are not in this series (they are WOLD lists); it stopped at the
+  eighth pair on the missing name, before any ratio was read. Replaced, before any result, by Nahuatl, Moseten and Wichi.
 RELATED: Old Irish, Latin; Old Irish, Sanskrit; Hittite, Sanskrit; Hittite, Latin; Tocharian B, Latin; Old English, Sanskrit; Old Church
   Slavonic, Sanskrit; Old Church Slavonic, Latin; Erzya Mordvin, Finnish; Khanty, Hungarian; Tongan, Hawaiian; Old English, Ancient Greek.
 English is the known source, as in section 149.
@@ -23,7 +25,7 @@ if __name__=='__main__':
     tmp=os.path.dirname(os.path.abspath(_out))+'/tail_tmp/'; os.makedirs(tmp,exist_ok=True); out=[]
     def lst(name):
         d=I[I.Language_ID==il[il.Name==name].ID.iloc[0]]; fn=tmp+name.replace(' ','_').replace('(','').replace(')','')+'.csv'; pd.DataFrame(dict(form=d.Form,meaning=d.Parameter_ID.map(ip))).dropna().to_csv(fn,index=False); return fn
-    B=[(x,'Russian') for x in ('Lak','Dargwa','Ingush','Bezhta','Khanty','Erzya Mordvin')]+[(x,'Spanish') for x in ('Aymara','Imbabura Quechua','Otomi','Mapudungun','Guaraní','Yaqui')]
+    B=[(x,'Russian') for x in ('Lak','Dargwa','Ingush','Bezhta','Khanty','Erzya Mordvin')]+[(x,'Spanish') for x in ('Aymara','Nahuatl (Sierra de Zacapoaxtla variety)','Mosetén','Mapudungun','Guaraní','Wichí')]
     H=[('Old Irish','Latin'),('Old Irish','Sanskrit'),('Hittite','Sanskrit'),('Hittite','Latin'),('Tocharian B','Latin'),('Old English','Sanskrit'),('Old Church Slavonic','Sanskrit'),('Old Church Slavonic','Latin'),('Erzya Mordvin','Finnish'),('Khanty','Hungarian'),('Tongan','Hawaiian'),('Old English','Ancient Greek')]
     en=lst('English')
     for truth,pairs in (('unrelated',B),('related',H)):

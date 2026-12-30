@@ -4135,6 +4135,21 @@ The sign is there: the two groups differ in the expected direction in both the d
 
 What can be said: a ratio of 1.3 or more was reached by no unrelated pair in either set (24 pairs) and by 12 of the 24 related ones. That is an observation after the fact, not a tested rule. The tool is unchanged; it still cannot say whether a claim between related languages is inheritance.
 
+## 181. The relatedness sign as a significance test: 1 of 12 false, 5 of 12 found. Goal missed (`run_tail2.py`)
+
+Section 180's ratio was replaced by a test of significance: outside the candidate list, is the share of low chance values among basic meanings higher than among the other meanings (two-proportion z)? Computed after the fact on the 48 pairs of section 180, no unrelated pair reached 2.0 (range -3.1 to 1.2) and 14 of the 24 related pairs did. Rule frozen: z of 2.0 or more = warning "related"; below = no sign. Tested on a third set of 24 pairs; rules committed first (2ec78b2).
+
+| Group | Pairs | Flagged | z |
+|---|---|---|---|
+| unrelated, with a borrowed layer (Tsez, Tabasaran, Lezgian, Avar, Nenets, Selkup with Russian; Toba, Shipibo-Conibo, Aguaruna, Tacana, Yagua, Pilagá with Spanish) | 12 | 1 (Shipibo-Conibo, 2.20) | -1.7 to 2.2 |
+| related (Old High German, Old Norse, Gothic, Hittite, Old Irish, Avestan, Lithuanian with an old relative; Mansi with Hungarian; Maori with Tongan; Khanty with Finnish) | 12 | 5 | -0.4 to 4.8 |
+
+**Goal missed**: one unrelated pair flagged (needed none) and 5 of 12 related pairs flagged (needed 6). Two more related pairs stood just under the line (1.91, 1.95).
+
+Over the three sets: 1 of 36 unrelated pairs flagged, 19 of 36 related pairs. One false warning in 36 is what a line at two deviations gives by chance (about one in forty), so the sign behaves as a significance test should and nothing more: it is silent for half of the related pairs, and those are not the closest or the farthest in any pattern that was seen (Old Irish with Greek and Lithuanian with Old Irish show nothing; Hittite with Greek shows most). It is not added to the tool. As a reading aid, with that error rate stated, the number can be computed from the tool's exported table by `run_tail2.py`.
+
+Both tries at this (sections 180 and 181) missed their goals. The question of sections 138, 149 and 168 stays open: a claim between languages that may be related cannot be told from inheritance by this method.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

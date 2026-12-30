@@ -1,0 +1,25 @@
+truth,ranked,witness,claimed,candidates,rest,basic,share_all,share_basic,z,call
+unrelated,Tsez (Mokok dialect),Russian,True,34,1477,207,0.142,0.126,-0.74,no sign
+unrelated,Tabasaran (Southern dialect),Russian,True,19,1759,241,0.156,0.133,-1.06,no sign
+unrelated,Lezgian,Russian,True,51,1786,239,0.147,0.172,1.17,no sign
+unrelated,Avar,Russian,True,49,1474,213,0.162,0.122,-1.72,no sign
+unrelated,Nenets,Russian,True,20,1267,217,0.149,0.189,1.81,no sign
+unrelated,Selkup,Russian,True,30,1190,228,0.148,0.18,1.51,no sign
+unrelated,Toba,Spanish,True,36,1316,221,0.116,0.109,-0.39,no sign
+unrelated,Shipibo-Conibo,Spanish,True,18,1294,272,0.152,0.195,2.2,related
+unrelated,Aguaruna,Spanish,True,18,1235,195,0.14,0.118,-0.97,no sign
+unrelated,Tacana,Spanish,True,11,1171,225,0.138,0.124,-0.67,no sign
+unrelated,Yagua,Spanish,True,30,1740,314,0.126,0.118,-0.51,no sign
+unrelated,Pilagá,Spanish,False,3,1200,197,0.123,0.102,-1.02,no sign
+related,Old High German,Sanskrit,False,0,4842,776,0.127,0.149,2.05,related
+related,Old Norse,Latin,False,2,1437,250,0.196,0.264,3.0,related
+related,Old Norse,Sanskrit,False,1,1406,249,0.156,0.181,1.2,no sign
+related,Gothic,Latin,False,4,995,187,0.248,0.369,4.24,related
+related,Hittite,Ancient Greek,False,7,1080,274,0.178,0.274,4.81,related
+related,Old Irish,Ancient Greek,False,2,1338,261,0.18,0.172,-0.36,no sign
+related,Avestan,Latin,False,9,829,220,0.186,0.214,1.24,no sign
+related,Avestan,Ancient Greek,False,6,832,221,0.207,0.271,2.77,related
+related,Lithuanian,Old Irish,False,0,1281,212,0.183,0.179,-0.17,no sign
+related,Mansi,Hungarian,True,29,1423,238,0.162,0.176,0.65,no sign
+related,Maori,Tongan,True,290,1689,329,0.197,0.234,1.91,no sign
+related,Khanty,Finnish,True,11,1378,241,0.207,0.253,1.95,no sign

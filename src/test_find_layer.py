@@ -6,6 +6,8 @@ test: all three cases were seen before. Expectations fixed here before the first
   S4 Kanuri with Swahili: with --more the borrowed list is longer than without and contains it (section 85); added with the option
   S5 same two runs: evidence equals the stronger of the two exported chance values, sorting by evidence (ties in row order) gives exactly the
      emitted candidates, and winning_pass names the stronger score (review issue #70); added with the export
+  S6 two lists of three words: every shuffle gives the same count, so zero_variance is set, z is empty and nothing is detected or claimed
+     (review issue #74: a floored deviation used to turn such a case into billions of standard deviations); added with the guard
 python test_find_layer.py <ids cldf folder> <out prefix> x x"""
 import sys; _t=sys.argv[2]
 import find_layer as F
@@ -30,4 +32,7 @@ if __name__=='__main__':
         sw=int(((d.counterpart_seeded!=d.counterpart)&(d.winning_pass=='seeded')).iloc[r['candidates']].sum()); return a1 and a2 and a3,len(c),int((c.winning_pass=='seeded').sum()),sw
     g0=audit('_s4a',r0); g1=audit('_s4b',r1); ok.append(g0[0] and g1[0] and g0[2]==0 and g1[2]>0)
     print(f'S5 exported scores reproduce the candidate lists: plain {g0[1]} candidates; --more {g1[1]} candidates, {g1[2]} won by the seeded score, {g1[3]} of them with another partner -> {"pass" if ok[-1] else "FAIL"}')
+    pd.DataFrame(dict(form=['pata','kilo','mesa'],meaning=['1','2','3'])).to_csv(_t+'_tinyA.csv',index=False); pd.DataFrame(dict(form=['pata','zzur','lomi'],meaning=['1','2','3'])).to_csv(_t+'_tinyB.csv',index=False)
+    r6=F.main(_t+'_tinyA.csv',_t+'_tinyB.csv',[],_t+'_s6',quiet=True); ok.append(r6['zero_variance'] and np.isnan(r6['z']) and not r6['detected'] and not r6['claimed'] and not r0['zero_variance'])
+    print(f'S6 three-word lists: zero_variance {r6["zero_variance"]}, z {r6["z"]}, detected {r6["detected"]}, claimed {r6["claimed"]} -> {"pass" if ok[-1] else "FAIL"}')
     print('SELF-TEST',"PASSED" if all(ok) else "FAILED")

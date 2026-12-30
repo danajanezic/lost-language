@@ -40,6 +40,7 @@ A claim says that the two lists share a layer. It does NOT say which way the wor
 (Indonesian against a list holding Ceq Wong, section 145).
 Between RELATED languages a claim means shared vocabulary beyond chance, inherited or borrowed: the tool cannot tell which (Lithuanian with
 Sanskrit is claimed, section 138).
+If all 20 shuffles give the same count (tiny lists) no deviation can be stated: z is empty, 'zero_variance' is set and nothing is detected.
 A layer is claimed only if answer 2 says DETECTED and the candidate list holds ten words or more (returned as 'claimed'): on 28 controls the
 detector alone fired once, the rule never (section 136).
 A candidate list of one or two words is no finding: pairs with their meanings shuffled give such a list in about one run in six (section 128).
@@ -90,14 +91,15 @@ def main(fa,fb,known,out,quiet=False,more=False):
     for s in range(20):
         c2=con.copy(); c2[elig]=con[elig][np.random.default_rng(s).permutation(len(elig))]; ps,_=AD.chance(Z,c2,o); s01.append(int((ps[keep&~np.isnan(ps)]<=.01).sum())); sh.append(np.where(keep,-np.log10(np.clip(ps,1e-300,1)),np.nan))
         if Z2 is not None: sh[-1]=np.fmax(sh[-1],np.where(keep,-np.log10(np.clip(AD.chance(Z2,c2,o)[0],1e-300,1)),np.nan))
-    s01=np.array(s01); z=(r01-s01.mean())/max(s01.std(ddof=1),1e-9); det=bool(r01>s01.max() and z>5)
+    s01=np.array(s01); zv=bool(s01.std(ddof=1)==0)  # all 20 shuffles gave the same count: no spread to measure against (review issue #74)
+    z=float('nan') if zv else (r01-s01.mean())/s01.std(ddof=1); det=bool((not zv) and r01>s01.max() and z>5)
     idx=np.nonzero(~np.isnan(sc))[0]; od=idx[np.argsort(-sc[idx],kind='stable')]; S=np.sort(np.concatenate([x[~np.isnan(x)] for x in sh])); kb=0
     for k in range(1,len(od)+1):
         if (len(S)-np.searchsorted(S,sc[od[k-1]],side='left'))/20<=.10*k: kb=k
     Cd=od[:kb]; Da.iloc[Cd][COLS].to_csv(out+'_candidates.csv',index=False)
     if not quiet:
         print(f'A: {len(rl)} words, {int((~np.isnan(p)).sum())} with a counterpart in B'); print(f'1 BORROWED WORDS: {len(L)} listed -> {out}_borrowed.csv'+('' if len(L)>=10 else '   (fewer than 10: treat as no finding)'))
-        print(f'2 SHARED LAYER NOT EXPLAINED BY {len(known)} KNOWN SOURCE(S): {"DETECTED" if det else "not detected"}   (words explained and removed {int(expl.sum())}; at .01: {r01} words, shuffled mean {s01.mean():.1f}, highest {s01.max()}, {z:.1f} standard deviations)')
+        print(f'2 SHARED LAYER NOT EXPLAINED BY {len(known)} KNOWN SOURCE(S): {"DETECTED" if det else "not detected"}   (words explained and removed {int(expl.sum())}; at .01: {r01} words, shuffled mean {s01.mean():.1f}, highest {s01.max()}, {z:.1f} standard deviations)'+('   ZERO VARIANCE: every shuffle gave the same count, so no deviation can be stated and nothing is detected' if zv else ''))
         print(f'3 CANDIDATES: {len(Cd)} -> {out}_candidates.csv'); print('A LAYER IS CLAIMED' if det and len(Cd)>=10 else 'NO LAYER IS CLAIMED (answer 2 must say DETECTED and answer 3 must hold ten words or more: sections 134, 136)')
-    return dict(borrowed=L,detected=det,claimed=bool(det and len(Cd)>=10),z=float(z),candidates=Cd,data=Da)
+    return dict(borrowed=L,detected=det,claimed=bool(det and len(Cd)>=10),z=float(z),zero_variance=zv,candidates=Cd,data=Da)
 if __name__=='__main__': main(_a[2],_a[3],[x for x in _a[4:] if x!='--more'],_o,more='--more' in _a[4:])

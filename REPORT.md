@@ -4679,6 +4679,37 @@ Safety test, the 112 control pairs of section 204, every pair with `--more`, swi
 
 Taken over from the review as stated: section 203's 14 of 17 is 81.25 per cent when the four sources are weighted equally, with Chinese at 25; and its claimed control is 1 of 14 distinct control panels.
 
+## 206. A source-balanced benchmark from the database's labels, pair by pair: 54 per cent, and three "negatives" that are real layers. Goal missed (`run_benchmark_labels.py`)
+
+Built to review #111's points: cases and controls under one configuration (English known in every run), distinct pairs, sources weighted equally, everything defined by the database's labels. Positive pair: two lists of different families, each with 40 or more words labelled as borrowed directly from one source group. Negative pair: no label and no group in common with ten words on each side; 100 drawn. Each pair is run in both directions and counts as claimed if either claims. This is the pair-by-pair measure (as in section 196), stricter than "one of four witnesses". Rules committed and pushed first, the push checked (832a99e); no restart. 324 runs.
+
+| Source group | Positive pairs | Claimed | Share |
+|---|---|---|---|
+| Russian | 9 | 7 | 78% |
+| Arabic | 3 | 2 | 67% |
+| Romance (Spanish, French, Latin, Portuguese, Italian taken together) | 44 | 24 | 55% |
+| Chinese | 6 | 1 | 17% |
+| balanced over the four | | | **54%** (needed 70) |
+| negatives | 100 | **3** (at most 2) | |
+
+**Goal missed** on both checks.
+
+The three claimed negatives are not false claims. Their words were saved:
+
+- Bezhta with Indonesian, both directions (12 and 18 words): *miskin* "poor", *kamis* / *xamiz* "Thursday", *korban* / *qurban* "sacrifice", *adat* "custom", *sunat* "circumcision", *setan* / *šajtʼan* "demon", *dʒenazah* "corpse", *hawa* "air", *alat* "tool", *roh* "soul", *dunia* "world", *axir* "end".
+- Indonesian with Kanuri (13): *fadʒar* "dawn", *dʒumʔat* "Friday", *setan*, *zaitun* "olive", *roh*, *adat*, *laskar* / *askɨr* "soldier".
+- Bezhta with Iraqw (9): *din* "religion", *saʔat* "clock", *čaj* "tea", *gazit* "newspaper", with three chance pairs.
+
+These are Arabic words, in Dagestan, Indonesia, Lake Chad and Tanzania. The database labels them by the language each list took them from (Avar for Bezhta, Malay or Persian for Indonesian, Swahili for Iraqw), so by labels the pairs share nothing. The tool found a common layer that the benchmark's own definition could not see; it is the "mediated loans" of section 158 again, and the lost-language case in its plainest form, three more times and unasked. As a count against the goal they stand; as evidence they point the other way.
+
+The positives, by what lies behind the shares:
+
+- **Romance is two things.** Pairs in which both lists took their words from Spanish itself: 20 of 20. Pairs that bring in a list with a small or a different Romance layer (Kali'na 44 words, Malagasy with French, Tarifiyt Berber): 4 of 24. French and Spanish borrowers do not find each other with English known, and grouping them was my choice after section 205; it mostly does not hold as a "common source".
+- **Russian** loses the two pairs with Ket and a list of the Caucasus; **Arabic** loses Archi with Kanuri (five candidates), which section 203 had counted as found because Archi met Swahili.
+- **Chinese** is found once in six pairs (Japanese with Vietnamese), as in sections 203 to 205.
+
+**Read with sections 196 and 203**: pair by pair, and counting every labelled layer of 40 words whatever its overlap, the method finds a common source in about half of the pairs, clearly more for a single recent source and large layers on both sides (Spanish with Spanish: 20 of 20), clearly less for reshaped ones (Chinese). The 82 per cent of section 203 was a count per list with up to four witnesses; this is the count per pair, and it is the lower and stricter of the two.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

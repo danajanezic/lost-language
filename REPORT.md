@@ -1510,6 +1510,39 @@ The verdicts match section 46. The figures differ somewhat (22.8 there) because 
 
 This is a check that the tool runs, not a new test: the lists are the ones the method has been tried on six times. The tables themselves are not in the repository, since their meanings are taken from the two dictionaries.
 
+## 56. A fresh language pair: the old layer of Romanian, and Albanian (`run_romanian.py`)
+
+Everything on lost languages so far rested on one pair of lists, Latin and Greek, looked at many times. This run uses a pair the project had never touched.
+
+Romanian has a well-known layer of words with no Latin or Slavic source that have counterparts in Albanian. Whether Romanian took them from an early form of Albanian or both languages took them from a lost Balkan language is an old dispute. The World Loanword Database labels such Romanian words "Albanian" or "Unidentified".
+
+- **Lists under test:** Romanian words by the database's label: Albanian (37 words), Unidentified (15), and as checks Hungarian (36) and Turkish (41).
+- **Compared with:** the whole Albanian word list of the survey, 1,977 words, with no marks.
+- **Chance level:** 40 random lists of the same size from Romanian words with no sign of borrowing.
+
+The script, goals and rule were committed (4abc5e8) before it ran, and nothing was restarted.
+
+| Romanian list | Evidence | Random lists: median | Random lists: highest | At or above | Supported | Expected | Met |
+|---|---|---|---|---|---|---|---|
+| Labelled Albanian (37) | 27.0 | 2.2 | 12.9 | 0 | yes | yes | yes |
+| Hungarian loans (36) | 0.8 | 3.0 | 13.6 | 30 | no | no | yes |
+| Turkish loans (41) | 30.4 | 1.5 | 14.6 | 0 | yes | yes | yes |
+| Unidentified source (15) | 0.0 | 1.3 | 8.8 | 38 | no | question | |
+
+**All three goals met, on data seen for the first time.**
+
+- **The old layer is found.** From the two vocabularies alone the method links *măgar* and *magar* (donkey), *brad* and *bredh* (fir), *gard* and *gardh* (fence), *cătun* and *katund* (village), *buză* and *buzë* (lip), *vatră* and *vatër* (hearth), *mânz* and *mëz* (foal), *țap* and *cjap* (he-goat), *brâu* and *brez* (belt), *broască*, *fluture*, *cursă*.
+- **The controls behave.** Hungarian loans, which Albanian does not share, give nothing. Turkish loans, which both languages took from Ottoman Turkish, pass.
+- **The random lists are not near zero here.** Ordinary Romanian words reach up to 13 against Albanian, because both languages are full of Latin. The marked lists clear that by a factor of two. Under the old fixed level of 8.1 random lists would have "passed".
+- **The fifteen words of unidentified source show nothing**, with no linked pair. Fifteen is below what section 50 found reliable, so this says little either way.
+
+**What this adds, and what it does not.**
+
+- It is a second language pair in which a specialist's short list, set against an unmarked whole vocabulary, is confirmed, with a negative control made of real loans. Until now that had been shown once for a known source (Turner's Dravidian words, section 49) and never on fresh data for a disputed one.
+- Like Turner's list, these words were labelled partly because they resemble Albanian words. The run shows the method sees what the specialist saw.
+- It does not decide the old dispute. A word that Romanian took from early Albanian and a word that both took from a lost language look the same to this method, as section 36 found for Latin and Greek.
+- The shared Turkish layer passing is a reminder of the other reading of any "supported": a common donor that is perfectly well known.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

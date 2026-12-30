@@ -1,0 +1,5 @@
+list,words,evidence,random_median,random_highest,random_at_or_above,supported,expected
+RoAlbanian,37,26.96,2.17,12.86,0,True,True
+RoUnidentified,15,-0.01,1.34,8.81,38,False,
+RoHungarian,36,0.82,3.04,13.55,30,False,False
+RoTurkish,41,30.43,1.51,14.57,0,True,True

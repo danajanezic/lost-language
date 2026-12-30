@@ -40,5 +40,6 @@ One line per run, as issue #38 asks. This log starts at section 34. Earlier runs
 | 2026-12-30 | 53 | run_half.py | 14f8f64, unused inherited-pair model removed in 1f42655, both before the first run | half-blind: specialist's list on the Greek side only; checks E1, E2, E4 | E1 and E4 not met, E2 met | sections 42 to 46 |
 | 2026-12-30 | 54 | run_half2.py | fc670e5 (pushed before the run) | half-blind ranking; checks E1, E2, E4 | E1 not met (area .637, p = .002), E2 met, E4 not met | section 53 |
 | 2026-12-30 | 55 | check_lists.py | this commit (with results) | does the packaged tool give section 46's verdicts on the same lists | yes: supported 28.8 against 2.8; not supported 0.7 against 3.4 | packaging |
+| 2026-12-30 | 56 | run_romanian.py | 4abc5e8 (pushed before the run; no restart) | fresh pair: Romanian words labelled Albanian, Hungarian, Turkish, Unidentified against the Albanian vocabulary | 3 of 3 goals met; unidentified words: nothing | need for fresh data |
 
 Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39, 46 and 55 as the tested list; 42 to 45, 53 and 54 as an after-check only.

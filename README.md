@@ -4,7 +4,7 @@ Can a language that left no records be detected from the words other languages b
 
 This project hides the origins of known loanwords and asks statistical methods to find them again from the sounds and meanings of words. No large language model is part of the methods.
 
-**Short answer so far: yes where the contact is known and dense enough, up to about two thousand years back. For a language that is really lost, the method agrees with a specialist about the words Latin and Greek took from unwritten Mediterranean languages (section 35), found nothing new on two fresh word lists, and in blind searches went from nothing to a weak but measurable signal (sections 40 to 44). Nothing was found for the Indus question.** The method that works compares several unrelated languages that borrowed from the same hidden source. Looking at one language alone does not work well enough. Applied to South Asia and Mesopotamia, the question that started the project, it finds nothing that survives its controls.
+**Short answer so far: yes where the contact is known and dense enough, up to about two thousand years back. For a language that is really lost, the method agrees with a specialist about the words Latin and Greek took from unwritten Mediterranean languages (section 35), found nothing new when it had to pick the words itself (sections 40 to 54). On a second, fresh pair of languages, Romanian and Albanian, the check of a specialist's list passed with its controls (section 56). Nothing was found for the Indus question.** The method that works compares several unrelated languages that borrowed from the same hidden source. Looking at one language alone does not work well enough. Applied to South Asia and Mesopotamia, the question that started the project, it finds nothing that survives its controls.
 
 ## Several languages at once
 
@@ -15,6 +15,7 @@ Tested with rules and goals fixed beforehand. The method was not told the hidden
 | Does it find a source shared by eight languages with few loans each? | 19 of 20 sets |
 | Does it find a source shared by all of three languages? | 20 of 20 qualifying sets, all with Russian contact. On an earlier, harder mix of sets: 45 of 60 |
 | Does it raise false alarms? | 0 of 40 control sets of eight, 0 of 80 control sets of three |
+| Does the list check hold on data it had never seen? | Yes, once so far. Romanian's old layer of words with Albanian counterparts (37 words, a disputed remnant of a lost Balkan language or of early Albanian) fits the unmarked Albanian vocabulary at 27.0 against a highest random list of 12.9. Hungarian loans in Romanian, which Albanian lacks, give 0.8; shared Turkish loans give 30.4. Rules were committed before the run (section 56) |
 | Can it tell a shared source from a chain of borrowing (A with B, B with C, nothing common to all)? | Not with the rule used above: it called 70 of 214 chains (33%) a source shared by all three. Asking every pair of the three to pass cuts that to 20 of 214 (9%) and keeps 25 of 34 true sets; more than half of the chains that still pass have one language, Seychelles Creole, in the middle. Re-read under the stricter rule, the earlier known cases keep their results (Russian 39 of 40, Arabic 16 of 16, Spanish 11 of 54 against 14 before, controls 0 of 140). About one chain in ten would still pass (section 48) |
 | Are the word links right? | 84% of a sample of 210 |
 | Can it pick loans in a language it did not use? | 15.0 of its top 20 on average, against 4.7 from word meaning alone |
@@ -28,7 +29,7 @@ Tested with rules and goals fixed beforehand. The method was not told the hidden
 
 Claude judged the links and picks, not a specialist. Earlier versions of this page said the method found 57 of 60 sets of three. That rule could also count sets where only two languages shared a source.
 
-Sections 9 to 55 of [REPORT.md]. [TESTS.md](TESTS.md) logs every run from section 34 on(REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
+Sections 9 to 56 of [REPORT.md]. [TESTS.md](TESTS.md) logs every run from section 34 on(REPORT.md) have the details and limits. Sections 12 to 18 were corrected by section 21 and should be read with it.
 
 ## One language at a time
 

@@ -338,3 +338,17 @@ def record_identity_location_valid(record):
             and language_id_valid(record["language_id"])
             and record_number_valid(record["form_row_number"])
             and source_file_valid(record["source_file"]))
+
+
+def parameter_fields_and_join_valid(record):
+    """True if the parameter fields of one `record` are valid together: the three text fields
+    pass parameter_text_fields_valid (`parameter_id`, `parameter_name`, `concepticon_id`, each
+    with its state) and `parameter_join` agrees with the two joined states
+    (parameter_join_consistent).
+
+    Both checks must pass; each is applied as it stands and neither is relaxed or extended.
+    So valid text pairs with a join label that contradicts their states give False, and so do
+    consistent join states beside a text pair that does not fit its state. A record that is not
+    a mapping, or that lacks a field either check needs, gives False. Other fields are ignored.
+    No join is carried out, nothing is normalized or changed, and no file is read."""
+    return parameter_text_fields_valid(record) and parameter_join_consistent(record)

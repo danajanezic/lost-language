@@ -18,11 +18,14 @@ python run_romanian2.py <ids cldf folder> <out prefix> x x"""
 import sys; _o=sys.argv[2]; _ids=sys.argv[1]
 import run_standins as T
 from run_standins import C,R2,R1
-import run_romanian as RR
 import re,collections,numpy as np,pandas as pd, realdata as D, shared2 as S2
 from scipy.stats import mannwhitneyu
 from paths import EXT
 M='free'; KNOWN=['Latin','Italian','French','Old Church Slavonic','Bulgarian','Russian','Serbo-Croatian','Turkish','Azerbaijani','Ancient Greek','Modern Greek','Hungarian','German']
+def alb(w):
+    w=re.sub(r'\(.*?\)','',str(w).lower()).split(',')[0].split(';')[0].split('/')[0].strip()
+    for a,b in (('xh','ʤ'),('sh','ʃ'),('zh','ʒ'),('th','θ'),('dh','ð'),('gj','ʤ'),('nj','ɲ'),('ll','l'),('rr','r'),('ç','ʧ'),('q','ʧ'),('c','ʦ'),('x','ʦ'),('ë','ə')): w=w.replace(a,b)
+    return w
 cd=lambda w: S2.code(list(C.clean(w))); okc=lambda c: len(c)>=2 and any(not S2.ISV[t] for t in c)
 if __name__=='__main__':
     R2.TAB[M]=R2.train_table(T.MODEL[M]); P_,g_=R2.TAB[M][0],R2.TAB[M][1]; P=pd.read_csv(EXT+'wold/parameters.csv',dtype=str).set_index('ID'); Wd=pd.read_csv(EXT+'wold/forms.csv',dtype=str); Wd=Wd[(Wd.Language_ID=='Romanian')&Wd.Segments.notna()].copy(); Wd['con']=Wd.Parameter_ID.map(P.Concepticon_ID); Wd=Wd.dropna(subset=['con']); Wd['Form']=[''.join(D.segs(s)) for s in Wd.Segments]
@@ -36,7 +39,7 @@ if __name__=='__main__':
         A=np.zeros((len(cs),16),np.int64); la=np.array([len(k) for k in cs])
         for i,k in enumerate(cs): A[i,:len(k)]=k
         return A,la,o
-    L={k:lst(k) for k in have}; L['Albanian']=lst('Albanian (Tosk variety)',RR.alb); rc=[cd(f)[:16] for f in Wd.Form]; keep=[okc(k) for k in rc]; Wd=Wd[keep].reset_index(drop=True); rc=[k for k,q in zip(rc,keep) if q]; RA=np.zeros((len(rc),16),np.int64); rl=np.array([len(k) for k in rc])
+    L={k:lst(k) for k in have}; L['Albanian']=lst('Albanian (Tosk variety)',alb); rc=[cd(f)[:16] for f in Wd.Form]; keep=[okc(k) for k in rc]; Wd=Wd[keep].reset_index(drop=True); rc=[k for k,q in zip(rc,keep) if q]; RA=np.zeros((len(rc),16),np.int64); rl=np.array([len(k) for k in rc])
     for i,k in enumerate(rc): RA[i,:len(k)]=k
     selfs=lambda A,la: np.array([S2.score(A[i,:la[i]],A[i,:la[i]],P_,g_,.6) for i in range(len(la))]); sr=selfs(RA,rl); PV={}
     for name,(A,la,o) in L.items():

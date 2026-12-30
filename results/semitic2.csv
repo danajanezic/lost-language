@@ -1,0 +1,14 @@
+kind,ranked,witness,with_counterpart,z,detected,strict_list,candidates,claimed,void
+case,Armenian (Eastern variety),Akkadian,1221,2.9,False,0,0,False,False
+case,Persian,Akkadian,1122,8.6,True,0,8,False,False
+case,Azerbaijani,Akkadian,1110,2.2,False,0,0,False,False
+case,Avar,Akkadian,1003,3.0,False,0,0,False,False
+case,Hausa,Akkadian,1108,3.5,False,0,0,False,False
+control,Hawaiian,Akkadian,1839,-1.1,False,0,0,False,False
+control,Maori,Akkadian,1592,1.2,False,0,0,False,False
+control,Tlingit,Akkadian,960,1.5,False,0,0,False,False
+control,Seri,Akkadian,855,-0.4,False,0,0,False,False
+control,Guaraní,Akkadian,1260,0.2,False,0,0,False,False
+control,Mapudungun,Akkadian,906,-0.6,False,0,0,False,False
+control,Central Thai,Akkadian,1130,1.3,False,0,1,False,False
+control,Nenets,Akkadian,899,0.5,False,0,0,False,False

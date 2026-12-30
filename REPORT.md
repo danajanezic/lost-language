@@ -2071,7 +2071,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #77 | Sections 132 to 140 reproduce field for field. The ten-candidate rule improves specificity; evidence for a common historical donor stays limited. The 79 positives and 201 negatives of section 137 share languages (dependent observations). In section 140 two of three hits share one ranked language, and the gap to section 137 cannot be put down to age alone. Section 135 joins spellings without meanings, pools homonyms, covers 6 of 119 candidates, and its checked-in table was not made by its script. Sensitivity of the minimum list length (8, 10, 12, 13) changes the Indo-Iranian and old-source counts | Section 144: label count redone with concept agreement and written by its script (5 of 5 Germanic with modern sources set aside, 14 of 14 loans plain; one earlier match dropped); wording of sections 137 and 140 narrowed as asked. Sections 141 and 143 were run after the review and partly answer the call for a count by rule. Section 150: 19 language-disjoint pairs with related controls; the relative minimum reported beside the standing rule (goal missed on the related controls). **Not done:** a blind audit of the unmatched candidates |
 
-| #84 | Sections 141 to 155 reproduce (South Asia, section 153, could not be rerun: the Jambu forms file is a large-file pointer). Section 141's 7 of 8 is reached equally by running each witness alone and taking any claim, so no gain from merging is shown, and the tool's "7 of 8 against 3 of 8" compares two different panels. Any-of-three has three chances and needs its own calibration. Direct contact or relatedness may contribute. All four successes of section 155 use one witness (Aramaic). Related-language claims are ambiguous | Section 160: the single runs repeated here (11 of 24 pairs, 7 of 8 groups by any-of-three, controls 0 of 24), the claim of a gain from merging withdrawn in the report, the README and the tool's header. **Not done:** identical frozen groups for both approaches with a prespecified single witness and the whole selection rerun under permutation; blind check of each candidate's source; independently chosen witnesses for section 155; making the Jambu file obtainable (its licence is unclear, section 71) |
+| #84 | Sections 141 to 155 reproduce (South Asia, section 153, could not be rerun: the Jambu forms file is a large-file pointer). Section 141's 7 of 8 is reached equally by running each witness alone and taking any claim, so no gain from merging is shown, and the tool's "7 of 8 against 3 of 8" compares two different panels. Any-of-three has three chances and needs its own calibration. Direct contact or relatedness may contribute. All four successes of section 155 use one witness (Aramaic). Related-language claims are ambiguous | Section 160: the single runs repeated here (11 of 24 pairs, 7 of 8 groups by any-of-three, controls 0 of 24), the claim of a gain from merging withdrawn in the report, the README and the tool's header. **Not done:** identical frozen groups for both approaches with a prespecified single witness and the whole selection rerun under permutation; blind check of each candidate's source (section 161 takes up the second witness for section 155: 0 of 5); making the Jambu file obtainable (its licence is unclear, section 71) |
 
 Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #85, is answered by pull request #86 (open).
 
@@ -3737,6 +3737,23 @@ Section 141 reported that a ranked language against three other borrowers in ONE
 Three further cautions from the same review, all accepted. Taking the best of three single runs has three chances at a claim and has not been calibrated (the 24 single controls here are clean, which is some evidence and not a calibration). In two groups a witness is related to the ranked language (Komi with Hungarian, both Uralic: 20 candidates at 14.8 deviations, where inheritance and the common Slavic words cannot be told apart), and Romanian with Hungarian is direct contact. And section 155's four successes all rest on one witness list.
 
 The tool's header now says: compare the ranked language with other borrowers of the source, in one list or one by one; the two gave the same verdicts where both were tried.
+
+## 161. Section 155 with a second Semitic witness: 0 of 5. Goal missed (`run_semitic2.py`, review issue #84)
+
+All four successes of section 155 used one witness, Ancient Aramaic. The reviewer of issue #84 asked for an independent one. The only other Semitic list at hand is Akkadian, a further branch away. The five borrowers of Arabic or Syriac words from section 155 against it, with the same eight controls; `--more`, no known source. Rules committed first (36e809e).
+
+| Ranked, against Akkadian | Deviations | Candidates | Claimed | The same against Aramaic (section 155) |
+|---|---|---|---|---|
+| Persian | 8.6 | 8 | no | 10.9, 31, claimed |
+| Armenian | 2.9 | 0 | no | 7.7, 11, claimed |
+| Hausa | 3.5 | 0 | no | 9.8, 10, claimed |
+| Avar | 3.0 | 0 | no | 1.8, 9, no |
+| Azerbaijani | 2.2 | 0 | no | 9.9, 1, no |
+| 8 controls | at most 1.5 | at most 1 | none | none |
+
+**Goal missed**: 0 of 5 (needed 3); controls 0 of 8.
+
+Section 155's result depends on its witness. Against Akkadian only Persian is detected, and its eight candidates are right as far as I can judge (*tanur* with *tinūru* oven, *barq* with *berqu* lightning, *qabr* with *qabru* grave, *pil* with *pīru* elephant) but too few. Aramaic and Arabic are both West Semitic and their shared words are still close in sound; Akkadian stands a branch further off, lost several consonants, and its list is keyed to meanings by dictionary glosses. So "a relative of the source on the list" holds for a relative about as near as Aramaic is to Arabic, and not one step further. Section 155's heading claim (a distant relative can still show a layer) is to be read with that bound.
 
 ## Sources
 

@@ -3169,6 +3169,38 @@ Under the modern words the old layers are there to see. Finnish with Lithuanian 
 
 This also qualifies section 132: its lists mix old Germanic loans with later ones, and here the later, shared-modern part is the larger. The proper run sets the modern sources aside first, which is what the tool's known-source option is for; that is the next section.
 
+## 134. Old layers on fuller lists with the modern sources set aside: the Germanic and Baltic layers of Finnic and Saami stand, the controls list nothing, one control still passes the detector. Goal missed (`run_old_layers_ids2.py`)
+
+Sections 132 and 133 again with Russian, French and Spanish given as known sources, so that words the two languages share through the modern world are set aside before anything is counted. Rules committed first (227ed68).
+
+| Kind | Ranked, witness | Deviations | Detected | Candidates |
+|---|---|---|---|---|
+| case | Finnish, Proto-Germanic | 18.3 | yes | 42 |
+| case | Estonian, Proto-Germanic | 26.0 | yes | 77 |
+| case | Northern Saami, Proto-Germanic | 11.1 | yes | 23 |
+| case | Estonian, Latvian | 19.7 | yes | 43 |
+| case | Finnish, Lithuanian | 5.7 | yes | 6 |
+| case | Erzya Mordvin, Lithuanian | 0.6 | no | 0 |
+| case | Udmurt, Komi, Hungarian with Ossetic | 2.0, 0.2, 3.7 | no | 2, 2, 0 |
+| control | Khanty, Lithuanian | 5.2 | **yes** | 0 |
+| control | five others | −1.0 to 1.5 | no | 0 |
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 cases detected | 5 of 9 | 5 of 9, met |
+| Q2 controls detected | 0 of 6 | 1 of 6, missed (5.2 against a bar of 5, with no candidate) |
+
+**Goal missed** on Q2, by a control that passes the detector at 5.2 deviations and lists nothing. Across the six controls the candidate lists are empty; across the nine cases they hold 195 words.
+
+What is now on the lists, modern words gone (by eye; `results/old_layers_ids2_candidates.csv`):
+
+- **Finnish with Proto-Germanic, 42 words**: *kuningas* (king), *sakset* (scissors), *saippua* (soap), *kampa* (comb), *hunaja* (honey), *airo* (oar), *kaunis* (beautiful), *viikko* (week), *neula* (needle), *viisas* (wise), *ainoa* (only), *mitata* (measure), *juusto* (cheese), *napa*, *sukka*, *hattu*, *olut*, *leikkiä*, *vati*, *hovi*, *valas* (whale), *saha* (saw), *helvetti* (hell), *maha*, *pukki*, *haikara*, *akseli*, *lasi*, *kannu*, *pannu*, *tasku*, *vahti*, each beside its Germanic counterpart. Nearly every one is a Germanic loan of the handbooks, older and younger together; a handful are not (*tytär* and *villa*, which the handbooks give to Baltic; *nyt*, *vai*).
+- **Northern Saami with Proto-Germanic, 23 words**: *gonagas* with \*kuningaz, *airu*, *nállu* (needle), *dáigi* (dough), *diggi* with \*θinga, *mánnu* (moon), *stuoris* (big), *ullu* (wool), *duopmu* with \*dōmaz, *láse*, *bievdi* with \*burda.
+- **Finnish with Lithuanian, 6 words**: *kirves* (axe), *olut* (beer), *purje* (sail), *laiva* (ship), *sielu*, *luola*: short, and mostly Baltic loans.
+- The Iranian cases and Erzya fall away: what section 133 detected there was the shared modern layer, and the old one is too small or too changed against a living witness.
+
+So the layer this report could not reach from section 92 on is listed after all: forty-two words of Finnish, nearly all right, with nothing listed in six controls. Three things made the difference, none of them a change to the method: a word list of ordinary size instead of 313 basic meanings; a reconstruction on the donor side; and the tool's own known-source option to clear away the modern layer. The share of right words is a reading by eye and stays uncounted until these lists have labels.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

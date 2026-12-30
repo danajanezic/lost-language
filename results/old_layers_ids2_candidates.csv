@@ -1,0 +1,196 @@
+ranked,witness,form,meaning,counterpart,chance_value
+Finnish,Proto-Germanic,kuningas,KING,kuningaz,4.0172083723644114e-05
+Finnish,Proto-Germanic,tasku,POCKET,taskō,0.00016053210421518305
+Finnish,Proto-Germanic,sakset,SHEARS,sahsa,0.00023254848299147923
+Finnish,Proto-Germanic,saippua,SOAP,saipō,0.0002517625770166454
+Finnish,Proto-Germanic,salwa,OINTMENT,salbō,0.00028059693337312286
+Finnish,Proto-Germanic,udar̃,UDDER,ūdara,0.00030601655104234293
+Finnish,Proto-Germanic,kannu,JUG,kannō,0.0005592940999920026
+Finnish,Proto-Germanic,liima,GLUE,līmaz,0.0006442480381722016
+Finnish,Proto-Germanic,kampa,COMB,kambaz,0.000834952792211352
+Finnish,Proto-Germanic,hunaya,HONEY,hunaga,0.0009145301576304332
+Finnish,Proto-Germanic,wahti,GUARD,wahtwō,0.001002349169796024
+Finnish,Proto-Germanic,pannu,PAN,pannō,0.0010023970582559993
+Finnish,Proto-Germanic,air̃o,OAR,airō,0.0010063945642300176
+Finnish,Proto-Germanic,tütær̃,DAUGHTER,duhtēr,0.0012025162090365527
+Finnish,Proto-Germanic,kaunis,BEAUTIFUL,skauniz,0.0014011094968165994
+Finnish,Proto-Germanic,wiikko,WEEK,wikō,0.0014652768409594286
+Finnish,Proto-Germanic,lasi,GLASS,glasa,0.0015670037570154616
+Finnish,Proto-Germanic,nüt,NOW,nu,0.0015837953473272215
+Finnish,Proto-Germanic,neula,NEEDLE (FOR SEWING),nēθlō,0.0017340717991762844
+Finnish,Proto-Germanic,huor̃a,PROSTITUTE,hōrō,0.0020555498438460384
+Finnish,Proto-Germanic,wiisas,WISE,wīsaz,0.0021725160548944356
+Finnish,Proto-Germanic,akseli,AXLE,ahslō,0.002856527233015438
+Finnish,Proto-Germanic,ainoa,ONLY,ainagaz,0.0028691345418941916
+Finnish,Proto-Germanic,pukki,MALE GOAT,bukkaz,0.0030666164010667574
+Finnish,Proto-Germanic,har̃maahaikar̃a,HERON,hraigrô,0.0030919214366138537
+Finnish,Proto-Germanic,mitata,MEASURE,metana,0.0031572565014664766
+Finnish,Proto-Germanic,yuusto,CHEESE,justaz,0.0033217686059976437
+Finnish,Proto-Germanic,lima,NASAL MUCUS (SNOT),slīma,0.0035204171951942476
+Finnish,Proto-Germanic,napa,NAVEL,nabalô,0.0035222242576344875
+Finnish,Proto-Germanic,sukka,STOCKING,sukkaz,0.0035231142540401716
+Finnish,Proto-Germanic,hattu,HEADGEAR,hattuz,0.003815271645133844
+Finnish,Proto-Germanic,olut,BEER,alu,0.004218157769372621
+Finnish,Proto-Germanic,leikkiæ,PLAY,laikana,0.0045284044282676295
+Finnish,Proto-Germanic,wati,DISH,fata,0.004894290583123073
+Finnish,Proto-Germanic,howi,YARD,hufa,0.004951419132307011
+Finnish,Proto-Germanic,ainoastaan,ONLY,ainagaz,0.005158892624531952
+Finnish,Proto-Germanic,wai,OR,jabai,0.00517097466962535
+Finnish,Proto-Germanic,walas,WHALE,walaz,0.0052789060115084885
+Finnish,Proto-Germanic,willa,WOOL,wullō,0.005568394975261737
+Finnish,Proto-Germanic,saha,SAW,sagō,0.005657498383147552
+Finnish,Proto-Germanic,helwetti,HELL,haljōwītija,0.006085234624969682
+Finnish,Proto-Germanic,maha,STOMACH,magô,0.006174290128767357
+Estonian,Proto-Germanic,kuningas,KING,kuningaz,4.0172083723644114e-05
+Estonian,Proto-Germanic,tasku,POCKET,taskō,0.00016053210421518305
+Estonian,Proto-Germanic,salw,OINTMENT,salbō,0.00022125938590111804
+Estonian,Proto-Germanic,kr̃iiskama,SHRIEK,krīskana,0.00023018017209730512
+Estonian,Proto-Germanic,udar̃,UDDER,ūdara,0.00030601655104234293
+Estonian,Proto-Germanic,haamer̃,HAMMER,hamaraz,0.0004924911046173541
+Estonian,Proto-Germanic,waht,GUARD,wahtwō,0.000552286470767438
+Estonian,Proto-Germanic,liim,GLUE,līmaz,0.0006335263191078466
+Estonian,Proto-Germanic,kits,GOAT,gaits,0.000723452430249516
+Estonian,Proto-Germanic,nəel,NEEDLE (FOR SEWING),nēθlō,0.0009776454291097192
+Estonian,Proto-Germanic,meisel,CHISEL,maitilaz,0.0010236578681286357
+Estonian,Proto-Germanic,haigur̃,HERON,hraigrô,0.0011356252758311092
+Estonian,Proto-Germanic,kann,JUG,kannō,0.0011427471729288374
+Estonian,Proto-Germanic,tütar̃,DAUGHTER,duhtēr,0.0012025162090365527
+Estonian,Proto-Germanic,kleit,DRESS,klaiθa,0.001307015213691698
+Estonian,Proto-Germanic,kaunis,BEAUTIFUL,skauniz,0.0014011094968165994
+Estonian,Proto-Germanic,magu,STOMACH,magô,0.0014031247896647558
+Estonian,Proto-Germanic,klaas,GLASS,glasa,0.0014223240805363302
+Estonian,Proto-Germanic,saag,SAW,sagō,0.0014370648015816778
+Estonian,Proto-Germanic,pann,PAN,pannō,0.0016274791533624766
+Estonian,Proto-Germanic,yuust,CHEESE,justaz,0.001735402228227989
+Estonian,Proto-Germanic,wennapoeg,NEPHEW,nefô,0.0017505132150406055
+Estonian,Proto-Germanic,paastuma,ABSTAIN FROM FOOD,fastāna,0.0018537425613861513
+Estonian,Proto-Germanic,peitel,CHISEL,baitilaz,0.0019235759133764407
+Estonian,Proto-Germanic,tumm,MUTE,stummaz,0.0020798710817055976
+Estonian,Proto-Germanic,hoor̃,PROSTITUTE,hōrō,0.002124352543887875
+Estonian,Proto-Germanic,tund,HOUR,stundō,0.0021604023575150233
+Estonian,Proto-Germanic,r̃ukis,RYE,rugiz,0.0022832985276444173
+Estonian,Proto-Germanic,neer̃,KIDNEY,neurô,0.0023262063263294053
+Estonian,Proto-Germanic,pr̃aadima,ROAST OR FRY,brēdana,0.002412201021165239
+Estonian,Proto-Germanic,nüüd,NOW,nu,0.002414002304000351
+Estonian,Proto-Germanic,maha ləikama,CUT DOWN,fallijana,0.0024937585443036703
+Estonian,Proto-Germanic,lombakas,LAME,lambaz,0.0026845055560236197
+Estonian,Proto-Germanic,naba,NAVEL,nabalô,0.0027061365090964573
+Estonian,Proto-Germanic,sukk,STOCKING,sukkaz,0.0027600220474612858
+Estonian,Proto-Germanic,seep,SOAP,saipō,0.0028098595495356093
+Estonian,Proto-Germanic,sigitama,BEGET,bigetana,0.0028769442803211476
+Estonian,Proto-Germanic,r̃anduma,LAND (DESCEND),landa,0.0028937817886730555
+Estonian,Proto-Germanic,kər̃i,THROAT,kelō,0.002945344708864983
+Estonian,Proto-Germanic,wær̃w,PAINT (PIGMENTS),farwō,0.003027732887838197
+Estonian,Proto-Germanic,wær̃w,COLOR,farwō,0.003027732887838197
+Estonian,Proto-Germanic,lubama,PROMISE,lubōna,0.0030482715897792723
+Estonian,Proto-Germanic,haak,HOOK,hakô,0.0031414759387681235
+Estonian,Proto-Germanic,lukk,LOCK,lukkaz,0.0032255502231901545
+Estonian,Proto-Germanic,məətma,MEASURE,metana,0.003579363641928457
+Estonian,Proto-Germanic,hoow,YARD,hufa,0.0038097271225280283
+Estonian,Proto-Germanic,tasuma,PAY,talōna,0.0039771004938427
+Estonian,Proto-Germanic,əepoeg,NEPHEW,nefô,0.003986457522881293
+Estonian,Proto-Germanic,aer̃,OAR,airō,0.004368869970396538
+Estonian,Proto-Germanic,əlu,BEER,alu,0.0044543771005591815
+Estonian,Proto-Germanic,pott,COOKING POT,puttaz,0.004525444862351069
+Estonian,Proto-Germanic,hüppama,JUMP,huppōna,0.004596231814386176
+Estonian,Proto-Germanic,tuwi,DOVE,dūbō,0.004745017751618952
+Estonian,Proto-Germanic,lakkuma,LICK,likkōna,0.004775536245716916
+Estonian,Proto-Germanic,sokk,STOCKING,sukkaz,0.004781140521599725
+Estonian,Proto-Germanic,oletama,GUESS,rēdana,0.004973434873160598
+Estonian,Proto-Germanic,pr̃itsima,SPLASH,sprittōna,0.00542374404292989
+Estonian,Proto-Germanic,will,WOOL,wullō,0.005684369852156035
+Estonian,Proto-Germanic,wær̃wima,DYE,farwō,0.006410520013250487
+Estonian,Proto-Germanic,ike,YOKE,juka,0.0067862249133369135
+Estonian,Proto-Germanic,laenama,BORROW,laihnōna,0.007117926999203439
+Estonian,Proto-Germanic,woodi,BED,badja,0.007375679048141182
+Estonian,Proto-Germanic,tall,STABLE,stallaz,0.00743345086896241
+Estonian,Proto-Germanic,püksid,TROUSERS,brōks,0.0074971044820791866
+Estonian,Proto-Germanic,wəi,OR,jabai,0.007711122600688514
+Estonian,Proto-Germanic,ar̃m,SCAR,arwaz,0.00794692809537223
+Estonian,Proto-Germanic,töör̃iist,TOOL,tōla,0.008073081623052536
+Estonian,Proto-Germanic,kamm,COMB,kambaz,0.008114238774737825
+Estonian,Proto-Germanic,pur̃yus,DRUNK,fullaz,0.00825029792774612
+Estonian,Proto-Germanic,ling,SLING,slingwana,0.008531625031935719
+Estonian,Proto-Germanic,tainas,DOUGH,daigaz,0.008538759992070322
+Estonian,Proto-Germanic,kübar̃,HEADGEAR,hūbō,0.00874216180082621
+Estonian,Proto-Germanic,taigen,DOUGH,daigaz,0.00874982331496632
+Estonian,Proto-Germanic,kaswama,GROW,waskana,0.009476179862275669
+Estonian,Proto-Germanic,link,LATCH,grindiz,0.009588312011537203
+Estonian,Proto-Germanic,wəlw,ARCH,xwalba,0.009632346939542624
+Estonian,Proto-Germanic,puur̃ima,BORE,burōna,0.009676839242394153
+Finnish,Lithuanian,luola,CAVE,olà,0.0002901922538997015
+Finnish,Lithuanian,kir̃wes,AXE,kir̃vis,0.0005397450673717552
+Finnish,Lithuanian,sielu,SOUL,síela,0.0007096412178373424
+Finnish,Lithuanian,olut,BEER,alùs,0.0007574821625327965
+Finnish,Lithuanian,pur̃ye,SAILCLOTH,bùrė,0.0007907163351889013
+Finnish,Lithuanian,laiwa,SHIP,laĩvas,0.0010229448413117126
+Estonian,Latvian,alligaator̃,CROCODILE,aligators,3.880729743765965e-05
+Estonian,Latvian,naba,NAVEL,naba,6.90455066328921e-05
+Estonian,Latvian,ling,SLING,linga,0.0001302167729280157
+Estonian,Latvian,kiiwer̃,HELMET,k̩ivere,0.0001334162512415249
+Estonian,Latvian,pr̃ussakas,COCKROACH,prusaks,0.00027184482054676273
+Estonian,Latvian,pipar̃,PEPPER,pipari,0.0002751759511019358
+Estonian,Latvian,tund,HOUR,stunda,0.00037835066938141093
+Estonian,Latvian,kleit,DRESS,kleita,0.0004070742971800101
+Estonian,Latvian,seen,MUSHROOM,sēne,0.0004648590980848022
+Estonian,Latvian,liim,GLUE,līme,0.0004929083005920099
+Estonian,Latvian,wagu,FURROW,vaga,0.0005237342698363179
+Estonian,Latvian,wəi,OR,vai,0.000595697850935939
+Estonian,Latvian,pann,PAN,panna,0.0006135289774776842
+Estonian,Latvian,kəblas,HOE,kaplis,0.0006790845231272602
+Estonian,Latvian,r̃aamat,BOOK,grāmata,0.0007425138044069302
+Estonian,Latvian,kir̃wes,AXE,cirvis,0.0007763585276886475
+Estonian,Latvian,aer̃utama,ROW,airēt,0.0007928361437342657
+Estonian,Latvian,kes,WHO,kas,0.0007928704584029278
+Estonian,Latvian,tšiili pipar̃,CHILI PEPPER,sarkanie pipari,0.00083664778842929
+Estonian,Latvian,neer̃,KIDNEY,niere,0.0008746099159725462
+Estonian,Latvian,kor̃sten,CHIMNEY,skurstenis,0.0009415619684230991
+Estonian,Latvian,kamm,COMB,k̩emme,0.001006740735250089
+Estonian,Latvian,ar̃st,PHYSICIAN,ārsts,0.0010701201521360337
+Estonian,Latvian,mets,FOREST,mežs,0.0012698661855558013
+Estonian,Latvian,ta,HE OR SHE OR IT,tā,0.0013377878646548824
+Estonian,Latvian,tur̃g,MARKET,tirgus,0.0014279268933837796
+Estonian,Latvian,laulatus,MARRIAGE OR WEDDING,laulības,0.0016751283588596344
+Estonian,Latvian,maksma,PAY,maksāt,0.0019150894650692418
+Estonian,Latvian,wəlw,ARCH,velve,0.00220479929619688
+Estonian,Latvian,saar̃,ISLAND,sala,0.0023678424798572184
+Estonian,Latvian,mər̃d,FISH TRAP,murds,0.0024067029189502875
+Estonian,Latvian,kangastelyed,LOOM,stelles,0.0024518324989011298
+Estonian,Latvian,əlu,BEER,alus,0.002521967569295458
+Estonian,Latvian,üles wətma,PICK UP,uzlasīt,0.0025847808268858463
+Estonian,Latvian,kər̃wits,PUMPKIN,k̩irbis,0.0026341872114624687
+Estonian,Latvian,will,WOOL,vilna,0.002750898210048369
+Estonian,Latvian,pulyong,SOUP,buljons,0.0029103889559546348
+Estonian,Latvian,maks,TAX,maksa,0.002955239858601577
+Estonian,Latvian,tüür̃,RUDDER,stūre,0.0034356794185573802
+Estonian,Latvian,tuba,ROOM,istaba,0.003444757910423202
+Estonian,Latvian,oinas,RAM,auns,0.003452905431731601
+Estonian,Latvian,helmes,BEAD,krelles,0.0038312103893852756
+Estonian,Latvian,aer̃,OAR,airis,0.004084141156261656
+Northern Saami,Proto-Germanic,daigi,DOUGH,daigaz,0.00035495994683509835
+Northern Saami,Proto-Germanic,duvva,DOVE,dūbō,0.0006222283933060568
+Northern Saami,Proto-Germanic,airu,OAR,airō,0.0007018574513947273
+Northern Saami,Proto-Germanic,diŋgɑ,THING,θinga,0.00087935797540728
+Northern Saami,Proto-Germanic,haigir̃,HERON,hraigrô,0.0009852613190727277
+Northern Saami,Proto-Germanic,mannu,MOON,manō,0.0010517211678480187
+Northern Saami,Proto-Germanic,nallu,NEEDLE (FOR SEWING),nēθlō,0.0011005479190460132
+Northern Saami,Proto-Germanic,ahppɑ,MONKEY,apô,0.001149547291600217
+Northern Saami,Proto-Germanic,suvr̃r̃is,SOUR,sūraz,0.0011517037450058387
+Northern Saami,Proto-Germanic,r̃assi,GRASS,grasa,0.0013252056901357223
+Northern Saami,Proto-Germanic,stuor̃ɑt,BIG,stōraz,0.0014233968602966884
+Northern Saami,Proto-Germanic,vuollegɑš,LOW,lēgaz,0.0015249200827288645
+Northern Saami,Proto-Germanic,havvɑr̃,OAT,habrô,0.0015373679323673617
+Northern Saami,Proto-Germanic,lase,GLASS,glasa,0.0016283811375312762
+Northern Saami,Proto-Germanic,banno,PAN,pannō,0.0019538742732866377
+Northern Saami,Proto-Germanic,ullu,WOOL,wullō,0.002208815129002839
+Northern Saami,Proto-Germanic,duopmu,JUDGMENT,dōmaz,0.0024982741066994496
+Northern Saami,Proto-Germanic,galbi,CALF,kalbaz,0.0025904904085387592
+Northern Saami,Proto-Germanic,gonɑgɑs,KING,kuningaz,0.0032965817048672408
+Northern Saami,Proto-Germanic,aksil,AXLE,ahslō,0.003652386928760021
+Northern Saami,Proto-Germanic,fuor̃r̃a,PROSTITUTE,hōrō,0.004043990920280627
+Northern Saami,Proto-Germanic,akšu,AXE,akwisī,0.004294550348095005
+Northern Saami,Proto-Germanic,beɑvdi,TABLE,burda,0.0043339034448947045
+Udmurt,Ossetic,dunʸnʸe,WORLD,дуне,0.00031536002413234954
+Udmurt,Ossetic,r̃uc̷ʸka,PEN,ручкæ,0.0005803957502116264
+Komi,Ossetic,kr̃olik,RABBIT,кролик,0.00011159323341836114
+Komi,Ossetic,zep,POCKET,дзыпп,0.0012865197842057974

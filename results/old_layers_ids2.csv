@@ -1,0 +1,16 @@
+kind,ranked,witness,with_counterpart,detected,z,strict_list,candidates
+case,Finnish,Proto-Germanic,1306,True,18.3,47,42
+case,Estonian,Proto-Germanic,1262,True,26.0,90,77
+case,Finnish,Lithuanian,1718,True,5.7,42,6
+case,Estonian,Latvian,1677,True,19.7,122,43
+case,Erzya Mordvin,Lithuanian,1368,False,0.6,31,0
+case,Northern Saami,Proto-Germanic,1049,True,11.1,35,23
+case,Udmurt,Ossetic,1488,False,2.0,55,2
+case,Komi,Ossetic,1724,False,0.2,43,2
+case,Hungarian,Ossetic,1678,False,3.7,17,0
+control,Nenets,Lithuanian,1290,False,0.0,1,0
+control,Nenets,Ossetic,1276,False,-0.2,0,0
+control,Selkup,Lithuanian,1220,False,1.5,0,0
+control,Selkup,Ossetic,1206,False,-0.5,8,0
+control,Khanty,Lithuanian,1394,True,5.2,1,0
+control,Mansi,Lithuanian,1457,False,-1.0,0,0

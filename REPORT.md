@@ -3592,6 +3592,24 @@ The controls hold, so the question runs may be read: **no layer is shared betwee
 
 The verdict is the same: goal missed at 1 of 3, controls clean. Sumerian with Akkadian is stronger with the fuller lists. Sumerian with Akkadian withheld now stands at nine words, one short of a claim.
 
+## 154. The Near East with every dictionary gloss keyed to meanings: still 1 of 3. Goal missed (`run_near_east2.py`)
+
+Sections 152 and 153 keyed a dictionary word to a meaning only by its one guide word. Here every gloss of an entry is used (guide word, meaning line, sense glosses, split at commas, semicolons, slashes and "or"), which nearly doubles the lists: Sumerian 3,039 word-meaning rows (from 1,943), Akkadian 2,299 (from 1,318). Nothing else changes. Rules committed first (f7155dc); not blind.
+
+| Run | Words compared | Deviations | Candidates | Claimed |
+|---|---|---|---|---|
+| Sumerian, Akkadian | 2,742 | **28.2** | **78** | yes |
+| Elamite, Akkadian | 675 | 5.6 (detected) | 3 | no |
+| Hittite, Akkadian | 919 | 0.6 | 1 | no |
+| Sumerian against Elamite, Hittite, Aramaic (Akkadian withheld; reported) | 2,911 | 4.8 | 5 | no |
+| 12 controls | | at most 3.4 | at most 2 | none |
+
+**Goal missed** on Q1 (1 of 3). Q2 met (0 of 12): the looser keying costs nothing in the controls.
+
+Sumerian with Akkadian keeps growing with the lists (11.6, 17.6, now 28.2 deviations; 48, 71, 78 candidates). Elamite with Akkadian is now detected (5.6) but lists three words, all right as far as I can judge (*šu-kur-ru-um* with *šukurru* spear, *a-na-ku* with *annaku* tin, *ma-an-za-at* with *manziat* rainbow): the series' Elamite list has 787 forms, of which 675 find any Akkadian counterpart, and a layer cannot show ten words in that. Hittite shows nothing; its Akkadian words are largely written as Akkadograms and are not in a list of Hittite word forms. For both the answer is "not enough data of the right kind", which is one of the conditions the user set for the method ("provided there is enough data").
+
+The withheld-source run for Sumerian goes down with the looser keying (11.1 to 4.8 deviations): more Sumerian words per meaning are more chances for chance, and the handful of words that reached Aramaic stays a handful.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

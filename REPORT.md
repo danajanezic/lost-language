@@ -4586,7 +4586,7 @@ Section 201 left the claim as: when the ranked list and the witnesses each hold 
 | cases SAID with the source withheld | **7 of 7**; all four witnesses claim in every case (28 of 28 runs; 21 to 85 candidates) | none to run |
 | controls (cases of one source against cases of the other) | 0 of 7 (at most 4 candidates) | 0 of 1 |
 
-**Goal missed**, on the first check for the old source: only one list holds 40 words against Mandarin (the next: Japanese 46; Vietnamese 35; Oroqen 11; WhiteHmong 4; Archi 2; Wichi 1). The possibility was declared before the run: Mandarin has changed too much since the loans were made to stand for their source, so the old-source half could not be set up.
+**Goal missed**, on the first check for the old source: only one list holds 40 words against Mandarin (the next are Vietnamese 35, Oroqen 11 and Hmong 4). The possibility was declared before the run: Mandarin has changed too much since the loans were made to stand for their source, so the old-source half could not be set up.
 
 **The recent half is the cleanest result the claim has had.** Seven lists that no earlier test of it used, six families from Mexico to Chile, sounds instead of spellings: every one is found through every one of four other borrowers, Spanish never on the table, and nothing is claimed against Japanese. With sections 194, 200 and 201, lists with a large layer are now found in 24 of 24, of which these 7 were tested under the form fixed in advance.
 
@@ -4598,7 +4598,7 @@ Section 201 left the claim as: when the ranked list and the witnesses each hold 
 | Japanese, Vietnamese | 9.7 | 4 | no |
 | Japanese or Vietnamese with Thai or Hmong | at most 7.7 | at most 1 | no |
 
-Vietnamese against Japanese lists thirteen words, and they are the Chinese-character vocabulary the two share: *độc* with *doku* "poison", *địa ngục* with *jigoku* "hell", *âm nhạc* with *ongaku* "music", *nông dân* with *nōmin* "farmer", *đồng* with *dō* "copper", *vũ khí* with *buki* "weapons", *bộ phận* with *bubun* "part", *phá hoại* with *hakai* "destroy" (the forms are the database's transcriptions, given here in their usual spellings). No Chinese list was given. Part of these are modern compounds coined in Japan from Chinese elements and taken into Vietnamese through Chinese, so the layer is old in its material and partly recent in its words. The other direction lists four and claims nothing, which shows again that a claim depends on which list is ranked. One pair, seen after the test: it is an example that an old layer can be found without its source, not a measurement.
+Vietnamese against Japanese lists thirteen words, and they are the Chinese-character vocabulary the two share: *độc* with *doku* "poison", *địa ngục* with *jigoku* "hell", *âm nhạc* with *ongaku* "music", *nông dân* with *nōmin* "farmer", *đồng* with *dō* "copper", *vũ khí* with *buki* "weapons", *bộ phận* with *bubun* "part", *phá hoại* with *hakai* "destroy" (the run printed the database's transcriptions; the usual spellings given here are my rendering of them and were not checked against a dictionary). No Chinese list was given. Part of these are modern compounds coined in Japan from Chinese elements and taken into Vietnamese through Chinese, so the layer is old in its material and partly recent in its words. The other direction lists four and claims nothing, which shows again that a claim depends on which list is ranked. One pair, seen after the test: it is an example that an old layer can be found without its source, not a measurement.
 
 ## Sources
 

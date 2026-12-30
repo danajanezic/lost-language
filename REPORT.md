@@ -1995,8 +1995,8 @@ Independent reviews of this project are filed as issues in the repository. This 
 | Issue | Main finding | Taken up | Not done |
 |---|---|---|---|
 | #1, #2, #6, #10, #14 | The early shared-source results support detection of a shared layer more than support by every recipient | Sections 9 to 20 and the "every pair" rule of section 48; README no longer claims support by all recipients | A donor-form reconstruction (#3, being built ticket by ticket in `src/phono_attestation.py`) |
-| #16 | Only 187 of 415 links in the dated benchmarks are labelled on both sides | Stated in the benchmark sections | A full audit of the South Asian labels |
-| #19, #23 | Hash order changed filter decisions; one control did not replicate | Hash dependence removed from later scripts; reruns in sections 20 and 21 | |
+| #16 | Only 187 of 415 links in the dated benchmarks are labelled on both sides | Sections 19 and 23 (support without single partners; dated words only) | A full audit of the South Asian labels |
+| #19, #23 | Hash order changed filter decisions; one control did not replicate | Sections 21 and 24 (correction and reruns with sorted loops); mixed stand-in rule in section 20 | |
 | #25 | Twenty planted concepts do not bound the number of shared words | Section 22 reworded; aged planting in section 50 | |
 | #30 | Donor choice and loan age are confounded in section 25 | Stated as a limit | A design that separates them |
 | #33, #42 | The Mediterranean result does not show a lost source; the loan screen removes none of the six forms | README softened; note added to section 39 today | A new list chosen without knowledge of Greek counterparts; matched irregular known loans |

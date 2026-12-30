@@ -1,0 +1,507 @@
+source,ranked,family,z,candidates,qualifies
+Tatar,Abkhaz,Abkhaz-Adyge,1.3,1,False
+Tatar,Adyghe,Abkhaz-Adyge,4.7,5,False
+Tatar,Aleut,Eskimo-Aleut,0.7,0,False
+Tatar,Armenian,Indo-European,4.0,9,False
+Tatar,Avar,Nakh-Daghestanian,13.2,36,False
+Tatar,Basque,Basque,2.7,0,False
+Tatar,Belarusian,Indo-European,-0.2,0,False
+Tatar,Bengali,Indo-European,4.6,4,False
+Tatar,Breton,Indo-European,1.4,0,False
+Tatar,Bulgarian,Indo-European,2.0,6,False
+Tatar,Burushaski,Burushaski,7.4,10,False
+Tatar,Buryat,Mongolic-Khitan,6.9,4,False
+Tatar,Catalan,Indo-European,0.7,0,False
+Tatar,Central Siberian Yupik,Eskimo-Aleut,0.5,0,False
+Tatar,Chechen,Nakh-Daghestanian,8.0,18,False
+Tatar,Chukchi,Chukotko-Kamchatkan,-0.1,0,False
+Tatar,Croatian,Indo-European,1.7,3,False
+Tatar,Czech,Indo-European,-1.0,0,False
+Tatar,Danish,Indo-European,-0.4,0,False
+Tatar,Dargwa,Nakh-Daghestanian,11.2,33,False
+Tatar,Dutch,Indo-European,0.1,3,False
+Tatar,Erzya,Uralic,4.2,10,False
+Tatar,Estonian,Uralic,2.4,4,False
+Tatar,Evenki,Tungusic,3.6,2,False
+Tatar,Finnish,Uralic,3.3,2,False
+Tatar,Forest Enets,Uralic,-0.7,0,False
+Tatar,French,Indo-European,1.3,2,False
+Tatar,Georgian,Kartvelian,3.6,7,False
+Tatar,German,Indo-European,0.6,0,False
+Tatar,Hill Mari,Uralic,14.0,29,False
+Tatar,Hindi,Indo-European,5.6,9,False
+Tatar,Hokkaido Ainu,Ainu,2.3,0,False
+Tatar,Hungarian,Uralic,4.2,6,False
+Tatar,Icelandic,Indo-European,-0.0,0,False
+Tatar,Inari Sami,Uralic,0.8,0,False
+Tatar,Irish,Indo-European,-1.8,1,False
+Tatar,Italian,Indo-European,1.1,0,False
+Tatar,Itelmen,Chukotko-Kamchatkan,2.5,1,False
+Tatar,Japanese,Japonic,3.2,1,False
+Tatar,Kalaallisut,Eskimo-Aleut,3.3,2,False
+Tatar,Kalmyk,Mongolic-Khitan,9.1,5,False
+Tatar,Kannada,Dravidian,4.7,0,False
+Tatar,Ket,Yeniseian,0.5,0,False
+Tatar,Khalkha Mongolian,Mongolic-Khitan,9.5,0,False
+Tatar,Kildin Sami,Uralic,0.6,0,False
+Tatar,Komi-Permyak,Uralic,0.7,0,False
+Tatar,Komi-Zyrian,Uralic,1.3,1,False
+Tatar,Korean,Koreanic,-0.7,0,False
+Tatar,Lak,Nakh-Daghestanian,8.5,21,False
+Tatar,Latin,Indo-European,2.3,0,False
+Tatar,Latvian,Indo-European,-0.3,0,False
+Tatar,Lezgian,Nakh-Daghestanian,24.9,63,True
+Tatar,Lithuanian,Indo-European,0.9,0,False
+Tatar,Livonian,Uralic,3.7,2,False
+Tatar,Lule Sami,Uralic,1.6,0,False
+Tatar,Malayalam,Dravidian,1.1,1,False
+Tatar,Manchu,Tungusic,0.4,2,False
+Tatar,Mandarin Chinese,Sino-Tibetan,-0.8,0,False
+Tatar,Meadow Mari,Uralic,22.4,72,True
+Tatar,Modern Greek,Indo-European,1.5,1,False
+Tatar,Modern Hebrew,Afro-Asiatic,2.7,4,False
+Tatar,Moksha,Uralic,6.1,8,False
+Tatar,Nanai,Tungusic,6.4,3,False
+Tatar,Nganasan,Uralic,0.8,0,False
+Tatar,Nivkh,Nivkh,2.1,0,False
+Tatar,North Karelian,Uralic,3.1,3,False
+Tatar,Northern Khanty,Uralic,2.0,1,False
+Tatar,Northern Kurdish,Indo-European,12.7,27,False
+Tatar,Northern Mansi,Uralic,0.4,0,False
+Tatar,Northern Pashto,Indo-European,16.9,55,True
+Tatar,Northern Sami,Uralic,1.3,0,False
+Tatar,Northern Selkup,Uralic,0.9,0,False
+Tatar,Northern Yukaghir,Yukaghir,1.7,0,False
+Tatar,Norwegian (Bokmål),Indo-European,0.0,1,False
+Tatar,Olonets Karelian,Uralic,2.4,4,False
+Tatar,Ossetian,Indo-European,4.7,5,False
+Tatar,Polish,Indo-European,-0.5,0,False
+Tatar,Portuguese,Indo-European,-1.1,0,False
+Tatar,Romanian,Indo-European,-0.1,3,False
+Tatar,Skolt Sami,Uralic,-0.4,0,False
+Tatar,Slovak,Indo-European,-1.3,0,False
+Tatar,Slovene,Indo-European,1.1,0,False
+Tatar,Southern Sami,Uralic,1.3,2,False
+Tatar,Southern Yukaghir,Yukaghir,1.7,1,False
+Tatar,Spanish,Indo-European,-1.0,0,False
+Tatar,Standard Albanian,Indo-European,2.1,2,False
+Tatar,Standard Arabic,Afro-Asiatic,8.2,32,False
+Tatar,Swedish,Indo-European,-0.2,0,False
+Tatar,Tamil,Dravidian,1.5,0,False
+Tatar,Telugu,Dravidian,2.5,0,False
+Tatar,Tsez,Nakh-Daghestanian,7.1,21,False
+Tatar,Tundra Nenets,Uralic,-0.0,0,False
+Tatar,Udmurt,Uralic,10.2,31,False
+Tatar,Ukrainian,Indo-European,-0.9,0,False
+Tatar,Veps,Uralic,5.1,2,False
+Tatar,Welsh,Indo-European,-1.0,0,False
+Tatar,Western Farsi,Indo-European,14.8,58,True
+Turkish,Abkhaz,Abkhaz-Adyge,2.8,5,False
+Turkish,Adyghe,Abkhaz-Adyge,5.4,6,False
+Turkish,Aleut,Eskimo-Aleut,0.2,1,False
+Turkish,Armenian,Indo-European,4.0,4,False
+Turkish,Avar,Nakh-Daghestanian,10.0,31,False
+Turkish,Basque,Basque,1.4,0,False
+Turkish,Belarusian,Indo-European,0.3,0,False
+Turkish,Bengali,Indo-European,3.7,1,False
+Turkish,Breton,Indo-European,0.8,0,False
+Turkish,Bulgarian,Indo-European,9.5,21,False
+Turkish,Burushaski,Burushaski,7.0,14,False
+Turkish,Buryat,Mongolic-Khitan,6.4,0,False
+Turkish,Catalan,Indo-European,3.0,3,False
+Turkish,Central Siberian Yupik,Eskimo-Aleut,3.5,0,False
+Turkish,Chechen,Nakh-Daghestanian,5.0,3,False
+Turkish,Chukchi,Chukotko-Kamchatkan,1.2,0,False
+Turkish,Croatian,Indo-European,5.0,11,False
+Turkish,Czech,Indo-European,-0.8,1,False
+Turkish,Danish,Indo-European,0.2,1,False
+Turkish,Dargwa,Nakh-Daghestanian,11.1,28,False
+Turkish,Dutch,Indo-European,0.7,1,False
+Turkish,Erzya,Uralic,5.0,6,False
+Turkish,Estonian,Uralic,5.0,1,False
+Turkish,Evenki,Tungusic,3.4,2,False
+Turkish,Finnish,Uralic,0.5,0,False
+Turkish,Forest Enets,Uralic,1.5,0,False
+Turkish,French,Indo-European,2.0,3,False
+Turkish,Georgian,Kartvelian,4.7,12,False
+Turkish,German,Indo-European,1.1,1,False
+Turkish,Hill Mari,Uralic,7.9,17,False
+Turkish,Hindi,Indo-European,13.8,44,True
+Turkish,Hokkaido Ainu,Ainu,1.0,2,False
+Turkish,Hungarian,Uralic,5.0,10,False
+Turkish,Icelandic,Indo-European,1.0,0,False
+Turkish,Inari Sami,Uralic,-0.4,0,False
+Turkish,Irish,Indo-European,-0.2,0,False
+Turkish,Italian,Indo-European,2.1,2,False
+Turkish,Itelmen,Chukotko-Kamchatkan,-1.2,0,False
+Turkish,Japanese,Japonic,0.6,1,False
+Turkish,Kalaallisut,Eskimo-Aleut,0.1,0,False
+Turkish,Kalmyk,Mongolic-Khitan,11.5,5,False
+Turkish,Kannada,Dravidian,2.2,2,False
+Turkish,Ket,Yeniseian,-0.5,0,False
+Turkish,Khalkha Mongolian,Mongolic-Khitan,13.0,10,False
+Turkish,Kildin Sami,Uralic,0.3,0,False
+Turkish,Komi-Permyak,Uralic,3.5,1,False
+Turkish,Komi-Zyrian,Uralic,1.6,0,False
+Turkish,Korean,Koreanic,2.0,0,False
+Turkish,Lak,Nakh-Daghestanian,12.9,44,True
+Turkish,Latin,Indo-European,1.9,1,False
+Turkish,Latvian,Indo-European,-1.2,1,False
+Turkish,Lezgian,Nakh-Daghestanian,38.5,89,True
+Turkish,Lithuanian,Indo-European,1.6,0,False
+Turkish,Livonian,Uralic,0.9,0,False
+Turkish,Lule Sami,Uralic,0.8,0,False
+Turkish,Malayalam,Dravidian,2.8,1,False
+Turkish,Manchu,Tungusic,3.7,1,False
+Turkish,Mandarin Chinese,Sino-Tibetan,0.5,1,False
+Turkish,Meadow Mari,Uralic,12.3,23,False
+Turkish,Modern Greek,Indo-European,4.4,19,False
+Turkish,Modern Hebrew,Afro-Asiatic,3.5,7,False
+Turkish,Moksha,Uralic,3.3,2,False
+Turkish,Nanai,Tungusic,-0.2,0,False
+Turkish,Nganasan,Uralic,2.6,0,False
+Turkish,Nivkh,Nivkh,1.5,0,False
+Turkish,North Karelian,Uralic,0.4,0,False
+Turkish,Northern Khanty,Uralic,1.7,0,False
+Turkish,Northern Kurdish,Indo-European,26.7,77,True
+Turkish,Northern Mansi,Uralic,0.4,0,False
+Turkish,Northern Pashto,Indo-European,37.5,79,True
+Turkish,Northern Sami,Uralic,0.3,0,False
+Turkish,Northern Selkup,Uralic,3.0,0,False
+Turkish,Northern Yukaghir,Yukaghir,3.3,0,False
+Turkish,Norwegian (Bokmål),Indo-European,-0.2,2,False
+Turkish,Olonets Karelian,Uralic,1.9,0,False
+Turkish,Ossetian,Indo-European,5.7,6,False
+Turkish,Polish,Indo-European,2.0,2,False
+Turkish,Portuguese,Indo-European,-0.6,2,False
+Turkish,Romanian,Indo-European,3.6,12,False
+Turkish,Skolt Sami,Uralic,1.2,0,False
+Turkish,Slovak,Indo-European,2.2,2,False
+Turkish,Slovene,Indo-European,1.0,1,False
+Turkish,Southern Sami,Uralic,2.2,0,False
+Turkish,Southern Yukaghir,Yukaghir,1.9,0,False
+Turkish,Spanish,Indo-European,0.4,3,False
+Turkish,Standard Albanian,Indo-European,9.2,37,False
+Turkish,Standard Arabic,Afro-Asiatic,19.3,65,True
+Turkish,Swedish,Indo-European,1.5,0,False
+Turkish,Tamil,Dravidian,0.5,4,False
+Turkish,Telugu,Dravidian,1.9,0,False
+Turkish,Tsez,Nakh-Daghestanian,12.0,27,False
+Turkish,Tundra Nenets,Uralic,1.4,0,False
+Turkish,Udmurt,Uralic,5.4,6,False
+Turkish,Ukrainian,Indo-European,0.7,0,False
+Turkish,Veps,Uralic,2.2,0,False
+Turkish,Welsh,Indo-European,4.5,0,False
+Turkish,Western Farsi,Indo-European,31.6,114,True
+Western Farsi,Abkhaz,Abkhaz-Adyge,1.0,0,False
+Western Farsi,Adyghe,Abkhaz-Adyge,1.8,2,False
+Western Farsi,Aleut,Eskimo-Aleut,0.0,0,False
+Western Farsi,Avar,Nakh-Daghestanian,13.9,43,True
+Western Farsi,Bashkir,Turkic,15.6,36,False
+Western Farsi,Basque,Basque,0.9,1,False
+Western Farsi,Burushaski,Burushaski,20.7,51,True
+Western Farsi,Buryat,Mongolic-Khitan,2.3,0,False
+Western Farsi,Central Siberian Yupik,Eskimo-Aleut,-0.8,0,False
+Western Farsi,Chechen,Nakh-Daghestanian,3.1,1,False
+Western Farsi,Chukchi,Chukotko-Kamchatkan,-0.4,0,False
+Western Farsi,Chuvash,Turkic,3.2,1,False
+Western Farsi,Dargwa,Nakh-Daghestanian,11.2,36,False
+Western Farsi,Erzya,Uralic,2.4,6,False
+Western Farsi,Estonian,Uralic,2.2,0,False
+Western Farsi,Evenki,Tungusic,-1.4,0,False
+Western Farsi,Finnish,Uralic,4.3,0,False
+Western Farsi,Forest Enets,Uralic,-1.6,0,False
+Western Farsi,Georgian,Kartvelian,6.9,13,False
+Western Farsi,Hill Mari,Uralic,4.1,4,False
+Western Farsi,Hokkaido Ainu,Ainu,-0.3,0,False
+Western Farsi,Hungarian,Uralic,4.5,0,False
+Western Farsi,Inari Sami,Uralic,3.1,8,False
+Western Farsi,Itelmen,Chukotko-Kamchatkan,1.5,1,False
+Western Farsi,Japanese,Japonic,-0.9,0,False
+Western Farsi,Kalaallisut,Eskimo-Aleut,2.8,1,False
+Western Farsi,Kalmyk,Mongolic-Khitan,-0.5,0,False
+Western Farsi,Kannada,Dravidian,4.9,6,False
+Western Farsi,Kazakh,Turkic,21.6,51,True
+Western Farsi,Ket,Yeniseian,-0.8,0,False
+Western Farsi,Khalkha Mongolian,Mongolic-Khitan,1.7,0,False
+Western Farsi,Kildin Sami,Uralic,1.7,0,False
+Western Farsi,Komi-Permyak,Uralic,5.2,3,False
+Western Farsi,Komi-Zyrian,Uralic,7.8,4,False
+Western Farsi,Korean,Koreanic,2.1,0,False
+Western Farsi,Lak,Nakh-Daghestanian,21.2,52,True
+Western Farsi,Lezgian,Nakh-Daghestanian,22.5,79,True
+Western Farsi,Livonian,Uralic,2.4,0,False
+Western Farsi,Lule Sami,Uralic,2.8,0,False
+Western Farsi,Malayalam,Dravidian,5.0,0,False
+Western Farsi,Manchu,Tungusic,0.6,0,False
+Western Farsi,Mandarin Chinese,Sino-Tibetan,1.2,0,False
+Western Farsi,Meadow Mari,Uralic,3.6,8,False
+Western Farsi,Modern Hebrew,Afro-Asiatic,10.7,4,False
+Western Farsi,Moksha,Uralic,1.7,3,False
+Western Farsi,Nanai,Tungusic,0.2,0,False
+Western Farsi,Nganasan,Uralic,1.2,1,False
+Western Farsi,Nivkh,Nivkh,-0.2,0,False
+Western Farsi,North Azerbaijani,Turkic,41.9,138,True
+Western Farsi,North Karelian,Uralic,2.2,1,False
+Western Farsi,Northern Khanty,Uralic,1.6,1,False
+Western Farsi,Northern Mansi,Uralic,4.9,1,False
+Western Farsi,Northern Sami,Uralic,4.9,1,False
+Western Farsi,Northern Selkup,Uralic,-0.5,0,False
+Western Farsi,Northern Uzbek,Turkic,33.0,110,True
+Western Farsi,Northern Yukaghir,Yukaghir,-0.8,0,False
+Western Farsi,Olonets Karelian,Uralic,3.1,0,False
+Western Farsi,Sakha,Turkic,1.6,0,False
+Western Farsi,Skolt Sami,Uralic,3.3,4,False
+Western Farsi,Southern Sami,Uralic,3.8,2,False
+Western Farsi,Southern Yukaghir,Yukaghir,-0.4,0,False
+Western Farsi,Standard Arabic,Afro-Asiatic,38.3,110,True
+Western Farsi,Tamil,Dravidian,6.1,4,False
+Western Farsi,Tatar,Turkic,24.1,53,True
+Western Farsi,Telugu,Dravidian,2.1,0,False
+Western Farsi,Tsez,Nakh-Daghestanian,8.7,29,False
+Western Farsi,Tundra Nenets,Uralic,1.1,0,False
+Western Farsi,Turkish,Turkic,27.1,111,True
+Western Farsi,Udmurt,Uralic,4.8,9,False
+Western Farsi,Veps,Uralic,3.2,0,False
+German,Abkhaz,Abkhaz-Adyge,2.1,0,False
+German,Adyghe,Abkhaz-Adyge,4.1,0,False
+German,Aleut,Eskimo-Aleut,0.7,0,False
+German,Avar,Nakh-Daghestanian,-0.2,0,False
+German,Bashkir,Turkic,2.1,0,False
+German,Basque,Basque,2.6,0,False
+German,Burushaski,Burushaski,-0.4,0,False
+German,Buryat,Mongolic-Khitan,-1.3,0,False
+German,Central Siberian Yupik,Eskimo-Aleut,-0.1,1,False
+German,Chechen,Nakh-Daghestanian,1.3,0,False
+German,Chukchi,Chukotko-Kamchatkan,-2.1,0,False
+German,Chuvash,Turkic,-1.3,0,False
+German,Dargwa,Nakh-Daghestanian,-0.2,0,False
+German,Erzya,Uralic,-0.7,0,False
+German,Estonian,Uralic,8.6,13,False
+German,Evenki,Tungusic,-2.2,0,False
+German,Finnish,Uralic,3.8,2,False
+German,Forest Enets,Uralic,-2.1,0,False
+German,Georgian,Kartvelian,0.7,2,False
+German,Hill Mari,Uralic,1.1,1,False
+German,Hokkaido Ainu,Ainu,0.4,0,False
+German,Hungarian,Uralic,1.9,1,False
+German,Inari Sami,Uralic,7.8,11,False
+German,Itelmen,Chukotko-Kamchatkan,-1.0,0,False
+German,Japanese,Japonic,2.2,1,False
+German,Kalaallisut,Eskimo-Aleut,1.6,0,False
+German,Kalmyk,Mongolic-Khitan,-0.5,0,False
+German,Kannada,Dravidian,0.0,0,False
+German,Kazakh,Turkic,0.6,0,False
+German,Ket,Yeniseian,0.8,0,False
+German,Khalkha Mongolian,Mongolic-Khitan,-2.4,0,False
+German,Kildin Sami,Uralic,3.5,0,False
+German,Komi-Permyak,Uralic,2.8,0,False
+German,Komi-Zyrian,Uralic,3.9,0,False
+German,Korean,Koreanic,0.1,0,False
+German,Lak,Nakh-Daghestanian,0.1,0,False
+German,Lezgian,Nakh-Daghestanian,0.2,0,False
+German,Livonian,Uralic,10.3,19,False
+German,Lule Sami,Uralic,12.5,18,False
+German,Malayalam,Dravidian,2.4,0,False
+German,Manchu,Tungusic,0.0,1,False
+German,Mandarin Chinese,Sino-Tibetan,0.8,0,False
+German,Meadow Mari,Uralic,-0.6,0,False
+German,Modern Hebrew,Afro-Asiatic,-0.4,1,False
+German,Moksha,Uralic,-0.4,0,False
+German,Nanai,Tungusic,0.2,1,False
+German,Nganasan,Uralic,0.1,0,False
+German,Nivkh,Nivkh,-0.2,0,False
+German,North Azerbaijani,Turkic,0.1,0,False
+German,North Karelian,Uralic,-0.1,1,False
+German,Northern Khanty,Uralic,-1.2,0,False
+German,Northern Mansi,Uralic,-0.2,0,False
+German,Northern Sami,Uralic,14.1,18,False
+German,Northern Selkup,Uralic,-0.9,0,False
+German,Northern Uzbek,Turkic,1.0,0,False
+German,Northern Yukaghir,Yukaghir,-1.5,0,False
+German,Olonets Karelian,Uralic,2.5,5,False
+German,Sakha,Turkic,-0.3,0,False
+German,Skolt Sami,Uralic,3.8,0,False
+German,Southern Sami,Uralic,7.3,20,False
+German,Southern Yukaghir,Yukaghir,-1.0,0,False
+German,Standard Arabic,Afro-Asiatic,-0.5,0,False
+German,Tamil,Dravidian,1.2,0,False
+German,Tatar,Turkic,-1.0,0,False
+German,Telugu,Dravidian,-0.2,0,False
+German,Tsez,Nakh-Daghestanian,-0.4,0,False
+German,Tundra Nenets,Uralic,-1.8,0,False
+German,Turkish,Turkic,1.2,0,False
+German,Udmurt,Uralic,2.5,1,False
+German,Veps,Uralic,-0.5,1,False
+Swedish,Abkhaz,Abkhaz-Adyge,2.5,0,False
+Swedish,Adyghe,Abkhaz-Adyge,0.7,0,False
+Swedish,Aleut,Eskimo-Aleut,1.8,0,False
+Swedish,Avar,Nakh-Daghestanian,1.4,0,False
+Swedish,Bashkir,Turkic,2.7,0,False
+Swedish,Basque,Basque,-0.0,0,False
+Swedish,Burushaski,Burushaski,-0.9,0,False
+Swedish,Buryat,Mongolic-Khitan,-1.0,1,False
+Swedish,Central Siberian Yupik,Eskimo-Aleut,0.6,0,False
+Swedish,Chechen,Nakh-Daghestanian,-0.2,0,False
+Swedish,Chukchi,Chukotko-Kamchatkan,-0.0,1,False
+Swedish,Chuvash,Turkic,0.4,0,False
+Swedish,Dargwa,Nakh-Daghestanian,0.9,0,False
+Swedish,Erzya,Uralic,-0.7,0,False
+Swedish,Estonian,Uralic,9.2,22,False
+Swedish,Evenki,Tungusic,0.2,0,False
+Swedish,Finnish,Uralic,7.7,9,False
+Swedish,Forest Enets,Uralic,-1.0,0,False
+Swedish,Georgian,Kartvelian,1.1,0,False
+Swedish,Hill Mari,Uralic,2.5,0,False
+Swedish,Hokkaido Ainu,Ainu,-0.5,0,False
+Swedish,Hungarian,Uralic,1.5,0,False
+Swedish,Inari Sami,Uralic,8.6,12,False
+Swedish,Itelmen,Chukotko-Kamchatkan,2.9,1,False
+Swedish,Japanese,Japonic,0.3,0,False
+Swedish,Kalaallisut,Eskimo-Aleut,0.4,0,False
+Swedish,Kalmyk,Mongolic-Khitan,-1.6,0,False
+Swedish,Kannada,Dravidian,0.4,0,False
+Swedish,Kazakh,Turkic,-0.4,1,False
+Swedish,Ket,Yeniseian,0.7,0,False
+Swedish,Khalkha Mongolian,Mongolic-Khitan,0.6,0,False
+Swedish,Kildin Sami,Uralic,3.7,0,False
+Swedish,Komi-Permyak,Uralic,0.4,0,False
+Swedish,Komi-Zyrian,Uralic,1.4,0,False
+Swedish,Korean,Koreanic,-0.2,0,False
+Swedish,Lak,Nakh-Daghestanian,-3.1,0,False
+Swedish,Lezgian,Nakh-Daghestanian,-2.2,0,False
+Swedish,Livonian,Uralic,7.8,24,False
+Swedish,Lule Sami,Uralic,13.0,45,True
+Swedish,Malayalam,Dravidian,2.1,2,False
+Swedish,Manchu,Tungusic,0.6,0,False
+Swedish,Mandarin Chinese,Sino-Tibetan,1.0,1,False
+Swedish,Meadow Mari,Uralic,2.2,0,False
+Swedish,Modern Hebrew,Afro-Asiatic,-0.5,0,False
+Swedish,Moksha,Uralic,-0.9,0,False
+Swedish,Nanai,Tungusic,-1.5,0,False
+Swedish,Nganasan,Uralic,3.7,4,False
+Swedish,Nivkh,Nivkh,-0.7,0,False
+Swedish,North Azerbaijani,Turkic,0.6,0,False
+Swedish,North Karelian,Uralic,3.8,2,False
+Swedish,Northern Khanty,Uralic,0.3,0,False
+Swedish,Northern Mansi,Uralic,-0.1,0,False
+Swedish,Northern Sami,Uralic,8.9,20,False
+Swedish,Northern Selkup,Uralic,0.4,0,False
+Swedish,Northern Uzbek,Turkic,0.9,0,False
+Swedish,Northern Yukaghir,Yukaghir,-0.6,0,False
+Swedish,Olonets Karelian,Uralic,3.2,1,False
+Swedish,Sakha,Turkic,0.0,0,False
+Swedish,Skolt Sami,Uralic,5.4,0,False
+Swedish,Southern Sami,Uralic,20.7,49,True
+Swedish,Southern Yukaghir,Yukaghir,1.2,0,False
+Swedish,Standard Arabic,Afro-Asiatic,2.4,0,False
+Swedish,Tamil,Dravidian,1.6,2,False
+Swedish,Tatar,Turkic,0.8,0,False
+Swedish,Telugu,Dravidian,1.0,0,False
+Swedish,Tsez,Nakh-Daghestanian,0.5,0,False
+Swedish,Tundra Nenets,Uralic,1.6,0,False
+Swedish,Turkish,Turkic,0.4,0,False
+Swedish,Udmurt,Uralic,0.6,0,False
+Swedish,Veps,Uralic,3.3,0,False
+Khalkha Mongolian,Abkhaz,Abkhaz-Adyge,0.9,1,False
+Khalkha Mongolian,Adyghe,Abkhaz-Adyge,0.8,0,False
+Khalkha Mongolian,Aleut,Eskimo-Aleut,1.4,0,False
+Khalkha Mongolian,Armenian,Indo-European,-1.5,0,False
+Khalkha Mongolian,Avar,Nakh-Daghestanian,-0.1,0,False
+Khalkha Mongolian,Bashkir,Turkic,6.5,14,False
+Khalkha Mongolian,Basque,Basque,-0.2,0,False
+Khalkha Mongolian,Belarusian,Indo-European,-0.9,0,False
+Khalkha Mongolian,Bengali,Indo-European,2.0,0,False
+Khalkha Mongolian,Breton,Indo-European,-0.7,0,False
+Khalkha Mongolian,Bulgarian,Indo-European,1.8,0,False
+Khalkha Mongolian,Burushaski,Burushaski,-0.4,0,False
+Khalkha Mongolian,Catalan,Indo-European,1.4,0,False
+Khalkha Mongolian,Central Siberian Yupik,Eskimo-Aleut,-1.0,0,False
+Khalkha Mongolian,Chechen,Nakh-Daghestanian,2.4,0,False
+Khalkha Mongolian,Chukchi,Chukotko-Kamchatkan,4.5,0,False
+Khalkha Mongolian,Chuvash,Turkic,6.6,6,False
+Khalkha Mongolian,Croatian,Indo-European,3.1,0,False
+Khalkha Mongolian,Czech,Indo-European,-0.3,0,False
+Khalkha Mongolian,Danish,Indo-European,1.8,1,False
+Khalkha Mongolian,Dargwa,Nakh-Daghestanian,-0.7,0,False
+Khalkha Mongolian,Dutch,Indo-European,1.7,0,False
+Khalkha Mongolian,Erzya,Uralic,2.9,1,False
+Khalkha Mongolian,Estonian,Uralic,1.5,0,False
+Khalkha Mongolian,Evenki,Tungusic,6.2,3,False
+Khalkha Mongolian,Finnish,Uralic,0.7,1,False
+Khalkha Mongolian,Forest Enets,Uralic,1.4,0,False
+Khalkha Mongolian,French,Indo-European,2.1,0,False
+Khalkha Mongolian,Georgian,Kartvelian,-1.7,0,False
+Khalkha Mongolian,German,Indo-European,-1.9,0,False
+Khalkha Mongolian,Hill Mari,Uralic,1.2,1,False
+Khalkha Mongolian,Hindi,Indo-European,1.5,2,False
+Khalkha Mongolian,Hokkaido Ainu,Ainu,2.8,2,False
+Khalkha Mongolian,Hungarian,Uralic,2.6,0,False
+Khalkha Mongolian,Icelandic,Indo-European,-2.0,0,False
+Khalkha Mongolian,Inari Sami,Uralic,2.3,0,False
+Khalkha Mongolian,Irish,Indo-European,2.2,1,False
+Khalkha Mongolian,Italian,Indo-European,2.3,0,False
+Khalkha Mongolian,Itelmen,Chukotko-Kamchatkan,0.1,1,False
+Khalkha Mongolian,Japanese,Japonic,0.6,0,False
+Khalkha Mongolian,Kalaallisut,Eskimo-Aleut,-0.5,0,False
+Khalkha Mongolian,Kannada,Dravidian,-1.1,0,False
+Khalkha Mongolian,Kazakh,Turkic,7.9,2,False
+Khalkha Mongolian,Ket,Yeniseian,0.7,0,False
+Khalkha Mongolian,Kildin Sami,Uralic,3.4,0,False
+Khalkha Mongolian,Komi-Permyak,Uralic,1.9,0,False
+Khalkha Mongolian,Komi-Zyrian,Uralic,2.3,0,False
+Khalkha Mongolian,Korean,Koreanic,1.6,0,False
+Khalkha Mongolian,Lak,Nakh-Daghestanian,0.7,1,False
+Khalkha Mongolian,Latin,Indo-European,1.0,0,False
+Khalkha Mongolian,Latvian,Indo-European,-0.0,0,False
+Khalkha Mongolian,Lezgian,Nakh-Daghestanian,2.1,0,False
+Khalkha Mongolian,Lithuanian,Indo-European,0.1,2,False
+Khalkha Mongolian,Livonian,Uralic,0.6,0,False
+Khalkha Mongolian,Lule Sami,Uralic,1.7,4,False
+Khalkha Mongolian,Malayalam,Dravidian,1.8,0,False
+Khalkha Mongolian,Manchu,Tungusic,10.5,16,False
+Khalkha Mongolian,Mandarin Chinese,Sino-Tibetan,1.1,0,False
+Khalkha Mongolian,Meadow Mari,Uralic,7.3,5,False
+Khalkha Mongolian,Modern Greek,Indo-European,-0.1,0,False
+Khalkha Mongolian,Modern Hebrew,Afro-Asiatic,-0.8,0,False
+Khalkha Mongolian,Moksha,Uralic,1.0,1,False
+Khalkha Mongolian,Nanai,Tungusic,7.5,20,False
+Khalkha Mongolian,Nganasan,Uralic,2.4,3,False
+Khalkha Mongolian,Nivkh,Nivkh,1.7,7,False
+Khalkha Mongolian,North Azerbaijani,Turkic,9.1,0,False
+Khalkha Mongolian,North Karelian,Uralic,1.3,1,False
+Khalkha Mongolian,Northern Khanty,Uralic,0.3,0,False
+Khalkha Mongolian,Northern Kurdish,Indo-European,1.2,0,False
+Khalkha Mongolian,Northern Mansi,Uralic,5.3,0,False
+Khalkha Mongolian,Northern Pashto,Indo-European,3.2,1,False
+Khalkha Mongolian,Northern Sami,Uralic,3.7,1,False
+Khalkha Mongolian,Northern Selkup,Uralic,1.4,0,False
+Khalkha Mongolian,Northern Uzbek,Turkic,9.1,1,False
+Khalkha Mongolian,Northern Yukaghir,Yukaghir,2.3,1,False
+Khalkha Mongolian,Norwegian (Bokmål),Indo-European,2.2,0,False
+Khalkha Mongolian,Olonets Karelian,Uralic,0.1,0,False
+Khalkha Mongolian,Ossetian,Indo-European,-0.4,0,False
+Khalkha Mongolian,Polish,Indo-European,0.4,0,False
+Khalkha Mongolian,Portuguese,Indo-European,0.6,0,False
+Khalkha Mongolian,Romanian,Indo-European,1.5,0,False
+Khalkha Mongolian,Sakha,Turkic,9.2,20,False
+Khalkha Mongolian,Skolt Sami,Uralic,2.3,0,False
+Khalkha Mongolian,Slovak,Indo-European,-0.1,0,False
+Khalkha Mongolian,Slovene,Indo-European,1.8,0,False
+Khalkha Mongolian,Southern Sami,Uralic,1.9,0,False
+Khalkha Mongolian,Southern Yukaghir,Yukaghir,0.4,1,False
+Khalkha Mongolian,Spanish,Indo-European,-0.3,2,False
+Khalkha Mongolian,Standard Albanian,Indo-European,0.8,1,False
+Khalkha Mongolian,Standard Arabic,Afro-Asiatic,1.3,1,False
+Khalkha Mongolian,Swedish,Indo-European,1.9,0,False
+Khalkha Mongolian,Tamil,Dravidian,1.9,0,False
+Khalkha Mongolian,Tatar,Turkic,11.7,6,False
+Khalkha Mongolian,Telugu,Dravidian,0.4,0,False
+Khalkha Mongolian,Tsez,Nakh-Daghestanian,-0.4,1,False
+Khalkha Mongolian,Tundra Nenets,Uralic,1.4,0,False
+Khalkha Mongolian,Turkish,Turkic,11.3,16,False
+Khalkha Mongolian,Udmurt,Uralic,1.4,1,False
+Khalkha Mongolian,Ukrainian,Indo-European,-0.3,0,False
+Khalkha Mongolian,Veps,Uralic,-0.4,1,False
+Khalkha Mongolian,Welsh,Indo-European,-0.7,1,False
+Khalkha Mongolian,Western Farsi,Indo-European,2.9,0,False

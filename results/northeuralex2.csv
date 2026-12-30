@@ -1,0 +1,21 @@
+kind,source,ranked,family,against_source,witnesses,single_claims,most_candidates,said
+case,Tatar,Meadow Mari,Uralic,72,Lezgian:8* | Western Farsi:8,1,8,True
+control,Tatar,Meadow Mari,Uralic,72,Central Siberian Yupik:0 | Tamil:1 | Korean:0 | Hokkaido Ainu:0,0,1,False
+case,Tatar,Lezgian,Nakh-Daghestanian,63,Meadow Mari:19* | Western Farsi:79*,2,79,True
+control,Tatar,Lezgian,Nakh-Daghestanian,63,Central Siberian Yupik:0 | Tamil:0 | Korean:1 | Hokkaido Ainu:0,0,1,False
+case,Tatar,Western Farsi,Indo-European,58,Meadow Mari:9* | Lezgian:75*,2,75,True
+control,Tatar,Western Farsi,Indo-European,58,Central Siberian Yupik:0 | Tamil:0 | Korean:1 | Hokkaido Ainu:0,0,1,False
+case,Turkish,Western Farsi,Indo-European,114,Lezgian:75* | Standard Arabic:127*,2,127,True
+control,Turkish,Western Farsi,Indo-European,114,Central Siberian Yupik:0 | Tamil:0 | Korean:1 | Hokkaido Ainu:0,0,1,False
+case,Turkish,Lezgian,Nakh-Daghestanian,89,Western Farsi:79* | Standard Arabic:37*,2,79,True
+control,Turkish,Lezgian,Nakh-Daghestanian,89,Central Siberian Yupik:0 | Tamil:0 | Korean:1 | Hokkaido Ainu:0,0,1,False
+case,Turkish,Standard Arabic,Afro-Asiatic,65,Western Farsi:110* | Lezgian:30*,2,110,True
+control,Turkish,Standard Arabic,Afro-Asiatic,65,Central Siberian Yupik:0 | Tamil:0 | Korean:1 | Hokkaido Ainu:0,0,1,False
+case,Western Farsi,North Azerbaijani,Turkic,138,Standard Arabic:84* | Lezgian:121* | Burushaski:15*,3,121,True
+control,Western Farsi,North Azerbaijani,Turkic,138,Central Siberian Yupik:0 | Tamil:0 | Korean:0 | Hokkaido Ainu:0,0,0,False
+case,Western Farsi,Standard Arabic,Afro-Asiatic,110,North Azerbaijani:75* | Lezgian:30* | Burushaski:13*,3,75,True
+control,Western Farsi,Standard Arabic,Afro-Asiatic,110,Central Siberian Yupik:0 | Tamil:0 | Korean:1 | Hokkaido Ainu:0,0,1,False
+case,Western Farsi,Lezgian,Nakh-Daghestanian,79,North Azerbaijani:115* | Standard Arabic:37* | Burushaski:12*,3,115,True
+control,Western Farsi,Lezgian,Nakh-Daghestanian,79,Central Siberian Yupik:0 | Tamil:0 | Korean:1 | Hokkaido Ainu:0,0,1,False
+case,Western Farsi,Burushaski,Burushaski,51,North Azerbaijani:11* | Standard Arabic:10* | Lezgian:14*,3,14,True
+control,Western Farsi,Burushaski,Burushaski,51,Central Siberian Yupik:1 | Tamil:1 | Korean:3 | Hokkaido Ainu:0,0,3,False

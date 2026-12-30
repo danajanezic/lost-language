@@ -4700,7 +4700,7 @@ The three claimed negatives are not false claims. Their words were saved:
 - Indonesian with Kanuri (13): *fadʒar* "dawn", *dʒumʔat* "Friday", *setan*, *zaitun* "olive", *roh*, *adat*, *laskar* / *askɨr* "soldier".
 - Bezhta with Iraqw (9): *din* "religion", *saʔat* "clock", *čaj* "tea", *gazit* "newspaper", with three chance pairs.
 
-These are Arabic words, in Dagestan, Indonesia, Lake Chad and Tanzania. The database labels them by the language each list took them from (Avar for Bezhta, Malay or Persian for Indonesian, Swahili for Iraqw), so by labels the pairs share nothing. The tool found a common layer that the benchmark's own definition could not see; it is the "mediated loans" of section 158 again, and the lost-language case in its plainest form, three more times and unasked. As a count against the goal they stand; as evidence they point the other way.
+These are Arabic words, in Dagestan, Indonesia, Lake Chad and Tanzania. Checked against the labels for a sample of these meanings: the database gives Bezhta's words Avar as their immediate source and Arabic as an earlier one, Iraqw's words Swahili as immediate source, and Indonesian's words Arabic only as an earlier source; Kanuri's are labelled Arabic directly. The benchmark counted immediate sources only, so by its definition the pairs share nothing. The tool found a common layer that the benchmark's own definition could not see; it is the "mediated loans" of section 158 again, and the lost-language case in its plainest form, three more times and unasked. As a count against the goal they stand; as evidence they point the other way.
 
 The positives, by what lies behind the shares:
 

@@ -2059,6 +2059,8 @@ Independent reviews of this project are filed as issues in the repository. This 
 | #47 | Repeated Greek counterparts weaken check E3 of section 44; section 45's result falls below its bar in 21 of 36 leave-one-out runs | Section 44's reading withdrawn earlier; note added to section 44 today; section 45 reported as "met by a hair" with the leave-one-out result | A permutation that keeps repeated counterparts together; splitting word families before partner selection. Both would refine tests whose readings are already withdrawn (sections 42 to 45 are reported as failed or as met by a hair and fragile), so they are left unless that line of work is taken up again |
 | #52 | Section 65 counted one word once per witness; equal-weight figure lower; tail not calibrated | Section 73: recount by unique word (88%), per language, shuffle calibration; section 75: Hausa as a known source does remove Kanuri's Arabic words | A split by whether a language was used during design is added to section 73 (80% against 90%); a holdout by family proper is not possible with seven unused languages |
 
+| #58 | The tool's detector shuffled over words without a counterpart, so its null was too low; both Telugu detections of section 72 vanish when the compared words are held fixed | Section 86: shuffle fixed in `find_layer.py`; South Asia run again with clean controls (0 of 33) and no detection (0 of 22) | Calibration of the tool's candidate list; more than one shuffle per pair for the strict list |
+
 Tickets of the phonology model (#3 and its parts #4 to #51) are handled one pull request at a time; #51 is answered by pull request #53.
 
 ## 75. A known source that borrowed from the unknown one hides it: the reviewer's hypothesis holds (`run_hides.py`, issue #52)
@@ -2303,6 +2305,24 @@ Section 81 showed that true pairs given as seeds help. Section 62 had failed to 
 The gain in recall is real and the loss in precision is small, but the bar for precision was set beforehand and was not met. Self-seeding is recorded as an option that trades three points of precision for ten of recall, not as the method's rule.
 
 **In the tool.** `find_layer.py` takes `--more` as a last argument to switch self-seeding on; it is off by default. The self-test has a fourth case for it (Kanuri with Swahili: 49 words without, 65 with, the first list contained in the second) and all four cases pass.
+
+## 86. A fault in the tool's detector, found by a reviewer, and the South Asia question run again: controls clean, nothing detected (`run_indus_detector3.py`, issue #58)
+
+**The fault.** The detector inside `find_layer.py`, which sections 71 and 72 used, shuffled the ranked language's meanings over all its words, including meanings the witness lacks. Under the shuffle fewer words had a counterpart than for real (the reviewer counted, for Telugu against Akkadian, 290 for real and 110 on average shuffled). Fewer comparisons give fewer chance hits, a null count that is too low, and detections that come too easily. Holding the compared words fixed, the reviewer found that both Telugu detections of section 72 disappear (1.8 and 0.4 standard deviations). The detector of sections 68, 76 and 77 shuffles the witness's meanings instead and does not have this fault.
+
+**The fix.** `find_layer.py` now shuffles meanings only among the words that have a counterpart, so the same number is compared for real and shuffled. Its self-test still passes.
+
+**The run again**, with the fix, the bar of section 77 (5 standard deviations), and everything else as in section 72. Committed first (5267a28).
+
+| | Needed | Result |
+|---|---|---|
+| Positive controls: five languages against Sanskrit, nothing removed | 4 of 5 detected | 5 of 5 (6.4 to 25.1 standard deviations) |
+| Negative controls: 11 languages against Mapudungun, Yaqui, Hawaiian | at most 2 of 33 detected | **0 of 33** |
+| Question runs: 11 languages against Akkadian and Elamite | | **0 of 22 detected** |
+
+The controls hold cleanly this time, where section 72's negative control sat at its limit, and no question run is detected. The two Telugu detections of section 72 were products of the fault, as the reviewer showed. Section 72's reading (no layer shared between these South Asian languages and Akkadian or Elamite beyond what known sources explain) stands, now without the two exceptions that had to be argued away, and with the bound of section 82 on what "no layer" can exclude.
+
+Still open from the reviewer's note: the candidate list of the tool is cut by the same shuffles and its calibration has not been checked on its own; and one shuffle per pair (section 73) does not establish the error rate of the strict list in general.
 
 ## Sources
 

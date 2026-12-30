@@ -4,7 +4,7 @@ Can a language that left no records be detected from the words other languages b
 
 This project hides the origins of known loanwords and asks statistical methods to find them again from the sounds and meanings of words. No large language model is part of the methods.
 
-**Where it stands (sections 58 to 85 of the report; every figure from a test whose rules were committed before it ran, unless marked).**
+**Where it stands (sections 58 to 86 of the report; every figure from a test whose rules were committed before it ran, unless marked).**
 
 What it does:
 
@@ -20,7 +20,7 @@ What it does not do:
 - **It fails on layers rebuilt syllable by syllable**, such as Chinese words in Vietnamese and Japanese (sections 63, 81, 83).
 - **It is precise, not complete.** For most languages it lists a tenth to a fifth of their loans, since a word can only be found if the other language has it too (section 73).
 - **Small layers often give nothing**, and chains of borrowing can pass for a shared source about one time in ten, a figure known only loosely (section 48).
-- **Nothing was found for the Indus question.** With its controls passing, the detector sees no layer shared between eleven South Asian languages and Akkadian or Elamite; that excludes some forty recognisable everyday words, not a handful of trade terms (sections 72, 82).
+- **Nothing was found for the Indus question.** With its controls passing, the detector sees no layer shared between eleven South Asian languages and Akkadian or Elamite; that excludes some forty recognisable everyday words, not a handful of trade terms (sections 72, 82, 86).
 
 Earlier sections of the report say several times that the words of an old layer cannot be named. Section 80 found the count behind that was wrong (most "shared" pairs were different words), and sections 81 and 83 replace it.
 

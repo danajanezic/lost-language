@@ -1079,9 +1079,6 @@ class ParameterFieldsAndJoin(unittest.TestCase):
             self.assertIs(pfj(record), pt(record) and pj(record))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 from phono_attestation import required_top_level_keys_present  # noqa: E402
 
@@ -1163,3 +1160,180 @@ class RequiredTopLevelKeys(unittest.TestCase):
         before = copy.deepcopy(record)
         required_top_level_keys_present(record)
         self.assertEqual(record, before)
+
+
+from phono_attestation import attestation_structure_valid  # noqa: E402
+import phono_attestation as _module  # noqa: E402
+
+_W = "1df62b9bdc7292b35982aea49b4d5bd1951f6f3e"
+_I = "94d9982f2a2e3b2f8b4c352109a3e642c441d6e6"
+
+
+def _row(row_id, number, relation, languoid, word):
+    return {"source_row_id": row_id, "source_row_number": number,
+            "relation": relation, "relation_state": "present",
+            "certain": "yes", "certain_state": "present",
+            "languoid": languoid, "languoid_state": "present",
+            "languoid_glottocode": None, "languoid_glottocode_state": "blank",
+            "source_word": word, "source_word_state": "present",
+            "source_meaning": None, "source_meaning_state": "blank",
+            "source_form_id": None, "source_form_id_state": "blank",
+            "row_comment": None, "row_comment_state": "blank"}
+
+
+def _wold_record():
+    """A complete made-up WOLD record with two source rows, written out in full."""
+    return {
+        "record_id": "wold:" + _W + ":Alphish-7-12-1", "dataset": "wold", "revision": _W,
+        "source_file": "cldf/forms.csv", "form_row_id": "Alphish-7-12-1", "form_row_number": 4021,
+        "language_id": "Alphish",
+        "form": "tamo", "form_state": "present",
+        "value": "tamo, tammo", "value_state": "present",
+        "segments": "t a m o", "segments_state": "present",
+        "original_script": None, "original_script_state": "blank",
+        "parameter_id": "7-12", "parameter_id_state": "present",
+        "parameter_join": "matched",
+        "parameter_name": "the salt", "parameter_name_state": "present",
+        "concepticon_id": None, "concepticon_id_state": "blank",
+        "borrowed": "2. probably borrowed", "borrowed_state": "present",
+        "calqued": None, "calqued_state": "blank",
+        "age": None, "age_state": "blank",
+        "loan": None, "loan_state": "blank",
+        "cognacy": None, "cognacy_state": "column_absent",
+        "comment": None, "comment_state": "blank",
+        "source_rows_state": "matched",
+        "source_rows": [_row("9001", 15003, "immediate", "Donorish", "tamu"),
+                        _row("9003", 20411, "earlier", "Old Donorish", "tamuz")],
+    }
+
+
+def _ids_record():
+    """A complete made-up IDS record: no source table fetched, WOLD-only columns absent."""
+    return {
+        "record_id": "ids:" + _I + ":555-1-100-1", "dataset": "ids", "revision": _I,
+        "source_file": "cldf/forms.csv", "form_row_id": "555-1-100-1", "form_row_number": 7,
+        "language_id": "555",
+        "form": "kela", "form_state": "present",
+        "value": "kela", "value_state": "present",
+        "segments": None, "segments_state": "blank",
+        "original_script": None, "original_script_state": "column_absent",
+        "parameter_id": "1-100", "parameter_id_state": "present",
+        "parameter_join": "no_row",
+        "parameter_name": None, "parameter_name_state": "join_failed",
+        "concepticon_id": None, "concepticon_id_state": "join_failed",
+        "borrowed": None, "borrowed_state": "column_absent",
+        "calqued": None, "calqued_state": "column_absent",
+        "age": None, "age_state": "column_absent",
+        "loan": None, "loan_state": "blank",
+        "cognacy": None, "cognacy_state": "blank",
+        "comment": "made up", "comment_state": "present",
+        "source_rows_state": "table_not_fetched", "source_rows": None,
+    }
+
+
+def _changed(make, **changes):
+    record = make()
+    for key, value in changes.items():
+        if value is KeyError:
+            del record[key]
+        else:
+            record[key] = value
+    return record
+
+
+class AttestationStructure(unittest.TestCase):
+    def test_complete_wold_record_passes(self):
+        self.assertTrue(attestation_structure_valid(_wold_record()))
+
+    def test_complete_ids_record_passes(self):
+        self.assertTrue(attestation_structure_valid(_ids_record()))
+
+    def test_wold_record_with_empty_lookup_passes(self):
+        self.assertTrue(attestation_structure_valid(
+            _changed(_wold_record, source_rows_state="lookup_empty", source_rows=[])))
+
+    def test_each_component_failing_alone_gives_false(self):
+        # One change per component; the five other checks still pass on the changed record.
+        cases = {
+            "identity": dict(record_id="wold:" + _W + ":Other-1"),
+            "form_text": dict(form=None),
+            "parameter": dict(parameter_join="no_row"),
+            "annotation": dict(comment="x"),
+            "source_rows": dict(source_rows=[]),
+        }
+        checks = {"identity": _module.record_identity_location_valid,
+                  "form_text": _module.form_text_fields_valid,
+                  "parameter": _module.parameter_fields_and_join_valid,
+                  "annotation": _module.annotation_fields_valid,
+                  "source_rows": _module.source_row_collection_valid}
+        for name, change in cases.items():
+            with self.subTest(component=name):
+                record = _changed(_wold_record, **change)
+                self.assertTrue(_module.required_top_level_keys_present(record))
+                for other, check in checks.items():
+                    self.assertIs(check(record), other != name)
+                self.assertFalse(attestation_structure_valid(record))
+
+    def test_component_failures_on_the_ids_record(self):
+        for change in (dict(revision=_W), dict(language_id=""), dict(form_row_number=0),
+                       dict(source_file="forms.csv"), dict(value_state="present", value=None),
+                       dict(parameter_name_state="blank"), dict(loan_state="join_failed", loan="x"),
+                       dict(source_rows=[]), dict(source_rows_state="blank")):
+            with self.subTest(change=change):
+                self.assertFalse(attestation_structure_valid(_changed(_ids_record, **change)))
+
+    def test_bad_entry_or_order_in_source_rows_gives_false(self):
+        rows = _wold_record()["source_rows"]
+        self.assertFalse(attestation_structure_valid(_changed(_wold_record, source_rows=rows[::-1])))
+        broken = [dict(rows[0], source_row_id=" "), rows[1]]
+        self.assertFalse(attestation_structure_valid(_changed(_wold_record, source_rows=broken)))
+
+    def test_each_missing_key_gives_false(self):
+        for make in (_wold_record, _ids_record):
+            for key in make():
+                with self.subTest(dataset=make()["dataset"], dropped=key):
+                    self.assertFalse(attestation_structure_valid(_changed(make, **{key: KeyError})))
+
+    def test_key_only_the_presence_check_needs(self):
+        # `comment` with its state is used by annotation_fields_valid; `source_file` by identity.
+        # A record with every key but null junk values still fails: presence is not enough.
+        self.assertFalse(attestation_structure_valid(dict.fromkeys(_wold_record())))
+
+    def test_extra_keys_are_ignored(self):
+        for make in (_wold_record, _ids_record):
+            record = _changed(make, note="x", etymon_id=3, eligibility=None)
+            self.assertTrue(attestation_structure_valid(record))
+
+    def test_no_dataset_specific_rule_is_added(self):
+        # The contract's prose says what each dataset's files hold; this check does not enforce it.
+        rows = _wold_record()["source_rows"]
+        self.assertTrue(attestation_structure_valid(
+            _changed(_ids_record, source_rows_state="matched", source_rows=rows)))
+        self.assertTrue(attestation_structure_valid(
+            _changed(_wold_record, source_rows_state="table_not_fetched", source_rows=None)))
+
+    def test_non_mappings_give_false(self):
+        for value in (None, "", 0, 1.5, True, [], [_wold_record()], tuple(_wold_record()),
+                      set(_wold_record()), list(_wold_record().items())):
+            with self.subTest(value=type(value).__name__):
+                self.assertFalse(attestation_structure_valid(value))
+        self.assertFalse(attestation_structure_valid({}))
+
+    def test_is_exactly_the_six_checks(self):
+        six = (_module.required_top_level_keys_present, _module.record_identity_location_valid,
+               _module.form_text_fields_valid, _module.parameter_fields_and_join_valid,
+               _module.annotation_fields_valid, _module.source_row_collection_valid)
+        for record in (_wold_record(), _ids_record(), _changed(_wold_record, form=None),
+                       _changed(_ids_record, dataset="wold"), _changed(_wold_record, age=KeyError), {}):
+            self.assertIs(attestation_structure_valid(record), all(check(record) for check in six))
+
+    def test_input_is_left_alone(self):
+        for make in (_wold_record, _ids_record):
+            record = make()
+            before = copy.deepcopy(record)
+            attestation_structure_valid(record)
+            self.assertEqual(record, before)
+
+
+if __name__ == "__main__":
+    unittest.main()

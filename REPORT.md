@@ -4735,6 +4735,28 @@ So there is no rule of size by label counts. Three things differ here from secti
 
 What stays true and has not been contradicted: both layers large in overlap means found (Spanish with Spanish 20 of 20; lists with 40 or more words against the source itself 24 of 24); below that, the outcome depends on how much of the two layers falls under the same meanings, which the size of the layers alone does not tell.
 
+## 208. What a claim rests on: overlap of same-source loans under one meaning predicts unseen pairs. Goal met (`run_overlap_rule.py`)
+
+Section 207 showed that the size of two layers does not predict a claim. A measure of what the two lists share does. OVERLAP of a pair: the number of meanings under which both lists have a word that the database labels as borrowed from the same source (same exact label, immediate or earlier source; English and "Unidentified" not counted, English being the known source in every run). On the 162 pairs of section 206, with no new run, "claimed if and only if OVERLAP is 30 or more" was right for 151. That was in-sample. With the threshold fixed, the rule was put to pairs that had not been run: among the same 32 lists, all 13 unseen pairs of different families with OVERLAP of 15 or more, and 60 drawn from the 306 below. English known, both directions. Rules committed and pushed first, the push checked (e7caca8); no restart.
+
+| OVERLAP | Pairs | Claimed | Needed |
+|---|---|---|---|
+| 30 or more | 9 | **8** (89%) | at least 60% |
+| 15 to 29 | 4 | 2 | |
+| under 15 | 60 | **2** (3%) | at most 5% |
+| agreement with the rule, all 73 | | **68 = 93%** | at least 85% |
+
+**Goal met**, out of sample, at the same 93 per cent as in the sample.
+
+The pairs at 30 or more are mostly ones no earlier section ran, and most are Arabic through unrelated borrowers across Africa and Asia: Hausa with Kanuri (211 and 200 candidates), Hausa with Swahili, Indonesian with Swahili (46, 38), Bezhta with Swahili, Archi with Hausa, Hausa with Indonesian; also Indonesian with Thai (Sanskrit) and Ceq Wong with Malagasy (Malay). The one miss is Bezhta with Kanuri (five candidates).
+
+The two claims under 15 are instructive, and both are shared layers that the exact labels hide:
+
+- **Swahili with Tarifiyt Berber** (OVERLAP 1; 62 and 83 candidates): *dunia* "world", *lugha* "language", *jahanamu* "hell", *talaka* "divorce", *mahakama* "court", *kitabu* "book", *dini* "religion", *mwalimu* "teacher". Arabic throughout. The database labels Swahili's words "Arabic" and Tarifiyt's "Arabic (Moroccan)", which my rule, comparing exact labels, treated as different sources.
+- **Yaqui with Hup** (OVERLAP 0; 13 candidates): *ora* "hour", *serbesa* / *cerveca* "beer", *semana* "week", *dies* / *dec* "ten", *kinse* "fifteen", *pato* "duck". Spanish words in Yaqui against their Portuguese cognates in Hup: two sources that share vocabulary, as in section 205.
+
+**What this establishes.** The tool's claim between two unrelated lists is, to within about one pair in fourteen on 235 pairs, the statement that the two lists hold some thirty or more words of a common source under the same meanings; where that is so the layer is found (42 of 51 pairs at 30 or more over both sets, the misses being Chinese and Tarifiyt pairs and two near the line), and where it is not, almost nothing is claimed (5 of 180, every one of them a real shared layer that the labels file under another name). That is a general statement about what the method does, checked on pairs it had not seen, for one collection whose loans are labelled. It is also the statement of its limit: the tool finds what two lists share word for word under one meaning, and a lost source leaves that only when both borrowers kept enough of the same words for the same things, in forms that have not drifted apart (Chinese).
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

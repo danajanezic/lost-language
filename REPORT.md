@@ -2762,6 +2762,18 @@ The change was then checked where it had not been developed, on the 79 pairs of 
 
 **Goal met.** `find_layer.py` now scores the candidates with the learned table as well when `--more` is given; its self-test passes unchanged (S1 to S4). Nine percent more loans listed for one point of cleanliness on recent layers, and on the one old layer with a donor list, 66 percent instead of 56.
 
+## 113. The Finnic loans against all 4,590 reconstructed Germanic lemmas, whatever the meaning: chance swamps short words (`dev_pgmc_anymeaning.py`)
+
+A development look, no goal set. The Hungarian layer was listed once its reconstructed sources stood under the loans' own meanings (sections 110 to 112); the Finnic layer was not, with reconstructed lemmas that carry only their descendants' meanings (section 102). If the trouble is the meaning and not the form, the Finnic loans should fit some lemma of the reconstructed list well, wherever it stands.
+
+| Word length (sounds) | Finnic words | Germanic loans | Ranking quality of best fit (.50 chance) | Share with a lemma fitting at .8 or better: loans / other Finnic words / Samoyedic words |
+|---|---|---|---|---|
+| 3 to 4 | 1,122 | 131 | .506 | 42% / 47% / 50% |
+| 5 | 649 | 59 | .475 | 22% / 12% / 22% |
+| 6 or more | 1,067 | 130 | .607 | 3% / 2% / 4% |
+
+They do not stand out. In a list of 4,590 lemmas almost half of all short words find a close fit by chance, loans or not, in Finnic or in Samoyedic languages that never met Germanic; and basic vocabulary is short words. (The example column of this script's output pairs words with the wrong lemmas through an indexing slip and should be ignored; the counts do not use it.) So the meaning cannot be dispensed with: it is what cuts 4,590 candidates down to the handful among which a real source can be seen, and the difference between the Hungarian success and the Finnic failure is that the Hungarian sources came with the loans' meanings attached.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

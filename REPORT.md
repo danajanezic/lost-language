@@ -4821,6 +4821,38 @@ German, Swedish and Mongolian yield nothing to test, because in this collection 
 
 **After three collections** the conditional claim has been met for Russian (three collections), Spanish (two), Arabic (two, and as an unlabelled layer in a third), English (one, qualified by section 205), and the Arabic-Persian-Turkic layer here; it has failed for Chinese in each collection that offers it. No pair without a common source has been claimed under matched known sources in any of these tests.
 
+## 212. Two hundred random pairs of unrelated lists: seven claims, all between neighbours; the automatic check was badly designed. Void (`run_random_pairs.py`)
+
+Every test since section 178 chose its pairs by a source. This one drew 200 ordered pairs at random among the lists of NorthEuraLex, of different families, known sources English and Russian, and checked each claim automatically: a claimed pair counts as backed if half of its candidate words are also candidates of the ranked list against one of twelve donor lists of the collection. Rules committed and pushed first, the push checked (03b307b); no restart.
+
+| | Result |
+|---|---|
+| pairs | 200 |
+| claimed | **7** (3.5 per cent; needed 10 for the test to count) |
+| backed by the automatic check | 3 of 7 (needed 70 per cent) |
+| pairs not claimed | at most 6 candidates; none in 139 of them |
+
+**Void** by its own rule: too few claims to judge the share.
+
+The seven claims, with what the check said:
+
+| Ranked, witness | Candidates | Backed share | |
+|---|---|---|---|
+| North Azerbaijani, Standard Arabic | 84 | .62 | backed (Persian list: 50 of the words) |
+| Lule Sami, German | 18 | .67 | backed (Swedish: 12) |
+| Lak, Bashkir | 13 | .69 | backed (Tatar: 9) |
+| Livonian, Latvian | 54 | .17 | not backed |
+| Chuvash, Udmurt | 28 | .07 | not backed |
+| Evenki, Buryat | 15 | .13 | not backed |
+| Kalmyk, Nanai | 9 | .00 | not backed |
+
+The check was badly designed, and the fault is mine: it looks for a third list that holds the shared words and skips the witness itself. But when two neighbours borrowed from each other directly, the witness is the donor and no third list should hold the words. Livonian took its words from Latvian, Udmurt and Chuvash are neighbours on the Volga, Evenki and Buryat around Lake Baikal, and Mongolic and Tungusic languages have exchanged words for centuries. All four "unbacked" pairs are neighbours of that kind. That is my reading from where the languages are spoken; the run saved no words for these pairs, and no one else has judged them.
+
+What the run does show, without the check:
+
+- **Among random unrelated pairs the tool claims little: 7 of 200.** No claim joins two lists that lie far apart and have no known contact; the 193 unclaimed pairs hold at most six candidates.
+- All seven claims are between languages in contact or with a plain common donor. On a random draw that is the nearest thing to a precision figure this report has, and it is seven pairs, judged by me.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

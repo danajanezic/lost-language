@@ -1,0 +1,11 @@
+ranked,witness,candidates,support_ranked,base_ranked,support_witness,base_witness,excess_ranked,excess_witness,lender_called,lender_true,right
+Hungarian,Old Church Slavonic,38,0.026,0.029,0.816,0.558,-0.002,0.257,witness,witness,True
+Finnish,Swedish,47,0.022,0.026,0.383,0.31,-0.004,0.073,no call,witness,False
+Komi,Russian,175,0.074,0.04,0.423,0.454,0.034,-0.031,no call,witness,False
+Armenian (Eastern variety),Persian,27,0.037,0.01,0.148,0.054,0.027,0.094,no call,witness,False
+Lezgian,Azerbaijani,318,0.151,0.063,0.311,0.184,0.088,0.127,no call,witness,False
+Old Church Slavonic,Romanian,84,0.702,0.558,0.179,0.265,0.144,-0.086,ranked,ranked,True
+Latvian,Estonian,43,0.209,0.215,0.047,0.033,-0.006,0.013,no call,ranked,False
+Russian,Mari,97,0.423,0.454,0.113,0.039,-0.031,0.074,witness,ranked,False
+Modern Greek,Romani,37,0.361,0.314,0.0,0.02,0.047,-0.02,no call,ranked,False
+Latin,Welsh,77,0.494,0.274,0.143,0.068,0.22,0.075,ranked,ranked,True

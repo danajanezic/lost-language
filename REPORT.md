@@ -3424,6 +3424,29 @@ Q3 fails on one group. Indonesian lists 211 words at 54.8 deviations, 36 of them
 
 For weak layers, then: neither merging three witnesses (section 143) nor screening eight and merging the better ones (here) lifts the claim rate much above what the single pairs give. With 5 to 19 shared words per witness the method claims a layer in a little under half of the cases, safely.
 
+## 146. Which way did the words go? A first rule: 3 of 10. Goal missed (`run_direction.py`)
+
+The tool claims a shared layer without saying which list lent (section 145). The rule tried: a lent word is the lender's own, so the lender's relatives have it; a borrowed word is a stranger among the borrower's relatives. For each side, the share of candidate words with a like word of the same meaning in a relative, minus the same share over the side's whole list (families differ in how close-knit they are); the side with the higher excess is called the lender if the two differ by .10. Ten known cases, relatives named beforehand; rules committed first (4ab4a86).
+
+| Ranked, witness (lender in bold) | Candidates | Ranked: candidates / base | Witness: candidates / base | Call |
+|---|---|---|---|---|
+| Hungarian, **Old Church Slavonic** | 38 | .03 / .03 | .82 / .56 | witness: right |
+| Finnish, **Swedish** | 47 | .02 / .03 | .38 / .31 | no call |
+| Komi, **Russian** | 175 | .07 / .04 | .42 / .45 | no call |
+| Armenian, **Persian** | 27 | .04 / .01 | .15 / .05 | no call |
+| Lezgian, **Azerbaijani** | 318 | .15 / .06 | .31 / .18 | no call |
+| **Old Church Slavonic**, Romanian | 84 | .70 / .56 | .18 / .27 | ranked: right |
+| **Latvian**, Estonian | 43 | .21 / .22 | .05 / .03 | no call |
+| **Russian**, Mari | 97 | .42 / .45 | .11 / .04 | witness: **wrong** |
+| **Modern Greek**, Romani | 37 | .36 / .31 | .00 / .02 | no call |
+| **Latin**, Welsh | 77 | .49 / .27 | .14 / .07 | ranked: right |
+
+**Goal missed**: 3 right of 10 (needed 7), 1 wrong, 6 without a call.
+
+Two things to read from the table. First, a trap that the base was there to avoid: the raw support alone points to the lender in all ten cases, but in all ten the lender's family is also the closer-knit one (base .18 to .56 against .01 to .27), so the raw figure would name the closer-knit family whichever way the words went. It is not evidence. Second, with the base taken off, little is left, for a plain reason: the borrower's relatives took the same words. Mari's Russian words are in Finnish, Hungarian and Mansi too as later Russian or Slavic loans, so they look at home in Uralic (.11 against a base of .04), and the rule calls Mari the lender. The same lifts Komi, Lezgian and Armenian. Where the borrower's relatives stayed clear of the layer (Hungarian's Slavic words, Welsh's Latin ones measured against the far-off base), the call is right.
+
+The direction of a layer is therefore not something the tool or this rule can give. It stays a matter for outside knowledge, and the header's warning stands.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

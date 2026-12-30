@@ -17,6 +17,7 @@ from phono_attestation import source_file_valid as sf  # noqa: E402
 from phono_attestation import dataset_revision_valid as dr  # noqa: E402
 from phono_attestation import language_id_valid as lv  # noqa: E402
 from phono_attestation import form_text_fields_valid as ft  # noqa: E402
+from phono_attestation import annotation_fields_valid as af  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -667,6 +668,73 @@ class FormTextFieldsTogether(unittest.TestCase):
         for change in ({}, {"value": ""}, {"segments_state": "blank"}, {"form": KeyError}):
             record = _forms(**change)
             self.assertIs(ft(record), all(sv(record, n) for n in self.FIELDS))
+
+
+def _notes(**changes):
+    record = {"borrowed": "2. probably borrowed", "borrowed_state": "present",
+              "calqued": None, "calqued_state": "blank", "age": "Early Modern", "age_state": "present",
+              "loan": None, "loan_state": "blank", "cognacy": None, "cognacy_state": "column_absent",
+              "comment": None, "comment_state": "blank"}
+    for key, value in changes.items():
+        if value is KeyError:
+            record.pop(key)
+        else:
+            record[key] = value
+    return record
+
+
+class AnnotationFieldsTogether(unittest.TestCase):
+    FIELDS = ("borrowed", "calqued", "age", "loan", "cognacy", "comment")
+
+    def test_all_present(self):
+        self.assertIs(af(_notes(calqued="no", calqued_state="present", loan="true", loan_state="present",
+                                cognacy="12", cognacy_state="present", comment="see note 3; unsure",
+                                comment_state="present")), True)
+
+    def test_mixed_valid_states(self):
+        self.assertIs(af(_notes()), True)
+        self.assertIs(af(_notes(borrowed=None, borrowed_state="column_absent", calqued_state="column_absent",
+                                age=None, age_state="column_absent", cognacy_state="blank")), True)
+        self.assertIs(af(_notes(age=None, age_state="not_fetched", comment=None, comment_state="not_fetched")), True)
+        self.assertIs(af(_notes(borrowed=None, borrowed_state="blank", age=None, age_state="blank")), True)
+        self.assertIs(af(_notes(cognacy=None, cognacy_state="join_failed")), True)
+
+    def test_each_field_failing_alone(self):
+        for name in self.FIELDS:
+            bad = ({name: "", name + "_state": "present"}, {name: "   ", name + "_state": "present"},
+                   {name: None, name + "_state": "present"}, {name: "x", name + "_state": "blank"},
+                   {name: 5, name + "_state": "present"}, {name + "_state": "unknown"},
+                   {name + "_state": None}, {name + "_state": 1}, {name: KeyError},
+                   {name + "_state": KeyError}, {name: ["x"], name + "_state": "present"})
+            for change in bad:
+                with self.subTest(name=name, change=repr(change)):
+                    self.assertIs(af(_notes(**change)), False)
+
+    def test_text_is_not_parsed(self):
+        for text in ("1. clearly borrowed", "0", "no", "???", "5. no evidence for borrowing", "x; y | z"):
+            with self.subTest(text=text):
+                self.assertIs(af(_notes(borrowed=text, comment=text, comment_state="present")), True)
+
+    def test_unrelated_fields_are_ignored(self):
+        record = _notes(form="", form_state="nonsense", language_id=None, source_rows="nonsense",
+                        row_comment=5, extra=object())
+        self.assertIs(af(record), True)
+
+    def test_not_a_mapping_or_empty(self):
+        for v in (None, [], "borrowed", 3, (("borrowed", "x"),), {}, {"borrowed": "x"}):
+            with self.subTest(v=repr(v)):
+                self.assertIs(af(v), False)
+
+    def test_nothing_is_changed(self):
+        for record in (_notes(), _notes(borrowed="", comment=KeyError)):
+            before = copy.deepcopy(record)
+            af(record)
+            self.assertEqual(record, before)
+
+    def test_agrees_with_the_single_field_helper(self):
+        for change in ({}, {"age": ""}, {"loan_state": "present"}, {"cognacy": KeyError}):
+            record = _notes(**change)
+            self.assertIs(af(record), all(sv(record, n) for n in self.FIELDS))
 
 
 if __name__ == "__main__":

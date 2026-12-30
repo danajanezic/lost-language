@@ -247,3 +247,22 @@ def form_text_fields_valid(record):
     if not isinstance(record, Mapping):
         return False
     return all(scalar_text_valid(record, name) for name in _FORM_TEXT_FIELDS)
+
+
+_ANNOTATION_FIELDS = ("borrowed", "calqued", "age", "loan", "cognacy", "comment")
+
+
+def annotation_fields_valid(record):
+    """True if all six annotation fields of `record` pass scalar_text_valid, each with its own
+    state: `borrowed`, `calqued`, `age`, `loan`, `cognacy` and `comment`, with `borrowed_state`,
+    `calqued_state`, `age_state`, `loan_state`, `cognacy_state` and `comment_state`.
+
+    The six are judged independently, so any mix of valid states passes (one present, another
+    blank, another column_absent). One failing pair makes the whole check False: a missing key, an
+    unknown or non-string state, a present value that is empty or only ordinary spaces, or a
+    value beside a missing state. A record that is not a mapping gives False. Other fields are
+    ignored, the text is not parsed, no dataset rule is applied, nothing is normalized and nothing
+    is changed."""
+    if not isinstance(record, Mapping):
+        return False
+    return all(scalar_text_valid(record, name) for name in _ANNOTATION_FIELDS)

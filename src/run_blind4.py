@@ -23,6 +23,7 @@ from run_medit import T,Q,C,R2,R1,S2,M,cd,ok,EXT
 import re,collections,numpy as np,pandas as pd
 from scipy.stats import fisher_exact,mannwhitneyu
 if __name__=='__main__':
+    # LOANSEED (default 36, the published run) varies the split of known loans, for issue #45
     R2.TAB[M]=R2.train_table(T.MODEL[M]); P_,g_=R2.TAB[M][0],R2.TAB[M][1]; Mg,g=SA.glosses(); non,inh,sem=tagged(); tagset=non|inh|sem
     sql=open(_wfl,encoding='latin1').read(); lem={int(i_):nrm(l) for i_,l in re.findall(r"\((\d+),'((?:[^'\\]|\\.)*)',",'\n'.join(x for x in sql.split('\n') if x.startswith('INSERT INTO `lemmario`')))}; der={int(o) for i_,n_,o in re.findall(r"\((\d+),(\d+),(\d+),'",'\n'.join(x for x in sql.split('\n') if x.startswith('INSERT INTO `wfr_rel`')))}
     simple={l for i_,l in lem.items() if i_ not in der}-{l for i_,l in lem.items() if i_ in der}
@@ -42,7 +43,7 @@ if __name__=='__main__':
     gi={x:j for j,x in enumerate(gk)}; byc=collections.defaultdict(list)
     for x in gk:
         for c in GM[x]: byc[c].append(gi[x])
-    L=R3.loans(); ks=sorted(L); rl=np.random.default_rng(int(__import__('os').environ.get('LOANSEED','36')))   # 36 in the published run; LOANSEED varies the split of known loans (issue #45); rl.shuffle(ks); cut=int(.8*len(ks)); Sl,gl_=R3.learn([L[k] for k in ks[:cut]]); LOAN=mk(Sl,gl_); tL=float(np.percentile([LOAN(a,b) for a,b in (L[k] for k in ks[cut:])],5)); rows=[]
+    L=R3.loans(); ks=sorted(L); rl=np.random.default_rng(int(__import__('os').environ.get('LOANSEED','36'))); rl.shuffle(ks); cut=int(.8*len(ks)); Sl,gl_=R3.learn([L[k] for k in ks[:cut]]); LOAN=mk(Sl,gl_); tL=float(np.percentile([LOAN(a,b) for a,b in (L[k] for k in ks[cut:])],5)); rows=[]
     for i,k in enumerate(lk):
         c=sorted({j for m in LM[k] for j in byc.get(m,())})
         if not c: continue

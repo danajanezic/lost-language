@@ -3610,6 +3610,32 @@ Sumerian with Akkadian keeps growing with the lists (11.6, 17.6, now 28.2 deviat
 
 The withheld-source run for Sumerian goes down with the looser keying (11.1 to 4.8 deviations): more Sumerian words per meaning are more chances for chance, and the handful of words that reached Aramaic stays a handful.
 
+## 155. A distant relative of the source as witness: 4 of 7 claimed, no control. Goal met (`run_semitic.py`)
+
+Old layers were found with "the source or a close relative on the list". How far may the relative be? Seven pairs never run, in which the witness is an ancient Semitic list and the layer's real source is another Semitic language, mostly much later. No known source; every run with `--more`. Rules committed first (fb6ac3f).
+
+| Ranked, witness (real source of the layer) | Deviations | Candidates | Claimed |
+|---|---|---|---|
+| Ancient Greek, Akkadian (Phoenician trade words) | 0.2 | 0 | no |
+| Ancient Greek, Ancient Aramaic | 12.3 | 35 | yes |
+| Armenian, Ancient Aramaic (Syriac) | 7.7 | 11 | yes |
+| Persian, Ancient Aramaic (Arabic) | 10.9 | 31 | yes |
+| Azerbaijani, Ancient Aramaic (Arabic) | 9.9 | 1 | no |
+| Avar, Ancient Aramaic (Arabic) | 1.8 | 9 | no |
+| Hausa, Ancient Aramaic (Arabic) | 9.8 | 10 | yes |
+| 8 controls against Ancient Aramaic | Hawaiian 9.4, the rest at most 4.0 | at most 2 | none |
+
+**Goal met**: 4 of 7 claimed (needed 4), 0 of 8 controls. At the least margin on both counts, so the reading matters more than the count.
+
+- **Persian** (31) is what was asked: Arabic words found through their Aramaic cousins, a different branch of Semitic and a thousand years apart: *qatl* with *qeṭlā* (murder), *nafs* with *napšā* (soul), *qabr* with *qabrā* (grave), *xayyāt* with *ḥayyāṭā* (tailor), *zeytun* with *zaytā* (olive), *din* with *dīnā*, *šāhed* with *sāhdā* (witness), *meskin* with *meskēnā* (poor), *esm* with *šmā* (name), *asir* with *assīrā* (prisoner).
+- **Hausa** (10, the minimum): *zaituni, Allah, ruhi, addini, murabba'i, attajiri*, Arabic again through Aramaic; two chance pairs among the ten.
+- **Armenian** (11): the Syriac layer is there (*kahana* priest, *xanut* shop, *šuka* market, *mašk* skin, *metaks* silk) beside two Greek words both languages took.
+- **Ancient Greek with Aramaic** (35) is claimed for the opposite reason to the one intended: the list is mostly Greek words IN Aramaic (*krokodilos, poiētēs, nomos, limēn, ankura, prosōpon, zeugos, okhlos*), with *sabbaton* going the other way. A real layer, the wrong direction, which the tool cannot tell (section 146). Greek's old Semitic trade words are not found against Akkadian at all.
+- **Avar** stops at 9 and **Azerbaijani** at 1, though their Arabic layers are as large as Persian's: the words are there in Avar (*zaytun, sapun, miskinab, asir, adat, din*) but one short of the minimum.
+- **A control passes the detector**: Hawaiian against Aramaic at 9.4 deviations with no candidate at all. The claim rule is what keeps it out, for the fourth time (sections 134, 136, 137).
+
+So a witness one branch away from the source, and a millennium older, still shows a large layer (Persian) and does so unevenly: three other Arabic layers of similar size give 10, 9 and 1 words. "A relative on the list" works; how distant a relative, and for which borrower, is not predictable from these seven.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

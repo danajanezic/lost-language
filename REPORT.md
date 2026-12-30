@@ -4448,6 +4448,26 @@ Two things follow.
 
 **The two-witness count is unsafe**, now for a second time: it reached 10 and 14 on two controls here, because the four Caucasus witnesses share words with each other, so that one chance resemblance to a ranked word tends to repeat across them. It needs witnesses that are unrelated and out of contact with each other, which section 191's rule did not require. It is withdrawn as a reading aid for witnesses that are neighbours.
 
+## 196. Pairs in which both lists visibly hold the layer: 11 of 30, and the size of the smaller side decides. Goal missed (`run_both_visible.py`)
+
+Section 195 said the conditional claim has two conditions. This tests it pair by pair where both hold: the 20 lists of the Americas in which the tool claims a Spanish layer with Spanish on the table (sections 192, 193), 30 ordered pairs of different families drawn with a fixed seed, none run before, Spanish withheld, known source English; 30 controls against lists of the Caucasus. Rules committed and pushed first, the push checked (019ba74); no restart.
+
+| Smaller of the two lists' candidate counts against Spanish itself | Pairs | Claimed without Spanish |
+|---|---|---|
+| under 15 | 12 | 0 |
+| 15 to 39 | 11 | 5 |
+| 40 and more | 7 | 6 |
+| all | 30 | **11** (needed 20) |
+| controls | 30 | 0 (at most 4 candidates) |
+
+**Goal missed**: 11 of 30 pairs claimed; no control.
+
+"The tool can see the layer with the source in hand" was too weak a condition. A list with seven or eight Spanish words is claimed against Spanish, since the Spanish list holds nearly every one of them; against another borrower only the words that the two happen to share under one meaning can show, which is a small part of the smaller layer. The table gives the dose: no pair found when the smaller side shows fewer than 15 words against the source, about half between 15 and 39, six of seven from 40 up. (The one miss in the top band, Chipaya with Cofán, lists eight words at 2.7 deviations.) Sections 193 and 194 passed because they asked less of each list, one claim among four witnesses, and because their witnesses were large.
+
+**The conditional claim, corrected and quantified.** Through one other borrower, the tool finds an absent source's layer reliably only when both lists hold a large layer of it, of the order of forty or more words that the tool would list against the source; with fifteen to forty on the smaller side it is a coin toss; below that it does not. Trying four large witnesses raises this (33 of 36 lists in sections 193 and 194). In 30 more controls nothing was claimed, which brings the absent-source controls of sections 178 to 196 to none claimed by the claim rule in any run.
+
+This is a description of the method's reach, pair by pair, and it is not "works in general": for most pairs of borrowers in this series the shared layer is too small to claim.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

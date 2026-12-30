@@ -1764,5 +1764,97 @@ class DatasetStatesTogether(unittest.TestCase):
             self.assertEqual(record, before)
 
 
+
+from phono_attestation import attestation_record_valid  # noqa: E402
+
+
+class AttestationRecord(unittest.TestCase):
+    def test_complete_records_of_both_datasets_pass(self):
+        self.assertTrue(attestation_record_valid(_wold_record()))
+        self.assertTrue(attestation_record_valid(_ids_record()))
+        self.assertTrue(attestation_record_valid(
+            _changed(_wold_record, source_rows_state="lookup_empty", source_rows=[])))
+
+    def test_structure_failing_alone_gives_false(self):
+        # The eight dataset labels stay as pinned; one structural part is broken.
+        for make, change in ((_wold_record, dict(form=None)),
+                             (_wold_record, dict(record_id="wold:" + _W + ":Other-1")),
+                             (_wold_record, dict(source_rows=[])),
+                             (_wold_record, dict(parameter_join="no_row")),
+                             (_ids_record, dict(comment=None)),
+                             (_ids_record, dict(form_row_number=0)),
+                             (_ids_record, dict(source_rows=[])),
+                             (_ids_record, dict(language_id=" "))):
+            with self.subTest(dataset=make()["dataset"], change=change):
+                record = _changed(make, **change)
+                self.assertFalse(attestation_structure_valid(record))
+                self.assertTrue(dataset_states_compatible(record))
+                self.assertFalse(attestation_record_valid(record))
+
+    def test_dataset_compatibility_failing_alone_gives_false(self):
+        # Structurally sound records whose labels do not go with their dataset.
+        rows = _wold_record()["source_rows"]
+        for make, change in ((_ids_record, dict(source_rows_state="matched", source_rows=rows)),
+                             (_ids_record, dict(source_rows_state="lookup_empty", source_rows=[])),
+                             (_ids_record, dict(borrowed_state="blank")),
+                             (_ids_record, dict(loan_state="present", loan="x")),
+                             (_ids_record, dict(original_script_state="blank")),
+                             (_wold_record, dict(source_rows_state="table_not_fetched", source_rows=None)),
+                             (_wold_record, dict(cognacy_state="blank")),
+                             (_wold_record, dict(age_state="column_absent")),
+                             (_wold_record, dict(original_script_state="column_absent"))):
+            with self.subTest(dataset=make()["dataset"], change=change):
+                record = _changed(make, **change)
+                self.assertTrue(attestation_structure_valid(record))
+                self.assertFalse(dataset_states_compatible(record))
+                self.assertFalse(attestation_record_valid(record))
+
+    def test_each_missing_key_gives_false(self):
+        for make in (_wold_record, _ids_record):
+            for key in make():
+                with self.subTest(dataset=make()["dataset"], dropped=key):
+                    self.assertFalse(attestation_record_valid(_changed(make, **{key: KeyError})))
+        self.assertFalse(attestation_record_valid({}))
+
+    def test_malformed_inputs_give_false(self):
+        for value in (None, "", "wold", 0, 2.5, True, [], [_wold_record()], tuple(_ids_record()),
+                      set(_wold_record()), list(_wold_record().items())):
+            with self.subTest(value=type(value).__name__):
+                self.assertFalse(attestation_record_valid(value))
+        self.assertFalse(attestation_record_valid(dict.fromkeys(_wold_record())))
+        for make in (_wold_record, _ids_record):
+            for key, bad in (("dataset", "uralex"), ("dataset", None), ("revision", "abc"),
+                             ("source_rows_state", 3), ("cognacy_state", ["blank"]),
+                             ("original_script_state", b"blank"), ("form_state", "maybe")):
+                with self.subTest(dataset=make()["dataset"], key=key, value=repr(bad)):
+                    self.assertFalse(attestation_record_valid(_changed(make, **{key: bad})))
+
+    def test_extra_keys_are_ignored(self):
+        for make in (_wold_record, _ids_record):
+            record = _changed(make, note="x", etymon_id=3, eligibility=None, other_state="present")
+            self.assertTrue(attestation_record_valid(record))
+
+    def test_is_exactly_both_helpers(self):
+        for record in (_wold_record(), _ids_record(), _changed(_wold_record, form=None),
+                       _changed(_ids_record, borrowed_state="blank"),
+                       _changed(_ids_record, dataset="wold"), _changed(_wold_record, age=KeyError),
+                       _compat("wold"), _compat("ids"), {}):
+            self.assertIs(attestation_record_valid(record),
+                          attestation_structure_valid(record) and dataset_states_compatible(record))
+
+    def test_helpers_are_unchanged_by_it(self):
+        crossed = _changed(_ids_record, borrowed_state="blank")
+        self.assertTrue(attestation_structure_valid(crossed))
+        self.assertTrue(dataset_states_compatible(_compat("ids")))
+        self.assertFalse(attestation_structure_valid(_compat("ids")))
+
+    def test_input_is_left_alone(self):
+        for make in (_wold_record, _ids_record):
+            record = make()
+            before = copy.deepcopy(record)
+            attestation_record_valid(record)
+            self.assertEqual(record, before)
+
+
 if __name__ == "__main__":
     unittest.main()

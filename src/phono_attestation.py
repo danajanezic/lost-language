@@ -522,3 +522,18 @@ def dataset_states_compatible(record):
     return (dataset_lookup_state_compatible(record)
             and dataset_annotation_states_compatible(record)
             and dataset_original_script_state_compatible(record))
+
+
+def attestation_record_valid(record):
+    """True if one `record` passes both checks on the same record (ticket #89):
+
+    attestation_structure_valid   the parts fit the contract's structure
+    dataset_states_compatible     the dataset goes with its lookup, annotation and
+                                  original-script states as the pinned files have them
+
+    Each is applied as it stands; neither is relaxed, extended or replaced, and one failing
+    check gives False. So a record that is not a mapping, or that lacks a key either check
+    needs, gives False. Keys the two do not use are ignored. No rule is added, no other record
+    is looked at, nothing is normalized or changed, no file is read, and no other check calls
+    this one."""
+    return attestation_structure_valid(record) and dataset_states_compatible(record)

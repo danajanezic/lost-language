@@ -1,0 +1,76 @@
+kind,ranked,witness,words,detected,z,candidates,cand_loan,cand_group,group_loans,found,strict_list
+pair,South Saami,Swedish,384,True,10.5,20,17,16,62,16,0
+pair,Ume Saami,Swedish,351,True,13.5,24,23,20,51,20,19
+pair,Pite Saami,Swedish,361,True,11.7,18,17,15,44,15,15
+pair,North Saami,Swedish,383,True,5.6,11,10,9,46,9,12
+pair,Inari Saami,Swedish,368,True,7.6,11,9,9,33,9,10
+pair,Skolt Saami,Swedish,369,True,9.4,6,6,4,26,4,0
+pair,Standard Finnish,Lithuanian,359,False,1.4,0,0,0,23,0,0
+pair,Standard Finnish,Old Norse,359,True,5.4,5,5,3,33,3,0
+pair,Karelian Proper,Lithuanian,405,True,5.4,1,0,0,24,0,0
+pair,Karelian Proper,Old Norse,405,False,1.6,0,0,0,27,0,0
+pair,Veps,Old Norse,335,False,1.8,1,0,0,20,0,0
+pair,Ingrian,Lithuanian,369,False,3.1,0,0,0,20,0,0
+pair,Ingrian,Old Norse,369,False,-0.8,0,0,0,31,0,0
+pair,Western Votic,Lithuanian,397,False,4.2,0,0,0,21,0,0
+pair,Western Votic,Old Norse,397,False,2.1,0,0,0,30,0,0
+pair,Western Votic,Russian,397,True,6.9,16,13,7,17,7,16
+pair,Standard Estonian,Lithuanian,370,False,1.9,1,0,0,23,0,0
+pair,Standard Estonian,Old Norse,370,False,2.4,2,1,0,35,0,0
+pair,Võro South Estonian,Lithuanian,373,False,0.8,0,0,0,23,0,0
+pair,Võro South Estonian,Old Norse,373,False,3.4,2,2,0,34,0,0
+pair,Courland Livonian,Old Norse,358,False,2.4,0,0,0,24,0,0
+pair,Erzya,Russian,429,True,14.2,19,16,13,21,13,19
+pair,Komi-Zyrian,Russian,389,True,5.6,8,6,4,18,4,5
+pair,Komi-Permyak,Russian,361,True,12.7,20,17,14,24,14,19
+control,South Saami,Hawaiian,384,False,-0.4,0,0,0,0,0,0
+control,South Saami,Aymara,384,False,-0.0,1,0,0,0,0,0
+control,South Saami,Central Thai,384,False,-0.8,0,0,0,0,0,0
+control,Ume Saami,Hawaiian,351,False,-1.5,0,0,0,0,0,0
+control,Ume Saami,Aymara,351,False,0.8,0,0,0,0,0,0
+control,Ume Saami,Central Thai,351,False,-0.4,0,0,0,0,0,0
+control,Pite Saami,Hawaiian,361,False,0.1,0,0,0,0,0,0
+control,Pite Saami,Aymara,361,False,0.1,0,0,0,0,0,0
+control,Pite Saami,Central Thai,361,False,-0.8,0,0,0,0,0,0
+control,North Saami,Hawaiian,383,False,-0.8,0,0,0,0,0,0
+control,North Saami,Aymara,383,False,1.4,0,0,0,0,0,0
+control,North Saami,Central Thai,383,False,-1.0,0,0,0,0,0,0
+control,Inari Saami,Hawaiian,368,False,-2.4,0,0,0,0,0,0
+control,Inari Saami,Aymara,368,False,0.9,0,0,0,0,0,0
+control,Inari Saami,Central Thai,368,False,0.4,0,0,0,0,0,0
+control,Skolt Saami,Hawaiian,369,False,0.4,0,0,0,0,0,0
+control,Skolt Saami,Aymara,369,False,-0.1,0,0,0,0,0,0
+control,Skolt Saami,Central Thai,369,False,0.2,0,0,0,0,0,0
+control,Standard Finnish,Hawaiian,359,False,-0.3,0,0,0,0,0,0
+control,Standard Finnish,Aymara,359,False,1.4,0,0,0,0,0,0
+control,Standard Finnish,Central Thai,359,False,0.6,0,0,0,0,0,0
+control,Karelian Proper,Hawaiian,405,False,-0.3,0,0,0,0,0,0
+control,Karelian Proper,Aymara,405,False,2.4,0,0,0,0,0,0
+control,Karelian Proper,Central Thai,405,False,-1.0,0,0,0,0,0,0
+control,Veps,Hawaiian,335,False,1.1,0,0,0,0,0,0
+control,Veps,Aymara,335,False,1.9,0,0,0,0,0,0
+control,Veps,Central Thai,335,False,-0.2,0,0,0,0,0,0
+control,Ingrian,Hawaiian,369,False,3.7,0,0,0,0,0,0
+control,Ingrian,Aymara,369,False,2.4,0,0,0,0,0,0
+control,Ingrian,Central Thai,369,False,-1.1,0,0,0,0,0,0
+control,Western Votic,Hawaiian,397,False,0.9,0,0,0,0,0,0
+control,Western Votic,Aymara,397,False,2.5,0,0,0,0,0,0
+control,Western Votic,Central Thai,397,False,-0.9,0,0,0,0,0,0
+control,Standard Estonian,Hawaiian,370,False,0.4,0,0,0,0,0,0
+control,Standard Estonian,Aymara,370,False,2.0,0,0,0,0,0,0
+control,Standard Estonian,Central Thai,370,False,-1.5,0,0,0,0,0,0
+control,Võro South Estonian,Hawaiian,373,False,-0.1,0,0,0,0,0,0
+control,Võro South Estonian,Aymara,373,False,1.2,0,0,0,0,0,0
+control,Võro South Estonian,Central Thai,373,False,-0.4,0,0,0,0,0,0
+control,Courland Livonian,Hawaiian,358,False,0.5,0,0,0,0,0,0
+control,Courland Livonian,Aymara,358,False,0.7,0,0,0,0,0,0
+control,Courland Livonian,Central Thai,358,False,-1.0,0,0,0,0,0,0
+control,Erzya,Hawaiian,429,False,0.1,0,0,0,0,0,0
+control,Erzya,Aymara,429,False,2.5,0,0,0,0,0,0
+control,Erzya,Central Thai,429,False,0.1,0,0,0,0,0,0
+control,Komi-Zyrian,Hawaiian,389,False,1.2,0,0,0,0,0,0
+control,Komi-Zyrian,Aymara,389,False,2.8,3,1,0,0,0,0
+control,Komi-Zyrian,Central Thai,389,False,0.8,0,0,0,0,0,0
+control,Komi-Permyak,Hawaiian,361,False,0.8,2,1,0,0,0,0
+control,Komi-Permyak,Aymara,361,False,2.3,1,0,0,0,0,0
+control,Komi-Permyak,Central Thai,361,False,0.0,0,0,0,0,0,0

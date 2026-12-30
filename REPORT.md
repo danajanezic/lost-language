@@ -2420,6 +2420,28 @@ Issue #61's criticisms of the same-source count (source words pooled over rows n
 
 So the candidate list's odds do not depend on the looser count: where two languages kept a shared layer roughly sound for sound, the list names about seven in ten of the shared words with the right partner, and about six in seven of what it lists are loans.
 
+## 92. The published tool on a dataset it had never seen (UraLex): recent layers yes, two-thousand-year-old layers no. Goal missed (`run_uralex.py`)
+
+Every earlier count came from one loanword database and its transcriptions. UraLex 2.0 (Uralic basic vocabulary, 313 meanings, 43 languages, loans labelled by other annotators, CC BY 4.0) had never been opened here. `find_layer.py` was run on it unchanged: each Uralic language with 20 or more labelled loans from a donor group, against a relative of that donor from the Intercontinental Dictionary Series (Swedish for North Germanic, Old Norse for Germanic, Lithuanian for Baltic, Russian for Russian), 24 pairs by rule, and the same languages against Hawaiian, Aymara and Central Thai as controls. Rules committed first (ee3022d); one restart for a counting line that failed on an empty list (25b0ff9).
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 layer detected | half of the pairs | 12 of 24, met |
+| Q2 alarms on controls | at most 10% | **0 of 51**, met (7 candidate words in all) |
+| Q3 candidates with a loan label | 80% | **86.1%** (142 of 165), met |
+| Q4 the donor group's loans named | 50% | **16.1%** (114 of 710), missed |
+
+**Goal missed** on Q4. The split by layer is sharp:
+
+| Witness (layer) | Pairs | Detected | Candidates | Loans among them | Of the witness's group | Group's loans named |
+|---|---|---|---|---|---|---|
+| Swedish (Scandinavian words in Saami) | 6 | 6 | 90 | 82 | 73 | 73 of 262 |
+| Russian (in Erzya, Komi, Votic) | 4 | 4 | 63 | 52 | 38 | 38 of 80 |
+| Old Norse (Germanic words in Finnic, about two thousand years old) | 8 | 1 | 10 | 8 | 3 | 3 of 234 |
+| Lithuanian (Baltic words in Finnic, older still) | 6 | 1 | 2 | 0 | 0 | 0 of 134 |
+
+What this adds. On a new dataset, new languages and other people's labels, the tool behaved as the earlier sections said it would: no alarms on unrelated languages, a clean list (86 percent loans, the figure of sections 89 and 91), every recent layer detected, and the old Germanic and Baltic layers of Finnic almost invisible. So the claims of the tool's header carry over to data it was not built on, and so does its limit. Recall on the recent layers (28 percent for Swedish, 48 for Russian) is below section 89's 70; part of that is the count itself, which takes every loan UraLex ties to any Germanic or Slavic stage, including old Germanic words in Saami that Swedish no longer resembles, and part is the witness spelling (Swedish and Old Norse are in ordinary spelling, not sounds).
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

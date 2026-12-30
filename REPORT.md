@@ -3850,7 +3850,7 @@ A description, no goal. Section 158 reported that 84% of the candidates in the b
 | carry a label of the witness's kind (its keyword list) | 1,675 | **75.8%** | 9.6% |
 | carry a label naming the witness itself | 1,489 | 67.4% | |
 
-Three candidates in four are recorded as loans from the witness's kind of source, against about one ranked word in nine at large; two in three name the witness itself. So for most of the benchmark the tool's candidates are donor-specific, not just loans.
+Three candidates in four are recorded as loans from the witness's kind of source, against about one ranked word in ten at large; two in three name the witness itself. So for most of the benchmark the tool's candidates are donor-specific, not just loans.
 
 The pairs where they are not are the ones already marked in sections 158 to 164, and the table (`results/benchmark_donor.csv`) shows them one by one. Bezhta against Persian: 52 candidates, 49 labelled loans, none labelled Persian or Arabic (the database records Avar as their immediate source: an Arabic and Persian layer that came through Avar). Indonesian against Sanskrit and against Spanish: 41 and 32 candidates of which 0 and 3 are of the witness's kind (Indonesian's Sanskrit words are recorded with other names and its European words are Dutch and Portuguese). Thai against Sanskrit: 9 of 49. Hup against Spanish: 11 of 33, with none naming Spanish (Portuguese). In these the claim "the lists share a layer" is true and the layer is not the one the benchmark's label rule had in mind.
 

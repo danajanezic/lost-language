@@ -48,21 +48,7 @@ if __name__=='__main__':
     C.F=W[['l','con','mean','Form']]; R2.LG.clear()
     for l in sorted(set(C.F.l)): C.lang(l)
     L=R3.loans(); ks=sorted(L); rl=np.random.default_rng(36); rl.shuffle(ks); cut=int(.8*len(ks)); Sl,gl_=R3.learn([L[k] for k in ks[:cut]]); LOAN=mk(Sl,gl_); tL=float(np.percentile([LOAN(a,b) for a,b in (L[k] for k in ks[cut:])],5))
-    V=vaan(_vp); byn={}
-    for k in sorted(LS): byn.setdefault(nrm(k),k)
-    ie=sorted({byn[nrm(re.sub(r'\(.*?\)','',l.split(' (')[0]))] for l,has in V.items() if has and nrm(re.sub(r'\(.*?\)','',l.split(' (')[0])) in byn}); ginh=sorted(inh&set(GS)); gm=collections.defaultdict(set); lm=collections.defaultdict(set)
-    for l,c,n,s,k in rows: (gm if l=='G' else lm)[k].add(c)
-    byc=collections.defaultdict(list)
-    for x in ginh:
-        for c in gm[x]: byc[c].append(x)
-    fit=mk(lambda x,y:2. if x==y else -1.,lambda x,y:-1.); prs=[]
-    for rnd in range(3):
-        sc=[]
-        for k in ie:
-            c=sorted({x for m in lm[k] for x in byc.get(m,())})
-            if c: v,gk=max((fit(LS[k],GS[x]),x) for x in c); sc.append((v,k,gk))
-        sc.sort(reverse=True); prs=sc[:max(60,len(sc)//4)]; S_,g_=R3.learn([(LS[k],GS[gk]) for v,k,gk in prs]); fit=mk(S_,g_)
-    rc=np.random.default_rng(51); ix=rc.permutation(len(prs)); ho=[prs[i] for i in ix[:len(prs)//5]]; tr=[prs[i] for i in ix[len(prs)//5:]]; Sc,gc=R3.learn([(LS[k],GS[gk]) for v,k,gk in tr]); COG=mk(Sc,gc); tC=float(np.percentile([COG(LS[k],GS[gk]) for v,k,gk in ho],5)); print(f'inherited pairs {len(prs)} | loan line {tL:.2f} | cognate line {tC:.2f}',flush=True)
+    V=vaan(_vp)
     PR=[(f'L{i}m{c}',f'G{j}m{c}') for c in range(NC) for i in range(NL) for j in range(NG) if f'L{i}m{c}' in R2.LG and f'G{j}m{c}' in R2.LG]
     LN=[]
     for n_,pr in enumerate(PR): LN+=lk(pr); (print('block pair',n_+1,'of',len(PR),'links so far',len(LN),flush=True) if n_%40==39 else None)   # one at a time: two at once ran out of memory and hung
@@ -72,7 +58,7 @@ if __name__=='__main__':
         if k and gk and (k not in best or v>best[k][1]): best[k]=(gk,v,mn)
     out=[]
     for k,(gk,v,mn) in sorted(best.items()):
-        lf=LOAN(LS[k],GS[gk]); cf=COG(LS[k],GS[gk]); out.append(dict(latin=k,greek=gk,meaning=mn,prob=round(v,2),loan_fit=round(lf,2),cognate_fit=round(cf,2),cls='plain loan' if lf>=tL else 'inherited' if cf>=tC else 'residue',wigman='with Greek' if k in GR else 'without' if k in NO else '',greek_tag='unknown/substrate' if gk in non else 'inherited' if gk in inh else 'Semitic' if gk in sem else ''))
+        lf=LOAN(LS[k],GS[gk]); cf=0.; out.append(dict(latin=k,greek=gk,meaning=mn,prob=round(v,2),loan_fit=round(lf,2),cognate_fit=round(cf,2),cls='plain loan' if lf>=tL else 'residue',wigman='with Greek' if k in GR else 'without' if k in NO else '',greek_tag='unknown/substrate' if gk in non else 'inherited' if gk in inh else 'Semitic' if gk in sem else ''))
     D=pd.DataFrame(out); D.to_csv(_out+'_related.csv',index=False); print('links',len(LN),'| Latin words related',len(D)); print(D.cls.value_counts().to_string()); res=set(D.latin[D.cls=='residue'])
     def enr(st,name):
         st=set(st)&tested; a=len(st&res); b=len(res)-a; c=len(st)-a; d=len(tested)-len(st)-b; o,p=fisher_exact([[a,b],[c,d]],alternative='greater'); print(f'{name}: {a} of {len(st)} tested words are in the leftover of {len(res)}; among all other words {b} of {len(tested)-len(st)}; odds ratio {o:.1f}, p = {p:.2g}')

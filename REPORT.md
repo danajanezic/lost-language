@@ -4901,6 +4901,23 @@ Read as a capability, not a verdict:
 
 The procedure is not added to the tool; `run_name_source.py` can be run for any claimed pair and set of donor lists.
 
+## 215. Naming Russian among its closest relatives, third collection: 18 of 19. Goal met (`run_name_source_nel.py`)
+
+Section 214's procedure in NorthEuraLex, in sounds, on the Russian layer of section 210: the 20 ordered pairs among Komi-Permyak, Itelmen, Sakha, Evenki and Ket, five unrelated families; English the only known source; twelve candidate donor lists, among them Ukrainian and Belarusian, which stand closer to Russian than Portuguese does to Spanish. Rules committed and pushed first, the push checked (f4e21ad); no restart.
+
+| | Result |
+|---|---|
+| pairs claimed (Russian not given as known or as witness) | 19 of 20 |
+| Russian named | **18 of 19** (needed 80 per cent) |
+| the one failure | Ket with Sakha, seven candidates: Russian and Bulgarian tie at six |
+| the runner-up | Bulgarian, Belarusian or Ukrainian, at about half to two thirds of Russian's count in most pairs |
+
+**Goal met.**
+
+With section 214: the true source came first among nine to twelve given donor lists, close relatives included, in 49 of 53 claimed pairs (Spanish 24 of 25, Russian 7 of 9 and 18 of 19), in two collections and in spelling and in sounds. The four failures are three ties and one loss by a word, all in pairs with twelve candidates or fewer or with a second layer in play.
+
+So the header's old line, "the tool cannot name the source", needs its correction stated exactly: it cannot name a source that is not among the lists it is given, and it does not say so when that is the case; among lists it is given, the count of shared words ranks the true source first, and separates it from sister languages, when the pair's layer holds more than a dozen words. The tool's header now says this, and points to the scripts.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

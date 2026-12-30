@@ -62,7 +62,11 @@ A candidate list of one or two words is no finding: pairs with their meanings sh
 What decides its reach (sections 92 to 114): a word is listed when its source, or the other borrower's copy of it, stands on the other list in sounds
 under the same meaning; then layers over a thousand years old are listed like recent ones (sections 97, 99, 104, 110, 111). Where the sources have
 dropped out of the other list (old Germanic words in Finnic against any Germanic list) it names one to three words in a hundred.
-What the tool cannot do (sections 59 to 69): name the source; list the words of an old, reshaped layer with any certainty; see a layer when a
+Naming the source (sections 214, 215): the tool itself does not. For a claimed pair, run_name_source.py ranks donor lists that you give
+by how many of the pair's shared words each also holds; the true source came first in 49 of 53 pairs, ahead of sister languages, when
+the layer held more than a dozen words. It can only rank lists that are given: if the true source is not among them, the nearest
+relative given comes first and nothing shows the error.
+What the tool cannot do (sections 59 to 69): name a source that is not among the lists given; list the words of an old, reshaped layer with any certainty; see a layer when a
 "known" source itself borrowed from the unknown one (section 75: give such a neighbour as B, never as KNOWN)."""
 import sys; _a=sys.argv[1:]; _o=_a[1]
 import run_standins as T

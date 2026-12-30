@@ -1,0 +1,21 @@
+ranked,witness,candidates,claimed,named,right,scores
+Komi-Permyak,Itelmen,32,True,Russian,True,Russian:29 Bulgarian:18 Croatian:17 Belarusian:15
+Komi-Permyak,Sakha,37,True,Russian,True,Russian:32 Belarusian:21 Ukrainian:20 Bulgarian:20
+Komi-Permyak,Evenki,27,True,Russian,True,Russian:20 Belarusian:11 Bulgarian:11 Ukrainian:10
+Komi-Permyak,Ket,20,True,Russian,True,Russian:19 Belarusian:13 Ukrainian:12 Bulgarian:12
+Itelmen,Komi-Permyak,37,True,Russian,True,Russian:29 Bulgarian:20 Croatian:16 Belarusian:15
+Itelmen,Sakha,24,True,Russian,True,Russian:23 Belarusian:16 Bulgarian:15 Ukrainian:14
+Itelmen,Evenki,29,True,Russian,True,Russian:28 Bulgarian:17 Belarusian:15 Croatian:15
+Itelmen,Ket,16,True,Russian,True,Russian:14 Bulgarian:12 Ukrainian:11 Belarusian:9
+Sakha,Komi-Permyak,38,True,Russian,True,Russian:30 Ukrainian:19 Belarusian:19 Bulgarian:13
+Sakha,Itelmen,26,True,Russian,True,Russian:24 Belarusian:14 Bulgarian:13 Ukrainian:12
+Sakha,Evenki,33,True,Russian,True,Russian:20 Ukrainian:11 Belarusian:10 Bulgarian:9
+Sakha,Ket,13,True,Russian,True,Russian:10 Bulgarian:8 Ukrainian:6 Croatian:5
+Evenki,Komi-Permyak,28,True,Russian,True,Russian:22 Bulgarian:12 Belarusian:11 Croatian:11
+Evenki,Itelmen,32,True,Russian,True,Russian:30 Bulgarian:16 Croatian:16 Ukrainian:14
+Evenki,Sakha,48,True,Russian,True,Russian:28 Ukrainian:16 Belarusian:15 Bulgarian:13
+Evenki,Ket,9,True,Russian,True,Russian:8 Bulgarian:6 Ukrainian:5 Belarusian:4
+Ket,Komi-Permyak,18,True,Russian,True,Russian:16 Ukrainian:9 Bulgarian:9 Belarusian:6
+Ket,Itelmen,21,True,Russian,True,Russian:15 Bulgarian:13 Ukrainian:11 Croatian:8
+Ket,Sakha,7,True,none,False,Russian:6 Bulgarian:6 Ukrainian:5 Croatian:4
+Ket,Evenki,9,False,,,

@@ -2642,6 +2642,18 @@ The dataset's own modern Hungarian words (250 not already in the list) were adde
 
 The second number matters as much as the first. The condition holds for only 48 of 491 loan-and-witness cases, one in ten. So against living Turkic languages of another branch, nine tenths of this old layer are out of reach before any scoring begins, which is the Finnic case of sections 92 to 102 again, now counted by rule. (As in section 103, the rule compares reconstructed notation with Cyrillic spelling and may undercount sources that are present; and the enlarged list favours detection.)
 
+## 105. Self-seeding on the old Turkic layer of Hungarian: one or two more words (`dev_wot_more.py`)
+
+A development look, no goal set, on the enlarged list of section 104. The old Turkic words of Hungarian differ from their living relatives by regular changes (Hungarian *r* where the witnesses have *z*, as in *ökör* "ox" beside *öküz*), which is the case self-seeding (the tool's `--more`, section 85) was built for: learn the pair's own correspondences from the words already found and search again.
+
+| Witness | Strict list, loans of the dataset in it | With self-seeding |
+|---|---|---|
+| Azerbaijani | 22, 4 | 30, 6 |
+| Kumyk | 34, 12 | 37, 13 |
+| Nogai | 45, 15 | 50, 17 |
+
+One or two more loans per witness, of 286 in the list. The words found first are the ones that still look alike, so they teach the scorer nothing about the changes that hide the others; and a dozen seeds are too few to learn a correspondence from. Same outcome as the seedless learning of section 95, on a second old layer.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

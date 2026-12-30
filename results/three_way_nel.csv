@@ -1,0 +1,25 @@
+ranked,witness,candidates,claimed,without_share,without_named,without_scores,with_share,with_named,with_scores
+Lezgian,Hindi,20,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.65,Western Farsi,Western Farsi:13 Turkish:10 Tatar:7 Standard Arabic:4
+Lezgian,Burushaski,12,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.75,Western Farsi,Western Farsi:9 Standard Arabic:6 Turkish:6 Tatar:6
+Lezgian,Northern Uzbek,67,True,0.01,Korean,Korean:1 German:0 Swedish:0 Latin:0,0.61,Turkish,Turkish:41 Tatar:34 Western Farsi:31 Standard Arabic:17
+Lezgian,Northern Pashto,63,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.56,Western Farsi,Western Farsi:35 Turkish:25 Standard Arabic:24 Tatar:21
+Avar,Hindi,16,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.5,Western Farsi,Western Farsi:8 Turkish:6 Standard Arabic:5 Tatar:5
+Avar,Burushaski,3,False,,,,,,
+Avar,Northern Uzbek,41,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.61,Western Farsi,Western Farsi:25 Tatar:22 Turkish:16 Standard Arabic:12
+Avar,Northern Pashto,28,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.71,Western Farsi,Western Farsi:20 Tatar:17 Standard Arabic:15 Turkish:12
+Dargwa,Hindi,17,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.41,none,Western Farsi:7 Turkish:7 Tatar:4 Standard Arabic:3
+Dargwa,Burushaski,6,False,,,,,,
+Dargwa,Northern Uzbek,28,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.61,Tatar,Tatar:17 Western Farsi:14 Turkish:13 Standard Arabic:9
+Dargwa,Northern Pashto,35,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.51,Western Farsi,Western Farsi:18 Turkish:11 Standard Arabic:9 Tatar:8
+Lak,Hindi,27,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.37,Western Farsi,Western Farsi:10 Turkish:9 Tatar:6 Standard Arabic:4
+Lak,Burushaski,6,False,,,,,,
+Lak,Northern Uzbek,28,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.61,Turkish,Turkish:17 Western Farsi:15 Tatar:14 Standard Arabic:7
+Lak,Northern Pashto,28,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.79,Western Farsi,Western Farsi:22 Turkish:16 Tatar:13 Standard Arabic:11
+Chechen,Hindi,0,False,,,,,,
+Chechen,Burushaski,6,False,,,,,,
+Chechen,Northern Uzbek,8,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.88,Tatar,Tatar:7 Turkish:2 Western Farsi:1 Standard Arabic:0
+Chechen,Northern Pashto,3,False,,,,,,
+Tsez,Hindi,12,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.83,Turkish,Turkish:10 Western Farsi:8 Tatar:5 Standard Arabic:3
+Tsez,Burushaski,7,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.86,Western Farsi,Western Farsi:6 Standard Arabic:4 Turkish:4 Tatar:2
+Tsez,Northern Uzbek,25,True,0.04,Khalkha Mongolian,Khalkha Mongolian:1 German:0 Swedish:0 Latin:0,0.52,none,Turkish:13 Tatar:13 Western Farsi:11 Standard Arabic:7
+Tsez,Northern Pashto,21,True,0.0,none,German:0 Swedish:0 Latin:0 Mandarin Chinese:0,0.67,Western Farsi,Western Farsi:14 Standard Arabic:12 Turkish:12 Tatar:11

@@ -70,6 +70,8 @@ shared words (section 216, run_unexplained.py): .30 or more with the source or a
 pairs), .22 at most when the source's whole family was withheld (53 of 53). Below .30: a shared layer that no given list explains.
 That line holds for recent sources and donor lists of the pair's own collection only: for Arabic layers met through an Arabic list of
 another collection the share stayed under .30 in 15 of 17 pairs with the source given (section 217), so there it tells nothing.
+Within one collection it held for a medieval layer too (Arabic and Persian words between the Caucasus and India, section 218: 18 of
+18 both ways). The list that comes first is the one whose forms are nearest: for words that travelled, the carrier (Persian), not the origin.
 What the tool cannot do (sections 59 to 69): name a source that is not among the lists given; list the words of an old, reshaped layer with any certainty; see a layer when a
 "known" source itself borrowed from the unknown one (section 75: give such a neighbour as B, never as KNOWN)."""
 import sys; _a=sys.argv[1:]; _o=_a[1]

@@ -4961,6 +4961,25 @@ What failed is the side that sections 214 and 216 had passed only in-sample or w
 
 So the reading of section 216 has to be cut back to what was tested: the line at .30 separates "source given" from "family withheld" for recent sources with donor lists of the pair's own collection. For an older source met through a list of another collection the same line calls nearly everything unexplained, source given or not, and so tells nothing. What does carry over is the ordering: where any list comes clearly first, it is Arabic (9 of 10 clear cases), and Persian, Turkish and Hindi, which hold the same words, do not overtake it.
 
+## 218. The same reading on the older layer within one collection: 18 of 18 both ways. Goal met (`run_three_way_nel.py`)
+
+Section 217 changed two things at once against section 216: the age of the layer and the collection the donor list came from. Here only the age differs. Pairs and donors are all from NorthEuraLex: six lists of the Caucasus (Lezgian, Avar, Dargwa, Lak, Chechen, Tsez) against Hindi, Burushaski, Northern Uzbek and Northern Pashto, lists far away and unrelated, whose common words can only be the Arabic and Persian vocabulary of the Islamic world (with Turkic for Uzbek). Known sources English and Russian. None of the pairs had been run. Rules committed and pushed first, the push checked (59add08); no restart.
+
+| | Result | Needed |
+|---|---|---|
+| pairs claimed | 18 of 24 | |
+| donors without any holder of the layer (German, Swedish, Latin, Mandarin, Finnish, Mongolian, Korean, Tamil): UNEXPLAINED | **18 of 18**; highest share .04 | 85 per cent |
+| donors with Standard Arabic, Persian, Turkish, Tatar: EXPLAINED | **18 of 18**; lowest share .37, median .61 | 85 per cent |
+| which list comes first | Persian 11, Turkish 3, Tatar 2, a tie 2; Standard Arabic never | reported only |
+
+**Goal met.** The gap is wider than in section 216: nothing above .04 without a holder of the words, nothing below .37 with one.
+
+Read with section 217, this settles which of the two differences mattered. The age of the layer does not break the reading; a donor list from another collection does (or did there). Within one collection and one transcription, a medieval layer that two unrelated lists share is called unexplained when no holder of its words is offered and explained when one is, without exception in 18 pairs.
+
+The naming column carries its own lesson. Standard Arabic is never first, although much of this vocabulary is Arabic in origin: Persian comes first in most pairs and a Turkic list where the witness is Uzbek. That is not an error of the count. The lists of the Caucasus and of India took these words in their Persian and Turkic forms, and the list that best fits the shared words is the carrier, not the origin. So "named" means the given list whose forms are nearest to the shared words, which for a layer that travelled is the last language it passed through on the way. Sections 214 and 215 named Spanish and Russian because there origin and carrier are the same language.
+
+Burushaski against Lezgian (12 words) and Tsez (7) are claimed here too, and explained by Persian at three quarters and more of the words.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

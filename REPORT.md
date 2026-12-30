@@ -4359,6 +4359,33 @@ It is a small real gain and not a solution. The rule finds every list that a sin
 
 That is the limit the last seven sets have run into from different sides, and it is a limit of the lists, not of the comparison: the series' lists hold about a thousand to two thousand meanings, and in many of them a foreign source left only a handful of words under meanings another borrower's list also holds. The rule is kept as a reading aid (`run_two_witness.py` prints the words); the tool is unchanged.
 
+## 192. Half of the "misses" hold no visible layer even with the source in hand (`describe_direct_ceiling.py`, description, no goal)
+
+Sections 188 to 191 counted a ranked list as a case because history says it borrowed from Spanish or Russian. Whether its word list shows that was never checked. Here each of the 16 ranked lists of sections 190 and 191 is run against the source itself, which the absent-source runs were not allowed to see (known source English).
+
+| Ranked list | Candidates against the source itself | Of those, also a source word in two witnesses | Found without the source (sections 190, 191) |
+|---|---|---|---|
+| Komi | 182 | 20 | yes |
+| Erzya Mordvin | 124 | 13 | yes |
+| Páez | 64 | 11 | yes |
+| Chipaya | 40 | 2 | yes |
+| Ignaciano | 37 | 7 | yes |
+| Cavineña | 20 | 10 | yes |
+| Nenets | 20 | 3 | yes (by two witnesses only) |
+| Mansi | 18 | 4 | no |
+| Cayuvava | 17 | 4 | no |
+| Tacana | 11 | 3 | no |
+| Catuquina | 9 | 2 | no |
+| Itonama | 6 | 5 | yes |
+| Ayoreo | 3 | 1 | no |
+| Ese Ejja | 1 | 0 | no |
+| Chorote | 1 | 0 | no |
+| Araona | 1 | 0 | no |
+
+Five of the eight lists that the absent-source runs missed show fewer than ten candidates **against Spanish itself**; three of them show one. With the source on the table the tool would not claim a Spanish layer in the lists of Ese Ejja, Chorote, Araona or Ayoreo either. These were not cases the method failed on; they are lists in which the layer cannot be seen by any same-meaning comparison, and counting them as positives was an error in the design of sections 188 to 191 (history was taken as the ground truth, not the lists).
+
+Counted after the fact with a fairer definition (a case is a list the tool claims against the source itself; that leaves 10 of the 16): 7 of the 10 were found without the source, and of the 6 that are not cases one (Itonama) was found all the same, its six words being right. This is a description of runs already seen, not a test. The test it calls for: choose the ranked lists by that definition before any absent-source run, then run the absent-source procedure blind.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

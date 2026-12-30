@@ -4081,6 +4081,25 @@ So the damaged vowel was **not** why the Iranian words of Udmurt and Komi are no
 
 Taken with section 176: of the two reading faults found, the Azerbaijani one changed results (one miss became a claim), the palochka and the letters here did not.
 
+## 178. Section 140 repeated with the lists read correctly: 4 of 8. Goal still missed (`run_two_borrowers_old.py`, declared repeat)
+
+Section 176 noted that section 140's Armenian pairs had been run with damaged Cyrillic lists and not rerun. This is that rerun: the same script, rules and goal (an old source on no list, two unrelated borrowers compared; at least 5 of 8 claimed, no control), with the tool's reading repairs of sections 176 and 177 on. Not blind: section 140 is known.
+
+| Pair (common source) | Section 140 | Repeat |
+|---|---|---|
+| Hungarian, Romanian (Slavic) | 6.0 deviations, 12 candidates, claimed | the same |
+| Hungarian, Albanian (Slavic) | 5.6, 11, claimed | the same |
+| Armenian, Avar (Persian) | 4.0, 3, no | 2.5, 4, no |
+| Armenian, Lezgian (Persian) | 2.5, 7, no | 3.0, 7, no |
+| Armenian, Azerbaijani (Persian) | 4.5, 15, no (not detected) | **8.7, 18, claimed** |
+| Basque, Welsh; Basque, Albanian (Latin) | not claimed | the same |
+| Basque, Breton | 9.1, 25, claimed (recent French words) | the same |
+| 10 controls | none claimed | none claimed (at most 2 candidates) |
+
+**Goal missed again**: 4 of 8 (needed 5); controls 0 of 10.
+
+One pair changes, the one with the Azerbaijani list. Armenian with Azerbaijani is now detected and claimed on 18 words, and they are the intended ones: Persian words in both languages, neither of which is Persian (*darman* medicine, *žamanak* with *заман* time, *panir* cheese, *xəmor* dough, *šahen* hawk, *peri* fairy, *hašiv* with *һесаб* account, *ašakert* with *шаҝирд* pupil, *bampak* cotton, *kuyr* blind), beside two Russian words and two chance pairs. That makes two of the eight (with Hungarian and Albanian) that show an old absent source through a second borrower. Section 140's conclusion stands with that amendment: an old source on no list is found in some pairs and not reliably.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

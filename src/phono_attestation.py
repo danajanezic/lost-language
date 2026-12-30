@@ -151,3 +151,33 @@ def source_rows_in_file_order(rows):
             return False
         last = number
     return True
+
+
+_JOIN_FAILED = frozenset(("no_row", "several_rows", "no_parameter_id"))
+_JOINED_STATES = frozenset(("present", "blank", "column_absent", "not_fetched"))
+
+
+def parameter_join_consistent(record):
+    """True if `parameter_join` agrees with the states of the two joined fields,
+    `parameter_name_state` and `concepticon_id_state`:
+
+    no_row, several_rows, no_parameter_id   both states are "join_failed"
+    matched                                 both states are scalar states other than "join_failed"
+                                            (present, blank, column_absent, not_fetched); an empty
+                                            cell after a successful join is "blank"
+
+    Anything else gives False: a record that is not a mapping, a missing key, a label that is not
+    a string or is not known. The values of the joined fields are not looked at, no join is
+    carried out, other fields are ignored, and nothing is changed."""
+    if not isinstance(record, Mapping):
+        return False
+    for key in ("parameter_join", "parameter_name_state", "concepticon_id_state"):
+        if key not in record or not isinstance(record[key], str):
+            return False
+    join = record["parameter_join"]
+    states = (record["parameter_name_state"], record["concepticon_id_state"])
+    if join in _JOIN_FAILED:
+        return all(s == "join_failed" for s in states)
+    if join == "matched":
+        return all(s in _JOINED_STATES for s in states)
+    return False

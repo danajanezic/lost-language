@@ -12,6 +12,7 @@ from phono_attestation import record_id_valid as rv  # noqa: E402
 from phono_attestation import record_number_valid  # noqa: E402
 from phono_attestation import source_row_entry_valid as ev  # noqa: E402
 from phono_attestation import source_rows_in_file_order as fo  # noqa: E402
+from phono_attestation import parameter_join_consistent as pj  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -382,6 +383,74 @@ class SourceRowOrderInputIsLeftAlone(unittest.TestCase):
             before = copy.deepcopy(rows)
             fo(rows)
             self.assertEqual(rows, before)
+
+
+def _join(join, name_state, concept_state, **extra):
+    r = {"parameter_join": join, "parameter_name_state": name_state, "concepticon_id_state": concept_state}
+    r.update(extra)
+    return r
+
+
+class ParameterJoinAllowed(unittest.TestCase):
+    def test_failed_joins(self):
+        for join in ("no_row", "several_rows", "no_parameter_id"):
+            self.assertIs(pj(_join(join, "join_failed", "join_failed")), True, join)
+
+    def test_matched_with_every_other_scalar_state(self):
+        ok_states = ("present", "blank", "column_absent", "not_fetched")
+        for a in ok_states:
+            for b in ok_states:
+                self.assertIs(pj(_join("matched", a, b)), True, (a, b))
+
+    def test_matched_with_an_empty_concept_cell(self):
+        self.assertIs(pj(_join("matched", "present", "blank")), True)
+
+    def test_values_and_other_fields_are_ignored(self):
+        self.assertIs(pj(_join("matched", "present", "blank", parameter_name=None, concepticon_id=7, x=[1])), True)
+        self.assertIs(pj(_join("no_row", "join_failed", "join_failed", parameter_name="the salt")), True)
+
+
+class ParameterJoinRejected(unittest.TestCase):
+    def test_failed_join_with_other_states(self):
+        for join in ("no_row", "several_rows", "no_parameter_id"):
+            for a, b in (("present", "join_failed"), ("join_failed", "blank"), ("blank", "blank"), ("present", "present")):
+                self.assertIs(pj(_join(join, a, b)), False, (join, a, b))
+
+    def test_matched_with_join_failed(self):
+        for a, b in (("join_failed", "present"), ("present", "join_failed"), ("join_failed", "join_failed")):
+            self.assertIs(pj(_join("matched", a, b)), False, (a, b))
+
+    def test_unknown_labels(self):
+        for join in ("", "Matched", "none", "lookup_empty", " matched"):
+            self.assertIs(pj(_join(join, "present", "present")), False, join)
+        for st in ("", "matched", "lookup_empty", "table_not_fetched", "Present"):
+            self.assertIs(pj(_join("matched", st, "present")), False, st)
+            self.assertIs(pj(_join("matched", "present", st)), False, st)
+
+    def test_missing_keys(self):
+        for key in ("parameter_join", "parameter_name_state", "concepticon_id_state"):
+            r = _join("matched", "present", "present")
+            del r[key]
+            self.assertIs(pj(r), False, key)
+
+    def test_invalid_types(self):
+        for v in (None, 1, True, ["matched"], b"matched"):
+            self.assertIs(pj(_join(v, "present", "present")), False, repr(v))
+            self.assertIs(pj(_join("matched", v, "present")), False, repr(v))
+            self.assertIs(pj(_join("matched", "present", v)), False, repr(v))
+
+    def test_not_a_mapping(self):
+        for v in (None, [], "matched", 3, [("parameter_join", "matched")]):
+            self.assertIs(pj(v), False, repr(v))
+
+
+class ParameterJoinInputIsLeftAlone(unittest.TestCase):
+    def test_nothing_is_changed(self):
+        for r in (_join("matched", "present", "blank", extra=[1]), _join("no_row", "present", "present"), _join(3, None, "x")):
+            before = copy.deepcopy(r)
+            pj(r)
+            self.assertEqual(r, before)
+            self.assertEqual(list(r), list(before))
 
 
 if __name__ == "__main__":

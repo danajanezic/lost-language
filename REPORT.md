@@ -4150,6 +4150,26 @@ Over the three sets: 1 of 36 unrelated pairs flagged, 19 of 36 related pairs. On
 
 Both tries at this (sections 180 and 181) missed their goals. The question of sections 138, 149 and 168 stays open: a claim between languages that may be related cannot be told from inheritance by this method.
 
+## 182. The learning step does not help the absent-source case: 4 of 8 again. Goal missed (`run_two_borrowers_more.py`)
+
+Section 178's four misses list the right words but fewer than the ten a claim needs. The learning step (`--more`) lengthens lists for old layers when the source is on the list (section 147), so it was tried here: the same eight cases, ten controls, known sources and goal, the only change being `--more`. Not blind. Rules committed first (e00769a).
+
+| Pair | Plain (section 178) | With the learning step |
+|---|---|---|
+| Hungarian, Romanian | 12 candidates, claimed | 14, claimed |
+| Hungarian, Albanian | 11, claimed | 15, claimed |
+| Armenian, Azerbaijani | 18, claimed | 18, claimed |
+| Basque, Breton | 25, claimed | 27, claimed |
+| Armenian, Avar | 4, no | 4, no |
+| Armenian, Lezgian | 7, no | 7, no |
+| Basque, Welsh | 0, no | 0, no |
+| Basque, Albanian | 6, no | 6, no |
+| 10 controls | none claimed | none claimed (at most 2 candidates) |
+
+**Goal missed**: 4 of 8 (needed 5); controls 0 of 10.
+
+The reason is in how the step works: it learns from a strict first list and starts only when that list has ten words, so it lengthens lists that were already long enough and leaves the short ones exactly as they were. The four misses are short at the first step, not at the second. What they list is right as far as it goes (Armenian with Avar: *zaman* time, *pampa* cotton, *darman* medicine; Basque with Albanian: wheel, helmet, rye, flower from Latin), which is the same picture as section 140: with two borrowers and no source, a handful of shared words is found and a handful is not enough to claim.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

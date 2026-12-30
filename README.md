@@ -4,7 +4,7 @@ Can a language that left no records be detected from the words other languages b
 
 This project hides the origins of known loanwords and asks statistical methods to find them again from the sounds and meanings of words. No large language model is part of the methods.
 
-**Where it stands (sections 58 to 120 of the report; every figure from a test whose rules were committed before it ran, unless marked).**
+**Where it stands (sections 58 to 121 of the report; every figure from a test whose rules were committed before it ran, unless marked).**
 
 What it does:
 
@@ -21,7 +21,7 @@ What it does not do:
 - **It does not say where a word came from.** Two languages can share a word through different routes; a neighbour that borrowed from the same unknown source will hide that source if it is given as "known" (sections 65, 75).
 - **It cannot list an old layer whose sources have dropped out of the other list.** Old Germanic and Baltic words in the Finnic languages: one to three in a hundred named, with Old Norse, a larger Old Norse vocabulary, reconstructed Proto-Germanic or Gothic as the second list (sections 92, 102, 107, 114); pooling relatives, learning sound correspondences (even with the answers given), near meanings, any meaning, and searching without a donor all leave it there (sections 93 to 95, 100, 101, 108, 109, 113). By eye about one such loan in five still has its source under the same meaning in a Germanic list (section 96), and for the Turkic layer of Hungarian one in ten by rule (section 106). Age is not the obstacle (section 110); the missing source is.
 - **Give it sounds, not a historical spelling.** With English spelled, 42% of its loans in five languages were listed; pronounced, 55% (section 98).
-- **It fails on layers rebuilt syllable by syllable**, such as Chinese words in Vietnamese and Japanese (sections 63, 81, 83).
+- **It fails on layers rebuilt syllable by syllable**, such as Chinese words in Vietnamese and Japanese (sections 63, 81, 83). A second kind of evidence, pieces that recur opposite each other in compounds, raises the true pairs listed for Japanese against Mandarin from 41 to 61 of 222 in development and stays quiet on ten fresh controls (sections 119 to 121); it is a separate script, not yet in the tool.
 - **It is precise, not complete.** For most languages it lists a tenth to a fifth of their loans, since a word can only be found if the other language has it too (section 73).
 - **Small layers often give nothing**, and chains of borrowing can pass for a shared source about one time in ten, a figure known only loosely (section 48).
 - **Nothing was found for the Indus question.** With its controls passing, the detector sees no layer shared between eleven South Asian languages and Akkadian or Elamite; that excludes some forty recognisable everyday words, not a handful of trade terms (sections 72, 82, 86).

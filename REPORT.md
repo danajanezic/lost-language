@@ -2922,6 +2922,25 @@ Test, rules committed first (d2ed3ea): six test pairs (two fresh), nine controls
 
 Where this stands: recurring pieces are real evidence for one kind of layer, compounds borrowed whole into a language that then wore the sounds down, and they find such words with no sound resemblance and no donor list. They are not yet safe against languages with rich word-building of their own, and they say nothing about single-syllable loans. Kept as a script, not added to the tool.
 
+## 121. Recurring pieces behind a sound gate: quiet on ten fresh controls. Goal met, for safety only (`run_chunks3.py`)
+
+What Otomi with Mandarin listed in section 120 were pronoun sets (several Otomi words for "we" opposite *wǒmen*, *zánmen*) and verb endings that line up, with no resemblance of sound at all. Third repair: the pieces count only for words whose sound chance value is .02 or less. They can then strengthen a faint resemblance but cannot make a candidate out of none. On pairs already seen (not test figures):
+
+| Ranked, witness | Sound alone | Both together, gated |
+|---|---|---|
+| Otomi, Mandarin (control) | 2 candidates | 7 (was 55) |
+| Japanese, Mandarin | 41 of 222 true pairs | **61** of 222; 94 candidates, 75 Chinese-labelled |
+| Japanese, Vietnamese | 10 candidates, 5 Chinese-labelled | 23 candidates, 14 Chinese-labelled |
+
+No fresh pair with a Chinese layer and a syllable-marking witness is left, so the gain cannot be tested blind. Safety can: ten fresh controls, languages with much word-building of their own and no Chinese layer, rules committed first (232d47b).
+
+| Check | Needed | Result |
+|---|---|---|
+| Both together minus sound alone, ten controls in all | at most 10 words | **−3** (23 against 26), met |
+| Largest single control | at most 5 more | 2 (Qeqchi and Saramaccan with Mandarin), met |
+
+**Goal met.** With the three repairs (different stems only, translations set aside, sound gate) the recurring-pieces evidence adds nothing where nothing is shared, in ten of ten fresh controls, and in development raises the true pairs listed for Japanese against Mandarin by half (41 to 61). It applies where the witness marks its syllables and the layer came in as compounds; it is kept as `dev_chunks2.py` with the options `min 2 stem excl gate.02`, not yet part of `find_layer.py`, and its gain rests on development pairs only.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

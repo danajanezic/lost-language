@@ -352,3 +352,31 @@ def parameter_fields_and_join_valid(record):
     a mapping, or that lacks a field either check needs, gives False. Other fields are ignored.
     No join is carried out, nothing is normalized or changed, and no file is read."""
     return parameter_text_fields_valid(record) and parameter_join_consistent(record)
+
+
+_REQUIRED_TOP_LEVEL_KEYS = (
+    "record_id", "dataset", "revision", "source_file", "form_row_id", "form_row_number",
+    "language_id",
+    "form", "form_state", "value", "value_state", "segments", "segments_state",
+    "original_script", "original_script_state",
+    "parameter_id", "parameter_id_state", "parameter_join",
+    "parameter_name", "parameter_name_state", "concepticon_id", "concepticon_id_state",
+    "borrowed", "borrowed_state", "calqued", "calqued_state", "age", "age_state",
+    "loan", "loan_state", "cognacy", "cognacy_state", "comment", "comment_state",
+    "source_rows", "source_rows_state",
+)
+
+
+def required_top_level_keys_present(record):
+    """True if `record` is a mapping that has every top-level key the contract requires
+    (docs/phono/attestation.md): the identity and location keys, `language_id`, each optional
+    text field with its `<name>_state`, `parameter_join`, and `source_rows` with
+    `source_rows_state` (ticket #75).
+
+    Presence only. A key whose value is null counts as present. Values, nested entries and
+    dataset rules are not looked at, keys beyond the required ones are ignored, and this is not
+    a check of the whole record. A `record` that is not a mapping gives False. Nothing is
+    changed and no file is read."""
+    if not isinstance(record, Mapping):
+        return False
+    return all(key in record for key in _REQUIRED_TOP_LEVEL_KEYS)

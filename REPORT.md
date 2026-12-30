@@ -2051,6 +2051,33 @@ Adding Hausa sets aside 42 percent of Kanuri's Arabic-labelled words (73 of 175)
 
 So the mechanism is confirmed with coverage fixed: Hausa "explains" Kanuri's Arabic words because Hausa carries the same Arabic words. For a lost language this is a practical rule about the method's use: a neighbour that may have borrowed from the same unknown source must not be given as a known source; it belongs among the witnesses.
 
+## 76. The layer detector on pairs chosen by rule: sensitivity holds (91 percent), the false-alarm bar is missed (7 percent against 5) (`run_bulk2.py`)
+
+Section 68's limit was that its ten positive pairs were known to carry signal and its ten negative pairs were picked by hand. Here the detector is unchanged and the pairs come from a rule, committed before running (89c2dce). For each of the 1,024 ordered pairs of unrelated languages the true shared layer was counted from the database's labels: words of the ranked language, not explained by English, whose label names a donor that also labels the witness's word for the same meaning. Positive pairs have 30 such words or more (all 76 run); negative pairs 2 or fewer (200 drawn at random from 866).
+
+| Check | Needed | Result |
+|---|---|---|
+| B1 positive pairs detected | 80% | **91%** (69 of 76) |
+| B0 negative pairs detected | at most 5% | **7%** (14 of 200) |
+
+**B1 met, B0 missed. Goal missed.**
+
+Detection by size of the true shared layer (pairs between the two classes were run as a sample and are not counted):
+
+| True shared words | 3 to 5 | 6 to 10 | 11 to 20 | 21 to 29 | 30 to 50 | 51 to 100 | over 100 |
+|---|---|---|---|---|---|---|---|
+| Pairs | 15 | 14 | 34 | 19 | 18 | 34 | 24 |
+| Detected | 20% | 21% | 47% | 63% | 83% | 100% | 83% |
+
+- **The seven positives missed** are White Hmong with Vietnamese and with Japanese (four runs), Japanese with Oroqen (both directions) and Tarifiyt Berber against Yaqui. The Hmong failure was known from section 68; it is why the largest class is not at 100 percent.
+- **The fourteen "false alarms" are mostly not false, and that is a fault of the truth count, which was fixed beforehand and stands.** Read afterwards:
+  - two are a donor against its own borrower, which the rule should have excluded as earlier scripts did: Vietnamese against Mandarin, and Indonesian (which is Malay) against Ceq Wong. The witness's or ranked language's own native words are the layer, and they carry no loan label.
+  - several are one donor's words arriving under two labels. Bezhta's Arabic words are labelled Avar, Ceq Wong's are labelled Malay, Iraqw's are labelled Swahili; against Hausa or Kanuri, where the same words are labelled Arabic, the count sees no shared donor and the detector sees the words. Kalina against Hup is Spanish against Portuguese.
+  - a few have no such reading (Kanuri against Sakha, Imbabura Quechua against Vietnamese, both just over the bar at 4.5 and 4.1).
+- Leaving out only the two donor-against-borrower pairs, which is the one exclusion that could have been written down beforehand, gives 12 of 198 (6.1 percent), still over the bar.
+
+**Reading.** On pairs chosen by rule the detector finds nine in ten layers of thirty shared words or more and about half of those between eleven and twenty. Its alarms on "empty" pairs run at 7 percent by the labels, and most of those alarms point at layers that are real but reach the two languages under different labels. For a lost-language question that is the right behaviour (the detector reports sharing whatever the route), but it also means a detection says "these two share words no given source explains", never "from one lost donor". Section 68's 0 in 10 was a small hand-picked sample and understated the alarm rate.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

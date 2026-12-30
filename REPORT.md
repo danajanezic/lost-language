@@ -3840,6 +3840,20 @@ Reading the misses and the label rate:
 
 So with pairs set by rule and the recorded source as witness: 9 of 13 overall, and 9 of 10 once the tone languages against Mandarin and the mislabelled pair are set apart, which is a reading after the fact and not a result. The miss stands.
 
+## 166. Do the benchmark's candidates come from the witness's kind of source? Three in four do (`describe_benchmark_donor.py`, review issues #84, #90)
+
+A description, no goal. Section 158 reported that 84% of the candidates in the benchmark's positives carry a loan label. Two reviews pointed out that a loan label of any source does not show the witness as donor. Each candidate's own label, read three ways, over the 29 positive pairs (plain run, immediate sources):
+
+| Of the 2,209 candidates | Count | Share | Share among all 45,344 ranked words of these pairs |
+|---|---|---|---|
+| carry any loan label | 1,847 | 83.6% | 24.1% |
+| carry a label of the witness's kind (its keyword list) | 1,675 | **75.8%** | 9.6% |
+| carry a label naming the witness itself | 1,489 | 67.4% | |
+
+Three candidates in four are recorded as loans from the witness's kind of source, against about one ranked word in nine at large; two in three name the witness itself. So for most of the benchmark the tool's candidates are donor-specific, not just loans.
+
+The pairs where they are not are the ones already marked in sections 158 to 164, and the table (`results/benchmark_donor.csv`) shows them one by one. Bezhta against Persian: 52 candidates, 49 labelled loans, none labelled Persian or Arabic (the database records Avar as their immediate source: an Arabic and Persian layer that came through Avar). Indonesian against Sanskrit and against Spanish: 41 and 32 candidates of which 0 and 3 are of the witness's kind (Indonesian's Sanskrit words are recorded with other names and its European words are Dutch and Portuguese). Thai against Sanskrit: 9 of 49. Hup against Spanish: 11 of 33, with none naming Spanish (Portuguese). In these the claim "the lists share a layer" is true and the layer is not the one the benchmark's label rule had in mind.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

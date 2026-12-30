@@ -1475,6 +1475,26 @@ The leftover of 59 words again holds a few pairs of the kind looked for (*scinti
 
 **On the recheck still owed for sections 16 to 18 (issue #34).** Those sections compared long South Asian lists with Sumerian and Akkadian and found no pair above 1.5, against a level of 8.1 that the reviews have shown was too easy to reach. Filing each word under one meaning removes repeated counting, which can only lower such scores, and a stricter level can only confirm "nothing". No rerun is planned.
 
+## 54. Half-blind ranking (`run_half2.py`)
+
+Section 53 failed because the model turns strict when one list is a whole vocabulary. A ranking has no yes-or-no threshold, so the same half-blind case was run as a ranking: the method of section 45, with the Greek side limited to words of substrate or unknown origin, and without removing Latin words of known Indo-European source, so that de Vaan's dictionary could serve as a check. Committed (fc670e5) before it ran.
+
+3,161 simple Latin words were ranked.
+
+| Check | Result | Needed | Met |
+|---|---|---|---|
+| E1. Wigman's words with a Greek counterpart rank higher than other words | 39 words; area under the curve .637, p = .002; 4 in the top 100 | area .65, p below .01 | **no** |
+| E2. His words without one do not | 34 words; area .562, p = .11 | p above .05 | yes |
+| E4. Words without an Indo-European source in de Vaan rank higher than words with one | 120 against 770; area .493, p = .59 | p below .01 | **no** |
+
+**Not met.** Wigman's words again rank somewhat higher than others (p = .002), by about the same margin as in section 45 and again short of the bar. Narrowing the Greek side to the right layer did not sharpen the ranking.
+
+The list of ranks shows why there is a ceiling. For about ten of Wigman's 39 words the method finds the Greek word he names, and those rank in the top few hundred: *ardea* (12th), *caupo*, *cantherius*, *tamarix*, *malva*, *lilium*, *pirum*, *hirundo*, *funda*. For the rest it settles on some other Greek word of the same meaning, because the true counterpart is too unlike in sound (*ficus* and σῦκον, *plumbum* and μόλυβδος, *laurus* and δάφνη), is filed under a different meaning, or is not in the Greek list at all (*rosa* and ῥόδον, which Wiktionary gives as a loan from Iranian). A method that compares sounds under one fixed table cannot recover pairs that specialists accept on other grounds.
+
+E4 gives the same answer as every earlier check against de Vaan: words that merely lack an Indo-European etymology do not behave differently from the rest.
+
+**Sum of the half-blind and blind runs (sections 42 to 45, 53, 54).** In six designs, Wigman's words stood out from ordinary Latin words in the four that could measure it, each time at about p = .001 to .05 and each time too weakly to give a usable list. No design found anything in the words nobody had marked.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

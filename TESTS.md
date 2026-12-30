@@ -38,5 +38,6 @@ One line per run, as issue #38 asks. This log starts at section 34. Earlier runs
 | 2026-12-30 | 52 | run_features3.py | c7afbaa (pushed before the run) | retroflex consonants as sounds of their own in the alignment; same task and halves | +.008 on the test half, interval -.002 to +.019: does not pass the rule | step 2 |
 | 2026-12-30 | 48 | (cell, not a script) | none | recount of the first chain run under the every-pair rule, and counts by middle language (issue #49) | 15 of 22 true sets, not 14; Seychelles Creole gives 11 of 20 errors | issue #49 |
 | 2026-12-30 | 53 | run_half.py | 14f8f64, unused inherited-pair model removed in 1f42655, both before the first run | half-blind: specialist's list on the Greek side only; checks E1, E2, E4 | E1 and E4 not met, E2 met | sections 42 to 46 |
+| 2026-12-30 | 54 | run_half2.py | fc670e5 (pushed before the run) | half-blind ranking; checks E1, E2, E4 | E1 not met (area .637, p = .002), E2 met, E4 not met | section 53 |
 
-Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39 and 46 as the tested list; 42 to 45 and 53 as an after-check only.
+Count of looks at Wigman's Latin list so far: sections 35, 36, 37, 38, 39 and 46 as the tested list; 42 to 45, 53 and 54 as an after-check only.

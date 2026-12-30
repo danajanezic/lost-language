@@ -2709,6 +2709,22 @@ A development look, no goal set. The project's first idea, two languages that bo
 
 Twenty-nine percent of all the Finnic words are labelled loans. The candidates are no richer in loans than the vocabulary at large, with or without the set-aside. Finnic and Saami share far more words through common descent than through common borrowing, and the distant relatives do not have those words either, so setting them aside removes little. The tool's instruction that the two languages be unrelated stands; inside a family the two-borrowers design finds kinship, not contact.
 
+## 110. With the donor's words and meanings in hand, a layer 1,200 to 1,500 years old is listed: 89 percent of it. Goal missed on a labelling rule (`run_wot3.py`)
+
+The decisive question after sections 92 to 109: when the sources are on the list, is age itself a limit? For the West Old Turkic loans of Hungarian the dataset gives each loan's reconstructed source and meaning. Those 275 source words were used as the witness, against the enlarged Hungarian list of section 104 (1,955 words). What separates loan and source is then only the borrower's own sound change over twelve to fifteen centuries. Tool unchanged; rules committed first (2f4c008).
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 loans on the candidate list | 70% | **88.8%** (239 of 269), met |
+| Q2 candidates that are loans of the dataset | 80% | 78.6% (239 of 304), **missed** |
+| Q3 layer detected | yes | yes (123 standard deviations over the shuffles) |
+
+**Goal missed** on Q2, by the rule as written. The rule counted a candidate as a loan only if its spelling equals a Hungarian form of the dataset, and the series list spells differently (*keczke* for *kecske*, *boryú* for *borjú*, *gyapyú* for *gyapjú*). Read by eye after the run, which is not a count by rule, nearly all of the 65 candidates not counted are the dataset's loans in that other spelling or in another entry form (*ökör* with ökür, *sátor* with čatur, *tükör* with tükär, *búza* with buγδay, *gyűrű* with ǰürüγ, *tyúk* with tiγuk). The miss is the labelling rule's, and it is recorded as a miss.
+
+Q1 is the finding. Nine in ten words of a layer older than a millennium are listed, including pairs that no longer look alike at first sight (*kárókatona* with karakotan, *komló* with kumlaγ, *boszorkány* with basarkan). The missed tenth are the heavily worn ones (*ács* from aγaččï, *dió* from ǰïγaγ, *gyöngy* from ǰinǰü). So age is not what stops the method. Sections 92 to 107 failed on the Finnic layers because the witness lists lacked the sources; here, where a dictionary of the donor's words with their meanings exists, the same unchanged tool lists the layer.
+
+Caveats: the witness holds only words that were in fact borrowed, which no real donor dictionary would, and 250 of the loans were added to the Hungarian list from the dataset (section 104); both make the task easier than a natural one. The reconstructions were made by scholars who knew the Hungarian words, so they are not independent of them.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

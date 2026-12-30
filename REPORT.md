@@ -4853,6 +4853,34 @@ What the run does show, without the check:
 - **Among random unrelated pairs the tool claims little: 7 of 200.** No claim joins two lists that lie far apart and have no known contact; the 193 unclaimed pairs hold at most six candidates.
 - All seven claims are between languages in contact or with a plain common donor. On a random draw that is the nearest thing to a precision figure this report has, and it is seven pairs, judged by me.
 
+## 213. Five hundred random pairs: 34 claims, 28 supported by the fixed rule (82 per cent, needed 85). Goal missed; the six others are real layers by their words (`run_random_pairs2.py`)
+
+Section 212 again, larger and with a check that allows for neighbours: a claim is supported if the two languages lie within 1,500 km of each other by the collection's coordinates (NEAR), or if half of its candidate words also stand in one of twelve donor lists (BACKED). 500 ordered pairs of different families in NorthEuraLex, none of section 212's; the words of every claim saved. Rules committed and pushed first, the push checked (99de05e); no restart.
+
+| | Result |
+|---|---|
+| pairs claimed | **34 of 500** (6.8 per cent; needed 10) |
+| supported by the rule | **28 of 34 = 82 per cent** (needed 85): 22 backed by a donor list, 13 near, 7 both |
+| pairs more than 3,000 km apart | 313; claimed without backing: **1** (at most 1 per cent: met) |
+| pairs not claimed | at most 7 candidates |
+
+**Goal missed** by one pair on the second check.
+
+The six claims the rule does not support, with their saved words:
+
+| Ranked, witness | km | Candidates | What the words are |
+|---|---|---|---|
+| Kannada, Hindi | 1,526 | 124 | Sanskrit vocabulary in both: *pustaka* "book", *rātri* "night", *bhūmi* "earth", *atithi* "guest", the days of the week |
+| Turkish, Western Farsi | 2,388 | 111 | the Arabic and Persian vocabulary of section 211: *dünya* "world", *kitap* "book", *düşman* "enemy", *hediye* "gift" |
+| Icelandic, Lule Sami | 1,729 | 43 | Scandinavian loans in Sami met in a relative of their donor: "shirt", "king", "boot", "mirror", "trousers", "knife" |
+| Northern Sami, Icelandic | 1,901 | 26 | the same from the other side: "needle", "church", "clay", "sin", "box" |
+| Kazakh, Udmurt | 1,535 | 13 | Turkic words in Udmurt: "benefit", "person", "people", "guest", "rooster" |
+| Buryat, Bashkir | 3,369 | 12 | the vocabulary Mongolic and Turkic share: "iron", "blind", "dark", "wave", "onion", "rich", "gift" |
+
+None of the six is a chance claim, by their words; that is my reading, made after the run, and not the fixed rule's. The rule fails them for reasons of its own: two pairs lie a few dozen kilometres past its line of 1,500, two meet their donor's relative and not a donor list, and for Sanskrit and for the Turkic and Mongolic vocabulary the collection has no donor list. So by the rule fixed in advance the figure is 82 per cent and the goal is missed; by the words, I find no claim among the 34 that does not rest on a real shared layer.
+
+Sections 212 and 213 together: 700 random pairs of unrelated lists, 41 claimed. The tool claims a layer in about one random pair in seventeen of this collection, where contact is dense, and each claim that I have read rests on words the two lists do share for a historical reason: direct contact, a common donor, or a donor's relative. It never says which.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

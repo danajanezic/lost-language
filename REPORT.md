@@ -2264,6 +2264,18 @@ By the donor the pair shares most:
 
 **What sections 61 to 79 got wrong, and what stands.** Those sections concluded that the words of an old layer cannot be named. That rested on two things: goals that asked for lists of twenty words or more at 80 percent, and a count of "shared words" that was mostly not shared words. Counted properly, for layers that two borrowers kept segment by segment (Spanish, Russian, Arabic) the strict list names about half to three-fifths of the shared words and nine in ten of what it lists are loans. That holds across recent and centuries-old layers alike. What stands from the earlier sections: a layer rebuilt syllable by syllable (Chinese in Vietnamese and Japanese) is not named at all; small layers often give no list; and the list does not say which donor a word is from.
 
+## 84. A chance value taken from both sides: cleaner lists, fewer words; goal missed (`run_sym.py`)
+
+In section 83 the same pair could do well in one direction and badly in the other. The chance value had been taken from one side only. Here each pair is judged from both sides and given twice the smaller of the two chance values, which is valid whatever the dependence between them. Same 79 pairs, nothing else changed; committed first (0eb1bdf).
+
+| Check | Needed | Result | Section 83, one-sided |
+|---|---|---|---|
+| Y1 pooled recall | 62% | **53.8%** (1,718 of 3,193) | 59.0% |
+| Y2 listed words with a loan label | 88% | **94.0%** (2,094 of 2,228) | 90.4% |
+| Y3 listed with shuffled meanings, 20 pairs | at most 1% of real | **0** against 927 | |
+
+**Y1 missed; goal missed.** The doubling costs more than the second look gains: the list gets shorter and cleaner (94 percent), and the pairs it was meant to rescue are not rescued (Swahili against Hausa 1 of 28, Kanuri against Tarifiyt Berber 0 of 15). Pairs listing ten words or more fall from 72 to 68 percent. The one-sided value of section 83 stays the method's rule; the two-sided one is an option for a user who wants a shorter list with fewer errors.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

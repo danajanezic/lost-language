@@ -1,0 +1,40 @@
+group,ranked,witness,candidates,claimed,control,a_best,a_share,b_share,a_margin,b_margin
+"1 series pairs, NorthEuraLex donors",Chipaya,Cayapa,15,True,0.0,Portuguese,0.4,0.07,0.4,0.07
+"1 series pairs, NorthEuraLex donors",Cavineña,Chipaya,11,True,0.0,Italian,0.27,0.0,0.27,0.0
+"1 series pairs, NorthEuraLex donors",Sanapaná (Enlhet dialect),Cofán,25,True,0.0,Spanish,0.32,0.04,0.32,0.04
+"1 series pairs, NorthEuraLex donors",Ignaciano,Chipaya,17,True,0.06,Spanish,0.18,0.06,0.12,0.0
+"1 series pairs, NorthEuraLex donors",Páez,Chipaya,11,True,0.0,Spanish,0.55,0.09,0.55,0.09
+"1 series pairs, NorthEuraLex donors",Mosetén,Yaminahua,26,True,0.0,Spanish,0.58,0.0,0.58,0.0
+"1 series pairs, NorthEuraLex donors",Páez,Yanomámi,14,True,0.0,Spanish,0.29,0.07,0.29,0.07
+"1 series pairs, NorthEuraLex donors",Trinitario,Cayapa,11,True,0.0,Spanish,0.45,0.09,0.45,0.09
+"1 series pairs, NorthEuraLex donors",Cayapa,Cofán,42,True,0.0,Spanish,0.31,0.02,0.31,0.02
+"1 series pairs, NorthEuraLex donors",Cayuvava,Cavineña,13,True,0.0,Spanish,0.15,0.0,0.15,0.0
+"1 series pairs, NorthEuraLex donors",Chatino (Zacatepec variety),Mosetén,32,True,0.0,Spanish,0.47,0.0,0.47,0.0
+"1 series pairs, NorthEuraLex donors",Cofán,Páez,31,True,0.03,Spanish,0.29,0.06,0.26,0.03
+"1 series pairs, NorthEuraLex donors",Trinitario,Cavineña,16,True,0.0,Spanish,0.38,0.0,0.38,0.0
+"1 series pairs, NorthEuraLex donors",Mosetén,Cavineña,23,True,0.0,Spanish,0.39,0.0,0.39,0.0
+"1 series pairs, NorthEuraLex donors",Sanapaná (Enlhet dialect),Mosetén,19,True,0.0,Spanish,0.63,0.05,0.63,0.05
+"1 series pairs, NorthEuraLex donors",Cavineña,Cayapa,18,True,0.0,Spanish,0.33,0.0,0.33,0.0
+"1 series pairs, NorthEuraLex donors",Cayapa,Yanomámi,7,True,0.0,Spanish,0.71,0.14,0.71,0.14
+"1 series pairs, NorthEuraLex donors",Cofán,Yanomámi,17,True,0.0,Spanish,0.24,0.12,0.24,0.12
+"1 series pairs, NorthEuraLex donors",Cayapa,Chatino (Zacatepec variety),28,True,0.0,Spanish,0.39,0.04,0.39,0.04
+"1 series pairs, NorthEuraLex donors",Yanomámi,Panare,7,True,0.0,Spanish,0.29,0.0,0.29,0.0
+"1 series pairs, NorthEuraLex donors",Sanapaná (Enlhet dialect),Siona,7,True,0.0,Spanish,0.43,0.14,0.43,0.14
+"1 series pairs, NorthEuraLex donors",Páez,Ignaciano,13,True,0.0,Spanish,0.15,0.08,0.15,0.08
+"1 series pairs, NorthEuraLex donors",Ignaciano,Yaminahua,17,True,0.0,Spanish,0.47,0.06,0.47,0.06
+"1 series pairs, NorthEuraLex donors",Yaminahua,Sanapaná (Enlhet dialect),39,True,0.0,Spanish,0.38,0.03,0.38,0.03
+"1 series pairs, NorthEuraLex donors",Yaminahua,Chatino (Zacatepec variety),10,True,0.0,Spanish,0.7,0.1,0.7,0.1
+2 NorthEuraLex,Chukchi,Nivkh,9,False,,,,,,
+2 NorthEuraLex,Chukchi,Nanai,9,False,,,,,,
+2 NorthEuraLex,Nivkh,Nanai,19,True,0.0,Russian,0.68,0.05,0.68,0.05
+2 NorthEuraLex,Nivkh,Northern Yukaghir,9,True,0.0,Russian,0.78,0.11,0.78,0.11
+2 NorthEuraLex,Nanai,Northern Yukaghir,11,True,0.0,Russian,0.82,0.09,0.82,0.09
+2 NorthEuraLex,Nanai,Buryat,25,True,0.0,Russian,0.28,0.0,0.28,0.0
+2 NorthEuraLex,Northern Yukaghir,Buryat,8,True,0.0,Russian,0.62,0.12,0.62,0.12
+2 NorthEuraLex,Northern Yukaghir,Northern Khanty,7,False,,,,,,
+2 NorthEuraLex,Buryat,Northern Khanty,3,False,,,,,,
+2 NorthEuraLex,Buryat,Aleut,11,False,,,,,,
+2 NorthEuraLex,Northern Khanty,Aleut,0,False,,,,,,
+2 NorthEuraLex,Northern Khanty,Chukchi,3,False,,,,,,
+2 NorthEuraLex,Aleut,Chukchi,3,False,,,,,,
+2 NorthEuraLex,Aleut,Nivkh,10,True,0.0,Russian,0.9,0.0,0.9,0.0

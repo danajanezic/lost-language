@@ -5002,6 +5002,26 @@ So, corrected once more:
 - **Explained when the source is offered** cannot be read off a fixed line. It held within one collection (50 of 53, 18 of 18) and not across (8 of 14 here, 2 of 17 for Arabic). What separates the two conditions in every run but section 217's is the comparison itself: the best list's share against what unrelated control lists reach on the same pair. The tool's header is changed to say that, and to drop the fixed line.
 - Section 217's failure had two parts, now separated: half of it is this cost of crossing collections; the rest is Arabic met through a modern standard list, and one pair (Hausa with Kanuri) that was not an Arabic pair.
 
+## 220. Explained or not, by comparison with control lists (goal missed by two pairs)
+
+Script `src/run_margin.py`, table `results/margin.csv`. Rules committed and pushed before the run (commit e2f1d66, checked against the remote).
+
+Section 219 ended with no fixed line on the best donor's share. This test replaced the line with a comparison: the best candidate donor's share of a pair's shared words, minus the best share among four control lists that cannot be the source. A margin of .10 or more reads "explained by the candidates". The .10 was read off the saved tables of sections 216 to 219. Each claimed pair was read twice: with candidates that include the source (A) and with candidates that do not (B).
+
+| Group | Pairs claimed | A: explained | B: not explained |
+|---|---|---|---|
+| 1. The 25 Spanish pairs of the series (spelling), donors from NorthEuraLex (sounds) | 25 of 25 | 25 of 25 | 21 of 25 |
+| 2. Seven Siberian lists of seven families in NorthEuraLex, never run before, Russian withheld | 6 of 14 | 6 of 6 | 4 of 6 |
+| Together | 31 of 39 | 31 of 31 (needed 85%) | 25 of 31 = 81% (needed 85%) |
+
+Goal missed: the "not explained" side fell two pairs short.
+
+What the table shows. With the source offered, the margin was at least .15 on every pair (Spanish pairs .15 to .71, Russian pairs .28 to .90), and the source itself was the best candidate on 29 of 31 (Portuguese once, Italian once). The control lists held nothing on 30 of 31 pairs (highest .06). The six misses are all on the other side: a list that is not the source (among Turkish, Hindi, Finnish, Standard Arabic, Korean) reached a share of .10 to .14. Five of the six are pairs with 7 to 10 shared words, where one word is a share of .10 to .14; the sixth has 17 words and a share of .12, which is two words. I have not looked at which words these are, so I cannot say whether they are chance or real (Spanish holds Arabic loans, and Russian holds Turkic ones, so a real word or two is possible).
+
+After the fact, not a test: a rule of "margin of .15 or more" or "at least two words beyond the controls" would have given 31 of 31 and 31 of 31 on this table. Both were found on this table and count for nothing until run on pairs not yet seen.
+
+Second finding, outside the goal: only 6 of the 14 new Siberian pairs were claimed at all (the others showed 0 to 11 shared words; one with 11 failed on z). This is the known middle-sized-layer failure again, on pairs chosen without looking.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

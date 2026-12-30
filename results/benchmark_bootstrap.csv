@@ -1,0 +1,7 @@
+setting,measure,value,low,high
+no known source (section 158),positives claimed,0.897,0.769,1.0
+no known source (section 158),negatives claimed,0.042,0.0,0.092
+no known source (section 158),candidates labelled,0.836,0.746,0.891
+"English, Spanish, Russian known (section 159)",positives claimed,0.69,0.515,0.844
+"English, Spanish, Russian known (section 159)",negatives claimed,0.0,0.0,0.0
+"English, Spanish, Russian known (section 159)",candidates labelled,0.83,0.732,0.892

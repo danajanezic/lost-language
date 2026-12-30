@@ -1198,6 +1198,17 @@ The boxes of sections 42 to 44 leaked, so this design has no boxes for the words
 - **E3 fails in the wrong direction.** The top of the ranking is not where Greek's unknown layer sits. It is full of numerals (*quinquaginta* with πεντήκοντα, *triginta* with τριάκοντα), which are inherited but are not headwords in de Vaan, and of Greek loans the dictionary does not mark (*physica*, *sittace*, *iambicinus*). Their Greek partners are inherited words.
 - Between them sit a few pairs of the kind looked for: *laridum* and λαρινός (20th), *resina* and ῥητίνη (26th), *ardea* and ἐρῳδιός (29th), *pulpitum* and βαλβίς.
 
+**Added: ten other splits of the known loans (issue #45).** The only random choice in this run is which fifth of the known Greek loans is held out to set the plain-loan line. Stated before the runs: the pass on E1 counts as stable only if it holds in at least 8 of 10 new splits.
+
+| | Published split | Ten new splits |
+|---|---|---|
+| E1 area under the curve | .6502 | .6496 to .6508 |
+| E1 met (area at least .65, p below .01) | yes | 8 of 10 |
+| E2 met | yes | 10 of 10 |
+| E3 met | no | 0 of 10 |
+
+The split hardly matters: the area moves in the fourth decimal and p stays at .001. By the rule set beforehand the pass is stable. In plain terms the number is .65 and the bar was .65; two of the ten splits fall a hair under it. What is firm is that Wigman's words rank higher than other words (p = .001 every time) and that the top of the ranking is not where Greek's unknown layer sits (E3 fails every time).
+
 **Reading across the four blind runs.** Wigman's words do stand out from ordinary Latin words, about as much in a ranking (section 45) as in a sorted leftover (section 44). What does not work is everything around them: the lists of what is already known are incomplete, so known inherited words and known loans crowd the top. The limit is the knowledge fed in, more than the scoring.
 
 ## 46. Section 35 again with one meaning per word (`run_recheck_medit.py`, issue #34)

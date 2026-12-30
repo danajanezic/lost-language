@@ -368,5 +368,105 @@ class PendingRecordIds(unittest.TestCase):
         self.assertEqual(list(sets), list(before))
 
 
+ALL_RECORDS = (R1, R2, R3, R4, R5, R6)
+
+
+def _pipeline(record_ids, links):
+    """Compose the helpers: links -> per-record sets -> confirmed groups and pending IDs."""
+    links = list(links)
+    sets = {r: etymon_ids_for_record(r, links) for r in record_ids}
+    return sets, confirmed_groups(sets), pending_record_ids(sets)
+
+
+class FullContractOnSyntheticLinks(unittest.TestCase):
+    # Expected values are written out here by hand from docs/phono/variant_groups.md.
+    GROUPS = {K: frozenset({R1, R2, R3}), M: frozenset({R4})}
+    PENDING = frozenset({R5, R6})
+    GROUPS_AFTER = {K: frozenset({R1, R2, R3}), M: frozenset({R4, R6})}
+    PENDING_AFTER = frozenset({R5})
+
+    def _assert_partition(self, record_ids, groups, pending, n_grouped, n_pending):
+        grouped = [r for members in groups.values() for r in members]
+        self.assertEqual(len(grouped), n_grouped)
+        self.assertEqual(len(set(grouped)), n_grouped)
+        self.assertEqual(len(pending), n_pending)
+        self.assertEqual(set(grouped) & pending, set())
+        self.assertEqual(set(grouped) | pending, set(record_ids))
+        self.assertEqual(n_grouped + n_pending, len(record_ids))
+        for members in groups.values():
+            self.assertTrue(members)
+
+    def test_worked_example_end_to_end(self):
+        sets, groups, pending = _pipeline(ALL_RECORDS, EXAMPLE_LINKS)
+        self.assertEqual(sets, {R1: frozenset({K}), R2: frozenset({K}), R3: frozenset({K}),
+                                R4: frozenset({M}), R5: frozenset(), R6: frozenset({K, M})})
+        self.assertEqual(groups, self.GROUPS)
+        self.assertEqual(pending, self.PENDING)
+        self._assert_partition(ALL_RECORDS, groups, pending, 4, 2)
+        self.assertEqual(len(groups), 2)
+
+    def test_repeated_links_change_nothing(self):
+        for links in (EXAMPLE_LINKS * 3, EXAMPLE_LINKS + [(R1, K), (R4, M), (R6, M), (R6, K)]):
+            with self.subTest(rows=len(links)):
+                _, groups, pending = _pipeline(ALL_RECORDS, links)
+                self.assertEqual(groups, self.GROUPS)
+                self.assertEqual(pending, self.PENDING)
+                self._assert_partition(ALL_RECORDS, groups, pending, 4, 2)
+                self.assertEqual(len(groups), 2)
+
+    def test_reordered_links_and_records_change_nothing(self):
+        orders = (EXAMPLE_LINKS[::-1], EXAMPLE_LINKS[3:] + EXAMPLE_LINKS[:3], sorted(EXAMPLE_LINKS))
+        for links in orders:
+            for records in (ALL_RECORDS, ALL_RECORDS[::-1]):
+                with self.subTest(first_link=links[0], first_record=records[0]):
+                    _, groups, pending = _pipeline(records, links)
+                    self.assertEqual(groups, self.GROUPS)
+                    self.assertEqual(pending, self.PENDING)
+                    self._assert_partition(records, groups, pending, 4, 2)
+
+    def test_links_given_as_a_one_pass_iterator(self):
+        sets = {r: etymon_ids_for_record(r, iter(EXAMPLE_LINKS)) for r in ALL_RECORDS}
+        self.assertEqual(confirmed_groups(sets), self.GROUPS)
+        self.assertEqual(pending_record_ids(sets), self.PENDING)
+
+    def test_withdrawing_the_conflicting_link_of_r6(self):
+        # The contract: a reviewer settles r6 for ety:M41X by withdrawing its other link.
+        before_links = list(EXAMPLE_LINKS)
+        after_links = [link for link in EXAMPLE_LINKS if link != (R6, K)]
+        self.assertEqual(len(before_links) - len(after_links), 1)
+
+        _, groups, pending = _pipeline(ALL_RECORDS, before_links)
+        self.assertEqual(groups, self.GROUPS)
+        self.assertEqual(pending, self.PENDING)
+        self._assert_partition(ALL_RECORDS, groups, pending, 4, 2)
+        self.assertEqual(len(groups), 2)
+
+        sets, groups, pending = _pipeline(ALL_RECORDS, after_links)
+        self.assertEqual(sets[R6], frozenset({M}))
+        self.assertEqual(groups, self.GROUPS_AFTER)
+        self.assertEqual(groups[K], frozenset({R1, R2, R3}))
+        self.assertEqual(pending, self.PENDING_AFTER)
+        self._assert_partition(ALL_RECORDS, groups, pending, 5, 1)
+        self.assertEqual(len(groups), 2)
+        self.assertEqual(before_links, EXAMPLE_LINKS)
+
+    def test_withdrawal_result_is_the_same_with_repeats_and_reordering(self):
+        after = [link for link in EXAMPLE_LINKS if link != (R6, K)]
+        for links in (after[::-1], after * 2, sorted(after)):
+            with self.subTest(rows=len(links), first=links[0]):
+                _, groups, pending = _pipeline(ALL_RECORDS[::-1], links)
+                self.assertEqual(groups, self.GROUPS_AFTER)
+                self.assertEqual(pending, self.PENDING_AFTER)
+                self._assert_partition(ALL_RECORDS, groups, pending, 5, 1)
+
+    def test_link_to_a_record_outside_the_records_creates_nothing(self):
+        stray = "wold:" + _REV + ":Epsilonic-7-12-1"
+        _, groups, pending = _pipeline(ALL_RECORDS, EXAMPLE_LINKS + [(stray, K), (stray, "ety:NEW")])
+        self.assertEqual(groups, self.GROUPS)
+        self.assertEqual(pending, self.PENDING)
+        self.assertNotIn("ety:NEW", groups)
+        self._assert_partition(ALL_RECORDS, groups, pending, 4, 2)
+
+
 if __name__ == "__main__":
     unittest.main()

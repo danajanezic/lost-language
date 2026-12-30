@@ -1778,6 +1778,7 @@ Section 63's lists held many unlabelled native words although shuffling meanings
 | Check | Needed | Result |
 |---|---|---|
 | W1 listed words, pooled, that carry a loan label | 90% | **92.5%** (2,317 of 2,504) |
+| (recount by unique word, section 73) | | 87.9% (1,237 of 1,408) |
 | W2 runs with 10 words or more whose list is 80% or more labelled loans | 80% | **94%** (77 of 82) |
 | W3 runs with 10 words or more | 20 | **82** |
 
@@ -1963,6 +1964,25 @@ Section 71's false layers were nursery words, two-sound pronouns and dialect var
 - Two detections in 22 is the rate at which the negative control gave false alarms (2 in 33). Telugu is also one of the two false alarms against a language of Chile, here and in section 71. The pairs behind its detections are not convincing by eye (Telugu *bʰudʑʌmu* against Akkadian *būd*, both "shoulder"; Telugu *tɕeʋi* against Elamite *siri*, "ear"). The Telugu detections are best taken as the detector's false-alarm rate showing on one word list, and the shoulder pair noted for anyone who wants to look.
 - **No South Asian language tested shows a layer shared with Akkadian or Elamite beyond what Indo-Aryan, Iranian and Arabic explain.** This agrees with the earlier sections, now from a detector whose controls passed on this very material and which saw the Indo-Aryan layer in all five positive controls.
 - What that does and does not rule out. The detector found old layers of about thirty shared words or more (section 68). It rules out a layer of that size among the roughly 700 to 950 meanings compared, in words the two sides kept recognisably alike. It does not rule out a handful of trade words, or words reshaped beyond recognition, or words in languages and meanings not in these lists. The Akkadian list is a general dictionary sample; the Mesopotamian words that specialists actually connect with Meluhha are few and mostly names of goods, which a meaning list of everyday vocabulary hardly contains.
+
+## 73. Section 65 recounted as review issue #52 asks: by unique word, by language, and against matched shuffles. Goal met (`run_loanfinder2.py`)
+
+The reviewer reproduced section 65 exactly and raised four points: one word of a ranked language can be listed against many witnesses and was counted each time; an equal-weight average over languages comes out lower (86.5 percent by the reviewer's count); the exponential tail of the chance value had not been checked against matched shuffles; and the rule that keeps a donor from being ranked against its own borrower matches names by five letters. This run repeats the same 841 pairings with the same search and adds what was missing. Counts and bars committed first (dda5135).
+
+| Check | Needed | Result |
+|---|---|---|
+| U1 unique words (each form once, however many witnesses list it) with a loan label | 85% | **87.9%** (1,237 of 1,408) |
+| U2 the same share per ranked language, equal weight, over the 24 languages with 10 or more unique words | 80% | **88.4%**, 95% interval 81.6 to 92.7 (2,000 resamples of the languages) |
+| U3 words listed with each witness's meanings shuffled, against words listed for real | at most 10% | **0.3%** (7 against 2,504) |
+
+**Goal met.** The reviewer's first point stands and changes the headline: the 2,504 listings of section 65 are 1,408 different words, and by unique word the figure is 88 percent, not 92.5.
+
+- **Per language** the share runs from 83 to 100 percent for 23 of the 24 languages with ten or more words. The exception is Hup, 6 of 25. Its unlabelled words were shown in section 65 to be Portuguese (*cerveca*, *tedevicãw*); the database had not labelled them, and they still count against the figure here.
+- **Coverage is low**, and that was not stated before: the unique listed loans are 1 to 18 percent of a language's labelled loans for most languages (Ceq Wong 50, Iraqw 71, Takia 29, where a witness is the donor's own close kin or shares one dominant source). The finder is precise, not complete.
+- **Calibration**: under matched shuffles the search lists 7 words where it listed 2,504 for real. The tail fit is conservative here, not liberal. The list rule's "10 percent" is therefore not the error rate; the observed share of unlabelled words (12 percent of unique words) is made of real resemblances the labels do not cover, some of them unlabelled loans.
+- **The name rule**: all 65 exclusions are printed in `results/loanfinder2_audit.csv`. Sixty are the two fixed ones (Mandarin and Indonesian never ranked). The five by name are Hausa and Kanuri in both directions, Swahili against Iraqw, Japanese against Mandarin and Malagasy against Swahili; each matches the language's real name in the witness's labels. No false match.
+- **Not done**: a holdout by language family. Nothing in the search is fitted to these languages, so there is no training set to hold out from; what the reviewer's point does bear on is the choice of design after sections 59 to 64, made on languages that are also among these 31. That stays a limit.
+- Two ranked languages list nothing against any witness (Gurindji, White Hmong); Thai and Oroqen list 1 and 3 words, none labelled.
 
 ## Sources
 

@@ -1,0 +1,2505 @@
+ranked,witness,form_id,label,chance_value
+Archi,CeqWong,Archi-19-61-1,Arabic,7.351718295767196e-05
+Archi,ImbaburaQuechua,Archi-23-185-1,Russian,4.232880272891926e-05
+Archi,ImbaburaQuechua,Archi-23-31-1,Russian,0.0001054382129948
+Archi,Indonesian,Archi-23-31-1,Russian,4.7848318429633e-06
+Archi,Indonesian,Archi-23-1-1,Russian,8.412199514828966e-05
+Archi,Indonesian,Archi-19-61-1,Arabic,0.0001015362857762
+Archi,Indonesian,Archi-13-1,Russian,0.0001423076501062
+Archi,Indonesian,Archi-22-15-1,Arabic,0.0001565738433375
+Archi,Indonesian,Archi-11-52-1,Arabic,0.0001687312906898
+Archi,Indonesian,Archi-23-64-1,,0.000221560733972
+Archi,Indonesian,Archi-23-12-1,Russian,0.0003983781711535
+Archi,Indonesian,Archi-22-5-1,Avar,0.0004164264258749
+Archi,Indonesian,Archi-23-185-1,Russian,0.0005091492655741
+Archi,Indonesian,Archi-23-175-1,Russian,0.0005263078424587
+Archi,Indonesian,Archi-1-71-1,,0.0008539644738979
+Archi,Indonesian,Archi-1-78-1,,0.0008539644738979
+Archi,Indonesian,Archi-21-43-1,Arabic,0.0008648293216143
+Archi,Indonesian,Archi-14-251-1,Avar,0.0008883063365658
+Archi,Indonesian,Archi-9-422-1,,0.000944506853134
+Archi,Indonesian,Archi-4-87-1,Russian,0.0009703335668144
+Archi,Indonesian,Archi-3-11-1,Arabic,0.0009834974015774
+Archi,Indonesian,Archi-23-91-1,Russian,0.0011211679496478
+Archi,Indonesian,Archi-23-44-1,Russian,0.0014552445564599
+Archi,Indonesian,Archi-6-95-1,Azeri+Kumyk,0.0015729255699692
+Archi,Iraqw,Archi-23-1-1,Russian,8.183522162574786e-05
+Archi,Kalina,Archi-23-1-1,Russian,2.080322928776912e-05
+Archi,Malagasy,Archi-23-6-1,Russian,2.4539285531699484e-05
+Archi,Malagasy,Archi-23-1-1,Russian,0.00017134180602
+Archi,Malagasy,Archi-23-44-1,Russian,0.0002337457895578
+Archi,Malagasy,Archi-23-385-1,Russian,0.0002696113116603
+Archi,Mapudungun,Archi-23-31-1,Russian,4.9555333649697886e-05
+Archi,Otomi,Archi-23-31-1,Russian,2.2166364471387645e-05
+Archi,Otomi,Archi-23-1-1,Russian,0.0002150224727606
+Archi,Otomi,Archi-23-185-1,Russian,0.0002152876404017
+Archi,Otomi,Archi-23-175-1,Russian,0.000254553154119
+Archi,Takia,Archi-23-31-1,Russian,2.920680921081331e-05
+Archi,Takia,Archi-23-1-1,Russian,4.54846969079048e-05
+Archi,Takia,Archi-23-12-1,Russian,0.0001886295566437
+Archi,Takia,Archi-23-385-1,Russian,0.0003266923591748
+Archi,Yaqui,Archi-23-31-1,Russian,4.491775787651697e-05
+Archi,Yaqui,Archi-23-185-1,Russian,0.0001003325512769
+Archi,Yaqui,Archi-23-44-1,Russian,0.000237240845234
+Archi,ZinacantanTzotzil,Archi-23-31-1,Russian,8.275046297390176e-05
+Archi,ZinacantanTzotzil,Archi-23-15-1,Russian,0.0001025024016306
+Bezhta,Hausa,Bezhta-22-12-1,Avar,3.3454145656253154e-05
+Bezhta,Hausa,Bezhta-23-32-1,Russian,5.198736386635705e-05
+Bezhta,Hausa,Bezhta-23-31-1,Russian,9.074226899197237e-05
+Bezhta,Hausa,Bezhta-23-61-1,Russian,0.0001484279254935
+Bezhta,Hausa,Bezhta-23-1-1,Russian,0.0002051609806354
+Bezhta,Hausa,Bezhta-14-64-1,Avar,0.0002936304903704
+Bezhta,Hausa,Bezhta-23-385-1,Russian,0.0003746081171501
+Bezhta,Hausa,Bezhta-23-44-1,Russian,0.0005538808529051
+Bezhta,Hup,Bezhta-23-61-1,Russian,4.8260801709831824e-05
+Bezhta,Indonesian,Bezhta-11-52-1,Avar,3.6413325008144426e-05
+Bezhta,Indonesian,Bezhta-23-1-1,Russian,8.412199514828966e-05
+Bezhta,Indonesian,Bezhta-14-66-2,Avar,0.000105342564574
+Bezhta,Indonesian,Bezhta-13-1,Russian,0.0001423076501062
+Bezhta,Indonesian,Bezhta-22-15-1,Avar,0.0001565738433375
+Bezhta,Indonesian,Bezhta-23-61-1,Russian,0.0002022541334395
+Bezhta,Indonesian,Bezhta-19-61-1,Avar,0.0002476119729234
+Bezhta,Indonesian,Bezhta-23-31-1,Russian,0.0003009642704395
+Bezhta,Indonesian,Bezhta-23-39-1,Russian,0.0003112599330057
+Bezhta,Indonesian,Bezhta-23-12-1,Russian,0.0003983781711535
+Bezhta,Indonesian,Bezhta-22-5-1,Avar,0.0004164264258749
+Bezhta,Indonesian,Bezhta-2-1-3,Avar,0.0004224640466968
+Bezhta,Indonesian,Bezhta-22-35-1,Avar,0.0006528521221603
+Bezhta,Indonesian,Bezhta-4-77-1,Avar,0.0007446569133697
+Bezhta,Indonesian,Bezhta-4-87-1,Russian,0.0008169803484188
+Bezhta,Indonesian,Bezhta-23-19-1,Russian,0.0008314981279174
+Bezhta,Indonesian,Bezhta-1-71-1,Avar,0.0008539644738979
+Bezhta,Indonesian,Bezhta-23-185-1,Russian,0.0009163912901852
+Bezhta,Indonesian,Bezhta-9-422-1,Avar,0.000944506853134
+Bezhta,Indonesian,Bezhta-6-95-1,Georgian,0.0009639809374301
+Bezhta,Indonesian,Bezhta-17-28-1,Russian,0.0010155076093057
+Bezhta,Indonesian,Bezhta-23-91-1,Russian,0.0011211679496478
+Bezhta,Indonesian,Bezhta-23-175-1,Russian,0.0012238316018796
+Bezhta,Indonesian,Bezhta-23-44-1,Russian,0.0014552445564599
+Bezhta,Indonesian,Bezhta-23-4-1,Avar,0.0016339177978311
+Bezhta,Indonesian,Bezhta-4-85-1,,0.0018324511169968
+Bezhta,Iraqw,Bezhta-23-1-1,Russian,8.183522162574786e-05
+Bezhta,Iraqw,Bezhta-23-61-1,Russian,0.0001248141462609
+Bezhta,Iraqw,Bezhta-6-95-1,Georgian,0.0001509722468159
+Bezhta,Iraqw,Bezhta-5-82-1,Georgian,0.0002108109945314
+Bezhta,Iraqw,Bezhta-23-19-1,Russian,0.0003684957304612
+Bezhta,Kalina,Bezhta-23-1-1,Russian,2.080322928776912e-05
+Bezhta,Kanuri,Bezhta-23-385-1,Russian,3.250820929590059e-05
+Bezhta,Kanuri,Bezhta-23-31-1,Russian,6.275000301625422e-05
+Bezhta,Kanuri,Bezhta-22-35-1,Avar,0.0001672043182088
+Bezhta,Kanuri,Bezhta-23-32-1,Russian,0.0001790742828227
+Bezhta,Kanuri,Bezhta-23-61-1,Russian,0.000293533646816
+Bezhta,Malagasy,Bezhta-23-6-1,Russian,0.0001235002005194
+Bezhta,Malagasy,Bezhta-23-1-1,Russian,0.00017134180602
+Bezhta,Malagasy,Bezhta-1-26-1,Russian,0.0001823010236512
+Bezhta,Malagasy,Bezhta-23-44-1,Russian,0.0002337457895578
+Bezhta,Malagasy,Bezhta-23-385-1,Russian,0.0002696113116603
+Bezhta,Malagasy,Bezhta-14-64-1,Avar,0.0002972253377393
+Bezhta,Malagasy,Bezhta-23-32-1,Russian,0.0003282145201489
+Bezhta,Malagasy,Bezhta-23-175-1,Russian,0.0003619907747444
+Bezhta,Malagasy,Bezhta-1-43-1,,0.0004957189400665
+Bezhta,Manange,Bezhta-23-32-1,Russian,4.52375803889904e-05
+Bezhta,Mapudungun,Bezhta-23-1-1,Russian,0.0002063329959774
+Bezhta,Mapudungun,Bezhta-4-87-1,Russian,0.0002074767921342
+Bezhta,Mapudungun,Bezhta-23-61-1,Russian,0.0002414870626601
+Bezhta,Mapudungun,Bezhta-23-31-1,Russian,0.0004249008126073
+Bezhta,Mapudungun,Bezhta-23-575-1,Russian,0.0004347950550243
+Bezhta,Mapudungun,Bezhta-23-19-1,Russian,0.0005276550489485
+Bezhta,Mapudungun,Bezhta-23-32-1,Russian,0.0005422059426596
+Bezhta,Otomi,Bezhta-3-662-1,Russian,1.6946200280920642e-05
+Bezhta,Otomi,Bezhta-23-31-1,Russian,9.482393974691306e-05
+Bezhta,Otomi,Bezhta-23-61-1,Russian,9.918840046863052e-05
+Bezhta,Otomi,Bezhta-23-19-1,Russian,0.000142147089394
+Bezhta,Otomi,Bezhta-20-17-1,Russian,0.0001482262572151
+Bezhta,Otomi,Bezhta-8-68-1,Georgian,0.0001544581575222
+Bezhta,Otomi,Bezhta-3-74-1,,0.0001847372481994
+Bezhta,Otomi,Bezhta-23-1-1,Russian,0.0002150224727606
+Bezhta,Otomi,Bezhta-17-28-1,Russian,0.000308913836714
+Bezhta,Otomi,Bezhta-23-185-1,Russian,0.000338868089513
+Bezhta,Otomi,Bezhta-23-11-1,Russian,0.0004389195158694
+Bezhta,Otomi,Bezhta-5-64-1,Unidentified,0.0004761843878203
+Bezhta,Otomi,Bezhta-4-87-1,Russian,0.0006746721217154
+Bezhta,Otomi,Bezhta-11-25-1,,0.0008294806909266
+Bezhta,Otomi,Bezhta-23-175-1,Russian,0.0009938852215087
+Bezhta,Otomi,Bezhta-23-575-1,Russian,0.001081003734092
+Bezhta,Qeqchi,Bezhta-1-26-1,Russian,6.659976796286049e-05
+Bezhta,Qeqchi,Bezhta-23-175-1,Russian,0.0001260772268171
+Bezhta,Qeqchi,Bezhta-23-185-1,Russian,0.0001680588229086
+Bezhta,Swahili,Bezhta-23-1-1,Russian,6.918748118356355e-05
+Bezhta,Swahili,Bezhta-12-46-1,Avar,0.0001604840951092
+Bezhta,Swahili,Bezhta-23-44-1,Russian,0.0001796342438091
+Bezhta,Swahili,Bezhta-18-67-2,Avar,0.0002053175108593
+Bezhta,Swahili,Bezhta-23-19-1,Russian,0.0002072941147039
+Bezhta,Swahili,Bezhta-6-95-1,Georgian,0.0002123795516582
+Bezhta,Swahili,Bezhta-23-61-1,Russian,0.000213690157525
+Bezhta,Swahili,Bezhta-11-52-1,Avar,0.0003012055507197
+Bezhta,Swahili,Bezhta-12-45-1,Avar,0.0003949458830035
+Bezhta,Swahili,Bezhta-23-6-1,Russian,0.000664660654239
+Bezhta,Swahili,Bezhta-22-11-1,Avar,0.0008493928703476
+Bezhta,Swahili,Bezhta-1-71-1,Avar,0.0008845317236364
+Bezhta,Swahili,Bezhta-8-68-1,Georgian,0.0009466425305114
+Bezhta,Swahili,Bezhta-22-18-1,Avar,0.0009681649525987
+Bezhta,Takia,Bezhta-23-32-1,Russian,3.358769725048116e-05
+Bezhta,Takia,Bezhta-23-1-1,Russian,4.54846969079048e-05
+Bezhta,Takia,Bezhta-23-31-1,Russian,5.2725330533465176e-05
+Bezhta,Takia,Bezhta-23-61-1,Russian,9.714126276749724e-05
+Bezhta,Takia,Bezhta-23-12-1,Russian,0.0001886295566437
+Bezhta,Takia,Bezhta-7-45-1,Russian,0.0003078634069683
+Bezhta,Takia,Bezhta-23-385-1,Russian,0.0003266923591748
+Bezhta,Takia,Bezhta-23-53-2,Russian,0.0003534943391788
+Bezhta,Takia,Bezhta-23-21-1,Russian,0.00037396729207
+Bezhta,Takia,Bezhta-18-32-1,,0.0004029609248097
+Bezhta,Takia,Bezhta-23-19-1,Russian,0.0005047323051744
+Bezhta,Takia,Bezhta-23-52-3,Russian,0.0005438172106361
+Bezhta,Takia,Bezhta-23-175-1,Russian,0.0007707679636381
+Bezhta,Takia,Bezhta-17-28-1,Russian,0.0008236760050682
+Bezhta,Takia,Bezhta-20-17-1,Russian,0.0009855808877865
+Bezhta,Takia,Bezhta-23-575-1,Russian,0.0010211876775625
+Bezhta,Takia,Bezhta-23-44-1,Russian,0.0010213676448995
+Bezhta,TarifiytBerber,Bezhta-23-12-1,Russian,4.685607308740902e-05
+Bezhta,TarifiytBerber,Bezhta-23-11-1,Russian,0.0001737368015174
+Bezhta,TarifiytBerber,Bezhta-18-38-2,,0.0002161226098009
+Bezhta,TarifiytBerber,Bezhta-23-1-1,Russian,0.0002290776837867
+Bezhta,TarifiytBerber,Bezhta-3-592-1,Russian,0.0002574418152355
+Bezhta,TarifiytBerber,Bezhta-14-51-1,Avar,0.0002608971109363
+Bezhta,TarifiytBerber,Bezhta-14-53-1,Avar,0.0002608971109363
+Bezhta,TarifiytBerber,Bezhta-23-575-1,Russian,0.0002615670578257
+Bezhta,TarifiytBerber,Bezhta-21-11-2,Avar,0.0004200566669149
+Bezhta,TarifiytBerber,Bezhta-23-19-1,Russian,0.0004832154087804
+Bezhta,TarifiytBerber,Bezhta-1-1-1,Avar,0.0004956600239303
+Bezhta,TarifiytBerber,Bezhta-23-44-1,Russian,0.0005793801172426
+Bezhta,TarifiytBerber,Bezhta-7-45-1,Russian,0.0006815926308776
+Bezhta,TarifiytBerber,Bezhta-6-95-1,Georgian,0.0006980820105749
+Bezhta,TarifiytBerber,Bezhta-18-67-2,Avar,0.0007185196439568
+Bezhta,TarifiytBerber,Bezhta-19-72-1,Avar,0.0007812221400959
+Bezhta,TarifiytBerber,Bezhta-17-19-1,Avar,0.0010133496873869
+Bezhta,TarifiytBerber,Bezhta-8-84-1,Russian,0.0010143289408517
+Bezhta,TarifiytBerber,Bezhta-22-11-1,Avar,0.0010398842712732
+Bezhta,TarifiytBerber,Bezhta-22-31-1,Avar,0.0011322642448945
+Bezhta,TarifiytBerber,Bezhta-1-71-1,Avar,0.0011555813533717
+Bezhta,TarifiytBerber,Bezhta-23-385-1,Russian,0.0013129892682977
+Bezhta,TarifiytBerber,Bezhta-3-662-1,Russian,0.0014570446749435
+Bezhta,TarifiytBerber,Bezhta-11-52-1,Avar,0.0015538875066949
+Bezhta,TarifiytBerber,Bezhta-12-013-1,,0.0016743366717371
+Bezhta,TarifiytBerber,Bezhta-3-77-1,Avar,0.0018114984406309
+Bezhta,TarifiytBerber,Bezhta-23-39-1,Russian,0.0018324508505492
+Bezhta,TarifiytBerber,Bezhta-5-82-1,Georgian,0.0019113298353934
+Bezhta,TarifiytBerber,Bezhta-23-15-1,Russian,0.0020727884462246
+Bezhta,Yaqui,Bezhta-1-26-1,Russian,3.0421660578205945e-05
+Bezhta,Yaqui,Bezhta-7-45-1,Russian,9.909119761997154e-05
+Bezhta,Yaqui,Bezhta-23-185-1,Russian,0.0001431503898036
+Bezhta,Yaqui,Bezhta-23-39-1,Russian,0.000229041729676
+Bezhta,Yaqui,Bezhta-23-44-1,Russian,0.000237240845234
+Bezhta,Yaqui,Bezhta-3-662-1,Russian,0.00027061152995
+Bezhta,Yaqui,Bezhta-23-31-1,Russian,0.0002751667202012
+Bezhta,Yaqui,Bezhta-23-19-1,Russian,0.0002832679367145
+Bezhta,Yaqui,Bezhta-23-575-1,Russian,0.0002966388744021
+Bezhta,Yaqui,Bezhta-23-12-1,Russian,0.0003654411252268
+Bezhta,Yaqui,Bezhta-23-175-1,Russian,0.0006606318589358
+CeqWong,Indonesian,CeqWong-14-33-1,Malay,3.233725548656974e-05
+CeqWong,Indonesian,CeqWong-13-104-1,Malay,5.487315679419957e-05
+CeqWong,Indonesian,CeqWong-13-102-1,Malay,7.246637236091313e-05
+CeqWong,Indonesian,CeqWong-19-61-1,Malay,0.0001015362857762
+CeqWong,Indonesian,CeqWong-10-84-1,Malay,0.0001020038293623
+CeqWong,Indonesian,CeqWong-4-88-1,Malay,0.0001101724688257
+CeqWong,Indonesian,CeqWong-13-103-1,Malay,0.0001106965242457
+CeqWong,Indonesian,CeqWong-19-25-1,Malay,0.0001462676944865
+CeqWong,Indonesian,CeqWong-7-26-1,Malay,0.0001521654045165
+CeqWong,Indonesian,CeqWong-20-52-1,,0.0001624846775105
+CeqWong,Indonesian,CeqWong-9-18-1,Malay,0.0001642580842553
+CeqWong,Indonesian,CeqWong-23-575-1,Malay,0.0002002323543315
+CeqWong,Indonesian,CeqWong-8-16-1,Malay,0.0002262877306288
+CeqWong,Indonesian,CeqWong-11-89-1,Malay,0.000251750756227
+CeqWong,Indonesian,CeqWong-2-4562-1,Malay,0.0002558370065431
+CeqWong,Indonesian,CeqWong-8-76-1,Malay,0.0002594883105887
+CeqWong,Indonesian,CeqWong-4-83-1,Malay,0.0002625179297485
+CeqWong,Indonesian,CeqWong-4-771-1,Malay,0.0002756601781445
+CeqWong,Indonesian,CeqWong-12-31-1,Malay,0.0003034979562818
+CeqWong,Indonesian,CeqWong-12-58-1,Malay,0.0003034979562818
+CeqWong,Indonesian,CeqWong-4-844-1,Malay,0.0003039833200908
+CeqWong,Indonesian,CeqWong-18-211-1,Malay,0.0003138764188894
+CeqWong,Indonesian,CeqWong-5-55-1,Malay,0.00032740075789
+CeqWong,Indonesian,CeqWong-5-51-1,Malay,0.0003389055163112
+CeqWong,Indonesian,CeqWong-4-81-1,Malay,0.0003460400137276
+CeqWong,Indonesian,CeqWong-4-858-1,Malay,0.0003488286869741
+CeqWong,Indonesian,CeqWong-11-64-1,Malay,0.0003568102534414
+CeqWong,Indonesian,CeqWong-7-56-1,Malay,0.0003661485998009
+CeqWong,Indonesian,CeqWong-23-91-1,Malay,0.0003810768389593
+CeqWong,Indonesian,CeqWong-9-19-1,Malay,0.0004052532598786
+CeqWong,Indonesian,CeqWong-15-64-1,Malay,0.0004116144181426
+CeqWong,Indonesian,CeqWong-1-215-1,Malay,0.0004120539246897
+CeqWong,Indonesian,CeqWong-12-67-1,Malay,0.0004156918769617
+CeqWong,Indonesian,CeqWong-20-56-1,Malay,0.0004344456392542
+CeqWong,Indonesian,CeqWong-13-05-1,Malay,0.0004378130420246
+CeqWong,Indonesian,CeqWong-5-86-2,Malay,0.0004428786350207
+CeqWong,Indonesian,CeqWong-13-101-1,Malay,0.0004429877627302
+CeqWong,Indonesian,CeqWong-15-76-1,Malay,0.0004485507746742
+CeqWong,Indonesian,CeqWong-3-653-1,Malay,0.0004494240435328
+CeqWong,Indonesian,CeqWong-8-72-1,Malay,0.0004659026961852
+CeqWong,Indonesian,CeqWong-1-55-1,Malay,0.0004800702124422
+CeqWong,Indonesian,CeqWong-5-81-1,Malay,0.0004860063078846
+CeqWong,Indonesian,CeqWong-10-74-1,Malay,0.0005066671787063
+CeqWong,Indonesian,CeqWong-11-43-1,Malay,0.0005107409083919
+CeqWong,Indonesian,CeqWong-3-869-1,Malay,0.0005137374893713
+CeqWong,Indonesian,CeqWong-17-32-2,Malay,0.0005159743435564
+CeqWong,Indonesian,CeqWong-17-47-1,Malay,0.0005245560859985
+CeqWong,Indonesian,CeqWong-15-69-1,Malay,0.0005795098644924
+CeqWong,Indonesian,CeqWong-7-57-1,Malay,0.0005958057226337
+CeqWong,Indonesian,CeqWong-4-92-1,Malay,0.0005983067293786
+CeqWong,Indonesian,CeqWong-4-97-1,Malay,0.0006010632935523
+CeqWong,Indonesian,CeqWong-13-1-1,Malay,0.0006299679630434
+CeqWong,Indonesian,CeqWong-4-241-1,Malay,0.0006548154484052
+CeqWong,Indonesian,CeqWong-20-28-1,Malay,0.0006761464340885
+CeqWong,Indonesian,CeqWong-4-79-1,Malay,0.0006763309629591
+CeqWong,Indonesian,CeqWong-5-85-1,Malay,0.0006838015339657
+CeqWong,Indonesian,CeqWong-10-55-2,Malay,0.000709285075565
+CeqWong,Indonesian,CeqWong-12-63-1,Malayo-Polynesian,0.0007208065504127
+CeqWong,Indonesian,CeqWong-11-88-1,Malay,0.0007401107739321
+CeqWong,Indonesian,CeqWong-1-51-1,Malay,0.0007515108570892
+CeqWong,Indonesian,CeqWong-9-25-1,Malay,0.0007542197914275
+CeqWong,Indonesian,CeqWong-14-66-1,,0.0007694549781429
+CeqWong,Indonesian,CeqWong-18-61-1,Malay,0.0007799172876404
+CeqWong,Indonesian,CeqWong-13-37-1,Malay,0.000783900432592
+CeqWong,Indonesian,CeqWong-10-81-1,Malay,0.0008054821635226
+CeqWong,Indonesian,CeqWong-4-331-1,Malay,0.0008098003423849
+CeqWong,Indonesian,CeqWong-3-833-1,Malay,0.0008350338404591
+CeqWong,Indonesian,CeqWong-4-465-1,Malay,0.0008478372576437
+CeqWong,Indonesian,CeqWong-23-42-1,Malay,0.0008502530943954
+CeqWong,Indonesian,CeqWong-8-93-1,Malay,0.0008834807814349
+CeqWong,Indonesian,CeqWong-8-931-1,Malay,0.0008834807814349
+CeqWong,Indonesian,CeqWong-15-84-1,Malay,0.0008907300883495
+CeqWong,Indonesian,CeqWong-3-41-1,Malay,0.0008944280541925
+CeqWong,Indonesian,CeqWong-11-86-1,Malay,0.0009039950653015
+CeqWong,Indonesian,CeqWong-23-33-1,Malay,0.0009319037377997
+CeqWong,Indonesian,CeqWong-1-54-1,Malay,0.0009833352947848
+CeqWong,Indonesian,CeqWong-9-15-3,Malay,0.0010042116404099
+CeqWong,Indonesian,CeqWong-13-06-1,Malay,0.0010084188256078
+CeqWong,Indonesian,CeqWong-1-84-1,Malay,0.0010095447498947
+CeqWong,Indonesian,CeqWong-7-22-1,Malay,0.0010109759092276
+CeqWong,Indonesian,CeqWong-3-94-1,Malay,0.0010407777097611
+CeqWong,Indonesian,CeqWong-6-95-1,Malay,0.0010495496201683
+CeqWong,Indonesian,CeqWong-14-29-1,Malay,0.0010988996919272
+CeqWong,Indonesian,CeqWong-4-53-1,Malay,0.0011100141656528
+CeqWong,Indonesian,CeqWong-14-31-1,Malay,0.001115667063559
+CeqWong,Indonesian,CeqWong-14-65-1,,0.0011529748633736
+CeqWong,Indonesian,CeqWong-16-52-1,Malay,0.0011703811796793
+CeqWong,Indonesian,CeqWong-2-35-1,Malay,0.0011913147126322
+CeqWong,Indonesian,CeqWong-17-52-1,Malay,0.0011944996360685
+CeqWong,Indonesian,CeqWong-6-21-1,Malay,0.0011993157644175
+CeqWong,Indonesian,CeqWong-17-13-2,Malay,0.0012273999443003
+CeqWong,Indonesian,CeqWong-1-25-1,Malay,0.0012751463337159
+CeqWong,Indonesian,CeqWong-11-85-1,Malay,0.0013526486790861
+CeqWong,Indonesian,CeqWong-17-53-2,Malay,0.0013686023201896
+CeqWong,Indonesian,CeqWong-17-28-1,Malay,0.0013964356437753
+CeqWong,Indonesian,CeqWong-9-15-2,,0.0014440096208969
+CeqWong,Indonesian,CeqWong-4-3-1,Malay,0.0014883067502442
+CeqWong,Indonesian,CeqWong-13-09-1,Malay,0.001573658253812
+CeqWong,Indonesian,CeqWong-4-281-1,Malay,0.0016668510532149
+CeqWong,Indonesian,CeqWong-13-18-1,Malay,0.0016843618044906
+CeqWong,Indonesian,CeqWong-19-16-1,Malay,0.0016900976583535
+CeqWong,Indonesian,CeqWong-13-16-1,Malay,0.0017088383757253
+CeqWong,Indonesian,CeqWong-10-43-1,Malay,0.0018076985947077
+CeqWong,Indonesian,CeqWong-18-56-1,Malay,0.0018490509896511
+CeqWong,Indonesian,CeqWong-9-67-1,Malay,0.0018732177883022
+CeqWong,Indonesian,CeqWong-5-79-1,Malay,0.0019274790803945
+CeqWong,Indonesian,CeqWong-4-54-1,Malay,0.0019320999896457
+CeqWong,Indonesian,CeqWong-16-15-1,,0.0020151288791655
+CeqWong,Indonesian,CeqWong-9-64-1,Malay,0.0021803408725632
+CeqWong,Indonesian,CeqWong-9-251-1,Malay,0.0022287791494965
+CeqWong,Indonesian,CeqWong-7-422-1,Malay,0.0023242169286674
+CeqWong,Indonesian,CeqWong-19-51-1,Malay,0.002356073224924
+CeqWong,Indonesian,CeqWong-4-151-1,Malay,0.0025237965545426
+CeqWong,Indonesian,CeqWong-13-08-1,Malay,0.0025407322431524
+CeqWong,Indonesian,CeqWong-1-32-1,Malay,0.0026040852904976
+CeqWong,Indonesian,CeqWong-5-31-1,Malay,0.0026053460601823
+CeqWong,Indonesian,CeqWong-7-43-1,Malay,0.0027482802321536
+CeqWong,Indonesian,CeqWong-23-9-1,Malay,0.0027723189564404
+CeqWong,Indonesian,CeqWong-5-33-1,Malay,0.0027770212669567
+CeqWong,Indonesian,CeqWong-5-37-1,Malay,0.002786399539248
+CeqWong,Indonesian,CeqWong-20-13-1,Malay,0.0028665813444439
+CeqWong,Indonesian,CeqWong-13-105-1,Malay,0.002929343146469
+CeqWong,Indonesian,CeqWong-23-15-1,Malay,0.0031224794468422
+CeqWong,Indonesian,CeqWong-3-95-1,Malay,0.0031775080867765
+CeqWong,Indonesian,CeqWong-9-5-1,Malay,0.0032248292881962
+CeqWong,Indonesian,CeqWong-3-36-1,Malay,0.003253008985439
+CeqWong,Indonesian,CeqWong-3-11-1,Malay,0.0032548243774731
+CeqWong,Indonesian,CeqWong-17-54-1,Malay,0.0032596766520573
+CeqWong,Indonesian,CeqWong-4-21-1,,0.0032700425558805
+CeqWong,Indonesian,CeqWong-23-11-1,Malay,0.0034274537483113
+CeqWong,Indonesian,CeqWong-15-88-1,,0.0036714149777299
+CeqWong,Indonesian,CeqWong-7-21-1,Malay,0.0038530086741068
+CeqWong,Indonesian,CeqWong-23-1-1,Malay,0.0040337394926901
+CeqWong,Indonesian,CeqWong-20-53-1,Malay,0.0043410222861741
+CeqWong,Indonesian,CeqWong-3-77-1,Malay,0.0043806613385588
+CeqWong,Indonesian,CeqWong-2-458-1,Malay,0.0044900900781945
+CeqWong,Indonesian,CeqWong-16-71-1,Malay,0.0045101063931319
+CeqWong,Indonesian,CeqWong-10-481-1,Malay,0.0049140991825565
+CeqWong,Indonesian,CeqWong-7-221-1,Malay,0.004953123783533
+CeqWong,Indonesian,CeqWong-2-942-1,,0.0050720718930947
+CeqWong,Indonesian,CeqWong-5-66-1,Malay,0.0053313421164591
+CeqWong,Indonesian,CeqWong-10-41-1,Malay,0.0053442654175652
+CeqWong,Indonesian,CeqWong-1-43-2,,0.005445205013243
+CeqWong,Indonesian,CeqWong-1-64-1,Malayo-Polynesian,0.0056070599952769
+CeqWong,Indonesian,CeqWong-9-27-1,Malay,0.0057578220780832
+CeqWong,Indonesian,CeqWong-3-62-1,Malay,0.0059093158814357
+CeqWong,Indonesian,CeqWong-17-62-1,Malay,0.0059830004102479
+CeqWong,Indonesian,CeqWong-17-63-1,Malay,0.0059830004102479
+CeqWong,Indonesian,CeqWong-1-61-1,,0.0060347244788322
+CeqWong,Indonesian,CeqWong-1-38-1,Malay,0.0060349572621175
+CeqWong,Indonesian,CeqWong-5-26-1,Malay,0.0060832499999625
+CeqWong,Indonesian,CeqWong-20-21-1,Malay,0.0062097600515276
+CeqWong,Indonesian,CeqWong-9-111-1,Malay,0.0062906868885737
+CeqWong,Indonesian,CeqWong-13-106-1,Malay,0.0063546972008791
+CeqWong,Indonesian,CeqWong-17-55-1,,0.006494352079298
+CeqWong,Indonesian,CeqWong-4-842-1,,0.0071342327345553
+CeqWong,Indonesian,CeqWong-14-24-1,Malay,0.007259924978083
+CeqWong,Indonesian,CeqWong-20-17-1,Malay,0.0072842480456412
+CeqWong,Indonesian,CeqWong-20-25-1,Malay,0.0074304157736513
+CeqWong,Indonesian,CeqWong-18-71-1,Malay,0.0075904474382355
+CeqWong,Indonesian,CeqWong-11-65-1,Malay,0.0078076686560719
+CeqWong,Indonesian,CeqWong-4-344-1,,0.0078578121542722
+CeqWong,Indonesian,CeqWong-15-61-1,Malay,0.0078721939897514
+CeqWong,Indonesian,CeqWong-12-24-1,Malay,0.0083464837488289
+CeqWong,Indonesian,CeqWong-23-195-1,,0.0084694335250001
+CeqWong,Indonesian,CeqWong-16-622-1,Malay,0.0086524459386012
+CeqWong,Indonesian,CeqWong-8-47-1,Malay,0.0092164660256734
+CeqWong,Indonesian,CeqWong-10-15-1,Malay,0.0092224332492431
+CeqWong,Indonesian,CeqWong-3-93-1,Malay,0.0092391134933982
+CeqWong,Indonesian,CeqWong-6-36-1,Malay,0.0092970595931622
+CeqWong,Indonesian,CeqWong-17-24-1,Malay,0.0093144207329326
+CeqWong,Indonesian,CeqWong-17-242-1,Malay,0.0093144207329326
+CeqWong,Indonesian,CeqWong-18-51-1,Malay,0.0093208907600539
+CeqWong,Indonesian,CeqWong-16-62-1,,0.0096052732763157
+CeqWong,Indonesian,CeqWong-3-97-1,Malayo-Polynesian,0.0099230525100176
+CeqWong,Indonesian,CeqWong-4-26-1,,0.010038493782283
+CeqWong,Indonesian,CeqWong-13-07-1,Malay,0.0103083398658548
+CeqWong,Indonesian,CeqWong-12-25-1,Malay,0.0103292097784492
+CeqWong,Indonesian,CeqWong-15-68-2,Malay,0.0103511674953722
+CeqWong,Indonesian,CeqWong-22-26-1,Malay,0.0111591617999631
+CeqWong,Indonesian,CeqWong-14-63-1,,0.0111839814296016
+CeqWong,Indonesian,CeqWong-3-82-1,,0.0114954834150606
+CeqWong,Indonesian,CeqWong-4-17-1,Malay,0.0118731616814435
+CeqWong,Indonesian,CeqWong-8-74-1,Malay,0.0120421025527807
+CeqWong,Indonesian,CeqWong-4-858-2,,0.0125063400349385
+CeqWong,Indonesian,CeqWong-12-012-1,Malay,0.0125442967726608
+CeqWong,Indonesian,CeqWong-1-59-1,Malay,0.0125714681535158
+CeqWong,Indonesian,CeqWong-16-251-1,Malay,0.0125888942505496
+CeqWong,Indonesian,CeqWong-3-61-1,,0.0130108022703178
+CeqWong,Indonesian,CeqWong-20-62-1,Malay,0.0133137466794651
+CeqWong,Indonesian,CeqWong-14-73-1,Malay,0.013372946309456
+CeqWong,Indonesian,CeqWong-5-125-1,Malay,0.0134471722791166
+CeqWong,Indonesian,CeqWong-3-654-1,Malay,0.0135948136285666
+CeqWong,Indonesian,CeqWong-2-36-1,,0.0137695853713244
+CeqWong,Indonesian,CeqWong-6-76-1,Malay,0.013900991999561
+CeqWong,Indonesian,CeqWong-1-63-1,Malay,0.0139856116991586
+CeqWong,Indonesian,CeqWong-12-43-1,,0.0143722701218342
+CeqWong,Indonesian,CeqWong-4-162-1,,0.0148539978733271
+CeqWong,Indonesian,CeqWong-18-32-2,Malay,0.0154505940909298
+CeqWong,Indonesian,CeqWong-7-27-1,Malay,0.0154708733876602
+CeqWong,Indonesian,CeqWong-1-57-1,Malayo-Polynesian,0.0156887241892679
+CeqWong,Indonesian,CeqWong-22-131-1,Malay,0.0167350793198705
+CeqWong,Indonesian,CeqWong-24-02-1,Malay,0.0178604889329008
+CeqWong,Indonesian,CeqWong-11-81-1,Malay,0.0182974320112392
+CeqWong,Indonesian,CeqWong-4-91-1,Malay,0.0188461801674043
+CeqWong,Indonesian,CeqWong-16-63-1,Malay,0.0191379911296314
+CeqWong,Indonesian,CeqWong-7-55-1,Malay,0.0192305551501767
+CeqWong,Indonesian,CeqWong-5-791-1,,0.0193688607380966
+CeqWong,Indonesian,CeqWong-20-63-2,,0.0195825677945286
+CeqWong,Indonesian,CeqWong-1-329-1,Malay,0.0199772081449339
+CeqWong,Indonesian,CeqWong-2-47-1,Jah Hut,0.0202157701073053
+CeqWong,Indonesian,CeqWong-14-21-1,Malay,0.0203229563590031
+CeqWong,Indonesian,CeqWong-4-28-1,Jah Hut+South Aslian,0.0205512936853468
+CeqWong,Indonesian,CeqWong-15-75-2,,0.0217619009677095
+CeqWong,Indonesian,CeqWong-8-57-1,,0.0220841613125558
+CeqWong,Indonesian,CeqWong-16-84-1,Malay,0.0221029121176555
+CeqWong,Indonesian,CeqWong-10-26-1,Malay,0.0223419165322061
+CeqWong,Indonesian,CeqWong-7-421-1,,0.0223660702861521
+CeqWong,Indonesian,CeqWong-6-39-1,Malay,0.0230673478578482
+CeqWong,Indonesian,CeqWong-10-35-1,Malay,0.0231514546575539
+CeqWong,Indonesian,CeqWong-17-65-1,,0.0233671833345476
+CeqWong,KildinSaami,CeqWong-23-59-1,,0.0001826600544473
+CeqWong,KildinSaami,CeqWong-23-135-1,Malay,0.0002705285716643
+CeqWong,KildinSaami,CeqWong-23-1-1,Malay,0.0002975014687066
+CeqWong,Manange,CeqWong-23-15-1,Malay,2.691707402380228e-05
+CeqWong,Manange,CeqWong-23-195-1,,0.0001168026214447
+CeqWong,Otomi,CeqWong-23-2-1,Malay,2.975109480829463e-05
+CeqWong,Qeqchi,CeqWong-23-195-1,,8.852842093476365e-05
+CeqWong,Swahili,CeqWong-23-2-1,Malay,3.1173460637523576e-05
+CeqWong,TarifiytBerber,CeqWong-23-195-1,,0.0001557647548958
+CeqWong,TarifiytBerber,CeqWong-23-2-1,Malay,0.000187502138511
+CeqWong,Wichi,CeqWong-23-2-1,Malay,3.581748886816172e-06
+CeqWong,Yaqui,CeqWong-23-2-1,Malay,7.292357641242031e-05
+Gawwada,Bezhta,Gawwada-14-51-1,Amharic,0.0001695982032203
+Gawwada,Bezhta,Gawwada-14-53-1,Amharic,0.0001695982032203
+Gawwada,KildinSaami,Gawwada-23-1-1,Amharic,0.0001075611863194
+Gawwada,KildinSaami,Gawwada-23-135-1,Amharic,0.0001138931746585
+Gawwada,KildinSaami,Gawwada-23-19-1,Amharic,0.0001395406452092
+Gawwada,Mapudungun,Gawwada-23-19-1,Amharic,8.331540591555164e-05
+Gawwada,Otomi,Gawwada-23-185-1,Amharic,7.240370919570083e-05
+Gawwada,Yaqui,Gawwada-23-185-1,Amharic,9.203825386194796e-05
+Gawwada,Yaqui,Gawwada-23-33-1,Amharic,0.0001251795868145
+Gawwada,Yaqui,Gawwada-23-19-1,Amharic,0.0001434711023426
+Hausa,Bezhta,Hausa-23-61-1,English,5.944406046687334e-05
+Hausa,Bezhta,Hausa-23-32-1,English,0.0001032752472134
+Hausa,Bezhta,Hausa-23-31-2,French,0.0002409762630284
+Hausa,Bezhta,Hausa-23-1-1,English,0.0002455623740448
+Hausa,Bezhta,Hausa-18-67-1,Arabic,0.0003019425640037
+Hausa,Bezhta,Hausa-22-11-1,Arabic,0.0004145552237839
+Hausa,Bezhta,Hausa-14-66-1,Arabic,0.0004204354319043
+Hausa,Bezhta,Hausa-23-91-3,French,0.0005004449361171
+Hausa,Bezhta,Hausa-14-64-1,Arabic,0.0005976528776596
+Hausa,Bezhta,Hausa-23-385-1,English,0.0006186875307579
+Hausa,Bezhta,Hausa-22-12-1,Arabic,0.0006686811026878
+Hausa,Bezhta,Hausa-23-44-1,English,0.0007223767206282
+Hausa,Bezhta,Hausa-23-91-1,English,0.0007832709085048
+Hausa,Bezhta,Hausa-6-94-1,,0.000856553443833
+Hausa,Bezhta,Hausa-22-35-1,Arabic,0.0010262969680374
+Hausa,Bezhta,Hausa-10-49-1,,0.0010566348134524
+Hausa,Bezhta,Hausa-6-95-1,Kanuri,0.0011030159823687
+Hausa,KildinSaami,Hausa-23-1-1,English,1.9664673006847263e-05
+Hausa,KildinSaami,Hausa-23-61-1,English,5.435537179676597e-05
+Hausa,KildinSaami,Hausa-5-85-1,Arabic,9.03067185971107e-05
+Hausa,KildinSaami,Hausa-23-385-1,English,0.0001388167071313
+Hausa,KildinSaami,Hausa-23-135-2,French,0.0002705285716643
+Hausa,KildinSaami,Hausa-23-44-1,English,0.0002727814386696
+Hausa,KildinSaami,Hausa-23-32-1,English,0.0003875669442015
+Hausa,KildinSaami,Hausa-23-91-1,English,0.0004449435396717
+Hausa,Malagasy,Hausa-23-385-1,English,8.46452401803699e-06
+Hausa,Malagasy,Hausa-14-66-1,Arabic,5.539147870547989e-05
+Hausa,Malagasy,Hausa-23-555-1,English,0.0001543728760509
+Hausa,Malagasy,Hausa-23-44-1,English,0.0001821404412275
+Hausa,Malagasy,Hausa-5-39-4,French,0.0001980867408604
+Hausa,Malagasy,Hausa-7-62-1,English,0.0002600793508172
+Hausa,Malagasy,Hausa-6-92-1,English,0.0002944575728872
+Hausa,Malagasy,Hausa-23-1-1,English,0.0003370861484117
+Hausa,Malagasy,Hausa-5-39-3,French,0.0003380368116526
+Hausa,Malagasy,Hausa-23-32-1,English,0.000410736702761
+Hausa,Malagasy,Hausa-14-64-1,Arabic,0.0004174738048859
+Hausa,Malagasy,Hausa-4-41-1,Unidentified,0.0005373520688226
+Hausa,Malagasy,Hausa-14-62-1,Arabic,0.0005943169140081
+Hausa,Malagasy,Hausa-5-81-1,,0.0006131150671567
+Hausa,Malagasy,Hausa-9-49-3,French,0.0009025054810363
+Hausa,Malagasy,Hausa-23-175-1,English,0.0009400685162876
+Hausa,Malagasy,Hausa-5-36-1,Arabic,0.0009997395594962
+Hausa,Malagasy,Hausa-14-65-1,Arabic,0.0011345315787383
+Hausa,Malagasy,Hausa-14-67-1,Arabic,0.0011542636782668
+Hausa,Malagasy,Hausa-3-38-1,,0.0012046142614345
+Hausa,Malagasy,Hausa-5-35-2,English,0.0012356555145819
+Hausa,Malagasy,Hausa-6-46-3,French,0.0013266008572316
+Hausa,Malagasy,Hausa-6-82-2,French,0.0014240749434586
+Hausa,Malagasy,Hausa-6-93-2,English,0.0014242630099561
+Hausa,Manange,Hausa-23-15-1,English,2.691707402380228e-05
+Hausa,Manange,Hausa-23-32-1,English,7.764672488896895e-05
+Hausa,Mapudungun,Hausa-23-32-1,English,4.806221436737257e-05
+Hausa,Takia,Hausa-23-32-1,English,3.2571714932205786e-05
+Hausa,Takia,Hausa-23-1-1,English,4.989713871794699e-05
+Hausa,Takia,Hausa-9-43-1,English,0.0001074178758528
+Hausa,Takia,Hausa-7-46-1,English,0.0001313555824014
+Hausa,Takia,Hausa-23-61-1,English,0.0001338218373054
+Hausa,Takia,Hausa-23-31-2,French,0.000199026802905
+Hausa,Takia,Hausa-9-84-1,English,0.0002950394636652
+Hausa,Takia,Hausa-23-385-1,English,0.0003149259979259
+Hausa,Takia,Hausa-6-81-2,English,0.0003341537933896
+Hausa,Takia,Hausa-23-555-1,English,0.0004043047877274
+Hausa,Takia,Hausa-10-89-1,English,0.0004052405684918
+Hausa,Takia,Hausa-6-46-2,English,0.0005004186694291
+Hausa,Takia,Hausa-23-39-1,English,0.0005281806696368
+Hausa,Takia,Hausa-11-77-1,English,0.0005802243320545
+Hausa,Takia,Hausa-23-575-1,English,0.0005995382525425
+Hausa,Takia,Hausa-6-77-1,,0.0007350494788631
+Hausa,Takia,Hausa-6-93-2,English,0.000834569836514
+Hausa,Takia,Hausa-3-46-1,Tamasheq,0.0008783327938318
+Hausa,Takia,Hausa-21-15-2,English,0.0008983878662306
+Hausa,Takia,Hausa-23-35-1,English,0.0010343299788116
+Hausa,Takia,Hausa-23-91-1,English,0.0010388049331939
+Hausa,Takia,Hausa-15-61-3,English,0.0010677369400436
+Hausa,Takia,Hausa-7-44-1,English,0.001124865930044
+Hausa,Takia,Hausa-8-24-1,English,0.0012448393791096
+Hausa,Takia,Hausa-6-63-1,English,0.001293507692938
+Hausa,Takia,Hausa-5-35-2,English,0.0013146869743486
+Hausa,Takia,Hausa-6-62-4,English,0.0013951697387484
+Hausa,Takia,Hausa-23-12-2,English,0.0015999666899059
+Hausa,Takia,Hausa-6-45-1,English,0.0018120272327823
+Hausa,Takia,Hausa-9-49-1,English,0.0018217415439701
+Hausa,Takia,Hausa-6-92-1,English,0.0018277380924056
+Hausa,Takia,Hausa-14-51-2,English,0.0019265075595907
+Hawaiian,Archi,Hawaiian-23-91-1,English,6.269416779336456e-05
+Hawaiian,KildinSaami,Hawaiian-3-913-1,English,3.310498866471168e-05
+Hawaiian,KildinSaami,Hawaiian-8-92-1,English,3.4971375873271704e-05
+Hawaiian,KildinSaami,Hawaiian-1-411-1,English,0.0001155045470168
+Hawaiian,Oroqen,Hawaiian-2-521-1,English,4.946864786647964e-05
+Hawaiian,Oroqen,Hawaiian-2-522-1,English,4.946864786647964e-05
+Hawaiian,Otomi,Hawaiian-23-195-1,English,0.0001693162354622
+Hawaiian,Otomi,Hawaiian-3-72-1,English,0.0001727764166795
+Hawaiian,Otomi,Hawaiian-3-47-1,English,0.000194556935613
+Hawaiian,Otomi,Hawaiian-6-23-1,English,0.0002519473269834
+Hawaiian,Yaqui,Hawaiian-23-12-1,English,6.240652826217108e-05
+Hup,Bezhta,Hup-23-39-1,Portuguese,3.413078193381658e-05
+Hup,Bezhta,Hup-23-61-1,Portuguese,5.288045443296863e-05
+Hup,ImbaburaQuechua,Hup-5-93-1,,3.938024258343109e-05
+Hup,ImbaburaQuechua,Hup-20-51-1,,0.0001038333049167
+Hup,ImbaburaQuechua,Hup-23-33-1,,0.0002078774982758
+Hup,ImbaburaQuechua,Hup-7-42-1,Portuguese,0.0002459715095198
+Hup,ImbaburaQuechua,Hup-8-82-1,,0.0004265963378946
+Hup,KildinSaami,Hup-23-61-1,Portuguese,1.1523383339206994e-05
+Hup,Mapudungun,Hup-23-61-1,Portuguese,1.3194595343213322e-05
+Hup,Mapudungun,Hup-6-51-2,,0.0002596202786833
+Hup,Mapudungun,Hup-9-74-2,,0.0002857496218913
+Hup,Otomi,Hup-5-93-1,,3.052335149389407e-05
+Hup,Otomi,Hup-23-61-1,Portuguese,5.146320842397412e-05
+Hup,Otomi,Hup-23-39-1,Portuguese,0.0001659359483284
+Hup,Otomi,Hup-14-51-1,Portuguese,0.0001851512519667
+Hup,Otomi,Hup-12-78-1,,0.0001862695506311
+Hup,Otomi,Hup-8-48-1,,0.0001921106518876
+Hup,Otomi,Hup-23-11-1,,0.000302144162359
+Hup,Otomi,Hup-5-64-1,,0.0003096320883263
+Hup,Otomi,Hup-14-61-1,,0.0003965764463922
+Hup,Otomi,Hup-20-17-1,,0.0005637135600983
+Hup,Otomi,Hup-23-33-1,,0.0006481443285136
+Hup,Otomi,Hup-9-74-2,,0.0006874460359093
+Hup,Otomi,Hup-1-31-1,,0.000735203846675
+Hup,Otomi,Hup-4-392-1,,0.0008960552358407
+Hup,Sakha,Hup-23-61-1,Portuguese,0.0001245285277408
+Hup,Sakha,Hup-12-75-1,,0.0001437294845143
+Hup,Wichi,Hup-5-93-1,,5.689335635206128e-05
+Hup,Wichi,Hup-23-39-1,Portuguese,0.0001478492422393
+Hup,Wichi,Hup-9-74-2,,0.0001784718845304
+Hup,Wichi,Hup-14-51-1,Portuguese,0.0003609924913197
+Hup,Wichi,Hup-14-61-1,,0.0004697166969942
+Hup,Wichi,Hup-13-103-1,Portuguese,0.000561594727113
+Hup,Wichi,Hup-9-89-1,,0.000649362103501
+Hup,Wichi,Hup-2-92-1,,0.0007728838641415
+Hup,Wichi,Hup-23-11-1,,0.0007817147268968
+Hup,Wichi,Hup-13-14-1,,0.000977375633097
+Hup,Wichi,Hup-5-85-1,,0.0010250060994153
+Hup,Wichi,Hup-14-68-1,Tukano,0.0010347543736075
+Hup,Yaqui,Hup-5-93-1,,4.38787695634657e-05
+Hup,Yaqui,Hup-23-39-1,Portuguese,7.979185871409555e-05
+Hup,ZinacantanTzotzil,Hup-5-93-1,,3.118466045370916e-05
+Hup,ZinacantanTzotzil,Hup-6-51-2,,0.000150368416276
+Hup,ZinacantanTzotzil,Hup-5-85-1,,0.0002267703599406
+Hup,ZinacantanTzotzil,Hup-8-48-1,,0.0004339511268842
+Hup,ZinacantanTzotzil,Hup-23-39-1,Portuguese,0.0004888550189794
+ImbaburaQuechua,Archi,ImbaburaQuechua-23-12-1,Spanish,1.271601494223784e-05
+ImbaburaQuechua,Archi,ImbaburaQuechua-23-31-1,Spanish,3.540020238834707e-05
+ImbaburaQuechua,Archi,ImbaburaQuechua-23-91-1,Spanish,0.0001526052717887
+ImbaburaQuechua,Bezhta,ImbaburaQuechua-23-12-1,Spanish,4.092982123127253e-05
+ImbaburaQuechua,Bezhta,ImbaburaQuechua-23-32-1,Spanish,7.878140870509753e-05
+ImbaburaQuechua,Hup,ImbaburaQuechua-14-61-1,Spanish,6.631567214920864e-05
+ImbaburaQuechua,Hup,ImbaburaQuechua-23-33-1,Spanish,0.0001022018954327
+ImbaburaQuechua,Hup,ImbaburaQuechua-5-93-1,Spanish,0.0001240066132625
+ImbaburaQuechua,Hup,ImbaburaQuechua-14-51-1,Spanish,0.0004102680970766
+ImbaburaQuechua,Hup,ImbaburaQuechua-12-78-1,Spanish,0.000446780872093
+ImbaburaQuechua,Hup,ImbaburaQuechua-23-91-1,Spanish,0.0005368604271541
+ImbaburaQuechua,Hup,ImbaburaQuechua-7-42-1,Spanish,0.0005925589104899
+ImbaburaQuechua,Hup,ImbaburaQuechua-20-51-1,Spanish,0.0006900287127112
+ImbaburaQuechua,Hup,ImbaburaQuechua-9-49-1,Spanish,0.0008600619725217
+ImbaburaQuechua,Hup,ImbaburaQuechua-8-82-1,Spanish,0.0009112603508927
+ImbaburaQuechua,Indonesian,ImbaburaQuechua-23-31-1,Spanish,3.6091256362058566e-05
+ImbaburaQuechua,Indonesian,ImbaburaQuechua-23-57-1,Spanish,5.051120332499881e-05
+ImbaburaQuechua,Indonesian,ImbaburaQuechua-22-14-1,Spanish,5.611699154273175e-05
+ImbaburaQuechua,Indonesian,ImbaburaQuechua-23-33-1,Spanish,0.0001706844762998
+ImbaburaQuechua,Indonesian,ImbaburaQuechua-23-12-1,Spanish,0.0002041294402127
+ImbaburaQuechua,Indonesian,ImbaburaQuechua-8-43-1,Spanish,0.0004301246624762
+ImbaburaQuechua,Indonesian,ImbaburaQuechua-23-11-1,Spanish,0.0005166498384666
+ImbaburaQuechua,Indonesian,ImbaburaQuechua-18-73-1,Spanish,0.0006155584138066
+ImbaburaQuechua,Iraqw,ImbaburaQuechua-23-57-1,Spanish,4.104309848207421e-06
+ImbaburaQuechua,Iraqw,ImbaburaQuechua-23-195-1,Spanish,7.204016703343807e-05
+ImbaburaQuechua,Iraqw,ImbaburaQuechua-23-33-1,Spanish,0.0001100250323503
+ImbaburaQuechua,Iraqw,ImbaburaQuechua-23-63-1,Spanish,0.0003426641026192
+ImbaburaQuechua,Iraqw,ImbaburaQuechua-23-19-1,Spanish,0.0003523126541361
+ImbaburaQuechua,Kalina,ImbaburaQuechua-23-57-1,Spanish,4.155207628742108e-05
+ImbaburaQuechua,Kanuri,ImbaburaQuechua-23-32-1,Spanish,7.04206442785349e-05
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-23-63-1,Spanish,4.7043794745293965e-06
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-23-32-1,Spanish,4.773849894668114e-05
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-23-31-1,Spanish,6.541766940681981e-05
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-8-68-1,Spanish,7.006055365543773e-05
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-23-19-1,Spanish,0.0001395406452092
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-3-97-1,Spanish,0.0003164280411835
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-14-68-1,Spanish,0.0003944434942094
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-5-92-1,Spanish,0.0004410129687669
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-23-135-1,Spanish,0.000596198353142
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-23-91-1,Spanish,0.0007008991876015
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-23-12-1,Spanish,0.0007619762529683
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-22-14-1,Spanish,0.0008522875206895
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-7-45-1,Spanish,0.0009861505347631
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-23-44-1,Spanish,0.0011486404335067
+ImbaburaQuechua,KildinSaami,ImbaburaQuechua-8-82-1,Spanish,0.0011907473698676
+ImbaburaQuechua,Malagasy,ImbaburaQuechua-23-57-1,Spanish,2.162833794372432e-05
+ImbaburaQuechua,Malagasy,ImbaburaQuechua-22-131-1,Spanish,9.392876137348516e-05
+ImbaburaQuechua,Malagasy,ImbaburaQuechua-23-33-1,Spanish,0.0001197465877464
+ImbaburaQuechua,Malagasy,ImbaburaQuechua-23-32-1,Spanish,0.0002033236153412
+ImbaburaQuechua,Malagasy,ImbaburaQuechua-23-13-1,Spanish,0.0002120532685147
+ImbaburaQuechua,Malagasy,ImbaburaQuechua-3-77-1,Spanish,0.0003836223605735
+ImbaburaQuechua,Malagasy,ImbaburaQuechua-22-14-1,Spanish,0.0004072331403742
+ImbaburaQuechua,Malagasy,ImbaburaQuechua-3-72-1,Spanish,0.0004118732907711
+ImbaburaQuechua,Malagasy,ImbaburaQuechua-23-61-1,Spanish,0.0005247754204877
+ImbaburaQuechua,Malagasy,ImbaburaQuechua-23-12-1,Spanish,0.0005438164762372
+ImbaburaQuechua,Malagasy,ImbaburaQuechua-18-73-1,Spanish,0.0006116497552498
+ImbaburaQuechua,Manange,ImbaburaQuechua-23-32-1,Spanish,7.729216905760783e-05
+ImbaburaQuechua,Sakha,ImbaburaQuechua-23-63-1,Spanish,2.8750218500683825e-05
+ImbaburaQuechua,Sakha,ImbaburaQuechua-23-32-1,Spanish,3.225066636280971e-05
+ImbaburaQuechua,Sakha,ImbaburaQuechua-23-31-1,Spanish,8.254640246663225e-05
+ImbaburaQuechua,Sakha,ImbaburaQuechua-23-12-1,Spanish,0.0001005132320957
+ImbaburaQuechua,Sakha,ImbaburaQuechua-23-44-1,Spanish,0.0004200009909199
+ImbaburaQuechua,Swahili,ImbaburaQuechua-23-57-1,Spanish,2.061355350124749e-05
+ImbaburaQuechua,Swahili,ImbaburaQuechua-22-14-1,Spanish,8.174154546713996e-05
+ImbaburaQuechua,Swahili,ImbaburaQuechua-23-2-1,Spanish,0.0001219251564569
+ImbaburaQuechua,Swahili,ImbaburaQuechua-23-155-1,Spanish,0.0003067813990306
+ImbaburaQuechua,Swahili,ImbaburaQuechua-23-33-1,Spanish,0.0004192089148151
+ImbaburaQuechua,Swahili,ImbaburaQuechua-8-68-1,Spanish,0.0004456244013515
+ImbaburaQuechua,Swahili,ImbaburaQuechua-23-63-1,Spanish,0.0004963465599555
+ImbaburaQuechua,Takia,ImbaburaQuechua-23-32-1,Spanish,4.29803310828536e-05
+ImbaburaQuechua,Takia,ImbaburaQuechua-22-14-1,Spanish,5.39196920970042e-05
+ImbaburaQuechua,Takia,ImbaburaQuechua-23-57-1,Spanish,6.069779989170687e-05
+ImbaburaQuechua,Takia,ImbaburaQuechua-23-31-1,Spanish,0.0001016450564247
+ImbaburaQuechua,Takia,ImbaburaQuechua-21-36-1,Spanish,0.0002197619524925
+ImbaburaQuechua,Takia,ImbaburaQuechua-23-63-1,Spanish,0.000228558072135
+ImbaburaQuechua,Takia,ImbaburaQuechua-23-12-1,Spanish,0.0002936676428981
+ImbaburaQuechua,Takia,ImbaburaQuechua-3-77-1,Spanish,0.0003478259131795
+ImbaburaQuechua,Takia,ImbaburaQuechua-3-62-1,,0.0005309833217168
+ImbaburaQuechua,Takia,ImbaburaQuechua-12-56-1,,0.0005771639301797
+ImbaburaQuechua,Takia,ImbaburaQuechua-23-33-1,Spanish,0.000612046972646
+ImbaburaQuechua,Takia,ImbaburaQuechua-23-19-1,Spanish,0.0007700715763696
+ImbaburaQuechua,Takia,ImbaburaQuechua-9-43-1,Spanish,0.0007859148449311
+ImbaburaQuechua,Takia,ImbaburaQuechua-7-25-1,Spanish,0.0008126283116307
+ImbaburaQuechua,Takia,ImbaburaQuechua-9-84-1,Spanish,0.0009882742820531
+ImbaburaQuechua,Takia,ImbaburaQuechua-23-44-1,Spanish,0.0012425126753635
+ImbaburaQuechua,Takia,ImbaburaQuechua-23-155-1,Spanish,0.0013531499826875
+Iraqw,Archi,Iraqw-23-1-1,Swahili,7.984844881292474e-06
+Iraqw,Bezhta,Iraqw-23-61-1,Swahili,5.944406046687334e-05
+Iraqw,Bezhta,Iraqw-5-82-1,Swahili,0.0001273486954764
+Iraqw,Bezhta,Iraqw-6-95-1,Swahili,0.0002046539278955
+Iraqw,Bezhta,Iraqw-23-19-1,Swahili,0.0002247309632228
+Iraqw,Bezhta,Iraqw-22-11-1,Swahili,0.0002382399096793
+Iraqw,Bezhta,Iraqw-23-1-1,Swahili,0.0002455623740448
+Iraqw,Bezhta,Iraqw-23-6-1,Swahili,0.000430485413991
+Iraqw,Bezhta,Iraqw-10-252-1,,0.0008131047776435
+Iraqw,Bezhta,Iraqw-11-14-1,,0.0008131047776435
+Iraqw,Bezhta,Iraqw-11-15-1,,0.0008131047776435
+Iraqw,Bezhta,Iraqw-23-9-1,Swahili,0.0008816771788585
+Iraqw,Bezhta,Iraqw-17-51-1,Bantu+Unidentified,0.000981427259309
+Iraqw,Bezhta,Iraqw-23-44-1,Swahili,0.0011167202247276
+Iraqw,ImbaburaQuechua,Iraqw-23-57-1,Swahili,7.40774990218851e-05
+Iraqw,ImbaburaQuechua,Iraqw-23-195-1,Swahili,0.0001646909312611
+Iraqw,Indonesian,Iraqw-23-1-1,Swahili,6.440118783912485e-05
+Iraqw,Indonesian,Iraqw-23-57-1,Swahili,6.956020732462598e-05
+Iraqw,Indonesian,Iraqw-23-33-1,Swahili,0.0001831659213478
+Iraqw,Indonesian,Iraqw-23-62-1,Swahili,0.0003173747044046
+Iraqw,Indonesian,Iraqw-4-87-1,Swahili,0.0003370042402787
+Iraqw,Indonesian,Iraqw-23-575-1,Swahili,0.00040364440597
+Iraqw,Indonesian,Iraqw-23-61-1,Swahili,0.0006905365191713
+Iraqw,Indonesian,Iraqw-23-19-1,Swahili,0.0006929554397585
+Iraqw,Indonesian,Iraqw-6-95-1,Swahili,0.000723137980889
+Iraqw,Indonesian,Iraqw-18-56-1,Swahili,0.0007353139539552
+Iraqw,Kalina,Iraqw-23-57-1,Swahili,4.957498225766077e-05
+Iraqw,Kalina,Iraqw-23-1-1,Swahili,0.0001205899365421
+Iraqw,Kalina,Iraqw-23-19-1,Swahili,0.0001728496635962
+Iraqw,Kanuri,Iraqw-18-61-1,Swahili,0.0001807255903276
+Iraqw,Kanuri,Iraqw-23-1-1,Swahili,0.0002331821722717
+Iraqw,Kanuri,Iraqw-23-61-1,Swahili,0.0002508672227851
+Iraqw,Kanuri,Iraqw-1-32-1,Swahili,0.0004623855558584
+Iraqw,Kanuri,Iraqw-8-44-1,Swahili,0.0005738334994696
+Iraqw,Kanuri,Iraqw-23-33-1,Swahili,0.0006728183481977
+Iraqw,Kanuri,Iraqw-23-575-1,Swahili,0.0007324897072087
+Iraqw,Kanuri,Iraqw-23-44-1,Swahili,0.0007363548905672
+Iraqw,Kanuri,Iraqw-9-74-1,Swahili,0.0007507260281688
+Iraqw,Kanuri,Iraqw-20-28-1,Swahili,0.0007724956154155
+Iraqw,Kanuri,Iraqw-9-5-1,Swahili,0.0007890333309076
+Iraqw,Kanuri,Iraqw-23-59-1,Swahili,0.0007965340868724
+Iraqw,Kanuri,Iraqw-23-185-1,Swahili,0.0008600165860228
+Iraqw,Kanuri,Iraqw-9-24-1,Swahili,0.000950913230627
+Iraqw,Kanuri,Iraqw-6-49-1,Swahili,0.001139806887684
+Iraqw,Kanuri,Iraqw-4-36-1,,0.0012706607270833
+Iraqw,KildinSaami,Iraqw-23-1-1,Swahili,1.9664673006847263e-05
+Iraqw,KildinSaami,Iraqw-23-61-1,Swahili,5.435537179676597e-05
+Iraqw,KildinSaami,Iraqw-23-19-1,Swahili,9.009038470964016e-05
+Iraqw,KildinSaami,Iraqw-5-85-1,Swahili,9.03067185971107e-05
+Iraqw,KildinSaami,Iraqw-23-59-1,Swahili,0.0001682153690392
+Iraqw,KildinSaami,Iraqw-23-63-1,Swahili,0.000189278246232
+Iraqw,KildinSaami,Iraqw-23-6-1,Swahili,0.0002308592470255
+Iraqw,KildinSaami,Iraqw-23-575-1,Swahili,0.000491035526583
+Iraqw,Malagasy,Iraqw-23-57-1,Swahili,2.407418787730986e-05
+Iraqw,Malagasy,Iraqw-23-6-1,Swahili,3.349437509103659e-05
+Iraqw,Malagasy,Iraqw-23-59-1,Swahili,4.7657203658957314e-05
+Iraqw,Malagasy,Iraqw-18-56-1,Swahili,0.0001158914767714
+Iraqw,Malagasy,Iraqw-23-33-1,Swahili,0.0001352131836982
+Iraqw,Malagasy,Iraqw-23-44-1,Swahili,0.0001517193967786
+Iraqw,Malagasy,Iraqw-4-87-1,Swahili,0.0002739259833132
+Iraqw,Malagasy,Iraqw-23-1-1,Swahili,0.0003370861484117
+Iraqw,Malagasy,Iraqw-23-53-1,Swahili,0.0006742586007506
+Iraqw,Malagasy,Iraqw-23-63-1,Swahili,0.0007851962423865
+Iraqw,Malagasy,Iraqw-6-95-1,Swahili,0.0007951003349894
+Iraqw,Malagasy,Iraqw-5-35-1,Swahili,0.000931477751847
+Iraqw,Manange,Iraqw-23-195-1,Swahili,8.800368268047087e-05
+Iraqw,Otomi,Iraqw-23-57-1,Swahili,2.6298710988026382e-05
+Iraqw,Qeqchi,Iraqw-23-57-1,Swahili,3.642902163614181e-05
+Iraqw,Qeqchi,Iraqw-23-195-1,Swahili,3.769394017683059e-05
+Iraqw,Swahili,Iraqw-1-78-1,Swahili,5.950292582768135e-06
+Iraqw,Swahili,Iraqw-23-41-1,Swahili,1.4470667277555194e-05
+Iraqw,Swahili,Iraqw-23-57-1,Swahili,3.520656174094139e-05
+Iraqw,Swahili,Iraqw-23-155-1,Swahili,6.338576345610303e-05
+Iraqw,Swahili,Iraqw-18-56-1,Swahili,6.704723518502487e-05
+Iraqw,Swahili,Iraqw-4-87-1,Swahili,6.895361185810245e-05
+Iraqw,Swahili,Iraqw-23-31-1,Swahili,9.871071759470772e-05
+Iraqw,Swahili,Iraqw-3-91-1,Swahili,9.908599149333064e-05
+Iraqw,Swahili,Iraqw-6-49-1,Swahili,0.0001051289064261
+Iraqw,Swahili,Iraqw-23-555-1,Swahili,0.0001093464033841
+Iraqw,Swahili,Iraqw-23-385-1,Swahili,0.0001144358748501
+Iraqw,Swahili,Iraqw-23-1-1,Swahili,0.000115308134805
+Iraqw,Swahili,Iraqw-21-38-1,Swahili,0.0001214670186328
+Iraqw,Swahili,Iraqw-23-53-1,Swahili,0.0001268778882352
+Iraqw,Swahili,Iraqw-7-26-1,Swahili,0.0001431641948331
+Iraqw,Swahili,Iraqw-8-44-1,Swahili,0.0001592280286619
+Iraqw,Swahili,Iraqw-23-59-1,Swahili,0.0001677828412151
+Iraqw,Swahili,Iraqw-23-4-1,Swahili,0.0001725169972658
+Iraqw,Swahili,Iraqw-5-32-1,Swahili,0.0001746374968089
+Iraqw,Swahili,Iraqw-22-131-1,Swahili,0.0001803147119304
+Iraqw,Swahili,Iraqw-23-24-1,Swahili,0.0001840119258839
+Iraqw,Swahili,Iraqw-23-61-1,Swahili,0.0001849397003792
+Iraqw,Swahili,Iraqw-8-17-1,Swahili,0.0001867305933362
+Iraqw,Swahili,Iraqw-23-51-1,Swahili,0.0001945126129224
+Iraqw,Swahili,Iraqw-7-25-1,Swahili,0.0002085707595547
+Iraqw,Swahili,Iraqw-1-77-1,Swahili,0.0002121750471103
+Iraqw,Swahili,Iraqw-6-48-1,Swahili,0.0002149553451684
+Iraqw,Swahili,Iraqw-6-62-1,Swahili,0.0002176537925817
+Iraqw,Swahili,Iraqw-18-57-1,Swahili,0.0002303891920456
+Iraqw,Swahili,Iraqw-3-41-1,Swahili,0.0002308470470339
+Iraqw,Swahili,Iraqw-23-44-1,Swahili,0.0002380246815041
+Iraqw,Swahili,Iraqw-23-62-1,Swahili,0.0002383998256838
+Iraqw,Swahili,Iraqw-6-95-1,Swahili,0.0002479469679181
+Iraqw,Swahili,Iraqw-9-5-1,Swahili,0.0002548288372453
+Iraqw,Swahili,Iraqw-23-6-1,Swahili,0.000260678705219
+Iraqw,Swahili,Iraqw-23-19-1,Swahili,0.0002778532917641
+Iraqw,Swahili,Iraqw-6-82-1,Swahili,0.0002805324457314
+Iraqw,Swahili,Iraqw-20-28-1,Swahili,0.0002931049748291
+Iraqw,Swahili,Iraqw-18-71-1,Swahili,0.0003054455494299
+Iraqw,Swahili,Iraqw-1-87-1,Swahili,0.0003167290210032
+Iraqw,Swahili,Iraqw-23-33-1,Swahili,0.0003308981073965
+Iraqw,Swahili,Iraqw-20-17-1,Swahili,0.0003309934002175
+Iraqw,Swahili,Iraqw-23-17-1,Swahili,0.0003354581675946
+Iraqw,Swahili,Iraqw-23-39-1,Swahili,0.0003360042685282
+Iraqw,Swahili,Iraqw-5-85-1,Swahili,0.0003433159065961
+Iraqw,Swahili,Iraqw-2-341-1,Swahili,0.0003581236116018
+Iraqw,Swahili,Iraqw-23-38-1,Swahili,0.0003683273845119
+Iraqw,Swahili,Iraqw-7-46-1,Swahili,0.0003791628406145
+Iraqw,Swahili,Iraqw-23-3-1,Swahili,0.000385851988532
+Iraqw,Swahili,Iraqw-18-61-1,Swahili,0.0003977034964488
+Iraqw,Swahili,Iraqw-1-25-1,Swahili,0.0004017096969435
+Iraqw,Swahili,Iraqw-9-49-1,Swahili,0.0004535188001607
+Iraqw,Swahili,Iraqw-1-32-1,Swahili,0.0004543657005899
+Iraqw,Swahili,Iraqw-5-821-1,Swahili,0.0004857592885657
+Iraqw,Swahili,Iraqw-3-81-1,Swahili,0.0004951410126082
+Iraqw,Swahili,Iraqw-3-78-1,Swahili,0.0004962122378638
+Iraqw,Swahili,Iraqw-9-24-1,Swahili,0.0005103423183242
+Iraqw,Swahili,Iraqw-7-14-1,Swahili,0.0005378997279793
+Iraqw,Swahili,Iraqw-7-422-1,Swahili,0.0005390133512622
+Iraqw,Swahili,Iraqw-5-51-1,Swahili,0.0005645127797069
+Iraqw,Swahili,Iraqw-10-75-1,Swahili,0.0005965610989406
+Iraqw,Swahili,Iraqw-23-91-1,Swahili,0.0005972835849096
+Iraqw,Swahili,Iraqw-9-88-1,Swahili,0.0006063014671277
+Iraqw,Swahili,Iraqw-23-12-1,Swahili,0.00063196477847
+Iraqw,Swahili,Iraqw-23-23-1,Swahili,0.0006432139589944
+Iraqw,Swahili,Iraqw-1-26-1,Swahili,0.0006490026450637
+Iraqw,Swahili,Iraqw-23-575-1,Swahili,0.0007060009399946
+Iraqw,Swahili,Iraqw-8-43-1,Swahili,0.0007474226254018
+Iraqw,Swahili,Iraqw-5-36-1,Swahili,0.0007523265908109
+Iraqw,Swahili,Iraqw-23-42-1,Swahili,0.0007682533530255
+Iraqw,Swahili,Iraqw-23-15-1,Swahili,0.000772301123455
+Iraqw,Swahili,Iraqw-8-92-1,Swahili,0.0007812933588559
+Iraqw,Swahili,Iraqw-22-11-1,Swahili,0.0008198310148529
+Iraqw,Swahili,Iraqw-23-32-1,Swahili,0.0008269616553772
+Iraqw,Swahili,Iraqw-23-63-1,Swahili,0.0008277953615927
+Iraqw,Swahili,Iraqw-6-42-1,Swahili,0.0008294717706617
+Iraqw,Swahili,Iraqw-7-44-1,Swahili,0.0008442022897912
+Iraqw,Swahili,Iraqw-5-64-1,Swahili,0.0008593889856429
+Iraqw,Swahili,Iraqw-17-28-1,Swahili,0.0008974975395693
+Iraqw,Swahili,Iraqw-23-13-1,Swahili,0.0009081315597032
+Iraqw,Swahili,Iraqw-23-16-1,Swahili,0.0009346974566737
+Iraqw,Swahili,Iraqw-21-31-1,Swahili,0.0009485401862304
+Iraqw,Swahili,Iraqw-8-48-1,Swahili,0.0010015383092085
+Iraqw,Swahili,Iraqw-5-82-1,Swahili,0.001020806452057
+Iraqw,Swahili,Iraqw-11-69-1,Swahili,0.001104477174377
+Iraqw,Swahili,Iraqw-6-43-1,Swahili,0.0011267971245676
+Iraqw,Swahili,Iraqw-14-61-1,Swahili,0.0011331773068149
+Iraqw,Swahili,Iraqw-11-86-1,Swahili,0.0011360316313714
+Iraqw,Swahili,Iraqw-3-57-1,Swahili,0.0011434606109655
+Iraqw,Swahili,Iraqw-23-18-1,Swahili,0.0011670849591539
+Iraqw,Swahili,Iraqw-23-14-1,Swahili,0.0011884063406583
+Iraqw,Swahili,Iraqw-3-24-1,,0.0012472366749551
+Iraqw,Swahili,Iraqw-21-39-1,Swahili,0.0012550581900537
+Iraqw,Swahili,Iraqw-7-24-1,Swahili,0.00125569319869
+Iraqw,Swahili,Iraqw-3-15-1,Swahili,0.0012687242822596
+Iraqw,Swahili,Iraqw-6-45-1,Swahili,0.0013140827870011
+Iraqw,Swahili,Iraqw-6-73-1,Swahili,0.001326733223639
+Iraqw,Swahili,Iraqw-6-44-1,Swahili,0.0013419785649865
+Iraqw,Swahili,Iraqw-7-21-1,Swahili,0.001401270687607
+Iraqw,Swahili,Iraqw-23-56-1,Swahili,0.0014158529529276
+Iraqw,Swahili,Iraqw-10-71-1,Swahili,0.0014388417659904
+Iraqw,Swahili,Iraqw-4-465-1,,0.0014865163651138
+Iraqw,Swahili,Iraqw-18-52-1,Swahili,0.0015707859771935
+Iraqw,Swahili,Iraqw-17-51-1,Bantu+Unidentified,0.0015947361152247
+Iraqw,Swahili,Iraqw-9-64-1,Swahili,0.0016239233331499
+Iraqw,Swahili,Iraqw-8-82-1,Swahili,0.0016431279259123
+Iraqw,Swahili,Iraqw-8-941-1,Swahili,0.0018613253537612
+Iraqw,Swahili,Iraqw-23-185-1,Swahili,0.0019257118727468
+Iraqw,Swahili,Iraqw-23-2-1,Swahili,0.0021148961546859
+Iraqw,Swahili,Iraqw-22-18-1,Swahili,0.0021565070668179
+Iraqw,Swahili,Iraqw-7-62-1,Swahili,0.0021921737058622
+Iraqw,Swahili,Iraqw-5-39-1,Swahili,0.0022459601898062
+Iraqw,Swahili,Iraqw-23-395-1,Swahili,0.0022684684051607
+Iraqw,Swahili,Iraqw-4-86-2,Swahili,0.0022689959700489
+Iraqw,Swahili,Iraqw-10-81-1,Swahili,0.0023484079226224
+Iraqw,Swahili,Iraqw-5-91-1,Bantu+Unidentified,0.0023791226788494
+Iraqw,Swahili,Iraqw-10-26-1,,0.0028285169918659
+Iraqw,Swahili,Iraqw-23-9-1,Swahili,0.0031346749847688
+Iraqw,Swahili,Iraqw-24-04-1,Bantu+Unidentified,0.0031803936926624
+Iraqw,Swahili,Iraqw-2-35-1,,0.0032029391663807
+Iraqw,Swahili,Iraqw-8-68-1,Unidentified,0.0032250051291051
+Iraqw,Swahili,Iraqw-7-45-1,Swahili,0.003518026321439
+Iraqw,Swahili,Iraqw-6-38-2,Swahili,0.0036181147968594
+Iraqw,Swahili,Iraqw-9-89-1,Swahili,0.0036917020569754
+Iraqw,Swahili,Iraqw-6-55-1,Swahili,0.0037894520739438
+Iraqw,Swahili,Iraqw-10-62-1,,0.0045552313831045
+Iraqw,Swahili,Iraqw-14-53-1,Swahili,0.0047182150641384
+Iraqw,Swahili,Iraqw-10-451-1,,0.0052098654128844
+Iraqw,Swahili,Iraqw-7-43-1,Swahili,0.0053941910813026
+Iraqw,Swahili,Iraqw-23-52-1,Swahili,0.0058590585998009
+Iraqw,Swahili,Iraqw-2-512-1,,0.006393551287998
+Iraqw,Swahili,Iraqw-5-92-1,Swahili,0.0064072789274641
+Iraqw,Swahili,Iraqw-17-38-1,,0.0065598335588669
+Iraqw,Swahili,Iraqw-5-58-1,Pre-Rangi,0.0065894101641833
+Iraqw,Swahili,Iraqw-5-122-1,,0.0074585582363865
+Iraqw,Swahili,Iraqw-5-124-1,,0.0074585582363865
+Iraqw,Swahili,Iraqw-23-135-1,,0.0076502411758188
+Iraqw,Swahili,Iraqw-5-13-1,,0.0076933212184504
+Iraqw,Swahili,Iraqw-4-612-1,,0.0077315471075786
+Iraqw,Swahili,Iraqw-1-62-1,,0.0083572057434709
+Iraqw,Swahili,Iraqw-15-78-1,,0.0098136011308774
+Iraqw,Swahili,Iraqw-3-819-1,,0.0105454170860155
+Iraqw,Swahili,Iraqw-4-81-1,,0.0112184641025926
+Iraqw,Swahili,Iraqw-17-21-1,,0.0113683610556966
+Iraqw,Swahili,Iraqw-3-593-1,,0.0114182039286835
+Iraqw,Swahili,Iraqw-4-142-1,Datooga,0.0114676930368512
+Iraqw,Takia,Iraqw-23-39-1,Swahili,4.054911844320053e-05
+Iraqw,Takia,Iraqw-23-1-1,Swahili,4.989713871794699e-05
+Iraqw,Takia,Iraqw-23-57-1,Swahili,5.129940122072796e-05
+Iraqw,Takia,Iraqw-4-87-1,Swahili,0.0001237880168705
+Iraqw,Takia,Iraqw-23-61-1,Swahili,0.0001338218373054
+Iraqw,Takia,Iraqw-23-63-1,Swahili,0.0002263850924244
+Iraqw,Takia,Iraqw-23-19-1,Swahili,0.0003216393483332
+Iraqw,Takia,Iraqw-23-62-1,Swahili,0.000366798499684
+Iraqw,Takia,Iraqw-23-33-1,Swahili,0.0004503018263606
+Iraqw,Takia,Iraqw-6-45-1,Swahili,0.0004929764516317
+Iraqw,Takia,Iraqw-23-41-1,Swahili,0.0005056411207884
+Iraqw,Takia,Iraqw-23-575-1,Swahili,0.0005311949269354
+Iraqw,Takia,Iraqw-23-59-1,Swahili,0.0007198386466459
+Iraqw,Takia,Iraqw-15-61-1,,0.0007796909587604
+Iraqw,Takia,Iraqw-23-44-1,Swahili,0.0008167918407595
+Iraqw,Wichi,Iraqw-23-57-1,Swahili,3.0182626610919527e-05
+Iraqw,Wichi,Iraqw-23-63-1,Swahili,0.0001651008401272
+Iraqw,Wichi,Iraqw-7-44-1,Swahili,0.0001817705378344
+Iraqw,Wichi,Iraqw-23-41-1,Swahili,0.0003087152715027
+Japanese,Archi,Japanese-23-1-1,English,2.1426776719901675e-05
+Japanese,Archi,Japanese-8-84-1,English,8.449006070965215e-05
+Japanese,Bezhta,Japanese-8-84-1,English,0.0001056948309769
+Japanese,Bezhta,Japanese-23-61-2,English,0.000125350499226
+Japanese,Bezhta,Japanese-7-45-2,Dutch,0.0001298638027902
+Japanese,Bezhta,Japanese-23-1-1,English,0.0001871872947555
+Japanese,ImbaburaQuechua,Japanese-8-68-1,Portuguese,7.950622532459928e-05
+Japanese,ImbaburaQuechua,Japanese-23-59-1,Portuguese,7.950622532459928e-05
+Japanese,ImbaburaQuechua,Japanese-3-72-2,English,0.0001293530920368
+Japanese,Kalina,Japanese-23-1-1,English,4.933951268037973e-05
+Japanese,KildinSaami,Japanese-23-1-1,English,1.906553896235952e-05
+Japanese,KildinSaami,Japanese-3-913-1,English,5.172488501892225e-05
+Japanese,KildinSaami,Japanese-1-411-1,English,7.9079372384383e-05
+Japanese,KildinSaami,Japanese-23-61-2,English,8.519775037119093e-05
+Japanese,KildinSaami,Japanese-8-68-1,Portuguese,9.03360069270942e-05
+Japanese,KildinSaami,Japanese-3-88-1,English,0.0001024546661348
+Japanese,KildinSaami,Japanese-6-411-1,Spanish,0.0001586057593778
+Japanese,KildinSaami,Japanese-7-45-2,Dutch,0.0002267425990428
+Japanese,KildinSaami,Japanese-23-91-1,Dutch,0.0003322211418584
+Japanese,KildinSaami,Japanese-9-87-1,English,0.0003804323637111
+Japanese,KildinSaami,Japanese-8-84-1,English,0.0004941888728973
+Japanese,KildinSaami,Japanese-8-48-2,English,0.0006834205818976
+Japanese,KildinSaami,Japanese-17-51-2,,0.0007030651719518
+Japanese,KildinSaami,Japanese-5-38-1,English,0.0007433350586718
+Japanese,KildinSaami,Japanese-9-23-2,English,0.0007433350586718
+Japanese,Otomi,Japanese-23-195-1,English,3.039143670846567e-05
+Japanese,Takia,Japanese-23-35-1,English,2.4255583704890785e-05
+Japanese,Takia,Japanese-20-33-2,English,3.2184551208569445e-05
+Japanese,Takia,Japanese-6-77-1,English,3.4550506934460934e-05
+Japanese,Takia,Japanese-5-28-2,English,6.048289312721167e-05
+Japanese,Takia,Japanese-3-88-1,English,6.154856370965689e-05
+Japanese,Takia,Japanese-23-91-1,Dutch,6.582060216531183e-05
+Japanese,Takia,Japanese-6-61-1,English,0.0001321897713494
+Japanese,Takia,Japanese-21-44-2,English,0.0001591566774651
+Japanese,Takia,Japanese-5-78-1,English,0.0001845962207008
+Japanese,Takia,Japanese-9-23-2,English,0.0001925511542281
+Japanese,Takia,Japanese-23-61-2,English,0.0002478501808238
+Japanese,Takia,Japanese-23-57-1,English,0.0002808491211888
+Japanese,Takia,Japanese-23-1-1,English,0.0003017674086551
+Japanese,Takia,Japanese-3-72-2,English,0.0004666638182103
+Japanese,Takia,Japanese-23-53-1,English,0.0004768348275682
+Japanese,Takia,Japanese-3-917-2,English,0.0006139802592284
+Japanese,Takia,Japanese-23-52-1,English,0.0006880814361521
+Japanese,Takia,Japanese-5-92-2,English,0.0007419179284119
+Japanese,Takia,Japanese-9-771-2,English,0.000753077901213
+Japanese,Takia,Japanese-5-63-1,English,0.0007993028213471
+Japanese,Takia,Japanese-8-691-1,English,0.0008115216999557
+Japanese,Takia,Japanese-23-135-1,English,0.0008339658372724
+Japanese,Takia,Japanese-6-82-1,English,0.0008366689230402
+Japanese,Takia,Japanese-2-26-1,,0.0008494833941044
+Japanese,Takia,Japanese-8-48-2,English,0.0008535045131654
+Japanese,Takia,Japanese-6-49-3,English,0.0009717806069123
+Japanese,Takia,Japanese-6-42-1,English,0.0010122554435373
+Japanese,Takia,Japanese-18-57-2,English,0.0010728864347505
+Japanese,Takia,Japanese-6-81-1,English,0.0011722969787308
+Japanese,Takia,Japanese-7-44-1,English,0.0012048539913834
+Japanese,Takia,Japanese-6-63-1,English,0.001293507692938
+Japanese,Takia,Japanese-7-32-1,English,0.0013088982617317
+Japanese,Takia,Japanese-6-46-1,English,0.0013872566737733
+Japanese,Takia,Japanese-23-18-1,English,0.0013994917184381
+Japanese,Takia,Japanese-9-74-1,Dutch,0.0015304439614586
+Japanese,Takia,Japanese-5-89-1,English,0.0015980170501889
+Japanese,Takia,Japanese-7-45-2,Dutch,0.0016602721468457
+Japanese,Takia,Japanese-7-23-1,English,0.0017402541584947
+Japanese,Takia,Japanese-6-62-1,Portuguese,0.0018009412311632
+Japanese,Takia,Japanese-5-37-1,English,0.0020558961868988
+Japanese,Takia,Japanese-6-43-2,English,0.0020621417854553
+Japanese,Takia,Japanese-3-622-1,,0.0020897869530048
+Japanese,Takia,Japanese-23-15-1,English,0.0021904821738334
+Japanese,Takia,Japanese-18-74-1,,0.0023814042710259
+Japanese,Takia,Japanese-2-4562-1,Chinese,0.0024335843686967
+Japanese,Takia,Japanese-8-24-1,English,0.002449471290122
+Kalina,Archi,Kalina-23-1-1,Guyanese French Creole,8.005915201336755e-06
+Kalina,Bezhta,Kalina-7-45-1,Sranan,2.4519582317972244e-05
+Kalina,Bezhta,Kalina-23-61-1,French,2.861385919317172e-05
+Kalina,Bezhta,Kalina-23-39-1,French,6.892738310337876e-05
+Kalina,Bezhta,Kalina-23-1-1,Guyanese French Creole,8.256141872353684e-05
+Kalina,Bezhta,Kalina-23-19-1,French,0.0002185211837892
+Kalina,Hup,Kalina-23-39-1,French,4.67081899246935e-06
+Kalina,Hup,Kalina-23-61-1,French,3.184409442935632e-05
+Kalina,Hup,Kalina-23-91-1,Guyanese French Creole,0.0001510360385128
+Kalina,ImbaburaQuechua,Kalina-23-57-1,French,0.0001228852341591
+Kalina,ImbaburaQuechua,Kalina-10-831-2,,0.0001881840684008
+Kalina,ImbaburaQuechua,Kalina-6-44-2,Spanish,0.0002602389084958
+Kalina,ImbaburaQuechua,Kalina-8-82-1,French,0.0003591461885755
+Kalina,ImbaburaQuechua,Kalina-5-92-1,Spanish,0.0004013649194004
+Kalina,ImbaburaQuechua,Kalina-14-65-1,French,0.0004120347426603
+Kalina,ImbaburaQuechua,Kalina-6-62-2,French,0.0004962089048168
+Kalina,ImbaburaQuechua,Kalina-23-42-1,Spanish,0.0006218825168766
+Kalina,ImbaburaQuechua,Kalina-23-13-1,Sranan,0.0007294813993758
+Kalina,ImbaburaQuechua,Kalina-23-91-1,Guyanese French Creole,0.0008268694062163
+Kalina,ImbaburaQuechua,Kalina-22-131-2,Guyanese French Creole,0.0008273105370404
+Kalina,ImbaburaQuechua,Kalina-23-2-1,Guyanese French Creole,0.0009263747988228
+Kalina,Indonesian,Kalina-23-57-1,French,4.4008105802184616e-05
+Kalina,Indonesian,Kalina-23-1-1,Guyanese French Creole,8.412199514828966e-05
+Kalina,Indonesian,Kalina-23-61-1,French,0.0001099545199495
+Kalina,Iraqw,Kalina-23-57-1,French,8.266522777300445e-06
+Kalina,Iraqw,Kalina-23-1-1,Guyanese French Creole,8.183522162574786e-05
+Kalina,Iraqw,Kalina-23-61-1,French,0.0001053413481426
+Kalina,Iraqw,Kalina-23-13-1,Sranan,0.0002358192194292
+Kalina,Iraqw,Kalina-23-19-1,French,0.0002389961909319
+Kalina,Japanese,Kalina-8-691-1,Dutch,7.707225484365754e-05
+Kalina,Japanese,Kalina-23-57-1,French,9.93397873091384e-05
+Kalina,Japanese,Kalina-7-45-1,Sranan,0.0001177229082219
+Kalina,Japanese,Kalina-23-1-1,Guyanese French Creole,0.0001813985144758
+Kalina,Japanese,Kalina-23-61-1,French,0.0003867426276531
+Kalina,Japanese,Kalina-6-63-1,Sranan,0.0003885536756109
+Kalina,KildinSaami,Kalina-23-1-1,Guyanese French Creole,7.495718734595869e-06
+Kalina,KildinSaami,Kalina-23-61-1,French,4.912452203109652e-05
+Kalina,KildinSaami,Kalina-23-19-1,French,0.0001038896651366
+Kalina,KildinSaami,Kalina-7-45-1,Sranan,0.0001951472662935
+Kalina,KildinSaami,Kalina-23-91-1,Guyanese French Creole,0.0003002602828463
+Kalina,KildinSaami,Kalina-14-68-1,French,0.0003306946848289
+Kalina,Mapudungun,Kalina-6-44-2,Spanish,6.657805340082312e-05
+Kalina,Mapudungun,Kalina-23-61-1,French,0.0001206604160596
+Kalina,Mapudungun,Kalina-23-1-1,Guyanese French Creole,0.0002063329959774
+Kalina,Mapudungun,Kalina-6-51-1,Spanish,0.0003701453091538
+Kalina,Otomi,Kalina-23-57-1,French,3.9462684798152736e-05
+Kalina,Otomi,Kalina-23-39-1,French,0.0001209661904143
+Kalina,Otomi,Kalina-23-1-1,Guyanese French Creole,0.0002150224727606
+Kalina,Otomi,Kalina-23-61-1,French,0.0002251471303357
+Kalina,Otomi,Kalina-5-92-1,Spanish,0.0003369976395017
+Kalina,Otomi,Kalina-13-106-1,French,0.000376863380945
+Kalina,Otomi,Kalina-23-19-1,French,0.0004133380447437
+Kalina,Otomi,Kalina-23-16-1,Sranan,0.0004310358752045
+Kalina,Otomi,Kalina-8-82-1,French,0.0005730221042286
+Kalina,Qeqchi,Kalina-23-57-1,French,1.7331127234121446e-05
+Kalina,Qeqchi,Kalina-6-44-2,Spanish,7.483698727683841e-05
+Kalina,Sakha,Kalina-7-45-1,Sranan,8.01307143377672e-05
+Kalina,Swahili,Kalina-23-13-1,Sranan,5.998311543464752e-06
+Kalina,Swahili,Kalina-23-57-1,French,2.8466423309114752e-05
+Kalina,Swahili,Kalina-23-1-1,Guyanese French Creole,6.918748118356355e-05
+Kalina,Swahili,Kalina-23-19-1,French,0.0001322414762118
+Kalina,Swahili,Kalina-23-16-1,Sranan,0.0001627830026112
+Kalina,Takia,Kalina-23-1-1,Guyanese French Creole,4.54846969079048e-05
+Kalina,Takia,Kalina-23-57-1,French,0.0001153159696274
+Kalina,Takia,Kalina-23-19-1,French,0.0002079184963916
+Kalina,Takia,Kalina-7-45-1,Sranan,0.0003560848587986
+Kalina,Takia,Kalina-23-61-1,French,0.0003801039518503
+Kalina,TarifiytBerber,Kalina-23-57-1,French,5.99814833828205e-05
+Kalina,TarifiytBerber,Kalina-8-82-1,French,0.0001992761251302
+Kalina,TarifiytBerber,Kalina-23-1-1,Guyanese French Creole,0.0002290776837867
+Kalina,Wichi,Kalina-23-57-1,French,1.6317481494110275e-05
+Kalina,Wichi,Kalina-23-39-1,French,0.000169240334247
+Kalina,Yaqui,Kalina-23-39-1,French,0.000166783338101
+Kalina,Yaqui,Kalina-7-45-1,Sranan,0.0002135516160489
+Kalina,Yaqui,Kalina-23-11-1,French,0.0003124667224505
+Kalina,Yaqui,Kalina-10-86-1,French,0.0003639052662288
+Kalina,Yaqui,Kalina-23-19-1,French,0.000390460336798
+Kalina,Yaqui,Kalina-5-92-1,Spanish,0.0005093730629799
+Kalina,Yaqui,Kalina-6-62-2,French,0.0005209833605867
+Kalina,Yaqui,Kalina-23-2-1,Guyanese French Creole,0.0005726496378741
+Kalina,Yaqui,Kalina-13-106-1,French,0.0006895938780328
+Kanuri,Bezhta,Kanuri-23-31-1,English,9.073616711419152e-05
+Kanuri,Bezhta,Kanuri-23-32-1,English,0.0001032752472134
+Kanuri,Bezhta,Kanuri-23-385-1,Hausa,0.0001478887025964
+Kanuri,Bezhta,Kanuri-23-61-1,English,0.0001485795977941
+Kanuri,Bezhta,Kanuri-23-1-1,Hausa,0.0002455623740448
+Kanuri,Indonesian,Kanuri-23-1-1,Hausa,6.440118783912485e-05
+Kanuri,Iraqw,Kanuri-23-1-1,Hausa,9.785085425262352e-07
+Kanuri,Iraqw,Kanuri-23-185-1,Hausa,4.668497094750812e-05
+Kanuri,Iraqw,Kanuri-18-61-1,Arabic,8.218506174517692e-05
+Kanuri,Iraqw,Kanuri-4-36-1,,0.0001888496879737
+Kanuri,Iraqw,Kanuri-23-61-1,English,0.0002009939233412
+Kanuri,Iraqw,Kanuri-20-17-2,Arabic,0.0002477768010475
+Kanuri,Iraqw,Kanuri-23-33-1,English,0.0003399333159449
+Kanuri,Iraqw,Kanuri-20-28-1,Arabic,0.0004133651642146
+Kanuri,Iraqw,Kanuri-23-59-2,English,0.000415019216281
+Kanuri,Iraqw,Kanuri-23-13-1,English,0.0004190554522831
+Kanuri,Iraqw,Kanuri-8-44-1,Arabic,0.0004375395483527
+Kanuri,Iraqw,Kanuri-9-74-2,English,0.0005028175037906
+Kanuri,Iraqw,Kanuri-23-575-1,English,0.0005060281289462
+Kanuri,Iraqw,Kanuri-6-82-2,English,0.0005688659628227
+Kanuri,Iraqw,Kanuri-23-44-1,English,0.0006266721969837
+Kanuri,Iraqw,Kanuri-23-39-1,Hausa,0.0006892796888212
+Kanuri,Iraqw,Kanuri-9-24-1,Hausa,0.0009292906773308
+Kanuri,Iraqw,Kanuri-6-49-1,Hausa,0.0009873392328106
+Kanuri,Iraqw,Kanuri-23-15-1,English,0.0011079556853857
+Kanuri,Iraqw,Kanuri-2-35-1,,0.0011303595100866
+Kanuri,Iraqw,Kanuri-15-76-1,,0.0012752399889656
+Kanuri,Iraqw,Kanuri-6-43-1,English,0.0013242980389107
+Kanuri,Iraqw,Kanuri-9-5-1,,0.0014214317094348
+Kanuri,Iraqw,Kanuri-1-32-1,Arabic,0.0015338349825144
+Kanuri,Iraqw,Kanuri-22-11-1,Hausa,0.0017951621360279
+Kanuri,Iraqw,Kanuri-13-1-1,,0.0018628670765091
+Kanuri,Kalina,Kanuri-9-25-1,,2.5206595454019265e-05
+Kanuri,Kalina,Kanuri-23-1-1,Hausa,0.0001205899365421
+Kanuri,KildinSaami,Kanuri-23-385-1,Hausa,1.255115217613234e-05
+Kanuri,KildinSaami,Kanuri-23-1-1,Hausa,1.9664673006847263e-05
+Kanuri,KildinSaami,Kanuri-23-91-1,Hausa,5.6888949447109205e-05
+Kanuri,KildinSaami,Kanuri-23-61-1,English,7.17676665921152e-05
+Kanuri,KildinSaami,Kanuri-23-59-2,English,0.0001372719379426
+Kanuri,KildinSaami,Kanuri-23-44-1,English,0.0002727814386696
+Kanuri,KildinSaami,Kanuri-23-32-1,English,0.0003875669442015
+Kanuri,KildinSaami,Kanuri-23-31-1,English,0.0005103156413551
+Kanuri,Malagasy,Kanuri-23-59-2,English,6.979880034940766e-05
+Kanuri,Malagasy,Kanuri-23-555-2,Hausa,9.23478663072963e-05
+Kanuri,Malagasy,Kanuri-23-385-1,Hausa,0.0001074126701715
+Kanuri,Malagasy,Kanuri-23-44-1,English,0.0001821404412275
+Kanuri,Malagasy,Kanuri-23-33-1,English,0.0002375383734235
+Kanuri,Malagasy,Kanuri-23-1-1,Hausa,0.0003370861484117
+Kanuri,Malagasy,Kanuri-23-32-1,English,0.000410736702761
+Kanuri,Malagasy,Kanuri-6-92-1,English,0.0005683410892725
+Kanuri,Malagasy,Kanuri-7-62-2,English,0.0005742242225447
+Kanuri,Manange,Kanuri-23-15-1,English,2.691707402380228e-05
+Kanuri,Manange,Kanuri-23-32-1,English,7.764672488896895e-05
+Kanuri,Mapudungun,Kanuri-23-32-1,English,4.806221436737257e-05
+Kanuri,Takia,Kanuri-23-32-1,English,3.2571714932205786e-05
+Kanuri,Takia,Kanuri-23-1-1,Hausa,4.989713871794699e-05
+Kanuri,Takia,Kanuri-23-31-1,English,5.8048590505843656e-05
+Kanuri,Takia,Kanuri-20-33-1,English,0.0001023974340508
+Kanuri,Takia,Kanuri-23-61-1,English,0.0001066527727626
+Kanuri,Takia,Kanuri-7-46-2,Hausa,0.0001313555824014
+Kanuri,Takia,Kanuri-23-33-1,English,0.0002070895919168
+Kanuri,Takia,Kanuri-23-385-1,Hausa,0.0003388781968282
+Kanuri,Takia,Kanuri-23-555-2,Hausa,0.0003790289619973
+Kanuri,Takia,Kanuri-23-91-1,Hausa,0.0003895618633353
+Kanuri,Takia,Kanuri-9-43-1,Hausa,0.0003926306034541
+Kanuri,Takia,Kanuri-6-46-2,English,0.0005004186694291
+Kanuri,Takia,Kanuri-23-39-1,Hausa,0.0005281806696368
+Kanuri,Takia,Kanuri-23-575-1,English,0.0005995382525425
+Kanuri,Takia,Kanuri-6-93-2,Hausa,0.000834569836514
+Kanuri,Takia,Kanuri-23-59-2,English,0.0008442271140384
+Kanuri,Takia,Kanuri-6-92-1,English,0.0008482298001146
+Kanuri,Takia,Kanuri-15-61-2,Hausa,0.0010677369400436
+Kanuri,Takia,Kanuri-7-44-1,Hausa,0.0012034237032838
+Kanuri,Takia,Kanuri-5-39-2,English,0.0013311200849864
+Kanuri,Thai,Kanuri-23-61-1,English,6.207593552165491e-05
+Ket,ImbaburaQuechua,Ket-23-185-1,Russian,4.232880272891926e-05
+Ket,Iraqw,Ket-23-4-1,Russian,4.411816328731e-05
+Ket,Oroqen,Ket-23-565-2,Russian,4.981371887224917e-05
+KildinSaami,CeqWong,KildinSaami-23-135-1,Russian,0.0001029916920023
+KildinSaami,Hausa,KildinSaami-23-575-1,Russian,4.6531307234976005e-05
+KildinSaami,Hausa,KildinSaami-23-385-1,Russian,5.586513709721075e-05
+KildinSaami,Hausa,KildinSaami-23-32-1,Russian,6.196226065302568e-05
+KildinSaami,Hausa,KildinSaami-23-31-1,Russian,0.0001125806547092
+KildinSaami,Hausa,KildinSaami-23-61-1,Russian,0.0001484279254935
+KildinSaami,Hausa,KildinSaami-23-1-1,Russian,0.0002051609806354
+KildinSaami,Hausa,KildinSaami-23-12-1,Russian,0.0002153432179213
+KildinSaami,Hawaiian,KildinSaami-1-411-1,Russian,5.567131013961557e-05
+KildinSaami,Hup,KildinSaami-23-61-1,Russian,4.8260801709831824e-05
+KildinSaami,Hup,KildinSaami-23-11-1,Russian,0.0001162683607638
+KildinSaami,ImbaburaQuechua,KildinSaami-23-32-1,Russian,1.673508005928248e-05
+KildinSaami,ImbaburaQuechua,KildinSaami-23-63-1,Russian,8.925307389018311e-05
+KildinSaami,ImbaburaQuechua,KildinSaami-23-31-1,Russian,0.0001126842825286
+KildinSaami,ImbaburaQuechua,KildinSaami-3-97-1,Russian,0.0001202544128049
+KildinSaami,ImbaburaQuechua,KildinSaami-22-14-1,Russian,0.0001456963193817
+KildinSaami,ImbaburaQuechua,KildinSaami-23-135-1,Russian,0.0002035002480121
+KildinSaami,ImbaburaQuechua,KildinSaami-8-82-1,Russian,0.0002791407453309
+KildinSaami,ImbaburaQuechua,KildinSaami-5-92-1,Fennic,0.0004060301163055
+KildinSaami,ImbaburaQuechua,KildinSaami-23-91-1,Russian,0.0006733106067501
+KildinSaami,ImbaburaQuechua,KildinSaami-8-68-1,Russian,0.0007208408048592
+KildinSaami,ImbaburaQuechua,KildinSaami-7-45-1,Russian,0.0007603138797439
+KildinSaami,ImbaburaQuechua,KildinSaami-7-58-1,Russian,0.0007634251089145
+KildinSaami,Indonesian,KildinSaami-23-31-1,Russian,1.3233019535707768e-05
+KildinSaami,Indonesian,KildinSaami-22-11-1,Russian,7.528317830995945e-05
+KildinSaami,Indonesian,KildinSaami-1-341-1,Russian,8.057698895314047e-05
+KildinSaami,Indonesian,KildinSaami-23-1-1,Russian,8.412199514828966e-05
+KildinSaami,Indonesian,KildinSaami-13-1,Russian,0.0001423076501062
+KildinSaami,Indonesian,KildinSaami-9-87-1,Russian,0.0001751037276862
+KildinSaami,Indonesian,KildinSaami-23-61-1,Russian,0.0002022541334395
+KildinSaami,Indonesian,KildinSaami-23-575-1,Russian,0.0002043417568913
+KildinSaami,Indonesian,KildinSaami-23-5-1,Russian,0.0002357359962354
+KildinSaami,Indonesian,KildinSaami-3-88-1,Russian,0.0002629014479087
+KildinSaami,Indonesian,KildinSaami-23-39-2,Russian,0.0003112599330057
+KildinSaami,Indonesian,KildinSaami-1-411-1,Russian,0.0003268570753794
+KildinSaami,Indonesian,KildinSaami-3-99-1,Russian,0.0003942366326901
+KildinSaami,Indonesian,KildinSaami-8-94-1,Russian,0.0005347639900588
+KildinSaami,Indonesian,KildinSaami-23-11-1,Russian,0.000575232932624
+KildinSaami,Indonesian,KildinSaami-23-91-1,Russian,0.0006319068264741
+KildinSaami,Indonesian,KildinSaami-23-12-1,Russian,0.0006386312700512
+KildinSaami,Indonesian,KildinSaami-22-14-1,Russian,0.0006524169266602
+KildinSaami,Indonesian,KildinSaami-23-175-1,Russian,0.0007500655184314
+KildinSaami,Indonesian,KildinSaami-23-19-1,Russian,0.0008612128155273
+KildinSaami,Indonesian,KildinSaami-17-28-1,Russian,0.0011630597208611
+KildinSaami,Indonesian,KildinSaami-23-4-1,Russian,0.0013696386262481
+KildinSaami,Indonesian,KildinSaami-18-28-1,Indo-European,0.0016122163505184
+KildinSaami,Iraqw,KildinSaami-23-4-1,Russian,6.740917528402779e-05
+KildinSaami,Iraqw,KildinSaami-23-1-1,Russian,8.183522162574786e-05
+KildinSaami,Iraqw,KildinSaami-23-61-1,Russian,0.0001248141462609
+KildinSaami,Iraqw,KildinSaami-23-59-1,Russian,0.0001481188998394
+KildinSaami,Iraqw,KildinSaami-23-19-1,Russian,0.0002049273436136
+KildinSaami,Iraqw,KildinSaami-23-63-1,Russian,0.0002989579131466
+KildinSaami,Iraqw,KildinSaami-23-6-1,Russian,0.0003857326603955
+KildinSaami,Japanese,KildinSaami-7-45-1,Russian,2.2782365676654592e-05
+KildinSaami,Japanese,KildinSaami-9-87-1,Russian,7.494921307926727e-05
+KildinSaami,Japanese,KildinSaami-23-61-1,Russian,8.715862827224363e-05
+KildinSaami,Japanese,KildinSaami-23-11-1,Russian,0.0001110536264921
+KildinSaami,Japanese,KildinSaami-23-1-1,Russian,0.0001813985144758
+KildinSaami,Japanese,KildinSaami-1-411-1,Russian,0.0002231094516436
+KildinSaami,Japanese,KildinSaami-3-862-1,Russian,0.0003445290406091
+KildinSaami,Japanese,KildinSaami-3-913-1,Russian,0.0003646139134393
+KildinSaami,Japanese,KildinSaami-6-411-1,Russian,0.0003724465913408
+KildinSaami,Japanese,KildinSaami-23-9-1,Russian,0.0005764583824485
+KildinSaami,Japanese,KildinSaami-8-84-1,Russian,0.0007093730186383
+KildinSaami,Kalina,KildinSaami-23-1-1,Russian,2.080322928776912e-05
+KildinSaami,Kanuri,KildinSaami-23-385-1,Russian,2.3187511410616143e-05
+KildinSaami,Kanuri,KildinSaami-23-32-1,Russian,6.851477096936343e-05
+KildinSaami,Kanuri,KildinSaami-23-31-1,Russian,0.000140915990793
+KildinSaami,Kanuri,KildinSaami-23-575-1,Russian,0.0001875502424054
+KildinSaami,Kanuri,KildinSaami-23-61-1,Russian,0.000293533646816
+KildinSaami,Kanuri,KildinSaami-6-23-1,North Germanic,0.0004180951276617
+KildinSaami,Malagasy,KildinSaami-23-6-1,Russian,2.4539285531699484e-05
+KildinSaami,Malagasy,KildinSaami-23-17-1,Russian,3.9916407267748255e-05
+KildinSaami,Malagasy,KildinSaami-23-59-1,Russian,8.173214546114416e-05
+KildinSaami,Malagasy,KildinSaami-23-385-1,Russian,0.0001017731086934
+KildinSaami,Malagasy,KildinSaami-23-32-1,Russian,0.0001680125803434
+KildinSaami,Malagasy,KildinSaami-23-1-1,Russian,0.00017134180602
+KildinSaami,Malagasy,KildinSaami-23-44-1,Russian,0.0002239774603617
+KildinSaami,Malagasy,KildinSaami-23-175-1,Russian,0.0003759050278329
+KildinSaami,Manange,KildinSaami-23-32-1,Russian,1.166671027419408e-05
+KildinSaami,Mapudungun,KildinSaami-23-31-1,Russian,5.1482309614936383e-05
+KildinSaami,Mapudungun,KildinSaami-23-32-1,Russian,6.981858067123259e-05
+KildinSaami,Mapudungun,KildinSaami-23-1-1,Russian,0.0002063329959774
+KildinSaami,Mapudungun,KildinSaami-23-61-1,Russian,0.0002414870626601
+KildinSaami,Otomi,KildinSaami-23-31-1,Russian,2.5229218852507174e-05
+KildinSaami,Otomi,KildinSaami-23-61-1,Russian,9.918840046863052e-05
+KildinSaami,Otomi,KildinSaami-23-1-1,Russian,0.0002150224727606
+KildinSaami,Otomi,KildinSaami-23-175-1,Russian,0.0002183671621038
+KildinSaami,Otomi,KildinSaami-7-58-1,Russian,0.0002206318411409
+KildinSaami,Otomi,KildinSaami-23-19-1,Russian,0.0002723796485932
+KildinSaami,Otomi,KildinSaami-23-11-1,Russian,0.0003243737680707
+KildinSaami,Otomi,KildinSaami-17-28-1,Russian,0.0003276918122908
+KildinSaami,Otomi,KildinSaami-3-88-1,Russian,0.0003823625450799
+KildinSaami,Otomi,KildinSaami-8-82-1,Russian,0.0003917164221927
+KildinSaami,Otomi,KildinSaami-6-23-1,North Germanic,0.0005321876474132
+KildinSaami,Otomi,KildinSaami-8-94-1,Russian,0.0005490975467732
+KildinSaami,Otomi,KildinSaami-8-48-1,Karelian,0.0006408410488467
+KildinSaami,Otomi,KildinSaami-3-97-1,Russian,0.0007557356971837
+KildinSaami,Otomi,KildinSaami-8-68-1,Russian,0.00094659363245
+KildinSaami,Otomi,KildinSaami-3-11-1,Russian,0.0010040581381871
+KildinSaami,Otomi,KildinSaami-3-81-1,Russian,0.0010040581381871
+KildinSaami,Otomi,KildinSaami-23-57-1,Russian,0.0012638525266613
+KildinSaami,Otomi,KildinSaami-23-39-2,Russian,0.0012946163199141
+KildinSaami,Qeqchi,KildinSaami-3-88-1,Russian,9.410207122417802e-06
+KildinSaami,Qeqchi,KildinSaami-23-175-1,Russian,0.0001226327099064
+KildinSaami,Qeqchi,KildinSaami-7-58-1,Russian,0.0002171054741635
+KildinSaami,Qeqchi,KildinSaami-1-411-1,Russian,0.0002296244339279
+KildinSaami,Swahili,KildinSaami-23-1-1,Russian,6.918748118356355e-05
+KildinSaami,Swahili,KildinSaami-23-19-1,Russian,0.0001850045529591
+KildinSaami,Swahili,KildinSaami-23-61-1,Russian,0.000213690157525
+KildinSaami,Swahili,KildinSaami-23-59-1,Russian,0.0002440556182187
+KildinSaami,Swahili,KildinSaami-23-6-1,Russian,0.0002574733323845
+KildinSaami,Swahili,KildinSaami-23-4-1,Russian,0.0002593546479031
+KildinSaami,Swahili,KildinSaami-23-44-1,Russian,0.0003038152590268
+KildinSaami,Swahili,KildinSaami-1-411-1,Russian,0.0003547730007483
+KildinSaami,Swahili,KildinSaami-3-88-1,Russian,0.0003595323754784
+KildinSaami,Swahili,KildinSaami-23-63-1,Russian,0.0005508691366226
+KildinSaami,Swahili,KildinSaami-9-87-1,Russian,0.0006266780440583
+KildinSaami,Takia,KildinSaami-23-31-1,Russian,2.2637523651281025e-05
+KildinSaami,Takia,KildinSaami-23-32-1,Russian,3.921306573551053e-05
+KildinSaami,Takia,KildinSaami-23-1-1,Russian,4.54846969079048e-05
+KildinSaami,Takia,KildinSaami-3-88-1,Russian,8.664811892300506e-05
+KildinSaami,Takia,KildinSaami-23-61-1,Russian,9.714126276749724e-05
+KildinSaami,Takia,KildinSaami-23-59-1,Russian,0.000119755740641
+KildinSaami,Takia,KildinSaami-5-75-1,Russian,0.0001244650102553
+KildinSaami,Takia,KildinSaami-7-45-1,Russian,0.000198894162624
+KildinSaami,Takia,KildinSaami-9-23-1,North Germanic,0.0002781459533984
+KildinSaami,Takia,KildinSaami-22-14-1,Russian,0.0003625368547346
+KildinSaami,Takia,KildinSaami-23-385-1,Russian,0.0004032219295654
+KildinSaami,Takia,KildinSaami-23-63-1,Russian,0.0004303706210221
+KildinSaami,Takia,KildinSaami-23-91-1,Russian,0.0004992150801663
+KildinSaami,Takia,KildinSaami-23-52-1,Russian,0.0005163908735983
+KildinSaami,Takia,KildinSaami-7-23-1,North Germanic,0.0005804986715447
+KildinSaami,Takia,KildinSaami-7-232-1,North Germanic,0.0005804986715447
+KildinSaami,Takia,KildinSaami-23-12-1,Russian,0.0006836143842495
+KildinSaami,Takia,KildinSaami-23-19-1,Russian,0.0007621402369287
+KildinSaami,Takia,KildinSaami-23-175-1,Russian,0.0008318443063702
+KildinSaami,Takia,KildinSaami-23-21-1,Russian,0.0008481783682622
+KildinSaami,Takia,KildinSaami-17-28-1,Russian,0.001020827886867
+KildinSaami,Takia,KildinSaami-23-575-1,Russian,0.0010411319296079
+KildinSaami,Takia,KildinSaami-22-32-2,Russian,0.0014319323151419
+KildinSaami,Takia,KildinSaami-12-56-1,,0.0015446167007161
+KildinSaami,Takia,KildinSaami-23-44-1,Russian,0.0015745448306387
+KildinSaami,TarifiytBerber,KildinSaami-23-63-1,Russian,6.361076333438742e-05
+KildinSaami,TarifiytBerber,KildinSaami-23-1-1,Russian,0.0002290776837867
+KildinSaami,TarifiytBerber,KildinSaami-23-11-1,Russian,0.0002642492285975
+KildinSaami,TarifiytBerber,KildinSaami-3-88-1,Russian,0.000292101541363
+KildinSaami,TarifiytBerber,KildinSaami-23-19-1,Russian,0.0002992651674891
+KildinSaami,TarifiytBerber,KildinSaami-23-12-1,Russian,0.000313402032814
+KildinSaami,Vietnamese,KildinSaami-3-88-1,Russian,7.275919152394117e-05
+KildinSaami,Vietnamese,KildinSaami-9-87-1,Russian,0.0001228089443113
+KildinSaami,Wichi,KildinSaami-23-63-1,Russian,4.256348475772942e-05
+KildinSaami,Wichi,KildinSaami-22-14-1,Russian,0.0001188172668157
+KildinSaami,Wichi,KildinSaami-23-135-1,Russian,0.0002479324580695
+KildinSaami,Wichi,KildinSaami-23-91-1,Russian,0.0003119423171723
+KildinSaami,Wichi,KildinSaami-6-411-1,Russian,0.0003810734945928
+KildinSaami,Wichi,KildinSaami-8-91-1,Russian,0.000462776625668
+KildinSaami,Wichi,KildinSaami-8-84-1,Russian,0.0005084707936663
+KildinSaami,Wichi,KildinSaami-23-39-2,Russian,0.0005716320573813
+KildinSaami,Wichi,KildinSaami-8-92-1,Russian,0.000589820924262
+KildinSaami,Wichi,KildinSaami-23-44-1,Russian,0.0006029253142649
+KildinSaami,Wichi,KildinSaami-23-11-1,Russian,0.0007402584638327
+KildinSaami,Yaqui,KildinSaami-7-45-1,Russian,6.921387081393338e-05
+KildinSaami,Yaqui,KildinSaami-23-31-1,Russian,8.558045556006366e-05
+KildinSaami,Yaqui,KildinSaami-22-14-1,Russian,9.072175993474207e-05
+KildinSaami,Yaqui,KildinSaami-7-58-1,Russian,0.0001659126341024
+KildinSaami,Yaqui,KildinSaami-23-39-2,Russian,0.000229041729676
+KildinSaami,Yaqui,KildinSaami-23-135-1,Russian,0.0002746280790025
+KildinSaami,Yaqui,KildinSaami-23-44-1,Russian,0.0003001787346843
+KildinSaami,Yaqui,KildinSaami-23-19-1,Russian,0.0006759470110428
+KildinSaami,Yaqui,KildinSaami-22-11-1,Russian,0.0008249948291938
+KildinSaami,Yaqui,KildinSaami-23-12-1,Russian,0.0008760972059408
+KildinSaami,Yaqui,KildinSaami-6-23-1,North Germanic,0.0008884017242615
+KildinSaami,Yaqui,KildinSaami-5-92-1,Fennic,0.0009187365388088
+KildinSaami,Yaqui,KildinSaami-23-91-1,Russian,0.0009772001627184
+KildinSaami,Yaqui,KildinSaami-23-175-1,Russian,0.0010075387903863
+KildinSaami,Yaqui,KildinSaami-8-82-1,Russian,0.0010135921445197
+Malagasy,Archi,Malagasy-23-1-1,French,8.005915201336755e-06
+Malagasy,Archi,Malagasy-23-6-1,French,7.4876838501714e-05
+Malagasy,Archi,Malagasy-6-48-1,French,9.035405395318996e-05
+Malagasy,Archi,Malagasy-23-12-1,French,0.0001329214801163
+Malagasy,Archi,Malagasy-23-91-1,French,0.0002552563503674
+Malagasy,Bezhta,Malagasy-23-32-1,French,4.018628662449952e-05
+Malagasy,Bezhta,Malagasy-23-1-1,French,8.256141872353684e-05
+Malagasy,Bezhta,Malagasy-1-26-1,French,0.0002534860453083
+Malagasy,Bezhta,Malagasy-23-175-1,French,0.0003442567053015
+Malagasy,Bezhta,Malagasy-23-6-1,French,0.0003607638112036
+Malagasy,Bezhta,Malagasy-23-12-1,French,0.0003994255717768
+Malagasy,Bezhta,Malagasy-23-44-1,French,0.0004756831823585
+Malagasy,Bezhta,Malagasy-23-15-3,French,0.0004843191749546
+Malagasy,Bezhta,Malagasy-23-385-1,French,0.0005112442426964
+Malagasy,Bezhta,Malagasy-1-43-1,Malay,0.0005432882187961
+Malagasy,Bezhta,Malagasy-14-64-1,Arabic,0.0005976528776596
+Malagasy,Bezhta,Malagasy-23-91-1,French,0.0007954989288124
+Malagasy,Bezhta,Malagasy-16-33-2,,0.0008399444514985
+Malagasy,Bezhta,Malagasy-6-95-1,French,0.0008804220034193
+Malagasy,Hausa,Malagasy-23-385-1,French,5.159486148964554e-05
+Malagasy,Hausa,Malagasy-14-62-1,Arabic,7.294540312063891e-05
+Malagasy,Hausa,Malagasy-23-32-1,French,7.544792976821313e-05
+Malagasy,Hausa,Malagasy-14-66-1,Arabic,9.929751807724596e-05
+Malagasy,Hausa,Malagasy-23-555-1,English,0.0001905770008528
+Malagasy,Hausa,Malagasy-14-64-1,Arabic,0.0002025627459623
+Malagasy,Hausa,Malagasy-23-1-1,French,0.0002051609806354
+Malagasy,Hausa,Malagasy-4-41-1,,0.0002943049069276
+Malagasy,Hausa,Malagasy-23-44-1,French,0.000372948655318
+Malagasy,Hausa,Malagasy-6-92-1,French,0.0005613700097074
+Malagasy,Hausa,Malagasy-5-86-1,,0.0006295052959569
+Malagasy,Hausa,Malagasy-14-65-1,Arabic,0.0006443961001472
+Malagasy,Hup,Malagasy-14-51-1,English,9.442097658851624e-06
+Malagasy,Hup,Malagasy-23-91-1,French,0.0001510360385128
+Malagasy,ImbaburaQuechua,Malagasy-23-51-1,French,3.025835115177955e-05
+Malagasy,ImbaburaQuechua,Malagasy-23-32-1,French,0.0001093053852834
+Malagasy,ImbaburaQuechua,Malagasy-23-3-2,French,0.0001804838528023
+Malagasy,ImbaburaQuechua,Malagasy-23-57-1,French,0.0001982957929799
+Malagasy,ImbaburaQuechua,Malagasy-22-131-2,French,0.0002663865202842
+Malagasy,ImbaburaQuechua,Malagasy-23-61-1,French,0.0003248350677075
+Malagasy,ImbaburaQuechua,Malagasy-23-13-1,French,0.0003267573278412
+Malagasy,ImbaburaQuechua,Malagasy-23-12-1,French,0.0003600028526853
+Malagasy,ImbaburaQuechua,Malagasy-23-185-1,French,0.0003751020887022
+Malagasy,ImbaburaQuechua,Malagasy-23-33-1,French,0.0003982615441547
+Malagasy,ImbaburaQuechua,Malagasy-3-47-1,French,0.0004426610585024
+Malagasy,ImbaburaQuechua,Malagasy-3-77-1,French,0.0004571456276312
+Malagasy,ImbaburaQuechua,Malagasy-22-14-1,English,0.0007110363410083
+Malagasy,ImbaburaQuechua,Malagasy-18-73-1,English,0.0007451750630408
+Malagasy,ImbaburaQuechua,Malagasy-23-44-1,French,0.0007832160066152
+Malagasy,ImbaburaQuechua,Malagasy-3-72-1,French,0.0008195586228428
+Malagasy,ImbaburaQuechua,Malagasy-23-91-1,French,0.0008268694062163
+Malagasy,ImbaburaQuechua,Malagasy-23-63-1,French,0.0009646294961918
+Malagasy,Iraqw,Malagasy-23-57-1,French,5.206844716276748e-06
+Malagasy,Iraqw,Malagasy-18-56-1,Arabic,3.4643132960643364e-05
+Malagasy,Iraqw,Malagasy-6-95-1,French,7.372051826370907e-05
+Malagasy,Iraqw,Malagasy-23-1-1,French,8.183522162574786e-05
+Malagasy,Iraqw,Malagasy-23-33-1,French,0.0001275405942355
+Malagasy,Iraqw,Malagasy-23-6-1,French,0.0001904369072562
+Malagasy,Iraqw,Malagasy-23-59-1,French,0.0002314108792086
+Malagasy,Iraqw,Malagasy-23-44-1,French,0.0003314851865643
+Malagasy,Iraqw,Malagasy-23-4-1,French,0.0004016976369439
+Malagasy,Iraqw,Malagasy-23-63-1,French,0.0004261831790803
+Malagasy,Iraqw,Malagasy-5-35-1,English,0.0004914972120368
+Malagasy,Iraqw,Malagasy-23-39-2,English,0.0006579359578134
+Malagasy,KildinSaami,Malagasy-23-1-1,French,7.495718734595869e-06
+Malagasy,KildinSaami,Malagasy-23-6-1,French,1.1822797040483836e-05
+Malagasy,KildinSaami,Malagasy-23-32-1,French,4.3178982048974746e-05
+Malagasy,KildinSaami,Malagasy-23-17-3,French,5.565983672495278e-05
+Malagasy,KildinSaami,Malagasy-23-63-1,French,7.290101293377926e-05
+Malagasy,KildinSaami,Malagasy-23-12-1,French,0.0001395263021202
+Malagasy,KildinSaami,Malagasy-23-59-1,French,0.0001682153690392
+Malagasy,KildinSaami,Malagasy-23-175-1,French,0.0001933190333985
+Malagasy,KildinSaami,Malagasy-23-91-1,French,0.0003002602828463
+Malagasy,KildinSaami,Malagasy-23-385-1,French,0.0003622560355052
+Malagasy,KildinSaami,Malagasy-23-15-3,French,0.0003874386847866
+Malagasy,KildinSaami,Malagasy-23-44-1,French,0.0005743718394111
+Malagasy,KildinSaami,Malagasy-9-79-1,,0.0008361937708228
+Malagasy,KildinSaami,Malagasy-23-11-1,,0.0008457164534341
+Malagasy,KildinSaami,Malagasy-22-14-1,English,0.0008913891807017
+Malagasy,Manange,Malagasy-23-32-1,French,0.0001498700009133
+Malagasy,Manange,Malagasy-23-185-1,French,0.0001512908301084
+Malagasy,Manange,Malagasy-23-3-2,French,0.0002147158160394
+Malagasy,Mapudungun,Malagasy-23-32-1,French,0.0001113113250535
+Malagasy,Mapudungun,Malagasy-23-12-1,French,0.0001317932711089
+Malagasy,Mapudungun,Malagasy-23-1-1,French,0.0002063329959774
+Malagasy,Otomi,Malagasy-23-57-1,French,2.1704085982787724e-05
+Malagasy,Otomi,Malagasy-3-77-1,French,5.128181493729844e-05
+Malagasy,Otomi,Malagasy-23-13-1,French,5.436073549269782e-05
+Malagasy,Otomi,Malagasy-4-87-1,French,0.0001595808406654
+Malagasy,Otomi,Malagasy-3-72-1,French,0.0001727764166795
+Malagasy,Otomi,Malagasy-23-1-1,French,0.0002150224727606
+Malagasy,Otomi,Malagasy-23-175-1,French,0.0002554045814765
+Malagasy,Otomi,Malagasy-18-73-1,English,0.0002709864722686
+Malagasy,Otomi,Malagasy-14-51-1,English,0.0002871507445384
+Malagasy,Otomi,Malagasy-23-33-1,French,0.0003512927348645
+Malagasy,Otomi,Malagasy-10-75-1,French,0.0006066843986499
+Malagasy,Otomi,Malagasy-23-185-1,French,0.0006541224744438
+Malagasy,Qeqchi,Malagasy-23-57-1,French,2.58965730043359e-05
+Malagasy,Qeqchi,Malagasy-23-43-1,French,4.8408377248176926e-05
+Malagasy,Qeqchi,Malagasy-3-77-1,French,6.466393547288618e-05
+Malagasy,Qeqchi,Malagasy-23-13-1,French,7.115391323964104e-05
+Malagasy,Qeqchi,Malagasy-23-17-3,French,0.000123867210257
+Malagasy,Qeqchi,Malagasy-22-131-2,French,0.0001362414167466
+Malagasy,Qeqchi,Malagasy-23-175-1,French,0.0001729743193668
+Malagasy,Qeqchi,Malagasy-18-73-1,English,0.0002323360602475
+Malagasy,Qeqchi,Malagasy-23-12-1,French,0.0003915512003282
+Malagasy,Qeqchi,Malagasy-13-2,French,0.000399625937641
+Malagasy,Qeqchi,Malagasy-23-185-1,French,0.000432380701558
+Malagasy,Qeqchi,Malagasy-6-95-1,French,0.0004397741447202
+Malagasy,Qeqchi,Malagasy-23-91-1,French,0.0004511446493851
+Malagasy,Qeqchi,Malagasy-4-212-1,,0.0005190365566365
+Malagasy,Qeqchi,Malagasy-22-14-1,English,0.000523908489
+Malagasy,Qeqchi,Malagasy-1-26-1,French,0.00054188199516
+Malagasy,Qeqchi,Malagasy-2-45-2,,0.0008225236879326
+Malagasy,Qeqchi,Malagasy-10-75-1,French,0.0010287169244711
+Malagasy,Sakha,Malagasy-23-32-1,French,6.60670257141005e-05
+Malagasy,Sakha,Malagasy-23-44-1,French,0.0001229009886605
+Malagasy,Sakha,Malagasy-23-385-1,French,0.0001611925051967
+Malagasy,TarifiytBerber,Malagasy-23-57-1,French,3.6843780414685945e-05
+Malagasy,TarifiytBerber,Malagasy-23-43-1,French,0.0001018662169652
+Malagasy,TarifiytBerber,Malagasy-23-51-1,French,0.000130556828122
+Malagasy,TarifiytBerber,Malagasy-14-66-1,Arabic,0.0001345953847701
+Malagasy,TarifiytBerber,Malagasy-23-1-1,French,0.0002290776837867
+Malagasy,TarifiytBerber,Malagasy-23-12-1,French,0.0002372971835301
+Malagasy,TarifiytBerber,Malagasy-23-135-1,French,0.0003496528580473
+Malagasy,TarifiytBerber,Malagasy-23-33-1,French,0.0003968222473825
+Malagasy,TarifiytBerber,Malagasy-23-13-1,French,0.0004234604336849
+Malagasy,TarifiytBerber,Malagasy-14-67-1,Arabic,0.0005332171779122
+Malagasy,TarifiytBerber,Malagasy-5-39-1,French,0.0005675505615767
+Malagasy,TarifiytBerber,Malagasy-23-44-1,French,0.0006084636550961
+Malagasy,TarifiytBerber,Malagasy-6-95-1,French,0.0006906425255895
+Malagasy,TarifiytBerber,Malagasy-5-63-1,French,0.0007093343611662
+Malagasy,TarifiytBerber,Malagasy-23-17-3,French,0.0008087356249631
+Malagasy,TarifiytBerber,Malagasy-23-63-1,French,0.0008789542324326
+Malagasy,TarifiytBerber,Malagasy-14-62-1,Arabic,0.0008835869282928
+Malagasy,TarifiytBerber,Malagasy-23-15-3,French,0.001147275041323
+Malagasy,TarifiytBerber,Malagasy-8-13-2,French,0.0011943736443688
+Malagasy,Wichi,Malagasy-23-13-1,French,4.064761611100032e-05
+Malagasy,Wichi,Malagasy-23-57-1,French,5.6910633610129935e-05
+Malagasy,Wichi,Malagasy-23-63-1,French,8.96841287423289e-05
+Malagasy,Yaqui,Malagasy-1-26-1,French,6.111929210528277e-05
+Malagasy,Yaqui,Malagasy-23-12-1,French,9.755390360954852e-05
+Malagasy,Yaqui,Malagasy-23-13-1,French,9.784530780032608e-05
+Malagasy,Yaqui,Malagasy-3-77-1,French,0.0001849556141576
+Malagasy,Yaqui,Malagasy-23-33-1,French,0.0001886710588332
+Malagasy,Yaqui,Malagasy-23-175-1,French,0.000310556405186
+Malagasy,Yaqui,Malagasy-23-61-1,French,0.0003255704890038
+Malagasy,Yaqui,Malagasy-23-44-1,French,0.0003754411340738
+Malagasy,Yaqui,Malagasy-23-2-2,French,0.0004598263959598
+Malagasy,Yaqui,Malagasy-22-14-1,English,0.0004658401082856
+Malagasy,Yaqui,Malagasy-10-75-1,French,0.0004722238316269
+Malagasy,Yaqui,Malagasy-14-51-1,English,0.0006366410185734
+Malagasy,ZinacantanTzotzil,Malagasy-23-175-1,French,0.0001426689497971
+Malagasy,ZinacantanTzotzil,Malagasy-3-72-1,French,0.0001667605802934
+Malagasy,ZinacantanTzotzil,Malagasy-23-59-1,French,0.0002743164032775
+Malagasy,ZinacantanTzotzil,Malagasy-6-95-1,French,0.0003134646449308
+Manange,Bezhta,Manange-23-32-1,Nepali,3.891696928115529e-05
+Manange,Hausa,Manange-23-32-1,Nepali,7.061171337430228e-05
+Manange,Iraqw,Manange-23-195-1,English,7.846015492440905e-05
+Manange,Japanese,Manange-8-691-1,English,6.540540450761245e-05
+Manange,Kanuri,Manange-23-32-1,Nepali,4.553624934933165e-05
+Manange,Ket,Manange-23-185-1,Nepali,7.370655063521081e-05
+Manange,Takia,Manange-23-32-1,Nepali,3.901059812738694e-06
+Manange,Takia,Manange-12-56-1,,0.0002043617189892
+Manange,Takia,Manange-17-28-1,Nepali,0.0002074258976071
+Manange,Takia,Manange-23-33-1,Nepali,0.0004781198207498
+Manange,Takia,Manange-23-62-1,Nepali,0.0005002825313205
+Manange,Takia,Manange-23-3-1,English,0.000512506711916
+Manange,Takia,Manange-23-56-1,Nepali,0.0006318764566735
+Manange,Takia,Manange-8-691-1,English,0.0007622445349987
+Mapudungun,Archi,Mapudungun-23-31-1,Spanish,8.975660272247943e-06
+Mapudungun,Archi,Mapudungun-23-1-1,Spanish,2.1426776719901675e-05
+Mapudungun,Archi,Mapudungun-23-12-1,Spanish,6.434991865711392e-05
+Mapudungun,Archi,Mapudungun-6-48-1,Spanish,0.0001030963812863
+Mapudungun,Archi,Mapudungun-23-91-1,Spanish,0.0002552563503674
+Mapudungun,Bezhta,Mapudungun-23-61-1,Spanish,1.549095221420327e-05
+Mapudungun,Bezhta,Mapudungun-23-31-1,Spanish,0.000153422691216
+Mapudungun,Bezhta,Mapudungun-23-1-1,Spanish,0.0001871872947555
+Mapudungun,Bezhta,Mapudungun-23-12-1,Spanish,0.0002861928930326
+Mapudungun,Hup,Mapudungun-23-61-1,Spanish,5.0908105035940565e-06
+Mapudungun,Hup,Mapudungun-14-51-1,Spanish,9.442097658851624e-06
+Mapudungun,Hup,Mapudungun-9-49-1,Spanish,3.017258132509415e-05
+Mapudungun,Hup,Mapudungun-14-61-1,Spanish,5.570195926096755e-05
+Mapudungun,Hup,Mapudungun-9-74-1,Spanish,0.0001354237356523
+Mapudungun,Hup,Mapudungun-23-91-1,Spanish,0.0001510360385128
+Mapudungun,Hup,Mapudungun-4-94-1,,0.000386955943303
+Mapudungun,Hup,Mapudungun-23-33-1,Spanish,0.0004230675689949
+Mapudungun,Indonesian,Mapudungun-23-31-1,Spanish,0.0001009576659787
+Mapudungun,Indonesian,Mapudungun-23-33-1,Spanish,0.0001088414079621
+Mapudungun,Indonesian,Mapudungun-23-12-1,Spanish,0.0001539815543719
+Mapudungun,Indonesian,Mapudungun-23-1-1,Spanish,0.0001855945452079
+Mapudungun,Indonesian,Mapudungun-6-51-1,Spanish,0.0004358316812366
+Mapudungun,Indonesian,Mapudungun-23-61-1,Spanish,0.0005089954051528
+Mapudungun,Indonesian,Mapudungun-4-87-2,Spanish,0.0005542590201995
+Mapudungun,Indonesian,Mapudungun-10-75-1,Spanish,0.0006059972159033
+Mapudungun,Indonesian,Mapudungun-8-29-1,Spanish,0.0006478049473794
+Mapudungun,Iraqw,Mapudungun-23-1-1,Spanish,6.010730333483316e-05
+Mapudungun,Iraqw,Mapudungun-23-61-1,Spanish,0.0001249322665356
+Mapudungun,Iraqw,Mapudungun-23-33-1,Spanish,0.0001362978662208
+Mapudungun,Iraqw,Mapudungun-11-44-1,Spanish,0.0003277462446714
+Mapudungun,Iraqw,Mapudungun-23-19-1,Spanish,0.0003523126541361
+Mapudungun,Iraqw,Mapudungun-23-57-1,Spanish,0.0004740006133927
+Mapudungun,Kalina,Mapudungun-23-1-1,Spanish,4.933951268037973e-05
+Mapudungun,Kanuri,Mapudungun-23-32-1,Spanish,6.611535028311355e-05
+Mapudungun,KildinSaami,Mapudungun-23-61-1,Spanish,1.8294027756327047e-05
+Mapudungun,KildinSaami,Mapudungun-23-1-1,Spanish,1.906553896235952e-05
+Mapudungun,KildinSaami,Mapudungun-22-11-1,Spanish,8.245285813146541e-05
+Mapudungun,KildinSaami,Mapudungun-23-12-1,Spanish,0.0001338453094962
+Mapudungun,KildinSaami,Mapudungun-23-19-1,Spanish,0.0001395406452092
+Mapudungun,KildinSaami,Mapudungun-23-32-1,Spanish,0.0001688512054703
+Mapudungun,KildinSaami,Mapudungun-23-91-1,Spanish,0.0003002602828463
+Mapudungun,Takia,Mapudungun-23-32-1,Spanish,3.091107183994524e-05
+Mapudungun,Takia,Mapudungun-2-82-2,Spanish,4.231218887740251e-05
+Mapudungun,Takia,Mapudungun-23-61-1,Spanish,0.0001138209097794
+Mapudungun,Takia,Mapudungun-23-12-1,Spanish,0.0001183084979328
+Mapudungun,Takia,Mapudungun-23-31-1,Spanish,0.000143119881069
+Mapudungun,Takia,Mapudungun-23-1-1,Spanish,0.0003017674086551
+Mapudungun,Takia,Mapudungun-9-43-1,Spanish,0.0003904078658691
+Mapudungun,Takia,Mapudungun-23-33-1,Spanish,0.0004152014955686
+Mapudungun,Takia,Mapudungun-10-78-1,Spanish,0.0004561620986937
+Mapudungun,Takia,Mapudungun-17-28-1,Spanish,0.0007486286684406
+Mapudungun,Takia,Mapudungun-23-19-1,Spanish,0.0007700715763696
+Oroqen,Bezhta,Oroqen-3-816-1,,9.506418515048408e-05
+Oroqen,Bezhta,Oroqen-20-471-1,,0.0001004148898552
+Oroqen,Bezhta,Oroqen-2-251-1,,0.0001687430930266
+Otomi,Archi,Otomi-23-31-1,Spanish,6.948399505102287e-06
+Otomi,Archi,Otomi-23-1-2,Spanish,2.340478800444412e-05
+Otomi,Bezhta,Otomi-23-61-2,Spanish,4.148444887386305e-05
+Otomi,Bezhta,Otomi-3-662-1,Spanish,6.370823230217315e-05
+Otomi,Bezhta,Otomi-23-39-2,Spanish,6.892738310337876e-05
+Otomi,Bezhta,Otomi-23-575-1,Spanish,0.0001063567550504
+Otomi,Bezhta,Otomi-23-31-1,Spanish,0.000146747254562
+Otomi,Bezhta,Otomi-23-1-2,Spanish,0.000194290424561
+Otomi,Bezhta,Otomi-23-175-1,Spanish,0.0002179209120315
+Otomi,Bezhta,Otomi-20-17-2,Spanish,0.0003247074842438
+Otomi,Bezhta,Otomi-3-74-2,Spanish,0.0003436504134901
+Otomi,Bezhta,Otomi-8-68-1,Spanish,0.0003629420066583
+Otomi,Bezhta,Otomi-4-87-2,Spanish,0.0004393309196445
+Otomi,Hup,Otomi-23-39-2,Spanish,4.67081899246935e-06
+Otomi,Hup,Otomi-14-51-1,Spanish,9.442097658851624e-06
+Otomi,Hup,Otomi-23-61-2,Spanish,1.29332087249745e-05
+Otomi,Hup,Otomi-5-93-1,Spanish,4.518391842356362e-05
+Otomi,Hup,Otomi-8-48-1,Spanish,5.126291717694187e-05
+Otomi,Hup,Otomi-23-33-1,Spanish,8.485353092679837e-05
+Otomi,Hup,Otomi-14-61-1,Spanish,0.0001270557759358
+Otomi,Hup,Otomi-23-91-1,Spanish,0.0001510360385128
+Otomi,Hup,Otomi-23-11-1,Spanish,0.0002277806895156
+Otomi,Hup,Otomi-20-17-1,Spanish,0.0003462052777808
+Otomi,Hup,Otomi-20-17-2,Spanish,0.0004370409208757
+Otomi,Hup,Otomi-9-74-3,Spanish,0.0004699345423083
+Otomi,Indonesian,Otomi-23-31-1,Spanish,1.5138189039087813e-05
+Otomi,Indonesian,Otomi-23-33-1,Spanish,7.963668247179534e-05
+Otomi,Indonesian,Otomi-23-57-1,Spanish,9.465910278227962e-05
+Otomi,Indonesian,Otomi-18-73-3,Spanish,0.0001220943163472
+Otomi,Indonesian,Otomi-3-88-1,Spanish,0.0001513809175885
+Otomi,Indonesian,Otomi-23-1-2,Spanish,0.0002132385948772
+Otomi,Indonesian,Otomi-23-61-2,Spanish,0.0002582673494242
+Otomi,Indonesian,Otomi-23-11-1,Spanish,0.0002629892375277
+Otomi,Indonesian,Otomi-3-816-1,,0.0002672646718634
+Otomi,Indonesian,Otomi-8-94-3,Spanish,0.0002794859981289
+Otomi,Indonesian,Otomi-4-87-2,Spanish,0.0002959544826273
+Otomi,Indonesian,Otomi-14-68-1,Spanish,0.0003169804518372
+Otomi,Indonesian,Otomi-20-17-2,Spanish,0.0003907902020546
+Otomi,Indonesian,Otomi-23-185-1,Spanish,0.0005091492655741
+Otomi,Indonesian,Otomi-3-835-1,,0.0005195073298175
+Otomi,Indonesian,Otomi-3-56-1,Spanish,0.0006059846333914
+Otomi,Indonesian,Otomi-10-75-2,Spanish,0.0006059972159033
+Otomi,Indonesian,Otomi-23-175-1,Spanish,0.0006921883840804
+Otomi,Indonesian,Otomi-3-835-2,,0.0007001502837887
+Otomi,Indonesian,Otomi-8-43-2,Spanish,0.0007614606755577
+Otomi,Indonesian,Otomi-5-89-1,Spanish,0.0007897957143857
+Otomi,Iraqw,Otomi-23-57-1,Spanish,1.2480758183497365e-05
+Otomi,Iraqw,Otomi-23-195-1,Spanish,9.339084132653495e-05
+Otomi,Iraqw,Otomi-23-33-1,Spanish,0.0001064250073408
+Otomi,Iraqw,Otomi-23-61-2,Spanish,0.0001119749292196
+Otomi,Iraqw,Otomi-23-1-2,Spanish,0.0001231064571828
+Otomi,Kalina,Otomi-23-1-2,Spanish,4.659932101236386e-05
+Otomi,Kalina,Otomi-23-57-1,Spanish,9.069990201460154e-05
+Otomi,Ket,Otomi-23-185-1,Spanish,7.402326820760141e-05
+Otomi,Ket,Otomi-4-87-2,Spanish,8.46895198757247e-05
+Otomi,KildinSaami,Otomi-23-61-2,Spanish,4.514701476998617e-06
+Otomi,KildinSaami,Otomi-23-175-1,Spanish,1.7690548736126743e-05
+Otomi,KildinSaami,Otomi-23-1-2,Spanish,1.8984967055768465e-05
+Otomi,KildinSaami,Otomi-3-88-1,Spanish,2.309283495993686e-05
+Otomi,KildinSaami,Otomi-8-94-3,Spanish,5.67237952915356e-05
+Otomi,KildinSaami,Otomi-8-68-1,Spanish,9.03360069270942e-05
+Otomi,KildinSaami,Otomi-3-11-1,,0.0001205037082251
+Otomi,KildinSaami,Otomi-3-81-1,,0.0001205037082251
+Otomi,KildinSaami,Otomi-3-97-1,Spanish,0.0001277088522335
+Otomi,KildinSaami,Otomi-23-19-1,Spanish,0.0001395406452092
+Otomi,KildinSaami,Otomi-23-31-1,Spanish,0.000154716758661
+Otomi,KildinSaami,Otomi-23-91-1,Spanish,0.0003002602828463
+Otomi,KildinSaami,Otomi-7-17-2,,0.0003121065698181
+Otomi,KildinSaami,Otomi-23-44-2,Spanish,0.0003208439942868
+Otomi,KildinSaami,Otomi-5-92-1,Spanish,0.0004410129687669
+Otomi,KildinSaami,Otomi-5-75-1,Spanish,0.0005850250427419
+Otomi,KildinSaami,Otomi-7-58-2,Spanish,0.0006452046639937
+Otomi,KildinSaami,Otomi-23-39-2,Spanish,0.0007077130732517
+Otomi,KildinSaami,Otomi-8-82-1,Spanish,0.0007565633096719
+Otomi,KildinSaami,Otomi-23-11-1,Spanish,0.0008013041165392
+Otomi,Malagasy,Otomi-23-57-1,Spanish,1.8355535944536427e-05
+Otomi,Malagasy,Otomi-3-77-1,Spanish,5.376280404245648e-05
+Otomi,Malagasy,Otomi-23-175-1,Spanish,9.476654167450692e-05
+Otomi,Malagasy,Otomi-23-13-1,Spanish,0.0001086729115663
+Otomi,Malagasy,Otomi-18-73-3,Spanish,0.0001266417595787
+Otomi,Malagasy,Otomi-23-33-1,Spanish,0.0001581052622031
+Otomi,Malagasy,Otomi-4-87-2,Spanish,0.0001896134420946
+Otomi,Malagasy,Otomi-23-44-2,Spanish,0.0001954416438116
+Otomi,Sakha,Otomi-23-61-2,Spanish,5.876999791443183e-05
+Otomi,Sakha,Otomi-17-16-1,,6.021685789725506e-05
+Otomi,Sakha,Otomi-23-31-1,Spanish,9.14947287919965e-05
+Otomi,Swahili,Otomi-23-2-3,Spanish,4.089234040149936e-05
+Otomi,Swahili,Otomi-23-57-1,Spanish,4.1667053860772185e-05
+Otomi,Swahili,Otomi-23-155-1,Spanish,7.36544471918732e-05
+Otomi,Swahili,Otomi-23-61-2,Spanish,0.0001270937608413
+Otomi,Swahili,Otomi-23-33-1,Spanish,0.0002120107203806
+Otomi,Swahili,Otomi-23-1-2,Spanish,0.0002544053216476
+Otomi,Swahili,Otomi-23-16-2,Spanish,0.0002997187152743
+Otomi,Swahili,Otomi-23-11-1,Spanish,0.0003238356559991
+Otomi,Swahili,Otomi-3-88-1,Spanish,0.0003372505512019
+Otomi,Takia,Otomi-23-31-1,Spanish,3.026365786540364e-05
+Otomi,Takia,Otomi-23-57-1,Spanish,3.2645103244521856e-05
+Otomi,Takia,Otomi-23-61-2,Spanish,8.666744544960636e-05
+Otomi,Takia,Otomi-3-88-1,Spanish,0.0001389540816867
+Otomi,Takia,Otomi-23-1-2,Spanish,0.0001633898522531
+Otomi,Takia,Otomi-23-33-1,Spanish,0.0001890573059174
+Otomi,Takia,Otomi-4-271-1,,0.0001891985500468
+Otomi,Takia,Otomi-20-17-2,Spanish,0.0001927105370597
+Otomi,Takia,Otomi-3-917-1,Spanish,0.0002117915740182
+Otomi,Takia,Otomi-3-77-1,Spanish,0.0002194082726871
+Otomi,Takia,Otomi-23-175-1,Spanish,0.0002540080028637
+Otomi,Takia,Otomi-9-84-2,Spanish,0.0003501305988879
+Otomi,Vietnamese,Otomi-3-88-1,Spanish,1.5101383991744656e-05
+Qeqchi,Bezhta,Qeqchi-1-26-1,Spanish,1.00853879929641e-05
+Qeqchi,Bezhta,Qeqchi-7-45-1,Spanish,9.356025833284765e-05
+Qeqchi,Hup,Qeqchi-8-48-1,Spanish,5.126291717694187e-05
+Qeqchi,Hup,Qeqchi-14-51-2,Spanish,6.571033861213493e-05
+Qeqchi,Indonesian,Qeqchi-23-57-1,Spanish,5.016699762949717e-05
+Qeqchi,Indonesian,Qeqchi-23-11-1,Spanish,0.0001078214402382
+Qeqchi,Indonesian,Qeqchi-3-88-1,Spanish,0.0001209502487452
+Qeqchi,Indonesian,Qeqchi-22-14-1,Spanish,0.0001348068658015
+Qeqchi,Indonesian,Qeqchi-23-575-1,Spanish,0.0002002323543315
+Qeqchi,Indonesian,Qeqchi-18-73-1,Spanish,0.0002064581558294
+Qeqchi,Indonesian,Qeqchi-23-23-1,Spanish,0.0002598722380688
+Qeqchi,Iraqw,Qeqchi-23-57-1,Spanish,7.285626988151606e-06
+Qeqchi,Iraqw,Qeqchi-23-195-1,Spanish,7.846015492440905e-05
+Qeqchi,KildinSaami,Qeqchi-3-88-1,Spanish,4.4405268268876696e-05
+Qeqchi,KildinSaami,Qeqchi-1-411-1,Spanish,7.9079372384383e-05
+Qeqchi,KildinSaami,Qeqchi-23-17-1,Spanish,0.000132577528912
+Qeqchi,KildinSaami,Qeqchi-23-175-1,Spanish,0.0001993371963416
+Qeqchi,KildinSaami,Qeqchi-7-45-1,Spanish,0.0002300993629525
+Qeqchi,KildinSaami,Qeqchi-5-92-1,Spanish,0.0003157568795892
+Qeqchi,Malagasy,Qeqchi-23-17-1,Spanish,3.778837477930175e-06
+Qeqchi,Malagasy,Qeqchi-23-57-1,Spanish,2.7991704900309777e-05
+Qeqchi,Malagasy,Qeqchi-23-13-1,Spanish,3.4672497332355334e-05
+Qeqchi,Malagasy,Qeqchi-1-26-1,Spanish,7.602742986467792e-05
+Qeqchi,Malagasy,Qeqchi-23-43-1,Spanish,8.218079150468238e-05
+Qeqchi,Malagasy,Qeqchi-18-73-1,Spanish,0.000100831105289
+Qeqchi,Malagasy,Qeqchi-3-77-1,Spanish,0.0001486463580873
+Qeqchi,Malagasy,Qeqchi-22-131-1,Spanish,0.0004452822001684
+Qeqchi,Malagasy,Qeqchi-23-41-1,Spanish,0.0004772791482029
+Qeqchi,Malagasy,Qeqchi-23-175-1,Spanish,0.0004846282267981
+Qeqchi,Manange,Qeqchi-23-195-1,Spanish,4.679454967659869e-05
+Qeqchi,Manange,Qeqchi-23-185-1,Spanish,0.0001047757226935
+Qeqchi,Swahili,Qeqchi-23-57-1,Spanish,3.67530324394405e-05
+Qeqchi,Swahili,Qeqchi-23-155-1,Spanish,7.36544471918732e-05
+Qeqchi,Swahili,Qeqchi-3-88-1,Spanish,0.0001683988810387
+Qeqchi,Swahili,Qeqchi-22-14-1,Spanish,0.000208424217471
+Qeqchi,Takia,Qeqchi-3-77-1,Spanish,0.0001148706236949
+Qeqchi,Takia,Qeqchi-3-88-1,Spanish,0.0001384407791125
+Qeqchi,Takia,Qeqchi-7-46-1,Spanish,0.0001512330154289
+Qeqchi,Takia,Qeqchi-23-57-1,Spanish,0.0001726892211962
+Qeqchi,Takia,Qeqchi-22-14-1,Spanish,0.0002591122063118
+Qeqchi,Takia,Qeqchi-7-45-1,Spanish,0.000293591242586
+Qeqchi,Takia,Qeqchi-23-175-1,Spanish,0.0003084960043527
+Qeqchi,Takia,Qeqchi-20-17-1,Spanish,0.0003127916163682
+Qeqchi,Takia,Qeqchi-7-32-1,Spanish,0.000492952288505
+Qeqchi,Takia,Qeqchi-23-575-1,Spanish,0.0005995382525425
+Qeqchi,Takia,Qeqchi-23-155-1,Spanish,0.0006068321636141
+Qeqchi,Vietnamese,Qeqchi-3-88-1,Spanish,1.352614040539546e-05
+Sakha,Hausa,Sakha-23-385-1,Russian,5.009645947506858e-05
+Sakha,Hausa,Sakha-23-32-1,Russian,6.196226065302568e-05
+Sakha,Hausa,Sakha-23-31-1,Russian,7.058500595213957e-05
+Sakha,Hausa,Sakha-2-82-1,,0.0002531974041001
+Sakha,Hup,Sakha-23-61-1,Russian,1.4753820148150076e-05
+Sakha,Hup,Sakha-23-39-1,Russian,2.376998981556966e-05
+Sakha,Hup,Sakha-23-11-1,Russian,0.0002232385018138
+Sakha,ImbaburaQuechua,Sakha-23-32-1,Russian,1.673508005928248e-05
+Sakha,ImbaburaQuechua,Sakha-23-63-1,Russian,8.925307389018311e-05
+Sakha,ImbaburaQuechua,Sakha-23-185-1,Russian,0.0001062376693568
+Sakha,ImbaburaQuechua,Sakha-23-31-1,Russian,0.0001226281115321
+Sakha,ImbaburaQuechua,Sakha-8-68-1,Russian,0.0002310828399183
+Sakha,Indonesian,Sakha-23-31-1,Russian,8.845584217209712e-06
+Sakha,Japanese,Sakha-23-11-1,Russian,5.03369029294376e-05
+Sakha,Kanuri,Sakha-23-32-1,Russian,6.851477096936343e-05
+Sakha,Kanuri,Sakha-23-31-1,Russian,7.393361726193426e-05
+Sakha,Malagasy,Sakha-23-385-1,Russian,2.7330453211016348e-05
+Sakha,Malagasy,Sakha-23-175-1,Russian,0.000119071601959
+Sakha,Malagasy,Sakha-23-32-1,Russian,0.0001680125803434
+Sakha,Malagasy,Sakha-1-852-1,Unidentified,0.0002225037075711
+Sakha,Malagasy,Sakha-23-44-1,Russian,0.0002337457895578
+Sakha,Malagasy,Sakha-23-575-1,Russian,0.0003413044005328
+Sakha,Manange,Sakha-23-32-1,Russian,1.166671027419408e-05
+Sakha,Manange,Sakha-23-185-1,Russian,5.872935680584224e-05
+Sakha,Mapudungun,Sakha-23-31-1,Russian,6.444650921633155e-05
+Sakha,Mapudungun,Sakha-23-32-1,Russian,6.981858067123259e-05
+Sakha,Mapudungun,Sakha-23-61-1,Russian,0.0002183107412208
+Sakha,Oroqen,Sakha-7-44-1,Russian,0.0001780860152548
+Sakha,Oroqen,Sakha-23-22-1,,0.0001897602725653
+Sakha,Oroqen,Sakha-16-37-2,Evenki,0.000198800488855
+Sakha,Oroqen,Sakha-14-16-1,,0.0002034424041847
+Sakha,Oroqen,Sakha-4-94-1,Mongolic,0.0003578862007425
+Sakha,Oroqen,Sakha-10-451-1,Mongolic,0.0003617432152508
+Sakha,Oroqen,Sakha-4-88-1,,0.0003993635160349
+Sakha,Oroqen,Sakha-14-51-1,Russian,0.0004941785213961
+Sakha,Oroqen,Sakha-23-19-1,Russian,0.0005465952766501
+Sakha,Oroqen,Sakha-7-57-1,Mongolic,0.0005510226494807
+Sakha,Oroqen,Sakha-20-471-1,Mongolic,0.0007561266190058
+Sakha,Oroqen,Sakha-17-15-1,Mongolic,0.000860430222797
+Sakha,Oroqen,Sakha-6-11-1,,0.0009424820752086
+Sakha,Oroqen,Sakha-23-56-1,Russian,0.0010722266516136
+Sakha,Oroqen,Sakha-3-816-1,Russian,0.0010818396208794
+Sakha,Oroqen,Sakha-23-565-1,Russian,0.0012524990813953
+Sakha,Oroqen,Sakha-3-593-1,Evenki,0.0013445561412455
+Sakha,Otomi,Sakha-23-31-1,Russian,4.077443101802025e-05
+Sakha,Otomi,Sakha-23-61-1,Russian,9.402663282831458e-05
+Sakha,Otomi,Sakha-23-185-1,Russian,0.000158359352359
+Sakha,Otomi,Sakha-8-68-1,Russian,0.0002715169849338
+Sakha,Otomi,Sakha-17-28-1,Russian,0.0002966839134729
+Sakha,Otomi,Sakha-23-33-1,Russian,0.0003088227649477
+Sakha,Otomi,Sakha-23-175-1,Russian,0.000317261464795
+Sakha,Otomi,Sakha-8-48-1,Russian,0.0003590823093829
+Sakha,Otomi,Sakha-23-11-1,Russian,0.0004286457990338
+Sakha,Otomi,Sakha-23-39-1,Russian,0.000434823997834
+Sakha,Otomi,Sakha-23-19-1,Russian,0.0005890974552456
+Sakha,Otomi,Sakha-23-135-1,Russian,0.0006971035797084
+Sakha,Otomi,Sakha-23-575-1,Russian,0.0007693882801386
+Sakha,Qeqchi,Sakha-23-185-1,Russian,5.76613887345312e-05
+Sakha,Takia,Sakha-23-31-1,Russian,1.6195849449673894e-05
+Sakha,Takia,Sakha-23-32-1,Russian,3.921306573551053e-05
+Sakha,Takia,Sakha-23-12-1,Russian,0.0001519077527618
+Sakha,Takia,Sakha-23-56-1,Russian,0.0001602127921713
+Sakha,Takia,Sakha-23-1-1,Russian,0.0002482492666722
+Sakha,Takia,Sakha-7-45-1,Russian,0.0003078634069683
+Sakha,Takia,Sakha-23-385-1,Russian,0.0003616335238274
+Sakha,Takia,Sakha-23-19-1,Russian,0.0003975772369063
+Sakha,Takia,Sakha-23-63-1,Russian,0.0004303706210221
+Sakha,Takia,Sakha-23-61-1,Russian,0.0004708756683461
+Sakha,Takia,Sakha-23-91-1,Russian,0.0004992150801663
+Sakha,Takia,Sakha-23-52-1,Russian,0.0005438172106361
+Sakha,Takia,Sakha-23-53-1,Russian,0.0005483155281085
+Sakha,Takia,Sakha-17-28-1,Russian,0.0006114918042244
+Sakha,Takia,Sakha-23-175-1,Russian,0.0007539385415068
+Sakha,Takia,Sakha-5-63-2,Russian,0.0008129012117485
+Sakha,Takia,Sakha-23-21-1,Russian,0.0009188418421698
+Sakha,Takia,Sakha-12-42-1,Turkic,0.0009445294532586
+Sakha,Takia,Sakha-23-44-1,Russian,0.0010213676448995
+Sakha,Takia,Sakha-23-185-1,Russian,0.0012706094812554
+Sakha,TarifiytBerber,Sakha-23-63-1,Russian,6.361076333438742e-05
+Sakha,TarifiytBerber,Sakha-23-12-1,Russian,0.0001175223331756
+Sakha,Thai,Sakha-23-61-1,Russian,5.34730746157841e-05
+Sakha,Wichi,Sakha-23-63-1,Russian,4.256348475772942e-05
+Sakha,Wichi,Sakha-23-185-1,Russian,0.0001023077407287
+Sakha,Yaqui,Sakha-23-185-1,Russian,4.7976017681916616e-05
+Sakha,Yaqui,Sakha-23-31-1,Russian,6.902836797628709e-05
+Sakha,Yaqui,Sakha-7-45-1,Russian,9.909119761997154e-05
+Sakha,Yaqui,Sakha-23-12-1,Russian,0.0001475935811925
+Sakha,Yaqui,Sakha-23-44-1,Russian,0.000237240845234
+Sakha,Yaqui,Sakha-23-39-1,Russian,0.0003068083452294
+Swahili,Bezhta,Swahili-23-1-1,English,0.0001343485483596
+Swahili,Bezhta,Swahili-12-45-1,Arabic,0.000138969138697
+Swahili,Bezhta,Swahili-5-82-1,,0.0001696212644992
+Swahili,Bezhta,Swahili-23-6-1,English,0.0001827206880674
+Swahili,Bezhta,Swahili-18-67-1,,0.0001856774157937
+Swahili,Bezhta,Swahili-6-95-1,Arabic+Hindi-Urdu,0.0002046539278955
+Swahili,Bezhta,Swahili-23-19-1,English,0.0002185211837892
+Swahili,Bezhta,Swahili-12-46-1,Arabic,0.000233482930973
+Swahili,Bezhta,Swahili-22-11-1,Arabic+Hindi-Urdu,0.0002382399096793
+Swahili,Bezhta,Swahili-23-61-1,English,0.0005687930444538
+Swahili,Bezhta,Swahili-17-51-1,,0.0006096437129742
+Swahili,Bezhta,Swahili-11-52-1,Arabic,0.0006935334522431
+Swahili,Bezhta,Swahili-19-72-2,Arabic+Hindi-Urdu+Persian,0.0007930317347891
+Swahili,ImbaburaQuechua,Swahili-23-57-1,English,7.40774990218851e-05
+Swahili,ImbaburaQuechua,Swahili-22-14-1,Italian,0.0001190140547773
+Swahili,ImbaburaQuechua,Swahili-8-68-1,Arabic+Hindi-Urdu+Persian,0.0001314875498955
+Swahili,ImbaburaQuechua,Swahili-23-2-1,English,0.0001413776617488
+Swahili,Indonesian,Swahili-22-14-1,Italian,4.749531313574806e-05
+Swahili,Indonesian,Swahili-23-1-1,English,5.692840734428106e-05
+Swahili,Indonesian,Swahili-21-18-1,Arabic+Hindi-Urdu,6.94884872607382e-05
+Swahili,Indonesian,Swahili-23-57-1,English,6.956020732462598e-05
+Swahili,Indonesian,Swahili-23-11-1,English,8.019878088505461e-05
+Swahili,Indonesian,Swahili-23-33-1,English,0.0001831659213478
+Swahili,Indonesian,Swahili-14-66-1,Arabic,0.0002581712949782
+Swahili,Indonesian,Swahili-22-35-3,Arabic,0.000290530126885
+Swahili,Indonesian,Swahili-1-411-3,English,0.0003268570753794
+Swahili,Indonesian,Swahili-4-87-2,English,0.0003370042402787
+Swahili,Indonesian,Swahili-17-13-1,Arabic,0.0003620316741029
+Swahili,Indonesian,Swahili-9-87-1,English,0.0003948037859697
+Swahili,Indonesian,Swahili-23-575-1,English,0.00040364440597
+Swahili,Indonesian,Swahili-6-42-1,English,0.0004292701648583
+Swahili,Indonesian,Swahili-21-15-1,Arabic,0.0004429221607649
+Swahili,Indonesian,Swahili-11-12-1,Arabic,0.0004914117713886
+Swahili,Indonesian,Swahili-11-52-1,Arabic,0.0005105828335241
+Swahili,Indonesian,Swahili-19-54-1,Arabic,0.0005328021751115
+Swahili,Indonesian,Swahili-1-1-1,Arabic,0.0005393213237245
+Swahili,Indonesian,Swahili-23-19-1,English,0.0006052544327951
+Swahili,Indonesian,Swahili-3-47-1,Arabic,0.0006118518695364
+Swahili,Indonesian,Swahili-17-42-1,Arabic,0.0006339153042215
+Swahili,Indonesian,Swahili-1-71-1,Arabic+Hindi-Urdu,0.0006343410173641
+Swahili,Indonesian,Swahili-17-14-2,Arabic,0.0006883482010419
+Swahili,Indonesian,Swahili-6-95-1,Arabic+Hindi-Urdu,0.000723137980889
+Swahili,Indonesian,Swahili-18-56-1,Arabic,0.0007353139539552
+Swahili,Indonesian,Swahili-16-45-1,Arabic,0.000736787801184
+Swahili,Indonesian,Swahili-3-88-1,English,0.0008384500950363
+Swahili,Indonesian,Swahili-23-62-1,English,0.000848280197139
+Swahili,Indonesian,Swahili-21-43-3,Arabic,0.0008648293216143
+Swahili,Indonesian,Swahili-23-55-1,English,0.0009007077958158
+Swahili,Indonesian,Swahili-20-36-1,Arabic,0.0009695553362375
+Swahili,Indonesian,Swahili-23-4-1,Portuguese,0.0010442793479897
+Swahili,Indonesian,Swahili-2-36-1,Persian,0.0010993899682231
+Swahili,Indonesian,Swahili-17-41-1,Arabic,0.0011245234978403
+Swahili,Indonesian,Swahili-8-96-1,,0.0011439633594757
+Swahili,Indonesian,Swahili-2-4561-3,Hindi-Urdu+Persian,0.0012283324544147
+Swahili,Indonesian,Swahili-14-43-2,Arabic,0.0013617726326279
+Swahili,Indonesian,Swahili-1-76-1,Arabic,0.0013966352777435
+Swahili,Indonesian,Swahili-14-67-1,Arabic,0.0014446029046581
+Swahili,Indonesian,Swahili-17-52-1,,0.0015731701691061
+Swahili,Indonesian,Swahili-23-63-1,English,0.0018390399559649
+Swahili,Indonesian,Swahili-14-12-1,Arabic,0.0018434307912637
+Swahili,Indonesian,Swahili-6-55-1,Arabic,0.0019447939661826
+Swahili,Indonesian,Swahili-23-43-1,,0.0019904307620131
+Swahili,Indonesian,Swahili-6-48-1,Arabic+Hindi-Urdu+Persian,0.0020481316305249
+Swahili,Indonesian,Swahili-18-57-1,Arabic,0.0020705817189496
+Swahili,Indonesian,Swahili-15-68-1,,0.0021416885693454
+Swahili,Indonesian,Swahili-14-11-1,Arabic+Hindi-Urdu,0.0021424595448741
+Swahili,Indonesian,Swahili-2-35-1,Arabic+Hindi-Urdu+Persian,0.0021428981797187
+Swahili,Indonesian,Swahili-23-61-1,English,0.0021772361715262
+Swahili,Indonesian,Swahili-4-79-1,Arabic,0.0022378324399576
+Swahili,Indonesian,Swahili-4-32-2,,0.0027818191393547
+Swahili,Indonesian,Swahili-3-52-1,,0.0028199254006329
+Swahili,Indonesian,Swahili-7-14-1,Arabic,0.0029264339411112
+Swahili,Indonesian,Swahili-8-68-1,Arabic+Hindi-Urdu+Persian,0.0030954401824813
+Swahili,Indonesian,Swahili-16-11-1,Arabic,0.0032248145750024
+Swahili,Kalina,Swahili-23-57-1,English,4.957498225766077e-05
+Swahili,Kalina,Swahili-23-1-1,English,6.007142488428929e-05
+Swahili,Kalina,Swahili-23-13-1,English,0.0001605834373117
+Swahili,Kalina,Swahili-23-16-2,English,0.0001766056512656
+Swahili,Kalina,Swahili-23-19-1,English,0.0002275388382754
+Swahili,Kalina,Swahili-8-54-1,,0.0003758069097928
+Swahili,Kalina,Swahili-6-63-1,English,0.0004297503296396
+Swahili,KildinSaami,Swahili-23-1-1,English,9.174339025030951e-06
+Swahili,KildinSaami,Swahili-23-6-1,English,1.734942080644508e-05
+Swahili,KildinSaami,Swahili-23-63-1,English,4.170696703686971e-05
+Swahili,KildinSaami,Swahili-1-411-3,English,7.107512559600959e-05
+Swahili,KildinSaami,Swahili-5-85-1,Arabic,9.03067185971107e-05
+Swahili,KildinSaami,Swahili-23-19-1,English,0.0001038896651366
+Swahili,KildinSaami,Swahili-23-59-1,Arabic,0.0001682153690392
+Swahili,KildinSaami,Swahili-23-61-1,English,0.0003028306736202
+Swahili,KildinSaami,Swahili-3-88-1,English,0.000416086198653
+Swahili,KildinSaami,Swahili-8-68-1,Arabic+Hindi-Urdu+Persian,0.0004853117627778
+Swahili,KildinSaami,Swahili-23-575-1,English,0.000491035526583
+Swahili,KildinSaami,Swahili-9-87-1,English,0.0005556227166398
+Swahili,Malagasy,Swahili-23-6-1,English,1.80865020857901e-05
+Swahili,Malagasy,Swahili-23-57-1,English,2.407418787730986e-05
+Swahili,Malagasy,Swahili-23-2-1,English,3.677276927382955e-05
+Swahili,Malagasy,Swahili-23-59-1,Arabic,4.7657203658957314e-05
+Swahili,Malagasy,Swahili-14-66-1,Arabic,7.514659033081017e-05
+Swahili,Malagasy,Swahili-5-92-1,Malagasy,0.0001144452127634
+Swahili,Malagasy,Swahili-18-56-1,Arabic,0.0001158914767714
+Swahili,Malagasy,Swahili-23-33-1,English,0.0001352131836982
+Swahili,Malagasy,Swahili-23-44-1,English,0.0001517193967786
+Swahili,Malagasy,Swahili-23-1-1,English,0.0002225370842563
+Swahili,Malagasy,Swahili-4-87-2,English,0.0002739259833132
+Swahili,Malagasy,Swahili-17-28-2,English,0.0004941517839862
+Swahili,Malagasy,Swahili-22-14-1,Italian,0.0005365086834203
+Swahili,Malagasy,Swahili-6-92-1,English,0.0005458907306385
+Swahili,Malagasy,Swahili-23-53-1,Hindi-Urdu,0.0006538825780563
+Swahili,Malagasy,Swahili-6-95-1,Arabic+Hindi-Urdu,0.0007951003349894
+Swahili,Malagasy,Swahili-4-32-2,,0.0008250045341131
+Swahili,Malagasy,Swahili-23-13-1,English,0.0009196347067744
+Swahili,Otomi,Swahili-23-2-1,English,1.2931830797091592e-05
+Swahili,Otomi,Swahili-23-57-1,English,2.6298710988026382e-05
+Swahili,Otomi,Swahili-23-11-1,English,0.000128884480804
+Swahili,Qeqchi,Swahili-23-57-1,English,3.642902163614181e-05
+Swahili,Qeqchi,Swahili-23-11-1,English,0.0001196563815863
+Swahili,Qeqchi,Swahili-23-155-2,English,0.0001258082319184
+Swahili,Qeqchi,Swahili-17-68-1,,0.0001349998716455
+Swahili,Qeqchi,Swahili-1-411-3,English,0.0002296244339279
+Swahili,Qeqchi,Swahili-22-14-1,Italian,0.0002587602152724
+Swahili,Qeqchi,Swahili-3-88-1,English,0.0003762298357595
+Swahili,Takia,Swahili-20-33-1,English,1.023138854339134e-05
+Swahili,Takia,Swahili-23-1-1,English,4.101227064856605e-05
+Swahili,Takia,Swahili-2-82-1,English,4.231218887740251e-05
+Swahili,Takia,Swahili-23-57-1,English,5.129940122072796e-05
+Swahili,Takia,Swahili-6-46-1,English,0.0001151071692157
+Swahili,Takia,Swahili-4-87-2,English,0.0001237880168705
+Swahili,Takia,Swahili-23-19-1,English,0.0002079184963916
+Swahili,Takia,Swahili-22-14-1,Italian,0.0002333284988288
+Swahili,Takia,Swahili-23-175-1,English,0.0002378949247179
+Swahili,Takia,Swahili-23-61-1,English,0.0002553605067314
+Swahili,Takia,Swahili-3-88-1,English,0.0002701401440172
+Swahili,Takia,Swahili-17-28-2,English,0.0003768401924241
+Swahili,Takia,Swahili-23-63-1,English,0.0004058897003182
+Swahili,Takia,Swahili-23-33-1,English,0.0004503018263606
+Swahili,Takia,Swahili-6-45-2,English,0.0004929764516317
+Swahili,Takia,Swahili-23-41-1,English,0.0005056411207884
+Swahili,Takia,Swahili-23-575-1,English,0.0005311949269354
+Swahili,Takia,Swahili-23-55-1,English,0.0005874299436025
+Swahili,Takia,Swahili-23-59-1,Arabic,0.0007198386466459
+Swahili,Takia,Swahili-5-93-2,English,0.0007254160904508
+Swahili,Takia,Swahili-23-44-1,English,0.0008167918407595
+Swahili,Takia,Swahili-23-62-1,English,0.0008182806689801
+Swahili,Takia,Swahili-6-58-1,English,0.0008289787241034
+Swahili,Takia,Swahili-5-7-2,Portuguese,0.0009870291645327
+Swahili,Takia,Swahili-23-18-1,English,0.0011497250657348
+Swahili,Takia,Swahili-23-185-2,English,0.0011695324733593
+Swahili,Takia,Swahili-6-82-1,English,0.0012732869006019
+Swahili,Takia,Swahili-23-155-2,English,0.0013241179364209
+Swahili,Takia,Swahili-4-852-1,,0.0017299685445746
+Swahili,Takia,Swahili-8-27-1,English,0.0018018163660518
+Swahili,Takia,Swahili-23-39-1,English,0.001908673906626
+Swahili,Wichi,Swahili-23-2-1,English,1.7754298250793887e-05
+Swahili,Wichi,Swahili-23-57-1,English,3.0182626610919527e-05
+Swahili,Wichi,Swahili-22-14-1,Italian,0.0001094301344484
+Swahili,Wichi,Swahili-23-11-1,English,0.0002547173464554
+Swahili,Wichi,Swahili-23-41-1,English,0.0003087152715027
+Swahili,Wichi,Swahili-23-63-1,English,0.0003098574755887
+Swahili,Wichi,Swahili-5-78-1,Arabic,0.0003521057150062
+Swahili,Wichi,Swahili-7-44-1,Arabic (Indian Ocean)+Hindi-Urdu+Persian+Portuguese,0.0003951975113495
+Swahili,Yaqui,Swahili-23-155-2,English,0.0001196515078978
+Swahili,Yaqui,Swahili-22-14-1,Italian,0.0001466685649048
+Swahili,Yaqui,Swahili-23-2-1,English,0.0001470638450109
+Takia,Archi,Takia-23-1-1,Tok Pisin,3.28298875607036e-06
+Takia,Archi,Takia-23-31-1,Tok Pisin,1.302873820407946e-05
+Takia,Archi,Takia-23-12-1,Tok Pisin,9.484896591138714e-05
+Takia,Archi,Takia-23-385-1,Tok Pisin,0.0002297135501267
+Takia,Archi,Takia-23-91-1,Tok Pisin,0.0002736597791002
+Takia,Archi,Takia-23-185-1,Tok Pisin,0.0005164389952205
+Takia,Archi,Takia-23-44-1,Tok Pisin,0.0005659707479269
+Takia,Bezhta,Takia-23-61-1,Tok Pisin,5.944406046687334e-05
+Takia,Bezhta,Takia-23-32-1,Tok Pisin,0.0001032752472134
+Takia,Bezhta,Takia-23-385-1,Tok Pisin,0.0001302173867646
+Takia,Bezhta,Takia-23-1-1,Tok Pisin,0.0001343485483596
+Takia,Bezhta,Takia-23-31-1,Tok Pisin,0.0001607358165284
+Takia,Bezhta,Takia-23-12-1,Tok Pisin,0.000282957637983
+Takia,Bezhta,Takia-23-44-1,Tok Pisin,0.0004551726176449
+Takia,Bezhta,Takia-23-52-1,Tok Pisin,0.0005046032599896
+Takia,Bezhta,Takia-1-26-1,,0.0005491143397503
+Takia,Bezhta,Takia-23-21-1,Tok Pisin,0.0006596478380829
+Takia,Bezhta,Takia-23-175-1,Tok Pisin,0.0006769831470537
+Takia,Bezhta,Takia-23-19-1,Tok Pisin,0.0008127432593756
+Takia,Bezhta,Takia-19-54-1,,0.0009078046784316
+Takia,Hausa,Takia-23-32-1,Tok Pisin,3.740822642905872e-05
+Takia,Hausa,Takia-23-385-1,Tok Pisin,5.586513709721075e-05
+Takia,Hausa,Takia-23-1-1,Tok Pisin,7.254277316204316e-05
+Takia,Hausa,Takia-23-61-1,Tok Pisin,0.0001194883941375
+Takia,Hausa,Takia-23-575-1,Tok Pisin,0.0001854232407976
+Takia,Hausa,Takia-10-89-1,Tok Pisin,0.0003193591080359
+Takia,Hausa,Takia-6-77-1,Tok Pisin,0.000405270374577
+Takia,Hausa,Takia-7-46-1,Tok Pisin,0.0004901175096034
+Takia,Hausa,Takia-23-31-1,Tok Pisin,0.0005204921562798
+Takia,Hausa,Takia-6-46-1,Tok Pisin,0.0006432834426647
+Takia,Hausa,Takia-23-555-1,Tok Pisin,0.0007758766643931
+Takia,Hausa,Takia-6-63-1,Tok Pisin,0.0007781910775626
+Takia,Hausa,Takia-8-26-1,Tok Pisin,0.0007817034968178
+Takia,Hausa,Takia-9-222-1,,0.0007921804270742
+Takia,Hausa,Takia-23-39-1,Tok Pisin,0.0008666220376003
+Takia,Hausa,Takia-7-44-1,Tok Pisin,0.0009950256120653
+Takia,Hausa,Takia-9-43-1,Tok Pisin,0.0010894022502442
+Takia,Hausa,Takia-6-82-1,Tok Pisin,0.0011727181312392
+Takia,Hausa,Takia-23-12-1,Tok Pisin,0.0012196243767675
+Takia,Hausa,Takia-23-35-1,Tok Pisin,0.0013256687976164
+Takia,Hausa,Takia-11-77-1,Tok Pisin,0.0013534436865955
+Takia,Hausa,Takia-21-15-1,Tok Pisin,0.0016044564324668
+Takia,Hausa,Takia-24-04-1,,0.0016358851766272
+Takia,Hausa,Takia-23-15-1,Tok Pisin,0.0016385343542251
+Takia,Hausa,Takia-6-92-1,Tok Pisin,0.0016640771305899
+Takia,Hausa,Takia-9-88-2,Tok Pisin,0.0020216037110205
+Takia,Hausa,Takia-6-93-1,Tok Pisin,0.0020734807327308
+Takia,Hausa,Takia-23-44-1,Tok Pisin,0.0020805557658647
+Takia,Hausa,Takia-9-74-2,Tok Pisin,0.0021673311847908
+Takia,Hausa,Takia-23-91-1,Tok Pisin,0.0021870633291236
+Takia,ImbaburaQuechua,Takia-22-14-1,English,5.198943918971466e-05
+Takia,ImbaburaQuechua,Takia-23-57-1,Tok Pisin,0.0001086195311434
+Takia,ImbaburaQuechua,Takia-3-72-1,English,0.0001226827373818
+Takia,ImbaburaQuechua,Takia-21-36-1,Tok Pisin,0.0002021585033014
+Takia,ImbaburaQuechua,Takia-3-77-1,Tok Pisin,0.0002113068055589
+Takia,ImbaburaQuechua,Takia-23-155-1,Tok Pisin,0.0003015462825064
+Takia,ImbaburaQuechua,Takia-23-12-1,Tok Pisin,0.0003690513094162
+Takia,ImbaburaQuechua,Takia-9-84-1,Tok Pisin,0.0004032520814307
+Takia,ImbaburaQuechua,Takia-23-32-1,Tok Pisin,0.000431219970517
+Takia,ImbaburaQuechua,Takia-23-31-1,Tok Pisin,0.0004401771287055
+Takia,ImbaburaQuechua,Takia-23-44-1,Tok Pisin,0.0006629022807109
+Takia,ImbaburaQuechua,Takia-23-33-1,Tok Pisin,0.0007269187423765
+Takia,Iraqw,Takia-23-57-1,Tok Pisin,7.285626988151606e-06
+Takia,Iraqw,Takia-23-1-1,Tok Pisin,2.1622890464367828e-05
+Takia,Iraqw,Takia-23-39-1,Tok Pisin,8.995391316113377e-05
+Takia,Iraqw,Takia-23-61-1,Tok Pisin,9.825436613730698e-05
+Takia,Iraqw,Takia-23-59-1,Tok Pisin,0.0001481188998394
+Takia,Iraqw,Takia-23-63-2,Tok Pisin,0.0002718692777106
+Takia,Iraqw,Takia-23-33-1,Tok Pisin,0.0003399333159449
+Takia,Iraqw,Takia-23-44-1,Tok Pisin,0.0003689380262179
+Takia,Iraqw,Takia-23-41-1,Tok Pisin,0.0004116081208257
+Takia,Iraqw,Takia-5-64-2,Tok Pisin,0.0005022813429109
+Takia,Iraqw,Takia-23-575-1,Tok Pisin,0.0005060281289462
+Takia,Iraqw,Takia-23-19-1,Tok Pisin,0.0005155033505924
+Takia,Iraqw,Takia-23-62-1,Tok Pisin,0.000899853348846
+Takia,Iraqw,Takia-6-43-1,Tok Pisin,0.00092250404939
+Takia,Iraqw,Takia-23-15-1,Tok Pisin,0.0011079556853857
+Takia,Iraqw,Takia-5-35-2,Tok Pisin,0.0012598791990358
+Takia,Iraqw,Takia-6-45-1,Tok Pisin,0.0013976186968337
+Takia,Iraqw,Takia-12-44-1,,0.0015165069401936
+Takia,Japanese,Takia-3-72-1,English,5.1148958832514246e-05
+Takia,Japanese,Takia-23-35-1,Tok Pisin,7.740982447734801e-05
+Takia,Japanese,Takia-23-57-1,Tok Pisin,8.923841313290826e-05
+Takia,Japanese,Takia-8-691-1,Tok Pisin,9.556312963077128e-05
+Takia,Japanese,Takia-5-28-1,Tok Pisin,0.0001316932782408
+Takia,Japanese,Takia-23-61-1,Tok Pisin,0.00014297062608
+Takia,Japanese,Takia-9-74-2,Tok Pisin,0.0001464609241549
+Takia,Japanese,Takia-23-135-1,Tok Pisin,0.0001943946883035
+Takia,Japanese,Takia-5-78-1,English,0.0001986830952031
+Takia,Japanese,Takia-20-33-1,Tok Pisin,0.0002440437584816
+Takia,Japanese,Takia-5-92-1,Tok Pisin,0.0002623396711184
+Takia,Japanese,Takia-23-53-1,Tok Pisin,0.000294634494542
+Takia,Japanese,Takia-6-61-1,Tok Pisin,0.0003161086859398
+Takia,Japanese,Takia-6-82-1,Tok Pisin,0.0003428587876759
+Takia,Japanese,Takia-6-42-1,Tok Pisin,0.0003440824174143
+Takia,Japanese,Takia-9-771-1,Tok Pisin,0.0003461715910146
+Takia,Japanese,Takia-23-18-1,Tok Pisin,0.0003699888730021
+Takia,Japanese,Takia-23-1-1,Tok Pisin,0.0003907731721961
+Takia,Japanese,Takia-3-88-1,Tok Pisin,0.0004049454524679
+Takia,Japanese,Takia-9-23-1,Tok Pisin,0.0005097094148241
+Takia,Japanese,Takia-6-63-1,Tok Pisin,0.0005351085543426
+Takia,Japanese,Takia-7-32-1,Tok Pisin,0.0005672155981578
+Takia,Japanese,Takia-23-91-1,Tok Pisin,0.0005972194146999
+Takia,Japanese,Takia-8-48-1,Tok Pisin,0.0006689750694216
+Takia,Japanese,Takia-18-57-1,Tok Pisin,0.0006846144351533
+Takia,Japanese,Takia-21-44-1,Tok Pisin,0.0007152902496534
+Takia,Japanese,Takia-23-15-1,Tok Pisin,0.0007550436149516
+Takia,Japanese,Takia-23-52-1,Tok Pisin,0.0008170163291306
+Takia,Japanese,Takia-5-89-1,Tok Pisin,0.0008371357158688
+Takia,Japanese,Takia-18-74-1,,0.000955352187507
+Takia,Japanese,Takia-5-35-2,Tok Pisin,0.0010440908437271
+Takia,Japanese,Takia-3-917-1,Tok Pisin,0.0011332634683589
+Takia,Japanese,Takia-6-46-1,Tok Pisin,0.0011545291742111
+Takia,Japanese,Takia-7-23-1,Tok Pisin,0.0011578163800444
+Takia,Japanese,Takia-4-52-1,,0.0012092329055232
+Takia,Japanese,Takia-5-37-2,Tok Pisin,0.0012192277509789
+Takia,Japanese,Takia-6-62-1,Tok Pisin,0.0012782422689751
+Takia,Japanese,Takia-17-61-1,,0.0014041469678015
+Takia,Japanese,Takia-5-64-2,Tok Pisin,0.0014944476015873
+Takia,Japanese,Takia-10-83-1,Tok Pisin,0.0022943577673812
+Takia,Japanese,Takia-2-26-1,,0.0023970377984939
+Takia,Japanese,Takia-5-39-1,Tok Pisin,0.0024694743145464
+Takia,Japanese,Takia-5-63-1,Tok Pisin,0.0025267091656809
+Takia,Japanese,Takia-17-24-1,Gedaged,0.0029988865665795
+Takia,Japanese,Takia-6-92-1,Tok Pisin,0.0030601900944998
+Takia,Kalina,Takia-23-1-1,Tok Pisin,6.007142488428929e-05
+Takia,Kalina,Takia-8-48-1,Tok Pisin,6.451044896260694e-05
+Takia,Kalina,Takia-23-57-1,Tok Pisin,7.298843943459588e-05
+Takia,Kanuri,Takia-23-385-1,Tok Pisin,2.3187511410616143e-05
+Takia,Kanuri,Takia-23-31-1,Tok Pisin,4.3073224984091496e-05
+Takia,Kanuri,Takia-23-32-1,Tok Pisin,6.3805250808735e-05
+Takia,Kanuri,Takia-6-92-1,Tok Pisin,0.0002410693758623
+Takia,Kanuri,Takia-23-61-1,Tok Pisin,0.0002508672227851
+Takia,Kanuri,Takia-9-43-1,Tok Pisin,0.0002647720507864
+Takia,Kanuri,Takia-23-575-1,Tok Pisin,0.0003040082388312
+Takia,Kanuri,Takia-23-91-1,Tok Pisin,0.0003226370460693
+Takia,Kanuri,Takia-20-33-1,Tok Pisin,0.0004079273952258
+Takia,Kanuri,Takia-6-46-1,Tok Pisin,0.0004095263434118
+Takia,Kanuri,Takia-23-1-1,Tok Pisin,0.0004934344531425
+Takia,Kanuri,Takia-23-33-1,Tok Pisin,0.0006007131948896
+Takia,Kanuri,Takia-4-13-1,,0.0007106207974215
+Takia,Kanuri,Takia-5-61-1,,0.0007106207974215
+Takia,Kanuri,Takia-23-9-1,Tok Pisin,0.0007503256613863
+Takia,Kanuri,Takia-23-59-1,Tok Pisin,0.0007545498551605
+Takia,Kanuri,Takia-12-84-1,Tok Pisin,0.0007684821097907
+Takia,Kanuri,Takia-23-11-1,Tok Pisin,0.0008603460847402
+Takia,Kanuri,Takia-5-39-1,Tok Pisin,0.000897992419271
+Takia,Kanuri,Takia-9-74-2,Tok Pisin,0.0009336662903253
+Takia,Kanuri,Takia-6-43-1,Tok Pisin,0.0011224222785285
+Takia,Kanuri,Takia-7-44-1,Tok Pisin,0.0013651480407455
+Takia,Kanuri,Takia-23-39-1,Tok Pisin,0.0017415768552598
+Takia,Kanuri,Takia-23-43-1,Tok Pisin,0.0018309112646465
+Takia,Kanuri,Takia-23-555-1,Tok Pisin,0.0019732919705696
+Takia,Kanuri,Takia-23-15-1,Tok Pisin,0.0020114043407418
+Takia,KildinSaami,Takia-23-1-1,Tok Pisin,9.174339025030951e-06
+Takia,KildinSaami,Takia-23-59-1,Tok Pisin,4.579865499021452e-05
+Takia,KildinSaami,Takia-23-61-1,Tok Pisin,5.435537179676597e-05
+Takia,KildinSaami,Takia-23-91-1,Tok Pisin,5.6888949447109205e-05
+Takia,KildinSaami,Takia-5-75-1,English,0.0001199576735623
+Takia,KildinSaami,Takia-23-385-1,Tok Pisin,0.0001210013727135
+Takia,KildinSaami,Takia-3-88-1,Tok Pisin,0.0001217798885614
+Takia,KildinSaami,Takia-23-31-1,Tok Pisin,0.0001366024944402
+Takia,KildinSaami,Takia-23-12-1,Tok Pisin,0.0001720831717022
+Takia,KildinSaami,Takia-23-63-2,Tok Pisin,0.000291736042138
+Takia,KildinSaami,Takia-23-32-1,Tok Pisin,0.0003875669442015
+Takia,KildinSaami,Takia-9-23-1,Tok Pisin,0.0004229142658757
+Takia,KildinSaami,Takia-23-175-1,Tok Pisin,0.0004689254871029
+Takia,KildinSaami,Takia-23-19-1,Tok Pisin,0.00047644909046
+Takia,KildinSaami,Takia-23-575-1,Tok Pisin,0.0006230990901974
+Takia,KildinSaami,Takia-22-14-1,English,0.0008522875206895
+Takia,KildinSaami,Takia-8-48-1,Tok Pisin,0.0010785632365838
+Takia,KildinSaami,Takia-9-35-1,,0.0014224438429217
+Takia,Manange,Takia-23-15-1,Tok Pisin,2.691707402380228e-05
+Takia,Manange,Takia-23-32-1,Tok Pisin,7.764672488896895e-05
+Takia,Manange,Takia-8-691-1,Tok Pisin,0.0002471039542786
+Takia,Manange,Takia-23-3-1,Tok Pisin,0.0003623064653837
+Takia,Mapudungun,Takia-23-32-1,Tok Pisin,4.806221436737257e-05
+Takia,Mapudungun,Takia-23-31-1,Tok Pisin,0.0003550440842016
+Takia,Mapudungun,Takia-10-78-1,Tok Pisin,0.0004084327879326
+Takia,Mapudungun,Takia-23-1-1,Tok Pisin,0.0004198587232853
+Takia,Mapudungun,Takia-23-155-1,Tok Pisin,0.0004236346904078
+Takia,Otomi,Takia-3-77-1,Tok Pisin,4.550791896940076e-05
+Takia,Otomi,Takia-23-57-1,Tok Pisin,5.421777608205503e-05
+Takia,Otomi,Takia-3-72-1,English,9.727479766430402e-05
+Takia,Otomi,Takia-23-31-1,Tok Pisin,0.0001414290503718
+Takia,Otomi,Takia-23-155-1,Tok Pisin,0.0001785760692418
+Takia,Otomi,Takia-9-84-1,Tok Pisin,0.0002168662058303
+Takia,Otomi,Takia-23-61-1,Tok Pisin,0.0003702996201208
+Takia,Otomi,Takia-3-917-1,Tok Pisin,0.0004384441110272
+Takia,Otomi,Takia-7-32-1,Tok Pisin,0.0004456086622551
+Takia,Otomi,Takia-23-1-1,Tok Pisin,0.0004904430722274
+Takia,Otomi,Takia-7-43-1,Tok Pisin,0.0006067934160647
+Takia,Otomi,Takia-23-33-1,Tok Pisin,0.0006158720910788
+Takia,Otomi,Takia-3-88-1,Tok Pisin,0.0006610549701624
+Takia,Otomi,Takia-5-64-2,Tok Pisin,0.0006750823197728
+Takia,Otomi,Takia-17-28-1,Tok Pisin,0.0006891371087054
+Takia,Otomi,Takia-8-93-1,Unidentified,0.000796708327333
+Takia,Otomi,Takia-23-34-1,Tok Pisin,0.0009642656668642
+Takia,Otomi,Takia-8-48-1,Tok Pisin,0.00114012820714
+Takia,Otomi,Takia-4-94-1,,0.0014594063003789
+Takia,Qeqchi,Takia-3-88-1,Tok Pisin,4.620588120418656e-05
+Takia,Qeqchi,Takia-23-57-1,Tok Pisin,7.82346053036509e-05
+Takia,Qeqchi,Takia-7-46-1,Tok Pisin,0.0001016145556341
+Takia,Qeqchi,Takia-20-17-1,Tok Pisin,0.0001373170118293
+Takia,Qeqchi,Takia-3-77-1,Tok Pisin,0.0001611281880364
+Takia,Qeqchi,Takia-23-12-1,Tok Pisin,0.000292577347332
+Takia,Qeqchi,Takia-23-155-1,Tok Pisin,0.0003150600338323
+Takia,Qeqchi,Takia-23-175-1,Tok Pisin,0.0004043567695547
+Takia,Qeqchi,Takia-22-14-1,English,0.00043338447067
+Takia,Qeqchi,Takia-23-575-1,Tok Pisin,0.0004453034389894
+Takia,Qeqchi,Takia-23-185-1,Tok Pisin,0.0006180218849699
+Takia,Qeqchi,Takia-23-34-1,Tok Pisin,0.0009128638941378
+Takia,Swahili,Takia-23-57-1,Tok Pisin,3.67530324394405e-05
+Takia,Swahili,Takia-20-33-1,Tok Pisin,5.5497554789507575e-05
+Takia,Swahili,Takia-23-155-1,Tok Pisin,7.36544471918732e-05
+Takia,Swahili,Takia-23-1-1,Tok Pisin,7.671735700442994e-05
+Takia,Swahili,Takia-22-14-1,English,8.174154546713996e-05
+Takia,Swahili,Takia-6-46-1,Tok Pisin,9.53783494580529e-05
+Takia,Swahili,Takia-3-88-1,Tok Pisin,0.0001192431780784
+Takia,Swahili,Takia-23-33-1,Tok Pisin,0.0001781145574536
+Takia,Swahili,Takia-23-61-1,Tok Pisin,0.0001849397003792
+Takia,Swahili,Takia-23-59-1,Tok Pisin,0.0002440556182187
+Takia,Swahili,Takia-23-41-1,Tok Pisin,0.0002852466375228
+Takia,Swahili,Takia-6-82-1,Tok Pisin,0.0003226102407841
+Takia,Swahili,Takia-23-39-1,Tok Pisin,0.0003360042685282
+Takia,Swahili,Takia-23-18-1,Tok Pisin,0.0003364978857925
+Takia,Swahili,Takia-23-175-1,Tok Pisin,0.0003493551887008
+Takia,Swahili,Takia-4-87-1,Tok Pisin,0.0003693018351497
+Takia,Swahili,Takia-6-58-1,Tok Pisin,0.0004011411274129
+Takia,Swahili,Takia-23-55-1,Tok Pisin,0.0004312241473626
+Takia,Swahili,Takia-7-422-1,Tok Pisin,0.0004541991340631
+Takia,Swahili,Takia-8-27-1,Tok Pisin,0.0005179403910712
+Takia,Swahili,Takia-23-44-1,Tok Pisin,0.0005223278353563
+Takia,Swahili,Takia-2-82-1,Tok Pisin,0.0005664832970934
+Takia,Swahili,Takia-17-28-1,Tok Pisin,0.000581700036904
+Takia,Swahili,Takia-23-19-1,Tok Pisin,0.0005908513706114
+Takia,Swahili,Takia-23-575-1,Tok Pisin,0.0006178269176075
+Takia,Swahili,Takia-6-63-1,Tok Pisin,0.0006504487266227
+Takia,Swahili,Takia-13-07-1,Tok Pisin,0.0006815925017396
+Takia,Swahili,Takia-23-15-1,Tok Pisin,0.0008945182767829
+Takia,Swahili,Takia-23-63-2,Tok Pisin,0.0009761983229068
+Takia,Swahili,Takia-6-92-1,Tok Pisin,0.0012111855604465
+Takia,Swahili,Takia-5-64-2,Tok Pisin,0.0013017125231991
+Takia,Swahili,Takia-6-45-1,Tok Pisin,0.0013140827870011
+Takia,Swahili,Takia-6-43-1,Tok Pisin,0.0014297884116637
+Takia,Swahili,Takia-5-93-1,Tok Pisin,0.0015591070625629
+Takia,Swahili,Takia-4-221-1,,0.0016326609850059
+Takia,Swahili,Takia-23-62-1,Tok Pisin,0.0017094346876854
+Takia,Swahili,Takia-23-4-1,Tok Pisin,0.0019574493270964
+Takia,Swahili,Takia-22-24-1,,0.0021342402364491
+Takia,Swahili,Takia-5-7-1,Tok Pisin,0.0027282228305819
+Takia,Swahili,Takia-23-185-1,Tok Pisin,0.0030731294566564
+Takia,Swahili,Takia-5-58-1,,0.0030903960856543
+Takia,Swahili,Takia-7-32-1,Tok Pisin,0.0031670371283907
+Takia,TarifiytBerber,Takia-23-57-1,Tok Pisin,2.6029026746088316e-05
+Takia,TarifiytBerber,Takia-13-22-1,,9.342423350944262e-05
+Takia,TarifiytBerber,Takia-23-12-1,Tok Pisin,9.40446611606971e-05
+Takia,TarifiytBerber,Takia-3-88-1,Tok Pisin,0.0001325975241583
+Takia,TarifiytBerber,Takia-2-82-1,Tok Pisin,0.0001372097122945
+Takia,TarifiytBerber,Takia-5-63-1,Tok Pisin,0.0005330224029774
+Takia,TarifiytBerber,Takia-23-1-1,Tok Pisin,0.0005560514315942
+Takia,Wichi,Takia-22-14-1,English,3.613436940375081e-05
+Takia,Wichi,Takia-23-57-1,Tok Pisin,3.786315907039484e-05
+Takia,Wichi,Takia-23-12-1,Tok Pisin,0.0001142028168213
+Takia,Wichi,Takia-23-63-2,Tok Pisin,0.0001595754866909
+Takia,Yaqui,Takia-23-155-1,Tok Pisin,1.3526027236365756e-05
+Takia,Yaqui,Takia-22-14-1,English,2.635268548689673e-05
+Takia,Yaqui,Takia-23-38-1,Tok Pisin,6.282320911010775e-05
+Takia,Yaqui,Takia-23-12-1,Tok Pisin,0.0002031088665767
+Takia,Yaqui,Takia-3-77-1,Tok Pisin,0.0002256364732217
+Takia,Yaqui,Takia-23-34-1,Tok Pisin,0.000287868596755
+Takia,Yaqui,Takia-23-31-1,Tok Pisin,0.000293662471289
+Takia,Yaqui,Takia-23-33-1,Tok Pisin,0.0002964830481506
+Takia,ZinacantanTzotzil,Takia-22-14-1,English,0.0001311046548145
+Takia,ZinacantanTzotzil,Takia-23-38-1,Tok Pisin,0.0001856866596373
+Takia,ZinacantanTzotzil,Takia-3-72-1,English,0.0002517745228304
+TarifiytBerber,Bezhta,TarifiytBerber-8-84-2,Arabic (Moroccan),8.320299260555775e-05
+TarifiytBerber,Bezhta,TarifiytBerber-23-12-1,Arabic (Moroccan),9.074696412891824e-05
+TarifiytBerber,Bezhta,TarifiytBerber-7-45-4,Arabic (Moroccan),0.0001216079803477
+TarifiytBerber,Bezhta,TarifiytBerber-23-385-1,French,0.00013193669352
+TarifiytBerber,Bezhta,TarifiytBerber-23-1-1,Arabic (Moroccan),0.0001513968904104
+TarifiytBerber,Bezhta,TarifiytBerber-23-575-1,Spanish,0.000195439197676
+TarifiytBerber,Bezhta,TarifiytBerber-18-67-1,Standard Arabic,0.000199150099104
+TarifiytBerber,Bezhta,TarifiytBerber-19-72-2,Arabic (Moroccan),0.0002223884410813
+TarifiytBerber,Bezhta,TarifiytBerber-22-11-1,Arabic (Moroccan),0.0002403497272771
+TarifiytBerber,Bezhta,TarifiytBerber-23-19-1,Arabic (Moroccan),0.0002728436799701
+TarifiytBerber,Bezhta,TarifiytBerber-5-82-1,Arabic (Moroccan),0.0003119326646907
+TarifiytBerber,Bezhta,TarifiytBerber-14-51-1,Arabic (Moroccan),0.000319004558275
+TarifiytBerber,Bezhta,TarifiytBerber-14-53-1,Arabic (Moroccan),0.000319004558275
+TarifiytBerber,Bezhta,TarifiytBerber-19-72-1,Arabic (Moroccan),0.0003479364874729
+TarifiytBerber,Bezhta,TarifiytBerber-23-11-1,French,0.0003576278494077
+TarifiytBerber,Bezhta,TarifiytBerber-17-19-1,Standard Arabic,0.0003815713931446
+TarifiytBerber,Bezhta,TarifiytBerber-11-52-1,Arabic (Moroccan),0.0004294459427703
+TarifiytBerber,Bezhta,TarifiytBerber-23-39-1,French,0.000452480302385
+TarifiytBerber,Bezhta,TarifiytBerber-22-31-1,Arabic (Moroccan),0.0004753253235885
+TarifiytBerber,Bezhta,TarifiytBerber-11-66-1,Arabic (Moroccan),0.0005110478795642
+TarifiytBerber,Bezhta,TarifiytBerber-16-11-1,Arabic (Moroccan),0.000550257890729
+TarifiytBerber,Bezhta,TarifiytBerber-23-44-1,Spanish,0.000586754184558
+TarifiytBerber,Bezhta,TarifiytBerber-21-11-1,Arabic (Moroccan),0.0005959774413746
+TarifiytBerber,Bezhta,TarifiytBerber-3-77-1,Standard Arabic,0.0006748231162807
+TarifiytBerber,Bezhta,TarifiytBerber-3-662-1,Arabic (Moroccan),0.0007376840090009
+TarifiytBerber,Bezhta,TarifiytBerber-3-592-1,Spanish,0.0008143117255546
+TarifiytBerber,Bezhta,TarifiytBerber-6-95-1,Arabic (Moroccan),0.0009121140450899
+TarifiytBerber,Bezhta,TarifiytBerber-1-1-1,Arabic (Moroccan),0.0010063234451308
+TarifiytBerber,Bezhta,TarifiytBerber-22-47-1,Standard Arabic,0.0010372124253882
+TarifiytBerber,Bezhta,TarifiytBerber-10-14-1,Arabic (Moroccan),0.0010503889363245
+TarifiytBerber,Bezhta,TarifiytBerber-12-013-1,,0.0014003392755473
+TarifiytBerber,Bezhta,TarifiytBerber-1-71-1,Standard Arabic,0.001410427116663
+TarifiytBerber,Bezhta,TarifiytBerber-23-15-1,Arabic (Moroccan),0.0014509045257491
+TarifiytBerber,Bezhta,TarifiytBerber-22-12-2,Arabic (Moroccan),0.0015624060121484
+TarifiytBerber,Bezhta,TarifiytBerber-3-96-1,Unidentified,0.0016616117632407
+TarifiytBerber,Bezhta,TarifiytBerber-18-38-1,Arabic (Moroccan),0.0019262457449664
+TarifiytBerber,Bezhta,TarifiytBerber-5-64-2,Spanish,0.0022823858236065
+TarifiytBerber,Bezhta,TarifiytBerber-3-92-1,,0.0023479392390237
+TarifiytBerber,Hup,TarifiytBerber-6-51-3,Spanish,4.541095422128105e-05
+TarifiytBerber,Hup,TarifiytBerber-14-61-1,Spanish,6.631567214920864e-05
+TarifiytBerber,Hup,TarifiytBerber-8-48-1,Arabic (Moroccan),7.348555835196002e-05
+TarifiytBerber,Hup,TarifiytBerber-23-39-1,French,0.0001861807842918
+TarifiytBerber,Hup,TarifiytBerber-5-93-1,Spanish,0.0002919567210393
+TarifiytBerber,Hup,TarifiytBerber-7-42-2,Spanish,0.0003304290049424
+TarifiytBerber,Hup,TarifiytBerber-23-11-1,French,0.0005282236557024
+TarifiytBerber,Hup,TarifiytBerber-23-33-1,Spanish,0.0005475391568424
+TarifiytBerber,Indonesian,TarifiytBerber-21-15-1,Arabic (Moroccan),3.752693535563623e-05
+TarifiytBerber,Indonesian,TarifiytBerber-23-57-1,French,5.016699762949717e-05
+TarifiytBerber,Indonesian,TarifiytBerber-4-51-1,,0.0001042454343909
+TarifiytBerber,Indonesian,TarifiytBerber-2-81-1,Spanish,0.0001649346366792
+TarifiytBerber,Indonesian,TarifiytBerber-11-52-1,Arabic (Moroccan),0.0001718870281403
+TarifiytBerber,Indonesian,TarifiytBerber-23-33-1,Spanish,0.0001977133195986
+TarifiytBerber,Indonesian,TarifiytBerber-23-1-1,Arabic (Moroccan),0.0002076918142251
+TarifiytBerber,Indonesian,TarifiytBerber-23-12-1,Arabic (Moroccan),0.0002734091788294
+TarifiytBerber,Indonesian,TarifiytBerber-23-43-1,French,0.0002770264424506
+TarifiytBerber,Indonesian,TarifiytBerber-3-88-1,Spanish,0.0003649860329364
+TarifiytBerber,Indonesian,TarifiytBerber-5-63-1,French,0.0004240224540349
+TarifiytBerber,Indonesian,TarifiytBerber-1-71-1,Standard Arabic,0.000508625023292
+TarifiytBerber,Indonesian,TarifiytBerber-14-66-1,Arabic (Moroccan),0.0006042999371398
+TarifiytBerber,Indonesian,TarifiytBerber-23-62-1,French,0.0006393236788529
+TarifiytBerber,Indonesian,TarifiytBerber-17-42-1,Arabic (Moroccan),0.0007075261010316
+TarifiytBerber,Indonesian,TarifiytBerber-23-19-1,Arabic (Moroccan),0.0008314981279174
+TarifiytBerber,Indonesian,TarifiytBerber-21-43-1,Standard Arabic,0.0008648293216143
+TarifiytBerber,Indonesian,TarifiytBerber-22-19-1,Arabic (Moroccan),0.000960835344153
+TarifiytBerber,Indonesian,TarifiytBerber-3-11-1,Arabic (Moroccan),0.0010472562752349
+TarifiytBerber,Indonesian,TarifiytBerber-6-95-1,Arabic (Moroccan),0.0010495496201683
+TarifiytBerber,Indonesian,TarifiytBerber-23-39-1,French,0.0012455766178859
+TarifiytBerber,Indonesian,TarifiytBerber-9-24-2,,0.0012758816544742
+TarifiytBerber,Indonesian,TarifiytBerber-23-11-1,French,0.0013307470530471
+TarifiytBerber,Indonesian,TarifiytBerber-23-63-1,Arabic (Moroccan),0.0013808304461713
+TarifiytBerber,Indonesian,TarifiytBerber-23-15-1,Arabic (Moroccan),0.0013838004569391
+TarifiytBerber,Indonesian,TarifiytBerber-17-28-3,Spanish,0.0016402180886654
+TarifiytBerber,Indonesian,TarifiytBerber-14-65-1,Arabic (Moroccan),0.0016682435904799
+TarifiytBerber,Indonesian,TarifiytBerber-3-41-2,Arabic (Moroccan),0.0017559491428773
+TarifiytBerber,Indonesian,TarifiytBerber-15-38-1,,0.0019100101101673
+TarifiytBerber,Indonesian,TarifiytBerber-1-1-1,Arabic (Moroccan),0.0019682165087464
+TarifiytBerber,Indonesian,TarifiytBerber-12-012-1,,0.0019752244316596
+TarifiytBerber,Indonesian,TarifiytBerber-2-341-2,Standard Arabic,0.0020227739219761
+TarifiytBerber,Indonesian,TarifiytBerber-14-64-1,Arabic (Moroccan),0.0020898918791116
+TarifiytBerber,Indonesian,TarifiytBerber-10-66-1,,0.0021211733236129
+TarifiytBerber,Indonesian,TarifiytBerber-2-35-1,Arabic (Moroccan),0.0021428981797187
+TarifiytBerber,Indonesian,TarifiytBerber-19-16-1,Arabic (Moroccan),0.0021659751575242
+TarifiytBerber,Indonesian,TarifiytBerber-5-93-2,Arabic (Moroccan),0.0021845088209407
+TarifiytBerber,Indonesian,TarifiytBerber-4-7501-1,,0.0022957793462793
+TarifiytBerber,Kalina,TarifiytBerber-23-1-1,Arabic (Moroccan),6.135193229050984e-05
+TarifiytBerber,Kalina,TarifiytBerber-23-57-1,French,7.298843943459588e-05
+TarifiytBerber,KildinSaami,TarifiytBerber-23-63-1,Arabic (Moroccan),9.554231504838027e-06
+TarifiytBerber,KildinSaami,TarifiytBerber-23-19-1,Arabic (Moroccan),2.823124751694106e-05
+TarifiytBerber,KildinSaami,TarifiytBerber-23-1-1,Arabic (Moroccan),3.4513673443759e-05
+TarifiytBerber,KildinSaami,TarifiytBerber-3-88-1,Spanish,0.0001024546661348
+TarifiytBerber,KildinSaami,TarifiytBerber-8-84-2,Arabic (Moroccan),0.0001214939770249
+TarifiytBerber,KildinSaami,TarifiytBerber-23-385-1,French,0.0001639497314869
+TarifiytBerber,KildinSaami,TarifiytBerber-23-44-1,Spanish,0.0001722257614089
+TarifiytBerber,KildinSaami,TarifiytBerber-23-12-1,Arabic (Moroccan),0.0002602542826316
+TarifiytBerber,KildinSaami,TarifiytBerber-2-49-1,,0.0003259293276343
+TarifiytBerber,KildinSaami,TarifiytBerber-5-92-1,Spanish,0.0004410129687669
+TarifiytBerber,KildinSaami,TarifiytBerber-7-45-4,Arabic (Moroccan),0.0005516108974988
+TarifiytBerber,KildinSaami,TarifiytBerber-23-11-1,French,0.0005735161594765
+TarifiytBerber,Malagasy,TarifiytBerber-23-43-1,French,1.724256911561639e-05
+TarifiytBerber,Malagasy,TarifiytBerber-23-57-1,French,2.7991704900309777e-05
+TarifiytBerber,Malagasy,TarifiytBerber-23-44-1,Spanish,3.444036596345068e-05
+TarifiytBerber,Malagasy,TarifiytBerber-14-66-1,Arabic (Moroccan),5.207179135402473e-05
+TarifiytBerber,Malagasy,TarifiytBerber-23-13-1,Arabic (Moroccan),5.809154471869693e-05
+TarifiytBerber,Malagasy,TarifiytBerber-23-33-1,Spanish,0.0001312493173717
+TarifiytBerber,Malagasy,TarifiytBerber-14-67-1,Arabic (Moroccan),0.0001558617510429
+TarifiytBerber,Malagasy,TarifiytBerber-23-1-1,Arabic (Moroccan),0.0003535681212005
+TarifiytBerber,Sakha,TarifiytBerber-23-63-1,Arabic (Moroccan),4.202592535362815e-05
+TarifiytBerber,Takia,TarifiytBerber-3-88-1,Spanish,6.154856370965689e-05
+TarifiytBerber,Takia,TarifiytBerber-2-82-1,Spanish,0.0001212000186067
+TarifiytBerber,Takia,TarifiytBerber-23-12-1,Arabic (Moroccan),0.0001228281929888
+TarifiytBerber,Takia,TarifiytBerber-23-62-1,French,0.0001272061800046
+TarifiytBerber,Takia,TarifiytBerber-23-57-1,French,0.0001726892211962
+TarifiytBerber,Takia,TarifiytBerber-23-63-1,Arabic (Moroccan),0.0002950630716788
+TarifiytBerber,Takia,TarifiytBerber-23-385-1,French,0.0003674537064619
+TarifiytBerber,Takia,TarifiytBerber-23-19-1,Arabic (Moroccan),0.0005047323051744
+TarifiytBerber,Takia,TarifiytBerber-23-1-1,Arabic (Moroccan),0.0005761439985125
+Thai,Hup,Thai-23-91-1,,6.12583785424281e-05
+Vietnamese,Archi,Vietnamese-23-1-1,English,8.017268567250824e-06
+Vietnamese,Indonesian,Vietnamese-23-1-1,English,6.356827498299467e-05
+Vietnamese,Indonesian,Vietnamese-9-87-1,English,0.0001177990874661
+Vietnamese,Indonesian,Vietnamese-3-88-1,English,0.0001415740305319
+Vietnamese,Indonesian,Vietnamese-23-575-1,French,0.0002002323543315
+Vietnamese,Kalina,Vietnamese-23-1-1,English,7.75008039755054e-06
+Vietnamese,KildinSaami,Vietnamese-23-1-1,English,7.685671445600839e-06
+Vietnamese,KildinSaami,Vietnamese-3-88-1,English,5.9185866404409815e-05
+Vietnamese,KildinSaami,Vietnamese-9-87-1,English,0.0001016945239743
+Vietnamese,Qeqchi,Vietnamese-3-88-1,English,3.111425077984009e-05
+Vietnamese,Takia,Vietnamese-23-1-1,English,6.095954320561869e-05
+Vietnamese,Takia,Vietnamese-3-88-1,English,0.0001404413605204
+Wichi,Hup,Wichi-23-39-1,Spanish,9.422800763547734e-06
+Wichi,Hup,Wichi-14-51-1,Spanish,9.442097658851624e-06
+Wichi,Hup,Wichi-8-48-1,Spanish,7.361309491138446e-05
+Wichi,Hup,Wichi-23-11-1,Spanish,9.217354515411724e-05
+Wichi,Hup,Wichi-5-93-1,Spanish,0.0001508430655399
+Wichi,Hup,Wichi-23-91-1,Spanish,0.0001510360385128
+Wichi,Hup,Wichi-14-61-1,Spanish,0.0002026528698795
+Wichi,Hup,Wichi-14-68-1,Spanish,0.0003484371307476
+Wichi,Hup,Wichi-9-74-1,Spanish,0.000362717876341
+Wichi,Hup,Wichi-13-101-1,Spanish,0.0004154024781412
+Wichi,Hup,Wichi-13-103-1,Spanish,0.0005601083620305
+Wichi,Hup,Wichi-13-09-1,Spanish,0.0008797646739224
+Wichi,Hup,Wichi-7-46-1,Portuguese+Spanish,0.0008991020537966
+Wichi,Hup,Wichi-9-89-1,Spanish,0.000943762829018
+Wichi,Hup,Wichi-13-102-1,Spanish,0.0011899632959195
+Wichi,Indonesian,Wichi-23-57-1,Spanish,5.051120332499881e-05
+Wichi,Indonesian,Wichi-22-14-1,Spanish,5.761594443076668e-05
+Wichi,Indonesian,Wichi-23-11-1,Spanish,8.002190024514189e-05
+Wichi,Iraqw,Wichi-23-57-1,Spanish,4.104309848207421e-06
+Wichi,Iraqw,Wichi-23-41-1,Spanish,0.000162994398437
+Wichi,Kalina,Wichi-23-57-1,Spanish,4.155207628742108e-05
+Wichi,Kanuri,Wichi-5-78-1,Spanish,6.082765470805107e-05
+Wichi,KildinSaami,Wichi-23-63-1,Spanish,4.737717226788174e-05
+Wichi,KildinSaami,Wichi-8-84-1,Spanish,0.0001728137073069
+Wichi,KildinSaami,Wichi-8-91-1,Portuguese+Spanish,0.0001778829190359
+Wichi,KildinSaami,Wichi-23-91-1,Spanish,0.0003002602828463
+Wichi,KildinSaami,Wichi-23-44-1,Spanish,0.0003768714146556
+Wichi,KildinSaami,Wichi-6-411-1,Spanish,0.0003860608055478
+Wichi,KildinSaami,Wichi-8-92-1,Spanish,0.0004668311340166
+Wichi,KildinSaami,Wichi-23-135-1,Spanish,0.000596198353142
+Wichi,Malagasy,Wichi-23-57-1,Spanish,2.162833794372432e-05
+Wichi,Swahili,Wichi-23-57-1,Spanish,2.061355350124749e-05
+Wichi,Swahili,Wichi-22-14-1,Spanish,0.0001213428676383
+Wichi,Swahili,Wichi-23-2-1,Spanish,0.0001219251564569
+Wichi,Swahili,Wichi-23-41-1,Spanish,0.0001399775128441
+Wichi,Swahili,Wichi-5-78-1,Spanish,0.0002022547423026
+Wichi,Swahili,Wichi-23-11-1,Spanish,0.0002308205039587
+Wichi,Swahili,Wichi-23-44-1,Spanish,0.0004742935301927
+Wichi,Takia,Wichi-22-14-1,Spanish,5.543511922678768e-05
+Wichi,Takia,Wichi-23-57-1,Spanish,6.069779989170687e-05
+Wichi,Takia,Wichi-23-12-1,Spanish,0.0001813725028234
+Wichi,Takia,Wichi-23-63-1,Spanish,0.0001978467992591
+Wichi,Takia,Wichi-9-43-1,Spanish,0.0003847344887565
+Yaqui,Archi,Yaqui-23-12-1,Spanish,3.876304281291709e-05
+Yaqui,Archi,Yaqui-23-31-1,Spanish,7.676437485792942e-05
+Yaqui,Archi,Yaqui-23-91-1,Spanish,0.0001526052717887
+Yaqui,Bezhta,Yaqui-1-26-1,Spanish,1.4109521296545855e-05
+Yaqui,Bezhta,Yaqui-7-45-1,Spanish,1.580699560821408e-05
+Yaqui,Bezhta,Yaqui-23-575-1,Spanish,5.717908028612939e-05
+Yaqui,Bezhta,Yaqui-23-39-2,Spanish,6.892738310337876e-05
+Yaqui,Bezhta,Yaqui-23-12-1,Spanish,0.0001455980336353
+Yaqui,Bezhta,Yaqui-23-175-1,Spanish,0.000394754502024
+Yaqui,Bezhta,Yaqui-23-91-1,Spanish,0.0005004449361171
+Yaqui,Bezhta,Yaqui-3-662-1,Spanish,0.0005258074606024
+Yaqui,Bezhta,Yaqui-23-31-1,Spanish,0.0007120978275477
+Yaqui,Bezhta,Yaqui-23-185-1,Spanish,0.0007123959225666
+Yaqui,Bezhta,Yaqui-23-19-1,Spanish,0.0007518738269342
+Yaqui,Bezhta,Yaqui-23-1-1,Spanish,0.0007995960667175
+Yaqui,Hup,Yaqui-23-39-2,Spanish,4.67081899246935e-06
+Yaqui,Hup,Yaqui-14-51-1,Spanish,9.442097658851624e-06
+Yaqui,Hup,Yaqui-8-48-1,Spanish,1.9532101902641763e-05
+Yaqui,Hup,Yaqui-5-93-1,Spanish,4.518391842356362e-05
+Yaqui,Hup,Yaqui-14-61-1,Spanish,5.570195926096755e-05
+Yaqui,Hup,Yaqui-6-82-1,Spanish,9.44094275334706e-05
+Yaqui,Hup,Yaqui-13-1-2,Spanish,0.0003156483970877
+Yaqui,Hup,Yaqui-23-33-1,Spanish,0.0004230675689949
+Yaqui,Hup,Yaqui-16-76-1,Spanish,0.0004376619349976
+Yaqui,Hup,Yaqui-5-85-1,Spanish,0.0005168969700791
+Yaqui,Hup,Yaqui-23-91-1,Spanish,0.0005368604271541
+Yaqui,Hup,Yaqui-13-103-2,Spanish,0.0006402512536619
+Yaqui,Hup,Yaqui-8-82-1,Spanish,0.0007679215008047
+Yaqui,Hup,Yaqui-6-52-1,Spanish,0.0009351841868522
+Yaqui,Hup,Yaqui-6-49-2,Spanish,0.0009601126121393
+Yaqui,Hup,Yaqui-7-42-1,Spanish,0.0009785249185356
+Yaqui,Hup,Yaqui-13-101-2,Spanish,0.0009931251534637
+Yaqui,Hup,Yaqui-5-64-1,Spanish,0.0011189924442059
+Yaqui,Hup,Yaqui-3-57-2,Spanish,0.0013366399794608
+Yaqui,Hup,Yaqui-9-49-1,Spanish,0.0013560990810148
+Yaqui,Hup,Yaqui-13-102-2,Spanish,0.0014216899701858
+Yaqui,Hup,Yaqui-13-06-2,Spanish,0.0014982882173436
+Yaqui,Hup,Yaqui-6-61-2,Spanish,0.0015570674638412
+Yaqui,Indonesian,Yaqui-22-14-1,Spanish,5.611699154273175e-05
+Yaqui,Indonesian,Yaqui-23-33-1,Spanish,0.0001088414079621
+Yaqui,Indonesian,Yaqui-23-12-1,Spanish,0.0001130661114016
+Yaqui,Indonesian,Yaqui-8-691-1,Spanish,0.0002424416743413
+Yaqui,Indonesian,Yaqui-23-31-1,Spanish,0.0002594324840597
+Yaqui,Indonesian,Yaqui-23-23-1,Spanish,0.0002859243718713
+Yaqui,Indonesian,Yaqui-10-831-2,Spanish,0.0003805310798616
+Yaqui,Indonesian,Yaqui-5-34-1,Spanish,0.000477029133432
+Yaqui,Indonesian,Yaqui-23-185-1,Spanish,0.0005091492655741
+Yaqui,Indonesian,Yaqui-10-75-1,Spanish,0.0006059972159033
+Yaqui,Indonesian,Yaqui-23-1-1,Spanish,0.0006318354792331
+Yaqui,Indonesian,Yaqui-23-175-1,Spanish,0.0006928584389501
+Yaqui,Indonesian,Yaqui-5-89-1,Spanish,0.0007905751270838
+Yaqui,Ket,Yaqui-23-185-1,Spanish,7.402326820760141e-05
+Yaqui,KildinSaami,Yaqui-23-19-1,Spanish,0.0001395406452092
+Yaqui,KildinSaami,Yaqui-23-135-1,Spanish,0.0002705285716643
+Yaqui,KildinSaami,Yaqui-23-175-1,Spanish,0.0002803880928808
+Yaqui,KildinSaami,Yaqui-23-12-1,Spanish,0.0003020069104039
+Yaqui,KildinSaami,Yaqui-23-44-1,Spanish,0.0003208439942868
+Yaqui,KildinSaami,Yaqui-7-45-1,Spanish,0.0003670372342052
+Yaqui,KildinSaami,Yaqui-23-1-1,Spanish,0.0005653800563504
+Yaqui,KildinSaami,Yaqui-5-92-1,Spanish,0.0005819980096941
+Yaqui,KildinSaami,Yaqui-22-11-1,Spanish,0.0006418549695451
+Yaqui,KildinSaami,Yaqui-7-58-1,Spanish,0.0006452046639937
+Yaqui,KildinSaami,Yaqui-23-91-1,Spanish,0.0007008991876015
+Yaqui,KildinSaami,Yaqui-23-39-2,Spanish,0.0007077130732517
+Yaqui,KildinSaami,Yaqui-8-82-1,Spanish,0.0007565633096719
+Yaqui,KildinSaami,Yaqui-22-14-1,Spanish,0.0008522875206895
+Yaqui,KildinSaami,Yaqui-23-31-1,Spanish,0.0009243016406204
+Yaqui,Malagasy,Yaqui-1-26-1,Spanish,1.930715130638028e-05
+Yaqui,Malagasy,Yaqui-3-77-1,Spanish,3.0204882276785305e-05
+Yaqui,Malagasy,Yaqui-23-175-1,Spanish,4.1668936154093394e-05
+Yaqui,Malagasy,Yaqui-23-13-1,Spanish,7.993771737146993e-05
+Yaqui,Malagasy,Yaqui-23-33-1,Spanish,0.0001224308175676
+Yaqui,Malagasy,Yaqui-12-55-1,,0.0001590896337494
+Yaqui,Malagasy,Yaqui-8-691-1,Spanish,0.0001892823086945
+Yaqui,Malagasy,Yaqui-23-44-1,Spanish,0.0001954416438116
+Yaqui,Malagasy,Yaqui-23-2-1,Spanish,0.000353133521397
+Yaqui,Malagasy,Yaqui-22-14-1,Spanish,0.0004072331403742
+Yaqui,Malagasy,Yaqui-23-61-1,Spanish,0.0005151551979759
+Yaqui,Malagasy,Yaqui-1-88-1,,0.0006106901968301
+Yaqui,Sakha,Yaqui-7-45-1,Spanish,3.042023552946027e-05
+Yaqui,Swahili,Yaqui-23-155-1,Spanish,7.36544471918732e-05
+Yaqui,Swahili,Yaqui-22-14-1,Spanish,8.174154546713996e-05
+Yaqui,Takia,Yaqui-23-38-1,Spanish,4.92388644028896e-05
+Yaqui,Takia,Yaqui-22-14-1,Spanish,5.39196920970042e-05
+Yaqui,Takia,Yaqui-23-12-1,Spanish,0.000129345375566
+Yaqui,Takia,Yaqui-9-43-1,Spanish,0.0001398278839301
+Yaqui,Takia,Yaqui-18-36-1,Spanish,0.0001980031059867
+Yaqui,Takia,Yaqui-23-31-1,Spanish,0.0002489443645691
+Yaqui,Takia,Yaqui-7-45-1,Spanish,0.0003078634069683
+Yaqui,Takia,Yaqui-23-175-1,Spanish,0.0003322752837444
+Yaqui,Takia,Yaqui-23-33-1,Spanish,0.0004152014955686
+Yaqui,Takia,Yaqui-3-62-1,Unidentified,0.0005309833217168
+Yaqui,Takia,Yaqui-23-155-1,Spanish,0.0006068321636141
+Yaqui,Takia,Yaqui-7-46-1,Spanish,0.0006898829282251
+Yaqui,Takia,Yaqui-23-19-1,Spanish,0.0007700715763696
+Yaqui,Takia,Yaqui-3-77-1,Spanish,0.0009096707716435
+Yaqui,Takia,Yaqui-23-185-1,Spanish,0.0009441930053197
+ZinacantanTzotzil,Bezhta,ZinacantanTzotzil-23-15-2,Spanish,1.0290773916010744e-05
+ZinacantanTzotzil,Hup,ZinacantanTzotzil-23-39-1,Spanish,7.422826703407104e-06
+ZinacantanTzotzil,Hup,ZinacantanTzotzil-14-11-1,Spanish,1.059894942201378e-05
+ZinacantanTzotzil,Hup,ZinacantanTzotzil-14-51-1,Spanish,1.059894942201378e-05
+ZinacantanTzotzil,Hup,ZinacantanTzotzil-8-48-1,Spanish,8.231487092824619e-05
+ZinacantanTzotzil,Hup,ZinacantanTzotzil-5-93-1,Spanish (Mexican),8.456180256410928e-05
+ZinacantanTzotzil,Hup,ZinacantanTzotzil-5-85-1,Spanish,9.40627624211876e-05
+ZinacantanTzotzil,Hup,ZinacantanTzotzil-17-55-2,,0.00018896424746
+ZinacantanTzotzil,Hup,ZinacantanTzotzil-14-61-1,Spanish,0.0002846787993241
+ZinacantanTzotzil,Hup,ZinacantanTzotzil-9-49-1,Spanish,0.0005428006938121
+ZinacantanTzotzil,Hup,ZinacantanTzotzil-6-51-1,Spanish,0.0005843171809515
+ZinacantanTzotzil,Hup,ZinacantanTzotzil-17-55-1,,0.0007183311838165
+ZinacantanTzotzil,Hup,ZinacantanTzotzil-8-82-1,Spanish,0.0007679215008047
+ZinacantanTzotzil,Indonesian,ZinacantanTzotzil-22-14-1,Spanish,5.094154165297127e-05
+ZinacantanTzotzil,Takia,ZinacantanTzotzil-22-14-1,Spanish,5.874133225824973e-05
+ZinacantanTzotzil,Takia,ZinacantanTzotzil-23-38-1,Spanish,6.175286740195407e-05
+ZinacantanTzotzil,Takia,ZinacantanTzotzil-9-43-1,Spanish,0.0002947859086944
+ZinacantanTzotzil,Takia,ZinacantanTzotzil-23-175-1,Spanish,0.0003071112945087
+ZinacantanTzotzil,Takia,ZinacantanTzotzil-23-31-1,Spanish,0.0003109456043788

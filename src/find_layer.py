@@ -88,6 +88,7 @@ def load(path):
     for n,c in enumerate(d.meaning): o[c].append(n)
     return d,A,la,o
 ROUNDS=1
+SEED_LOOSE=False   # development switch (dev_seed_loose.py): let the learning step start from the words at chance value .01 or less when the strict list is under ten
 CLAIM_Z=4.; CLAIM_N=7   # a layer is claimed at more than CLAIM_Z deviations and CLAIM_N candidates or more (section 185; before: detected, i.e. more than 5 and above every shuffle, and ten: section 136, kept as claimed_strict)
 def _claim(z,Cd): return bool(z==z and z>CLAIM_Z and len(Cd)>=CLAIM_N)
 ENDS=.6      # cost of an unmatched sound at a word's end, as a share of its cost inside the word (development setting; see dev_ends.py)
@@ -100,6 +101,9 @@ def main(fa,fb,known,out,quiet=False,more=False):
     Z2=None
     bestL=np.array(best).copy()
     for _round in range(ROUNDS if more else 0):
+        if more and len(L)<10 and SEED_LOOSE:
+            _seed=np.nonzero(np.nan_to_num(p,nan=2.)<=.01)[0]
+            if len(_seed)>=15: L=np.array(sorted(set(L)|set(_seed)),dtype=int)
         if more and len(L)>=10:
             fa_=np.bincount(np.concatenate([RA[n,:rl[n]] for n in range(len(rl))]),minlength=S2.K0)+1.; fb_=np.bincount(np.concatenate([A[n,:la[n]] for n in range(len(la))]),minlength=S2.K0)+1.; E=np.outer(fa_/fa_.sum(),fb_/fb_.sum()); e0=E*np.exp(P_); e0/=e0.sum(); Pm=P_.copy()
             for _ in range(3):

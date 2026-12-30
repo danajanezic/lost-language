@@ -15,6 +15,7 @@ from phono_attestation import source_rows_in_file_order as fo  # noqa: E402
 from phono_attestation import parameter_join_consistent as pj  # noqa: E402
 from phono_attestation import source_file_valid as sf  # noqa: E402
 from phono_attestation import dataset_revision_valid as dr  # noqa: E402
+from phono_attestation import language_id_valid as lv  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -560,6 +561,51 @@ class DatasetRevisionPair(unittest.TestCase):
         self.assertIs(sf("cldf/forms.csv"), True)
         record = {"record_id": "wold:x:1", "dataset": "wold", "revision": "x", "form_row_id": "1"}
         self.assertIs(rv(record), True)
+
+
+class LanguageIdValue(unittest.TestCase):
+    def test_ordinary_ids_are_accepted(self):
+        for v in ("Alphish", "alphish", "A", "x1", "lang-07", "lang_07", "Lang.Name"):
+            with self.subTest(v=v):
+                self.assertIs(lv(v), True)
+
+    def test_ids_are_opaque_text(self):
+        for v in ("12", "0", "007", "-", ":", "a:b:c", "a/b", "a b", " a", "a ", " a b ", "!?",
+                  "Zinacant\u00e1nTzotzil", "\u0126up", "\u65e5\u672c\u8a9e", "\u0627\u0644\u0639",
+                  "e\u0301", "\u00a0", "\t", "\n", "a\nb", "NULL", "None", "nan"):
+            with self.subTest(v=repr(v)):
+                self.assertIs(lv(v), True)
+
+    def test_empty_and_space_only_are_rejected(self):
+        for v in ("", " ", "  ", " " * 40):
+            with self.subTest(v=repr(v)):
+                self.assertIs(lv(v), False)
+
+    def test_values_that_are_not_strings_are_rejected_without_raising(self):
+        class Odd:
+            def strip(self, *a):
+                raise RuntimeError("must not be called")
+
+            def __eq__(self, other):
+                raise RuntimeError("must not be compared")
+
+            __hash__ = None
+
+        for v in (None, True, False, 0, 7, 1.5, b"Alphish", bytearray(b"Alphish"), ["Alphish"],
+                  ("Alphish",), {"language_id": "Alphish"}, {"Alphish"}, Odd(), object()):
+            with self.subTest(v=repr(type(v))):
+                self.assertIs(lv(v), False)
+
+    def test_nothing_is_normalized_or_changed(self):
+        v = " Alphish "
+        self.assertIs(lv(v), True)
+        self.assertEqual(v, " Alphish ")
+
+    def test_same_rule_as_the_identity_fields(self):
+        for v in ("Alphish", " ", "", "a b", "\t"):
+            record = {"record_id": "wold:r:" + v, "dataset": "wold", "revision": "r", "form_row_id": v}
+            with self.subTest(v=repr(v)):
+                self.assertIs(lv(v), rv(record))
 
 
 if __name__ == "__main__":

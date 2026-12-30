@@ -217,3 +217,15 @@ def dataset_revision_valid(dataset, revision):
     if type(dataset) is not str or type(revision) is not str:
         return False
     return _PINNED_REVISIONS.get(dataset) == revision
+
+
+def language_id_valid(value):
+    """True if `value` can stand as the required `language_id` of an attestation record: a
+    string that is not empty and not only ordinary spaces, the same rule the identity fields
+    follow (record_id_valid).
+
+    The ID is opaque text. Punctuation, digits, non-ASCII characters and inner or outer spaces
+    around other characters are all accepted as they are; nothing is trimmed, normalized or
+    looked up in any language table. Anything that is not a string (None, bytes, numbers,
+    containers, a mapping) gives False without raising. No other field is looked at."""
+    return isinstance(value, str) and value.strip(" ") != ""

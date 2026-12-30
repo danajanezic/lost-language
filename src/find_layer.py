@@ -72,6 +72,7 @@ def load(path):
     for n,c in enumerate(d.meaning): o[c].append(n)
     return d,A,la,o
 ROUNDS=1
+KNOWN_LEVEL=.05  # a word is set aside if its chance value against a known list is at most this, divided by the number of known lists
 def main(fa,fb,known,out,quiet=False,more=False):
     if M not in R2.TAB: R2.TAB[M]=R2.train_table(T.MODEL[M])
     P_,g_=R2.TAB[M][0],R2.TAB[M][1]; selfs=lambda X,lx: np.array([S2.score(X[n,:lx[n]],X[n,:lx[n]],P_,g_,.6) for n in range(len(lx))]); zmat=lambda RA,rl,A,la: S2.simmat(RA,rl,A,la,P_,g_,.6).astype(float)/np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6)
@@ -93,7 +94,7 @@ def main(fa,fb,known,out,quiet=False,more=False):
     Da['row']=np.arange(len(Da)); Da['chance_value_seeded']=p2 if Z2 is not None else np.nan; Da['counterpart_seeded']=[Db.form[j] if j>=0 else '' for j in b2] if Z2 is not None else ''
     keep=~np.isnan(p); expl=np.zeros(len(rl),bool)
     for k in known:
-        Dk,KA,kl,ko=load(k); pk,_=AD.chance(zmat(RA,rl,KA,kl),con,ko); expl|=(pk<=.05/len(known))
+        Dk,KA,kl,ko=load(k); pk,_=AD.chance(zmat(RA,rl,KA,kl),con,ko); expl|=(pk<=KNOWN_LEVEL/len(known))
     keep&=~expl; r01=int((p[keep]<=.01).sum()); sc=np.where(keep,-np.log10(np.clip(p,1e-300,1)),np.nan); s01=[]; sh=[]
     if Z2 is not None: sc=np.fmax(sc,np.where(keep,-np.log10(np.clip(p2,1e-300,1)),np.nan))
     Da['evidence']=sc; Da['winning_pass']=np.where((Da.chance_value_seeded.fillna(2.)<Da.chance_value.fillna(2.)).values,'seeded','plain'); COLS=['row','form','meaning','counterpart','chance_value','counterpart_seeded','chance_value_seeded','winning_pass','evidence']

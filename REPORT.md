@@ -4271,6 +4271,28 @@ The change of section 178 is the Cyrillic repair alone (the seven Azerbaijani le
 
 The reviewer's risk: the Cyrillic step removes a capital І (and a Latin capital I) from any word written in Cyrillic, which would be wrong where the letter is a vowel. Counted over the series: the letter occurs in 84 lists, 45,581 times after a consonant letter and 2,019 times elsewhere in Nakh-Daghestanian lists, 115 and 19 times, always after a consonant, in a few Indo-European and Turkic lists of the same region. The 2,019 cases stand after a vowel (*баІмбаІк* "cotton" in Rutul), where the sign marks a pharyngealised vowel and is, as after a consonant, no sound of its own. No list of the series uses the letter as a vowel. The risk is real for other data (Ukrainian, Belarusian, Kazakh in capitals); the tool's note on the repair now says so.
 
+## 188. The absent-source case in two other regions: 3 of 8. Goal missed (`run_two_borrowers_fresh3.py`)
+
+Section 186 passed on one source (Arabic) and one region for the witnesses, and its rules reached the remote late. This third blind set changes both: Spanish as the absent source between unrelated languages of South America (known source English only), and Russian between unrelated languages of Siberia and the Caucasus (known sources English and Spanish). Rules committed and pushed first, the push checked against the remote (f1cf5ad); no restart. The controls are harder than before: South America against Siberia or the Caucasus with English as the only known source.
+
+| Pair (absent source) | Deviations | Candidates | Claimed |
+|---|---|---|---|
+| Mapudungun, Yagua (Spanish) | 5.7 | 17 | yes |
+| Mosetén, Toba (Spanish) | 6.5 | 15 | yes |
+| Aymara, Wichí (Spanish) | 2.0 | 5 | no |
+| Shipibo-Conibo, Guaraní (Spanish) | 3.5 | 6 | no |
+| Mari, Kumyk (Russian, and Turkic) | 20.0 | 60 | yes |
+| Khanty, Chechen (Russian) | 4.1 | 5 | no |
+| Nenets, Lak (Russian) | 4.2 | 0 | no |
+| Selkup, Avar (Russian) | 3.5 | 3 | no |
+| 10 controls | at most 1.9 | at most 4 | none |
+
+**Goal missed**: 3 of 8 claimed (needed 6); controls 0 of 10. The old rule gives the same three.
+
+The lists that are claimed are what they should be (Mapudungun with Yagua: Wednesday, hammer, shoe, week, table, Tuesday, duck, cow, spoon; Mosetén with Toba: the days of the week, hundred, thousand, chain, bread; Mari with Kumyk: Russian words and, as declared, Turkic ones such as *šaɣat* "hour" and *pazar* "market"). The lists that are not claimed are short and partly right (Khanty with Chechen: skirt, anchor, law; Shipibo with Guaraní: soap, lemon). The expectation that recent sources are the easier kind was wrong for these lists: several of them hold few loans under the meanings the two sides share, and a pair can only show what both lists hold under the same meaning.
+
+**Where the lost-language case stands, four sets together** (32 pairs, 40 controls): claimed 4 of 8 (known pairs, section 178), 4 of 8 by the rule of its day and 6 of 8 by the present one (section 184), 6 of 8 (section 186), 3 of 8 (this section); no control claimed in any set. With the present rule that is 19 of 32. The tool does not claim a layer that is not there, on any control so far; it finds an absent source through two borrowers in a little over half of the pairs, and which half depends on how many of the source's words both lists happen to hold. One passed set out of four is not a method that works in general for this case.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

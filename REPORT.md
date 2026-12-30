@@ -2146,7 +2146,9 @@ A lost-language study rarely starts from nothing; a specialist has some pairs be
 
 This closes a question the project has circled since section 61. The failure to name the words of an old layer is not for want of the right correspondences, and not for want of seeds. It lies in three things the method does not have and that historical linguists use: sound changes that depend on their surroundings (a table of single sounds cannot say "k becomes h between vowels"), tone and length, and knowledge of each language's own history that says which part of a word is the root. Within the present design, a table over 38 broad sounds compared word by word, the ceiling has been reached. Sections 65 and 68 say what is on the reachable side of it.
 
-Limits of this run: the adjustment was shrunk towards the general table (50 pseudo-counts) and ran three rounds; a freer fit to the answers might list more in the upper-bound column, at the price of meaning less. The seeds were drawn once.
+**The freer fit was tried, as development (`run_seeds_dev.py`, no goal, not a test).** The upper bound above was held close to the general table. Fitted to all the true pairs with 5 pseudo-counts and with 1, over six rounds, the table lists no more: Swahili against Hausa 0 and 0 (14 before), Kanuri against Swahili 49 and 31 (40 before), Vietnamese against Japanese 1 and 1, the others 0 to 11. Fitted on a random half of the true pairs and asked for the other half, it finds 7 of 54 for Kanuri against Swahili and none in the other seven runs. So the ceiling does not come from holding the table back.
+
+Limit that remains: the seeds and the halves were drawn once.
 
 ## Sources
 

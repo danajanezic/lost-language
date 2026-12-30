@@ -4918,6 +4918,29 @@ With section 214: the true source came first among nine to twelve given donor li
 
 So the header's old line, "the tool cannot name the source", needs its correction stated exactly: it cannot name a source that is not among the lists it is given, and it does not say so when that is the case; among lists it is given, the count of shared words ranks the true source first, and separates it from sister languages, when the pair's layer holds more than a dozen words. The tool's header now says this, and points to the scripts.
 
+## 216. When the source is not among the lists given, the output shows it: 53 of 53. Goal met (`run_unexplained.py`)
+
+Sections 214 and 215 left the weak point of naming: if the true source is not among the donor lists, the nearest one given comes first and nothing shows the error. For the question this project began with, that is the point that matters: can the tool say "these two lists share a layer, and no language I was given accounts for it"?
+
+A sign was taken from the saved tables of those sections: the share of a pair's candidate words that the best donor list also holds. With the true source among the donors it was .30 or more in 50 of 53 pairs. Rule frozen: at .30 or more the layer is EXPLAINED by the given lists; below, UNEXPLAINED. The test: the same pairs run against donor sets from which the true source and its whole family are withheld, and which hold no list known as a borrower of it (six to nine lists of other families each). No pair had been run against those sets. Rules committed and pushed first, the push checked (9906281); no restart.
+
+| Pairs (claimed) | Source given (saved tables): best donor's share | Family withheld: best donor's share | UNEXPLAINED when withheld |
+|---|---|---|---|
+| Spanish, the series (25) | .23 to 1.00, median .57 | 0 to .12, median .02 | 25 of 25 |
+| Russian, the series (9) | .56 to .84 | .05 to .12 | 9 of 9 |
+| Russian, NorthEuraLex (19) | .58 to .97 | 0 to .22, median .07 | 19 of 19 |
+| all | 50 of 53 EXPLAINED (in-sample; needed 85 per cent) | | **53 of 53** (needed 85 per cent) |
+
+**Goal met.** With the family withheld no donor explains more than 22 per cent of any pair's shared words; with the source given the lowest pair stands at 23 and all but three at 30 or more. The two distributions barely touch.
+
+What this adds to the method, said with its limits:
+
+- For a claimed pair, the tool's output together with this count now gives a three-way reading: a layer explained by a given list (and which one fits best: sections 214, 215); a layer that **no given list explains**; or no claim. The second is the lost-language signal: two unrelated lists share a body of words under the same meanings, and none of the candidate languages offered holds them.
+- It is a statement about the lists given and no more. "Unexplained" turns into "explained" as soon as any list holding the words is added, whether the source, a sister of it (Bulgarian explains half to four fifths of a Russian layer, section 215), or another borrower of it (Azerbaijani nearly as much as Russian, section 214). So an unexplained layer says the source is absent from what was offered, and an explained one says only that some offered list holds the words.
+- The threshold was set on the with-source tables; the withheld side is the tested one. Three sources of layers were used (Spanish twice over two collections is not available; Spanish in one, Russian in two). Whether the gap stays as wide for old or reshaped layers is not known.
+
+`run_unexplained.py` and `run_name_source.py` together are the procedure; the tool's header points to them.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

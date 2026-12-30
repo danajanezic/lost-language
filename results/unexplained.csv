@@ -1,0 +1,56 @@
+group,ranked,witness,candidates,claimed,best_donor,best_words,share,unexplained
+"series, Spanish",Chipaya,Cayapa,15,True,German,0.0,0.0,True
+"series, Spanish",Cavineña,Chipaya,11,True,German,0.0,0.0,True
+"series, Spanish",Sanapaná (Enlhet dialect),Cofán,25,True,German,0.0,0.0,True
+"series, Spanish",Ignaciano,Chipaya,17,True,Azerbaijani,2.0,0.12,True
+"series, Spanish",Páez,Chipaya,11,True,Azerbaijani,1.0,0.09,True
+"series, Spanish",Mosetén,Yaminahua,26,True,Hungarian,1.0,0.04,True
+"series, Spanish",Páez,Yanomámi,14,True,Azerbaijani,1.0,0.07,True
+"series, Spanish",Trinitario,Cayapa,11,True,Persian,1.0,0.09,True
+"series, Spanish",Cayapa,Cofán,42,True,Persian,1.0,0.02,True
+"series, Spanish",Cayuvava,Cavineña,13,True,Persian,1.0,0.08,True
+"series, Spanish",Chatino (Zacatepec variety),Mosetén,32,True,German,0.0,0.0,True
+"series, Spanish",Cofán,Páez,31,True,Azerbaijani,1.0,0.03,True
+"series, Spanish",Trinitario,Cavineña,16,True,Persian,1.0,0.06,True
+"series, Spanish",Mosetén,Cavineña,23,True,German,0.0,0.0,True
+"series, Spanish",Sanapaná (Enlhet dialect),Mosetén,19,True,German,0.0,0.0,True
+"series, Spanish",Cavineña,Cayapa,18,True,Persian,1.0,0.06,True
+"series, Spanish",Cayapa,Yanomámi,7,True,German,0.0,0.0,True
+"series, Spanish",Cofán,Yanomámi,17,True,Azerbaijani,1.0,0.06,True
+"series, Spanish",Cayapa,Chatino (Zacatepec variety),28,True,German,0.0,0.0,True
+"series, Spanish",Yanomámi,Panare,7,True,German,0.0,0.0,True
+"series, Spanish",Sanapaná (Enlhet dialect),Siona,7,True,German,0.0,0.0,True
+"series, Spanish",Páez,Ignaciano,13,True,Persian,1.0,0.08,True
+"series, Spanish",Ignaciano,Yaminahua,17,True,Azerbaijani,1.0,0.06,True
+"series, Spanish",Yaminahua,Sanapaná (Enlhet dialect),39,True,German,0.0,0.0,True
+"series, Spanish",Yaminahua,Chatino (Zacatepec variety),10,True,German,0.0,0.0,True
+"series, Russian",Andi,Komi,25,True,Persian,2.0,0.08,True
+"series, Russian",Akhvakh (Northern dialect),Komi,17,True,Persian,1.0,0.06,True
+"series, Russian",Bagvalal,Komi,13,True,Spanish,1.0,0.08,True
+"series, Russian",Botlikh,Komi,12,True,Persian,1.0,0.08,True
+"series, Russian",Godoberi,Komi,10,True,Persian,1.0,0.1,True
+"series, Russian",Karata,Erzya Mordvin,16,True,Persian,2.0,0.12,True
+"series, Russian",Tindi,Erzya Mordvin,16,True,Persian,2.0,0.12,True
+"series, Russian",Chamalal,Erzya Mordvin,17,True,Persian,2.0,0.12,True
+"series, Russian",Hunzib,Erzya Mordvin,17,False,,,,
+"series, Russian",Bezhta,Erzya Mordvin,19,True,Persian,1.0,0.05,True
+"NorthEuraLex, Russian",Komi-Permyak,Itelmen,32,True,German,4.0,0.12,True
+"NorthEuraLex, Russian",Komi-Permyak,Sakha,37,True,German,2.0,0.05,True
+"NorthEuraLex, Russian",Komi-Permyak,Evenki,27,True,German,3.0,0.11,True
+"NorthEuraLex, Russian",Komi-Permyak,Ket,20,True,Turkish,2.0,0.1,True
+"NorthEuraLex, Russian",Itelmen,Komi-Permyak,37,True,Western Farsi,3.0,0.08,True
+"NorthEuraLex, Russian",Itelmen,Sakha,24,True,Swedish,3.0,0.12,True
+"NorthEuraLex, Russian",Itelmen,Evenki,29,True,Turkish,2.0,0.07,True
+"NorthEuraLex, Russian",Itelmen,Ket,16,True,Turkish,2.0,0.12,True
+"NorthEuraLex, Russian",Sakha,Komi-Permyak,38,True,Turkish,2.0,0.05,True
+"NorthEuraLex, Russian",Sakha,Itelmen,26,True,German,1.0,0.04,True
+"NorthEuraLex, Russian",Sakha,Evenki,33,True,German,0.0,0.0,True
+"NorthEuraLex, Russian",Sakha,Ket,13,True,German,0.0,0.0,True
+"NorthEuraLex, Russian",Evenki,Komi-Permyak,28,True,German,2.0,0.07,True
+"NorthEuraLex, Russian",Evenki,Itelmen,32,True,German,2.0,0.06,True
+"NorthEuraLex, Russian",Evenki,Sakha,48,True,German,1.0,0.02,True
+"NorthEuraLex, Russian",Evenki,Ket,9,True,Turkish,2.0,0.22,True
+"NorthEuraLex, Russian",Ket,Komi-Permyak,18,True,Swedish,2.0,0.11,True
+"NorthEuraLex, Russian",Ket,Itelmen,21,True,German,2.0,0.1,True
+"NorthEuraLex, Russian",Ket,Sakha,7,True,German,0.0,0.0,True
+"NorthEuraLex, Russian",Ket,Evenki,9,False,,,,

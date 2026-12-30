@@ -65,7 +65,9 @@ dropped out of the other list (old Germanic words in Finnic against any Germanic
 Naming the source (sections 214, 215): the tool itself does not. For a claimed pair, run_name_source.py ranks donor lists that you give
 by how many of the pair's shared words each also holds; the true source came first in 49 of 53 pairs, ahead of sister languages, when
 the layer held more than a dozen words. It can only rank lists that are given: if the true source is not among them, the nearest
-relative given comes first and nothing shows the error.
+relative given comes first. Whether ANY given list accounts for the layer can be read from the best donor's share of the pair's
+shared words (section 216, run_unexplained.py): .30 or more with the source or a holder of its words among the lists (50 of 53
+pairs), .22 at most when the source's whole family was withheld (53 of 53). Below .30: a shared layer that no given list explains.
 What the tool cannot do (sections 59 to 69): name a source that is not among the lists given; list the words of an old, reshaped layer with any certainty; see a layer when a
 "known" source itself borrowed from the unknown one (section 75: give such a neighbour as B, never as KNOWN)."""
 import sys; _a=sys.argv[1:]; _o=_a[1]

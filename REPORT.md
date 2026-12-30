@@ -2895,6 +2895,33 @@ Words listed only with the pieces include *meirei* with mìnglìng, *shinzō* wi
 
 **Goal missed.** For Japanese with Vietnamese, the pair where sound finds five Chinese words, the pieces bring the list to 61 words of which 41 are Chinese loans (two thirds): the first time this project lists a layer rebuilt syllable by syllable with the donor absent. But the same evidence lists 19 words for Hausa with Vietnamese, which share nothing, and 110 for Thai with Vietnamese with no Chinese-labelled word among them. What recurs is not only borrowed pieces. Any two languages build many words from the same parts in the same order (*twelve* from *ten* and *two*, *granddaughter* from *grandchild* and *girl*), and the pieces of such words recur opposite each other without any borrowing; Thai and Vietnamese also share calqued compounds. As it stands the evidence tells "built alike", which includes borrowed compounds but is wider. It needs a way to set aside pieces that are simply each other's translations before it can serve; not added to the tool.
 
+## 120. Recurring pieces, repaired and tested again: the kinship false alarms are gone, one control still breaks it. Goal missed (`run_chunks2.py`)
+
+Two repairs to section 119's evidence, developed on pairs already seen. *Different stems only*: a recurrence counts only when it comes from another word of the ranked language that shares with the word in hand no longer run of sounds than the stretch itself, so words built on one stem stop supporting each other. *Translations set aside*: a stretch that is a whole word translated by that one witness syllable counts for nothing. In development this took Hausa with Vietnamese from 19 listed words to none and Thai with Vietnamese from 110 to 19, and kept Japanese with Mandarin at 63 of 222 true pairs (sound alone 41) with 78 percent of candidates Chinese-labelled.
+
+Test, rules committed first (d2ed3ea): six test pairs (two fresh), nine controls (six fresh).
+
+| Kind | Ranked, witness | Sound alone: candidates (Chinese-labelled) | Pieces alone | Both together |
+|---|---|---|---|---|
+| test | Japanese, Vietnamese | 10 (5) | 17 (15) | 28 (**23**) |
+| test | Japanese, White Hmong (fresh) | 0 | 9 (2) | 6 (3) |
+| test | Vietnamese, White Hmong (fresh) | 4 (1) | 7 (1) | 7 (0) |
+| test | White Hmong, Mandarin | 5 (2) | 0 | 4 (2) |
+| test | White Hmong, Vietnamese | 1 (0) | 2 (0) | 2 (0) |
+| test | Thai, Vietnamese | 14 (0) | 12 (0) | 19 (0) |
+| control | Otomi, Mandarin (fresh) | 2 | **60** | 55 |
+| control | eight others | 14 in all | 12 in all | 12 in all |
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 Chinese-labelled listed, both over sound | 1.5 times | 3.5 times (28 against 8), met |
+| Q2 Chinese-labelled share of candidates | 60% | 42% (28 of 66), missed |
+| Q3 controls, both together minus sound alone | at most 10 words | **51**, missed |
+
+**Goal missed.** Eight of nine controls are now quiet (12 words where sound alone gives 14), and Japanese with Vietnamese holds: 23 Chinese words listed where sound finds 5, and 82 percent of that list Chinese. But Otomi with Mandarin lists 55 words where nothing is shared. Otomi words carry recurring prefixes, and the stems-only repair, written for words that share a long run, does not see through that kind of building. And the gain is confined to Japanese: White Hmong and Thai, whose Chinese words are single syllables, have no pieces to recur.
+
+Where this stands: recurring pieces are real evidence for one kind of layer, compounds borrowed whole into a language that then wore the sounds down, and they find such words with no sound resemblance and no donor list. They are not yet safe against languages with rich word-building of their own, and they say nothing about single-syllable loans. Kept as a script, not added to the tool.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

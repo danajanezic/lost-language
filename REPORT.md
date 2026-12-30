@@ -3994,6 +3994,27 @@ Two things are confounded in the misses, and this run does not separate them. Th
 
 So, for the policy: with one known source the tool has now claimed nothing in 41 fresh negative pairs, and it finds layers of about 80 words and up when the witness is the source. Below that, and against lists in conventional spelling, it mostly detects and does not list ten words.
 
+## 174. Was it the spelling? English in sounds as witness: 5 of 7 claimed against 3 in spelling. Goal missed by one (`run_english_sounds.py`)
+
+Section 173 could not say whether its missed English layers were lost to their size or to the English list being in spelling. The loanword database has an English list in sounds. The same seven positives and eleven negatives for the witness English, the same policy and claim rule, each pair against both lists. Rules committed first (1d3ee39).
+
+| Ranked | Words naming English | Spelling: deviations, candidates, claimed | Sounds: deviations, candidates, claimed |
+|---|---|---|---|
+| Takia | 198 | 19.9, 79, yes | 31.7, 112, yes |
+| Hawaiian | 152 | 13.8, 12, yes | 15.1, 58, yes |
+| Japanese | 113 | 9.5, 38, yes | 16.3, 70, yes |
+| Hausa | 68 | 5.3, 7, no | **9.4, 30, yes** |
+| Swahili | 53 | 5.6, 6, no | **7.5, 23, yes** |
+| Kanuri | 46 | 6.5, 3, no | 7.1, 9, no |
+| Gurindji | 34 | 2.5, 0, no | 2.5, 1, no |
+| 11 negatives | | none claimed (at most 3 candidates) | none claimed (at most 6 candidates; Iraqw at 5.0 deviations) |
+
+**Goal missed**: 5 of 7 against the list in sounds (needed 6); 0 of 11 negatives.
+
+Spelling was a large part of section 173's misses and not all of it. In sounds the same pairs list twice as many candidates (303 against 145), of which 171 carry a label naming English against 60 (Takia's are labelled Tok Pisin, an English-based language, and are not counted in that), and two more layers are claimed. Hawaiian goes from 12 words to 58. What is left is size: Kanuri's 46 English words give 9 candidates, one short, and Gurindji's 34 give 1.
+
+This settles what section 173 left open, and gives the user's condition "provided there is enough data" two concrete parts, on this evidence: the lists must be in sounds, and the layer needs to be of about fifty words in a list of some 1,300 meanings to be claimed with the witness as source. With both, the English layers are claimed in 5 of 5; the two below fifty are not.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

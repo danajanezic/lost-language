@@ -1084,7 +1084,7 @@ Sections 35 to 41 started from a specialist's list. Here no list of lost-languag
 
 - **Tested:** 26,520 Latin headwords not marked as Greek loans, against 76,884 Greek headwords.
 - **Step 1:** find Latin words with a Greek word of the same meaning that fits better than 40 draws of random Greek words.
-- **Step 2:** set aside pairs that fit the pattern of plain Greek loans, and pairs that fit the pattern of inherited words (learned from 234 pairs such as *pater* and πατήρ, *duo* and δύο).
+- **Step 2:** set aside pairs that fit the pattern of plain Greek loans, and pairs that fit the pattern of inherited words (learned from 232 pairs such as *pater* and πατήρ, *duo* and δύο).
 - **What is left is the residue:** the method's own candidates for a lost common source.
 
 | Class | Latin words |
@@ -1102,6 +1102,8 @@ Checks fixed beforehand:
 | E3. Residue pairs have Greek words of unknown origin more often than inherited pairs do | 6 of 6 against 13 of 23, p = .06 | **no** |
 
 **It failed plainly.** Not one of Wigman's words reached the residue. The residue is rubbish: long derived and compound words that happen to share a stretch of sounds, such as *sesquiobolus* with ἡμιωβέλιον. The fault is in step 1. My quick test for "related" took the best of up to 200 Greek candidates by alignment fit, and long words win that contest by accident.
+
+**Added after an independent rerun (issue #45).** Step 1 drew its random Greek words with a seed taken from Python's hash of the Latin word, so the result depends on the `PYTHONHASHSEED` setting. The run above used 0. With 1 the reviewer got 807, 583 and 95 words in the three classes, E3 at p = .03 instead of .06, and only 53 of the leftover words in common with this run. Neither setting put any of Wigman's words in the leftover, so the verdict does not change, but the leftover itself is not stable. An earlier version of this section also said 234 inherited pairs; the run printed 232. Later scripts (`run_blind3.py`, `run_blind4.py`) do not use the hash.
 
 A second design replaces step 1 with the project's own shared-source model and keeps the three checks as they are (`run_blind2.py`). Its rules were committed before its results were known, as issue #38 asks.
 

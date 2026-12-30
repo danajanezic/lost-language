@@ -16,6 +16,7 @@ ANSWERS
    file this answers only "is there a shared layer at all".
  3 CANDIDATES (<out>_candidates.csv). The unexplained words ranked by fit, cut where shuffled words scoring as high average a tenth of the list.
    NOT a tested result: in sections 63 to 69 such lists were between one-half and four-fifths right for old layers. Material for a specialist to sift.
+   With nothing shared the list is nearly empty (section 88: about one false word in ten cases).
 What the tool cannot do (sections 59 to 69): name the source; list the words of an old, reshaped layer with any certainty; see a layer when a
 "known" source itself borrowed from the unknown one (section 75: give such a neighbour as B, never as KNOWN)."""
 import sys; _a=sys.argv[1:]; _o=_a[1]

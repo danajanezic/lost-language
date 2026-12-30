@@ -2059,7 +2059,7 @@ Independent reviews of this project are filed as issues in the repository. This 
 | #47 | Repeated Greek counterparts weaken check E3 of section 44; section 45's result falls below its bar in 21 of 36 leave-one-out runs | Section 44's reading withdrawn earlier; note added to section 44 today; section 45 reported as "met by a hair" with the leave-one-out result | A permutation that keeps repeated counterparts together; splitting word families before partner selection. Both would refine tests whose readings are already withdrawn (sections 42 to 45 are reported as failed or as met by a hair and fragile), so they are left unless that line of work is taken up again |
 | #52 | Section 65 counted one word once per witness; equal-weight figure lower; tail not calibrated | Section 73: recount by unique word (88%), per language, shuffle calibration; section 75: Hausa as a known source does remove Kanuri's Arabic words | A split by whether a language was used during design is added to section 73 (80% against 90%); a holdout by family proper is not possible with seven unused languages |
 
-| #58 | The tool's detector shuffled over words without a counterpart, so its null was too low; both Telugu detections of section 72 vanish when the compared words are held fixed | Section 86: shuffle fixed in `find_layer.py`; South Asia run again with clean controls (0 of 33) and no detection (0 of 22) | Calibration of the tool's candidate list. (Many shuffles per pair for the strict list: done in section 87, 9 lists in 2,000 shuffled searches) |
+| #58 | The tool's detector shuffled over words without a counterpart, so its null was too low; both Telugu detections of section 72 vanish when the compared words are held fixed | Section 86: shuffle fixed in `find_layer.py`; South Asia run again with clean controls (0 of 33) and no detection (0 of 22) | (Many shuffles per pair for the strict list: section 87, 9 lists in 2,000 shuffled searches. Calibration of the candidate list: section 88, 0.09 false candidates per case) |
 
 Tickets of the phonology model (#3 and its parts #4 to #51) are handled one pull request at a time; #51 is answered by pull request #53.
 
@@ -2337,6 +2337,20 @@ Section 73 shuffled each pair once. The reviewer noted that one draw per pair ca
 **Goal met.** The rule is far on the safe side: a list appears in one shuffled search in two hundred where it is allowed one in ten, and the largest shuffled list has two words. So the tail fit of the chance value, which the reviewer rightly asked to have checked, errs towards caution; the price is paid in recall (section 83), not in false listings.
 
 What this does not show: shuffling destroys every link between meaning and sound. Resemblances that are real but are not loans (sound-imitating words, nursery words) survive in the real data and are not counted here; they are part of the one listed word in ten that carries no loan label.
+
+## 88. The tool's candidate list when nothing is shared: short and rare. Goal met (`run_calib2.py`, issue #58)
+
+The last open point of issue #58. The candidate list of `find_layer.py` is cut where shuffled words scoring as high average a tenth of the list. To see what it lists when nothing is shared, a 21st shuffle was put in the place of the real data for each of the 100 pairs of section 87 and the rule applied to it against the usual 20 shuffles. Whatever it lists is false by construction. Committed first (fb8329e).
+
+| Check | Needed | Result |
+|---|---|---|
+| K1 cases with any false candidate | at most 25% | **8%** (7 cases with one word, 1 with two) |
+| K2 mean number of false candidates per case | at most 1 | **0.09** |
+| K3 largest false list | at most 10 | **2** |
+
+**Goal met.** On the same pairs the real candidate lists hold 8.2 words on average (median 4). So the candidate list does not fill up by chance: about one word in ten cases. What it holds beyond that is real resemblance. Whether a resembling word is a loan, and from where, is what sections 63 to 69 found the candidate list cannot say for old layers, and the tool's note that its odds are untested stays for that reason.
+
+With this, all three points of issue #58 are answered (sections 86, 87, 88).
 
 ## Sources
 

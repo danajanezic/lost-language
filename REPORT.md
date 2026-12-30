@@ -2774,6 +2774,21 @@ A development look, no goal set. The Hungarian layer was listed once its reconst
 
 They do not stand out. In a list of 4,590 lemmas almost half of all short words find a close fit by chance, loans or not, in Finnic or in Samoyedic languages that never met Germanic; and basic vocabulary is short words. (The example column of this script's output pairs words with the wrong lemmas through an indexing slip and should be ignored; the counts do not use it.) So the meaning cannot be dispensed with: it is what cuts 4,590 candidates down to the handful among which a real source can be seen, and the difference between the Hungarian success and the Finnic failure is that the Hungarian sources came with the loans' meanings attached.
 
+## 114. Gothic with its own recorded meanings as witness: the same one in thirty. Goal missed (`run_got.py`)
+
+The nearest open thing to a Germanic donor dictionary with meanings of the time is Streitberg's Gothic dictionary of 1910 (3,646 headwords, fourth century, German glosses; github.com/loanwordbank/streitberggothic, CC BY 4.0). A headword got every meaning its German glosses have in the series' German list (788 words, 960 word-meaning rows, 585 meanings). Tool as published, eight Finnic languages, rules committed first (46eee2c).
+
+| Check | Needed | Gothic | Old Norse (92) | Reconstructed lemmas (102) | Larger Old Norse (107) |
+|---|---|---|---|---|---|
+| Q1 detected | 4 of 8 | 2 of 8, missed | 1 | 2 | 0 |
+| Q2 controls detected | 0 of 3 | 0, met | | 0 | 0 |
+| Q3 Germanic loans named | 25% | **3.3%** (6 of 182), missed | 1.3% | 2.6% | 0.7% |
+| Q4 candidates that are loans | 70% | 93% (26 of 28), met | 8 of 10 | 27 of 28 | 2 of 2 |
+
+**Goal missed.** Four witnesses of four kinds now give the same answer for this layer: a short list that is nearly all loans, and one to three in a hundred of the Germanic loans on it. Gothic's meanings are of the right age, but only 788 of its words could be tied to a meaning through German glosses, and the bulk of the Finnic loans' sources are not among them or not under the loan's meaning.
+
+What separates this from the Hungarian case (56 to 66 percent, sections 111 and 112) is therefore not the method and not the age but that scholars have already worked out, for Hungarian, which Turkic word each loan comes from and reconstructed it under the loan's meaning. Where that work exists the tool lists the layer; it cannot do that work itself.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

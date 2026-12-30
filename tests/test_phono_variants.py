@@ -110,5 +110,65 @@ class EtymonIdsForRecord(unittest.TestCase):
         self.assertEqual(second, frozenset({M}))
 
 
+
+from phono_variants import record_state  # noqa: E402
+
+
+class RecordState(unittest.TestCase):
+    def test_the_six_worked_records_through_the_collector(self):
+        expected = {R1: "resolved", R2: "resolved", R3: "resolved", R4: "resolved",
+                    R5: "unassigned", R6: "conflicting"}
+        for record_id, want in expected.items():
+            with self.subTest(record=record_id):
+                self.assertEqual(record_state(etymon_ids_for_record(record_id, EXAMPLE_LINKS)), want)
+
+    def test_only_the_three_strings_are_returned(self):
+        seen = {record_state(etymon_ids_for_record(r, EXAMPLE_LINKS)) for r in (R1, R2, R3, R4, R5, R6)}
+        self.assertEqual(seen, {"unassigned", "resolved", "conflicting"})
+        for value in seen:
+            self.assertIs(type(value), str)
+
+    def test_repeated_identical_links_do_not_make_a_conflict(self):
+        links = [(R3, K), (R3, K), (R3, K), (R3, K)]
+        self.assertEqual(record_state(etymon_ids_for_record(R3, links)), "resolved")
+        self.assertEqual(record_state(etymon_ids_for_record(R1, EXAMPLE_LINKS)), "resolved")
+        self.assertEqual(record_state(etymon_ids_for_record(R6, [(R6, K), (R6, M), (R6, K), (R6, M)])),
+                         "conflicting")
+
+    def test_three_or_more_distinct_ids_are_conflicting(self):
+        for ids in (frozenset({K, M, "ety:Z900"}), frozenset({K, M, "ety:Z900", "ety:Q111"}),
+                    frozenset("ety:%d" % n for n in range(25))):
+            with self.subTest(count=len(ids)):
+                self.assertEqual(record_state(ids), "conflicting")
+        links = [(R6, K), (R6, M), (R6, "ety:Z900"), (R6, K)]
+        self.assertEqual(record_state(etymon_ids_for_record(R6, links)), "conflicting")
+
+    def test_sizes_zero_one_two(self):
+        self.assertEqual(record_state(frozenset()), "unassigned")
+        self.assertEqual(record_state(frozenset({K})), "resolved")
+        self.assertEqual(record_state(frozenset({K, M})), "conflicting")
+
+    def test_labels_are_opaque(self):
+        # Whatever the one ID looks like, one ID is resolved; near-identical strings are two.
+        for one in ("", " ", "unassigned", "conflicting", "resolved", "ety:k7q2", "ünï:cödé", R1,
+                    "a,b", "ety:K7Q2|ety:M41X"):
+            with self.subTest(etymon_id=repr(one)):
+                self.assertEqual(record_state(frozenset({one})), "resolved")
+        self.assertEqual(record_state(frozenset({"ety:K7Q2", "ety:k7q2"})), "conflicting")
+        self.assertEqual(record_state(frozenset({"ety:K7Q2", "ety:K7Q2 "})), "conflicting")
+        self.assertEqual(record_state(frozenset({"", " "})), "conflicting")
+
+    def test_no_id_is_chosen_and_input_is_left_alone(self):
+        ids = frozenset({K, M})
+        self.assertNotIn(record_state(ids), ids)
+        self.assertEqual(ids, frozenset({K, M}))
+        self.assertEqual(record_state(frozenset({"resolved"})), "resolved")
+        self.assertEqual(record_state(frozenset({"resolved", "unassigned"})), "conflicting")
+
+    def test_the_collector_is_unchanged(self):
+        self.assertEqual(etymon_ids_for_record(R6, EXAMPLE_LINKS), frozenset({K, M}))
+        self.assertEqual(etymon_ids_for_record(R5, EXAMPLE_LINKS), frozenset())
+
+
 if __name__ == "__main__":
     unittest.main()

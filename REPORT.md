@@ -2067,7 +2067,9 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #70 | Sections 112 to 125 reproduce; with `--more` the tool exported the first chance value and partner while ranking by the stronger of two; internal shuffles do not refit the seeded table; several readings need narrowing (Chinese figures rest on one pair; control totals hide losses and additions; Malagasy denominators differ) | Section 128: both scores, both partners, the winning pass and the ranking statistic exported, with a self-test that they reproduce the list; end-to-end refits under permutation (16% of runs give a short list; the seeding never starts under permutation); the narrowed readings stated | (A planted layer in shuffled data: section 129, met: 155 chance candidates seeded against 178 plain.) (Leave-one-meaning-out and the Malagasy transition table: section 130; the Malagasy repair is withdrawn.) Fresh positive pairs for the recurring pieces |
 
-Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #65, is answered by pull request #66 (merged).
+| #74 | Sections 126 to 131 reproduce. Section 129 credited every listed row of a planted meaning, synonyms included (three runs over 40 of 40; on nine runs the other share moves from 25 to 38 of 378). Plain permutation tests only the first screen. The family statistic of section 131 reaches absurd values when all 20 shuffles give zero (deviation floored); the removal test holds the normalisation fixed | Section 142: all 60 runs recounted by exact generating row: other share 7.8% (184 of 2,371; limit 10%), 184 against 194 plain, planted meanings found 2,187 of 2,400, synonym rows 29. Goal still met by the stricter count. **Not done:** a larger null and an explicit zero-variance report for the family statistic; recomputing the normalisation after removal; a fixture with a partner switch for self-test S5 |
+
+Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #75, is answered by pull request #76 (open).
 
 ## 75. A known source that borrowed from the unknown one hides it: the reviewer's hypothesis holds (`run_hides.py`, issue #52)
 
@@ -3345,6 +3347,21 @@ What the lists hold, read by eye (no labels exist for these lists; a reading, no
 - **Welsh** against Basque, Albanian and Hungarian is detected (5.6) and lists nothing: the Latin layer is not reached this way, as in section 140.
 
 **For the lost-language case this is the working recipe so far: not two borrowers compared, but one borrower ranked against a list holding several others.** It finds that an absent source exists and lists words of it. It does not say how many sources there are or which word belongs to which; in these lists a recent one (Russian) and an older one (the Islamic world's words) lie side by side and are told apart only by reading. The Latin cases fail both ways of asking.
+
+## 142. The planted layer recounted by exact row: 7.8% other, goal still met (`run_calib5.py`, review issue #74)
+
+The reviewer of issue #74 found a counting fault in section 129. The planted witness word is made from the first ranked form of a meaning, but section 129 credited every listed row of that meaning, so a synonym on the list counted as planted (three runs showed more than 40 hits of 40). The same 60 runs are recounted here with a row credited only if it is the very form the planted word was made from; everything else, synonyms included, is "other". Rules committed first (d26218b); not blind, as declared.
+
+| | Section 129's count | By exact row |
+|---|---|---|
+| Seeded candidates that are not planted | 155 of 2,371 = 6.5% | **184 of 2,371 = 7.8%** (limit 10%) |
+| The same, plain | 178 | 194 |
+| Limit for seeded (1.5 times plain, plus five) | 272 | 296 |
+| Planted meanings found, each once, of 2,400 | (2,216 rows credited) | plain 2,178, seeded 2,187 |
+| Synonym rows of planted meanings on the list | counted as planted | plain 16, seeded 29 |
+| Rows of other meanings on the list | plain 178, seeded 155 | the same |
+
+**Goal met by the stricter count**, with less room: 7.8% against a limit of 10%. Section 129's 2,216 of 2,400 "recovered" should read 2,187 of 2,400 planted meanings found (91.1%). The seeded table lists 13 more synonym rows than the plain one and 23 fewer rows of other meanings; a synonym of a planted word is a word of the same meaning that resembles the planted one, so some of these are the ranked language's own variants of the same word, but they are not what was planted and are counted against the method here.
 
 ## Sources
 

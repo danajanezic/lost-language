@@ -2739,6 +2739,29 @@ Three things made section 110 easier than a real case; all three were removed. T
 
 So for old layers the method's reach is set by two things that can now be put in numbers on one dataset: whether the donor's word is on the other list with its meaning (12 percent of the layer reachable through a living relative, all of it through the reconstruction), and how much the borrower has worn the word down (about half the layer survives that against a realistic list, nine tenths against a list of sources only).
 
+## 112. Self-seeding works on an old layer once the donor's words are on the list, and now reaches the candidate list. Goal met (`run_candidates4.py`)
+
+Development first (`dev_wot4_more.py`, `dev_wot4_more3.py`; the Hungarian setup of section 111, already seen, so these are not test figures). Self-seeding had added one or two words against a living witness (section 105). Against the reconstructed sources it has enough to learn from:
+
+| Version | Strict list: loans found | Candidate list: loans found | Candidates matched to a source that are loans |
+|---|---|---|---|
+| Tool as it was | 27 of 89 | 50 of 89 (56%) | 48 of 53 |
+| `--more` (strict list only, as published) | 52 of 89 | 50 of 89 | 48 of 53 |
+| `--more` with the candidates also scored by the learned table | 52 of 89 | **59 of 89 (66%)** | 57 of 63 |
+| The same, four rounds of seeding | 58 of 89 | 61 of 89 | 59 of 65 |
+
+The learned table picks up the layer's own regularities from the fifty words found first and brings in worn ones (two thirds of the layer instead of somewhat over half). Further rounds add little; one round was kept.
+
+The change was then checked where it had not been developed, on the 79 pairs of section 89, rules committed first (9bf97c5; two failed starts on import order before anything ran, 705f8ab and 30e46ee):
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 seeded candidates with a loan label | 80% | 84.5% (3,008 of 3,559), met (plain: 85.7%) |
+| Q2 loan-labelled candidates, seeded over plain | 1.05 | 1.094 (3,008 against 2,750), met |
+| Q3 candidates when the witness's meanings are shuffled | at most 2% of real | 0.28% (10 words over 79 pairs), met |
+
+**Goal met.** `find_layer.py` now scores the candidates with the learned table as well when `--more` is given; its self-test passes unchanged (S1 to S4). Nine percent more loans listed for one point of cleanliness on recent layers, and on the one old layer with a donor list, 66 percent instead of 56.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

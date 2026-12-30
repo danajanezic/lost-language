@@ -11,6 +11,9 @@ ANSWERS
    pairs with nothing in common gave no list. Mostly recent, little-reshaped loans. The tool does not say where they came from.
    With --more as a last argument the list is used as its own seeds and the search run again (section 85): about a sixth more of the shared words
    are found (69 against 59 percent on 79 pairs) and the list is a little less clean (87 against 90 percent loans). Off by default.
+   With --more the candidates (answer 3) are scored with that learned table as well (section 112): 9 percent more loan words listed on 79 pairs
+   (84.5 against 85.7 percent of candidates loans; 10 words in all on 79 shuffled pairs), and on an old layer with a reconstructed donor list
+   59 against 50 of 89 loans.
  2 IS THERE A SHARED LAYER THAT THE KNOWN SOURCES DO NOT EXPLAIN? Printed as DETECTED or not detected. Words a known source explains are removed;
    the number of remaining words with a chance value of .01 or less is compared with 20 shuffles of the meanings
    (among the words that have a counterpart, so that as many words are compared under the shuffle as for real; issue #58); detected if above all 20 and more
@@ -34,27 +37,35 @@ def load(path):
     o=collections.defaultdict(list)
     for n,c in enumerate(d.meaning): o[c].append(n)
     return d,A,la,o
+ROUNDS=1
 def main(fa,fb,known,out,quiet=False,more=False):
     if M not in R2.TAB: R2.TAB[M]=R2.train_table(T.MODEL[M])
     P_,g_=R2.TAB[M][0],R2.TAB[M][1]; selfs=lambda X,lx: np.array([S2.score(X[n,:lx[n]],X[n,:lx[n]],P_,g_,.6) for n in range(len(lx))]); zmat=lambda RA,rl,A,la: S2.simmat(RA,rl,A,la,P_,g_,.6).astype(float)/np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6)
     Da,RA,rl,_=load(fa); Db,A,la,o=load(fb); con=Da.meaning.values; Z=zmat(RA,rl,A,la); p,best=AD.chance(Z,con,o); L,m=AD.bh(p); Da['chance_value']=p; Da['counterpart']=[Db.form[j] if j>=0 else '' for j in best]
-    if more and len(L)>=10:
-        fa_=np.bincount(np.concatenate([RA[n,:rl[n]] for n in range(len(rl))]),minlength=S2.K0)+1.; fb_=np.bincount(np.concatenate([A[n,:la[n]] for n in range(len(la))]),minlength=S2.K0)+1.; E=np.outer(fa_/fa_.sum(),fb_/fb_.sum()); e0=E*np.exp(P_); e0/=e0.sum(); Pm=P_.copy()
-        for _ in range(3):
-            C=np.zeros((S2.K0,S2.K0))
-            for n in L:
-                for x,y in S2.align(RA[n,:rl[n]],A[best[n],:la[best[n]]],Pm,g_):
-                    if x>=0 and y>=0: C[x,y]+=1
-            q=(C+50.*e0)/(C.sum()+50.); Pm=np.clip(P_+np.log(q/e0),-4,5)
-        den=np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6); p2,_=AD.chance(S2.simmat(RA,rl,A,la,Pm,g_,.6).astype(float)/den,con,o); L2,_=AD.bh(p2); L=np.array(sorted(set(L)|set(L2)),dtype=int)
+    Z2=None
+    bestL=np.array(best).copy()
+    for _round in range(ROUNDS if more else 0):
+        if more and len(L)>=10:
+            fa_=np.bincount(np.concatenate([RA[n,:rl[n]] for n in range(len(rl))]),minlength=S2.K0)+1.; fb_=np.bincount(np.concatenate([A[n,:la[n]] for n in range(len(la))]),minlength=S2.K0)+1.; E=np.outer(fa_/fa_.sum(),fb_/fb_.sum()); e0=E*np.exp(P_); e0/=e0.sum(); Pm=P_.copy()
+            for _ in range(3):
+                C=np.zeros((S2.K0,S2.K0))
+                for n in L:
+                    for x,y in S2.align(RA[n,:rl[n]],A[bestL[n],:la[bestL[n]]],Pm,g_):
+                        if x>=0 and y>=0: C[x,y]+=1
+                q=(C+50.*e0)/(C.sum()+50.); Pm=np.clip(P_+np.log(q/e0),-4,5)
+            den=np.maximum(np.minimum(selfs(RA,rl)[:,None],selfs(A,la)[None,:]),1e-6); Z2=S2.simmat(RA,rl,A,la,Pm,g_,.6).astype(float)/den; p2,b2=AD.chance(Z2,con,o); L2,_=AD.bh(p2)
+            for n in L2:
+                if n not in set(L): bestL[n]=b2[n]; L=np.array(sorted(set(L)|set(L2)),dtype=int)
     Da.iloc[L][['form','meaning','counterpart','chance_value']].to_csv(out+'_borrowed.csv',index=False)
     keep=~np.isnan(p); expl=np.zeros(len(rl),bool)
     for k in known:
         Dk,KA,kl,ko=load(k); pk,_=AD.chance(zmat(RA,rl,KA,kl),con,ko); expl|=(pk<=.05/len(known))
     keep&=~expl; r01=int((p[keep]<=.01).sum()); sc=np.where(keep,-np.log10(np.clip(p,1e-300,1)),np.nan); s01=[]; sh=[]
+    if Z2 is not None: sc=np.fmax(sc,np.where(keep,-np.log10(np.clip(p2,1e-300,1)),np.nan))
     elig=np.nonzero(~np.isnan(p))[0]
     for s in range(20):
         c2=con.copy(); c2[elig]=con[elig][np.random.default_rng(s).permutation(len(elig))]; ps,_=AD.chance(Z,c2,o); s01.append(int((ps[keep&~np.isnan(ps)]<=.01).sum())); sh.append(np.where(keep,-np.log10(np.clip(ps,1e-300,1)),np.nan))
+        if Z2 is not None: sh[-1]=np.fmax(sh[-1],np.where(keep,-np.log10(np.clip(AD.chance(Z2,c2,o)[0],1e-300,1)),np.nan))
     s01=np.array(s01); z=(r01-s01.mean())/max(s01.std(ddof=1),1e-9); det=bool(r01>s01.max() and z>5)
     idx=np.nonzero(~np.isnan(sc))[0]; od=idx[np.argsort(-sc[idx],kind='stable')]; S=np.sort(np.concatenate([x[~np.isnan(x)] for x in sh])); kb=0
     for k in range(1,len(od)+1):

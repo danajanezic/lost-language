@@ -1,0 +1,9 @@
+recipient,witness,listed,same,same_listed,same_at_01,different,different_listed,unknown,unknown_listed
+Swahili,Hausa,3,28,2,19,80,1,0,0
+Hausa,Swahili,19,29,12,23,74,5,0,0
+Kanuri,Swahili,27,32,14,20,74,5,1,0
+Swahili,Kanuri,23,32,13,20,71,4,1,0
+Vietnamese,Japanese,1,63,1,31,157,0,10,0
+Japanese,Vietnamese,0,62,0,28,180,0,18,0
+WhiteHmong,Vietnamese,0,5,0,0,128,0,0,0
+Vietnamese,WhiteHmong,0,5,0,0,132,0,0,0

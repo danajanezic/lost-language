@@ -2127,6 +2127,8 @@ The tool `find_layer.py` now uses this bar; its self-test still passes (12.4 and
 
 ## 78. Forty known pairs as seeds, and an upper bound with all the answers: the old layer still cannot be named (`run_seeds.py`)
 
+**Withdrawn, see section 80:** the "true pairs" used here as seeds and as answers were mostly pairs of different words. The numbers below are what was run; the conclusions drawn from them do not hold.
+
 A lost-language study rarely starts from nothing; a specialist has some pairs believed to belong together. If the obstacle to naming an old layer's words were only that the general table does not know the pair's sound changes, then seeds should fix it. Rules committed first (cf1e814): 40 true pairs drawn at random as seeds, the table adjusted from them, the seed words removed, the rest searched with the strict list rule. Goal: 20 words or more at 80 percent from the withheld donor in 5 of 8 runs.
 
 | Ranked against (withheld) | True pairs left to find | With 40 seeds: list, from donor | No seeds | Upper bound: every true pair used as a seed |
@@ -2168,6 +2170,33 @@ Section 78 left one kind of evidence untried: borrowed words often keep sound se
 **No run met the goal.** The second and third columns say why: in six of eight runs the donor's words are no commoner among the foreign-looking fifth than in the vocabulary at large. Arabic words in Swahili and Chinese words in Vietnamese have been reshaped to the sound patterns of the language that took them; that is what an old loan is. Only Japanese shows an effect (47 against 33 percent), and it gives no list. Narrowing to a set that is not enriched only throws words away.
 
 With this, the attempts to name the words of an old layer stand at eight (sections 61, 62, 63, 66, 67, 69, 78, 79), none meeting a goal fixed beforehand.
+
+## 80. Correction: most of the "true pairs" of the old-layer tests were not the same word (`results/truthcheck.csv`)
+
+Sections 59 to 79 counted a pair as a true shared word when the ranked language's word and the witness's word for the same meaning both carry the withheld donor's label. That does not make them the same word: Swahili *kitabu* and Hausa *littafi* both mean "book" and both come from Arabic, from two different Arabic words. The database also records the source word of each loan. Checking the old-layer pairs against it (two source words count as the same if their spellings, stripped of marks, agree at 75 percent or more; a descriptive check made after the fact, not a test):
+
+| Ranked against (withheld) | Pairs counted as true | Same source word | Different source word | Same-source pairs: on the strict list | at chance value .01 or less | median chance value |
+|---|---|---|---|---|---|---|
+| Swahili, Hausa (Arabic) | 108 | 28 | 80 | 2 | 19 | .003 |
+| Hausa, Swahili | 103 | 29 | 74 | 12 | 23 | .003 |
+| Kanuri, Swahili | 107 | 32 | 74 | 14 | 20 | .004 |
+| Swahili, Kanuri | 104 | 32 | 71 | 13 | 20 | .003 |
+| Vietnamese, Japanese (Chinese) | 230 | 63 | 157 | 1 | 31 | .010 |
+| Japanese, Vietnamese | 260 | 62 | 180 | 0 | 28 | .012 |
+| White Hmong, Vietnamese | 133 | 5 | 128 | 0 | 0 | .15 |
+| Vietnamese, White Hmong | 137 | 5 | 132 | 0 | 0 | .23 |
+
+The pairs with different source words have median chance values of .29 to .39: they are noise, as they should be, since they are different words.
+
+**What this changes.**
+
+- **Only about a quarter of the counted "true pairs" are the same word.** Every statement of the form "x of some hundred shared words were found" in sections 63 to 79 used a denominator three to four times too large.
+- **White Hmong and Vietnamese was never a failure of the method.** They share five Chinese source words, not 135. There is almost nothing to find, and sections 68 and 76 were wrong to count these runs as missed layers.
+- **For the Arabic layer the strict list holds 12 to 14 of about 30 same-source pairs** in three of four runs, and 20 to 23 of them lie at .01 or less. That is far from "cannot be named": it is roughly four in ten named at the strict level. Swahili against Hausa (2 of 28) is the exception.
+- **Vietnamese and Japanese remains the hard case**: 63 same-source pairs, half of them at .01 or less, one on the strict list.
+- **Section 78 is withdrawn.** Its seeds were drawn from the "true pairs", so about three in four seeds were pairs of different words, and its "upper bound with all the answers" was trained mostly on wrong answers. Its conclusion that seeds and even the answers do not help does not follow. It has to be run again with same-source pairs.
+- **Section 76's table of detection by size of the shared layer** used the same inflated count. A "layer of thirty" there is nearer ten same-source words. The detector is more sensitive than that table says, by an amount not yet measured.
+- The goals of sections 59 to 67 and 69 were stated on the lists (share of listed words carrying the donor's label), not on these pair counts, so their outcomes stand; so do sections 65, 68's detections, 73, 75 and 77.
 
 ## Sources
 

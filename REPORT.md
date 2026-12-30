@@ -4895,7 +4895,7 @@ The tool's header has said since section 69 that it cannot name the source of a 
 
 Read as a capability, not a verdict:
 
-- Among close relatives the true source is separated cleanly where the layer is large. Spanish beats Portuguese and Catalan in 24 of 25 pairs, usually by a wide margin; Russian beats every other Slavic list in all nine pairs (Bulgarian, the nearest, scores a third to a half of Russian's).
+- Among close relatives the true source is separated cleanly where the layer is large. Spanish beats Portuguese and Catalan in 24 of 25 pairs (the runner-up scores between 25% and 86% of Spanish's count, 42% at the median); Russian beats every other Slavic list in all nine pairs (Bulgarian, the nearest, scores from about a third of Russian's count up to 11 against 14 in one pair).
 - The two Russian failures are not confusion with a relative. Azerbaijani ties or wins by one word in two pairs of ten to twelve candidates. The lists of the Caucasus share Turkic, Persian and Arabic words with the Volga lists as well as Russian ones (declared, section 194), and when a pair's list is short that second layer can weigh as much as the first. The naming answers "which given list fits these shared words best", and the shared words here have two sources.
 - It names a source only among the lists given. Had no Spanish list been given, Portuguese would have been named and nothing in the output would show the error. That limit is the old one; this section moves it only from "cannot name" to "can rank the donor lists it is given, and is right in nine cases of ten when the true one is among them and the layer is large".
 

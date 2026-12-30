@@ -2725,6 +2725,20 @@ Q1 is the finding. Nine in ten words of a layer older than a millennium are list
 
 Caveats: the witness holds only words that were in fact borrowed, which no real donor dictionary would, and 250 of the loans were added to the Hungarian list from the dataset (section 104); both make the task easier than a natural one. The reconstructions were made by scholars who knew the Hungarian words, so they are not independent of them.
 
+## 111. Section 110 without its crutches: 56 percent of the old layer listed, 91 percent of the list right. Goal missed on recall (`run_wot4.py`)
+
+Three things made section 110 easier than a real case; all three were removed. The Hungarian list is the plain series list, nothing added (1,710 words, 123 of them West Old Turkic loans by the dataset). The witness is the 275 reconstructed sources plus the whole Nogai list (2,031 other Turkic words), so a source is one donor-side entry in eight. Loans are recognised after bringing the series spelling to the modern one. Rules committed first (ea16155); one restart (80b706c): the first run compared accented letters stored in two Unicode forms, recognised only 41 loans, and is void. The same fault explains most of section 110's uncounted candidates.
+
+| Check | Needed | Result | Section 110 (easier) | Living witness alone (section 104, Nogai) |
+|---|---|---|---|---|
+| Q1 loans on the candidate list | 70% | **56.2%** (50 of 89), missed | 88.8% | 20 of 164 (12%) |
+| Q2 candidates matched to a source entry that are loans | 80% | **90.6%** (48 of 53), met | | |
+| Q3 layer detected | yes | yes | yes | yes |
+
+**Goal missed** on Q1. The honest size of section 110's result is therefore this: on a natural word list, against a donor-side dictionary in which the true sources are a minority, the unchanged tool lists somewhat more than half of a layer 1,200 to 1,500 years old and nine in ten of what it attributes to that layer are right. That is four to five times what a living relative of the donor gives (12 percent), and far from the one to three percent of the Finnic layers. The loss against section 110 (89 to 56) is the price of the longer witness: with eight candidate words per meaning instead of one, the worn pairs (*borjú* with buraγu, *gyűrű* with ǰürüγ, *tyúk* with tiγuk, *szőlő* with čeleγ) no longer stand out from chance.
+
+So for old layers the method's reach is set by two things that can now be put in numbers on one dataset: whether the donor's word is on the other list with its meaning (12 percent of the layer reachable through a living relative, all of it through the reconstruction), and how much the borrower has worn the word down (about half the layer survives that against a realistic list, nine tenths against a list of sources only).
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

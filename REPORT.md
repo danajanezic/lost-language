@@ -2069,7 +2069,9 @@ Independent reviews of this project are filed as issues in the repository. This 
 
 | #74 | Sections 126 to 131 reproduce. Section 129 credited every listed row of a planted meaning, synonyms included (three runs over 40 of 40; on nine runs the other share moves from 25 to 38 of 378). Plain permutation tests only the first screen. The family statistic of section 131 reaches absurd values when all 20 shuffles give zero (deviation floored); the removal test holds the normalisation fixed | Section 142: all 60 runs recounted by exact generating row: other share 7.8% (184 of 2,371; limit 10%), 184 against 194 plain, planted meanings found 2,187 of 2,400, synonym rows 29. Goal still met by the stricter count. **Not done:** a larger null and an explicit zero-variance report for the family statistic; recomputing the normalisation after removal; a fixture with a partner switch for self-test S5 |
 
-Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #75, is answered by pull request #76 (open).
+| #77 | Sections 132 to 140 reproduce field for field. The ten-candidate rule improves specificity; evidence for a common historical donor stays limited. The 79 positives and 201 negatives of section 137 share languages (dependent observations). In section 140 two of three hits share one ranked language, and the gap to section 137 cannot be put down to age alone. Section 135 joins spellings without meanings, pools homonyms, covers 6 of 119 candidates, and its checked-in table was not made by its script. Sensitivity of the minimum list length (8, 10, 12, 13) changes the Indo-Iranian and old-source counts | Section 144: label count redone with concept agreement and written by its script (5 of 5 Germanic with modern sources set aside, 14 of 14 loans plain; one earlier match dropped); wording of sections 137 and 140 narrowed as asked. Sections 141 and 143 were run after the review and partly answer the call for a count by rule. **Not done:** a minimum effect relative to eligible vocabulary, frozen and tested on donor- and recipient-disjoint data with matched related-language controls; a blind audit of the unmatched candidates |
+
+Tickets of the phonology model (#3 and its parts) are handled one pull request at a time; the latest, #78, is answered by pull request #79 (open).
 
 ## 75. A known source that borrowed from the unknown one hides it: the reviewer's hypothesis holds (`run_hides.py`, issue #52)
 
@@ -3379,6 +3381,28 @@ Section 141's lists were read by eye. This run puts the same recipe to a count o
 The table shows why. Merging gains where the three witnesses share the SAME source with the ranked language: Tarifiyt Berber against Archi, Kanuri and Ceq Wong goes from lists of 18, 8 and 3 to 28 at 11.9 deviations (Arabic in all); Swahili, Hausa, Bezhta likewise. It loses where they do not: Qeqchi with Kalina alone lists 9 words at 6.6 deviations, and with Sakha and Iraqw added, which share nothing with Qeqchi, it lists none at 3.2. Every added witness that does not carry the source adds chance partners and raises the bar for the one that does. In section 141 all three witnesses were chosen as borrowers of one source, which is why it did better; that choice is knowledge a user of a truly lost language may not have.
 
 So the recipe needs its condition stated: **several borrowers in one list help when they borrowed from the same absent source, and hurt when some of them did not.** The tool's note is corrected accordingly.
+
+## 144. Corrections after review issue #77 (`describe_finnic_ids_labels2.py`)
+
+A description and four corrections; no new test.
+
+**Section 135 redone with the meaning required to agree.** The reviewer found that section 135 matched candidates to UraLex by spelling alone, pooled homonyms, and that its checked-in table had columns its script does not write (it came from an earlier interactive count). The count now needs the same spelling and the same concept, takes the label of that one row, and the script writes both the table and a row for every candidate.
+
+| Language, list | Candidates | Same spelling in UraLex | Same concept too | Labelled loan | Labelled Germanic |
+|---|---|---|---|---|---|
+| Finnish, known sources set aside | 42 | 4 | 3 | 3 | 3 |
+| Estonian, the same | 77 | 2 | 2 | 2 | 2 |
+| Finnish, plain | 71 | 9 | 8 | 8 | 3 |
+| Estonian, plain | 126 | 6 | 6 | 6 | 2 (a third, *tipp*, is labelled Low German) |
+| All UraLex rows, Finnish / Estonian | | | 359 / 368 | 104 (29%) / 109 (30%) | 49 (14%) / 50 (14%) |
+
+One match of section 135 falls away (*maha*: the two lists file it under different concepts). What stands is 5 of 5 Germanic with modern sources set aside and 14 of 14 loans on the plain lists. Section 135's sentence "six of six at one in seven is not chance" should read five of five, and it covers 5 of 119 candidates: it says the few checkable words are right, not that the lists are.
+
+**Section 137 is a benchmark with dependent observations.** Its 79 positive and 201 negative pairs come from one cohort and reuse the same languages many times over. "0 of 201" and "64 of 79" are counts of pairs, not of independent trials; the running total of "235 negative runs" in sections 137 and 138 is to be read the same way.
+
+**Section 140's gap is not shown to be age.** Its eight cases differ from section 137's pairs in how they were chosen, in the lists' spelling and in documentation, as well as in the age of the source. Two of its three hits share one ranked language (Hungarian). The sentence "a recent absent source is found, an old one is not found reliably" describes the two results; it does not establish age as the cause.
+
+**The ten-word minimum is not tuned to these results, and is fragile for small layers.** The reviewer's sensitivity table (minimum 8, 10, 12, 13) gives 2, 1, 0, 0 of the Indo-Iranian cases and 3, 3, 2, 1 of section 140's. The rule was fixed in section 136 before those runs and is kept; but claims resting on lists of 10 to 13 words (Udmurt 11, Hungarian with Albanian 11, Hungarian with Romanian 12) are at its edge and should be read as such.
 
 ## Sources
 

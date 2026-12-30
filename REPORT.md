@@ -3007,6 +3007,25 @@ Written as the *l* it answers to, the pair is over section 97's bar of 50 percen
 
 With this, each of the four pairs that failed in section 97 is traced to how one side was written, not to the method: English and French in historical spelling (sections 99 and 124, by test) and Ket's lateral (here, by a look). The scorer's sound classes are left as they are, since changing them would move every earlier figure; the advice goes into the tool's notes: give both lists in the same kind of transcription, and write a lateral as *l* whatever its friction.
 
+## 126. Soft seeding: it repairs the hard pairs and costs too much on the easy ones. Goal missed (`find_layer_soft.py`, `run_candidates6.py`)
+
+Self-seeding as it stands learns a pair's table from the words already listed. For Ket (section 125) those are the words without the troublesome sound. Soft seeding learns from every near-fit instead: each word with a chance value of .2 or less, weighted by how far below .2 it is. Development, on pairs already seen (`dev_soft.py`, `dev_soft_wot.py`; not test figures):
+
+| Case | Plain | Hard seeding (the tool's `--more`) | Soft seeding |
+|---|---|---|---|
+| Ket with Russian, loans with the source on the list (of 54) | 23 | 27 | **34** (37 with a tighter setting and three rounds) |
+| Turkic layer of Hungarian, section 111's setup (of 89) | 50 | 59 | **68** (70); 66 of 73 source-matched candidates loans |
+
+On Ket it does by itself what rewriting the lateral did by hand (33), and it takes the old Hungarian layer from 56 to 76 percent on the natural word list. Then the check where it was not developed, the 79 pairs of section 89, rules committed first (b781659):
+
+| Check | Needed | Result |
+|---|---|---|
+| Q1 soft-seeded candidates with a loan label | 80% | **78.8%** (3,091 of 3,921), missed (hard seeding: 84.5%) |
+| Q2 loan-labelled candidates, soft over hard | 1.05 | **1.028** (3,091 against 3,008), missed |
+| Q3 candidates under shuffled meanings | at most 2% of real | 0.26% (10 words), met |
+
+**Goal missed**, so soft seeding does not replace hard seeding in the tool. On pairs whose layer is already well found it adds 362 candidates of which 83 are labelled loans: learning from near-fits loosens the table as much as it sharpens it when there is nothing systematic left to learn. It stays safe under shuffling. The gain is specific to pairs where a regular difference hides part of the layer (a transcription mismatch, an old sound change with the sources on the list), and nothing here tells such a pair from the others in advance. It is kept as a separate file for that use, with its development figures marked as such.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

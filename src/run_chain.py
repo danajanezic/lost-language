@@ -13,7 +13,7 @@ REPORTED, not a goal: how often "found" fires on a chain (expected often: two of
 true sets where all three languages borrowed from one donor (8 each for Arabic, Spanish, Russian).
 Known limit: English and French are among the donors here and the sound table was learned from English, French and Chinese loans.
 python run_chain.py <ids cldf folder> <out prefix>"""
-import sys,itertools,collections
+import sys,itertools,collections; _o=sys.argv[2]
 import run_confirm4 as Q
 from run_confirm4 import R2,SU,TAB,NP,L3,LS
 import numpy as np,pandas as pd,multiprocessing as mp
@@ -40,5 +40,5 @@ if __name__=='__main__':
     J=[(n,l,k,i) for i,(n,l,k) in enumerate(ch)]
     for d in ('Arabic','Spanish','Russian'): J+=[('shared',tuple(c),(['native',d],)*3,100+i) for i,c in enumerate(R2.sets_of(d,8)[0])]
     with mp.get_context('fork').Pool(2) as q: R=pd.DataFrame(q.map(run,J,chunksize=2))
-    R['found']=R.pooled>L3; R['all_three']=R.found&(R.weakest_language>LS); R['ends_pass']=R.ends>L3; R.to_csv(sys.argv[2]+'_sets.csv',index=False)
+    R['found']=R.pooled>L3; R['all_three']=R.found&(R.weakest_language>LS); R['ends_pass']=R.ends>L3; R.to_csv(_o+'_sets.csv',index=False)
     print(R.groupby('kind').agg(sets=('found','size'),found=('found','sum'),all_three=('all_three','sum'),ends_pass=('ends_pass','sum'),pooled_median=('pooled','median'),weakest_median=('weakest_language','median'),ends_median=('ends','median')).to_string()); print(R.to_string())

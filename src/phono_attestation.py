@@ -195,3 +195,25 @@ def source_file_valid(value):
     absolute path), bytes, a path object, a subclass of str, None, or any other type. The value
     is only compared; no file is opened, no path is resolved, and no other field is looked at."""
     return type(value) is str and value == _SOURCE_FILE
+
+
+_PINNED_REVISIONS = {
+    "wold": "1df62b9bdc7292b35982aea49b4d5bd1951f6f3e",
+    "ids": "94d9982f2a2e3b2f8b4c352109a3e642c441d6e6",
+}
+
+
+def dataset_revision_valid(dataset, revision):
+    """True only for the two pinned pairs of `fetch_data.sh`:
+
+    dataset "wold" with revision "1df62b9bdc7292b35982aea49b4d5bd1951f6f3e"
+    dataset "ids"  with revision "94d9982f2a2e3b2f8b4c352109a3e642c441d6e6"
+
+    Anything else gives False without raising: the two revisions swapped, a shortened or
+    lengthened hash, a changed character, upper case, surrounding spaces, another dataset name,
+    or a value that is not exactly a str (bytes, None, numbers, containers, a subclass of str).
+    The two values are only compared; nothing is normalized, no file or network is touched, and
+    no record is looked at."""
+    if type(dataset) is not str or type(revision) is not str:
+        return False
+    return _PINNED_REVISIONS.get(dataset) == revision

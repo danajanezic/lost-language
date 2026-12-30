@@ -14,6 +14,7 @@ from phono_attestation import source_row_entry_valid as ev  # noqa: E402
 from phono_attestation import source_rows_in_file_order as fo  # noqa: E402
 from phono_attestation import parameter_join_consistent as pj  # noqa: E402
 from phono_attestation import source_file_valid as sf  # noqa: E402
+from phono_attestation import dataset_revision_valid as dr  # noqa: E402
 
 ROW_A = {"source_row_id": "9001", "relation": "immediate"}
 ROW_B = {"source_row_id": "9002", "relation": "earlier"}
@@ -492,6 +493,73 @@ class SourceFileValue(unittest.TestCase):
                   Odd(), object()):
             with self.subTest(v=repr(type(v))):
                 self.assertIs(sf(v), False)
+
+
+WOLD_REV = "1df62b9bdc7292b35982aea49b4d5bd1951f6f3e"
+IDS_REV = "94d9982f2a2e3b2f8b4c352109a3e642c441d6e6"
+
+
+class DatasetRevisionPair(unittest.TestCase):
+    def test_the_two_pinned_pairs_are_accepted(self):
+        self.assertIs(dr("wold", WOLD_REV), True)
+        self.assertIs(dr("ids", IDS_REV), True)
+        self.assertIs(dr("wo" + "ld", WOLD_REV[:20] + WOLD_REV[20:]), True)
+
+    def test_swapped_revisions_are_rejected(self):
+        self.assertIs(dr("wold", IDS_REV), False)
+        self.assertIs(dr("ids", WOLD_REV), False)
+        self.assertIs(dr(WOLD_REV, "wold"), False)
+        self.assertIs(dr(IDS_REV, "ids"), False)
+
+    def test_abbreviated_or_lengthened_revisions_are_rejected(self):
+        for name, rev in (("wold", WOLD_REV), ("ids", IDS_REV)):
+            for v in (rev[:7], rev[:12], rev[:39], rev[1:], rev + "0", rev + rev, ""):
+                with self.subTest(name=name, v=v):
+                    self.assertIs(dr(name, v), False)
+
+    def test_altered_revisions_are_rejected(self):
+        for name, rev in (("wold", WOLD_REV), ("ids", IDS_REV)):
+            flipped = ("0" if rev[0] != "0" else "1") + rev[1:]
+            for v in (flipped, rev[:-1] + ("0" if rev[-1] != "0" else "1"), rev.upper(),
+                      " " + rev, rev + " ", rev + "\n", "\t" + rev, rev[:20] + " " + rev[20:],
+                      "g" * 40, "0" * 40, name + ":" + rev, "commit " + rev):
+                with self.subTest(name=name, v=v):
+                    self.assertIs(dr(name, v), False)
+
+    def test_other_dataset_names_are_rejected(self):
+        for name in ("", "WOLD", "Wold", "IDS", "Ids", " wold", "wold ", "ids\n", "wold2", "wol",
+                     "id", "lexibank/wold", "wold:ids", "jambu", "nel"):
+            for rev in (WOLD_REV, IDS_REV):
+                with self.subTest(name=name):
+                    self.assertIs(dr(name, rev), False)
+
+    def test_values_that_are_not_str_are_rejected_without_raising(self):
+        class Text(str):
+            pass
+
+        class Odd:
+            def __eq__(self, other):
+                raise RuntimeError("must not be compared")
+
+            def __hash__(self):
+                raise RuntimeError("must not be hashed")
+
+        bad = (None, True, 0, 1.5, b"wold", bytearray(b"ids"), ["wold"], ("ids",), {"wold": 1},
+               {"ids"}, Text("wold"), Text(WOLD_REV), Odd(), object())
+        for v in bad:
+            with self.subTest(v=repr(type(v))):
+                self.assertIs(dr(v, WOLD_REV), False)
+                self.assertIs(dr(v, IDS_REV), False)
+                self.assertIs(dr("wold", v), False)
+                self.assertIs(dr("ids", v), False)
+                self.assertIs(dr(v, v), False)
+        self.assertIs(dr(b"wold", WOLD_REV.encode()), False)
+        self.assertIs(dr("wold", int(WOLD_REV, 16)), False)
+
+    def test_existing_helpers_are_untouched(self):
+        self.assertIs(sf("cldf/forms.csv"), True)
+        record = {"record_id": "wold:x:1", "dataset": "wold", "revision": "x", "form_row_id": "1"}
+        self.assertIs(rv(record), True)
 
 
 if __name__ == "__main__":

@@ -1357,6 +1357,35 @@ Detected, out of 5 trials:
 - The "nothing found" results for short lists are weaker than they read. Section 49's non-Aryan and Munda lists (71 and 63 words) would be missed about half the time if only five to ten of their words survived in the partner language in recognisable form. So "nothing found" there means "not twenty; perhaps fewer".
 - The ageing here is mild next to three or four thousand years. Regular sound changes were applied to the planted words only, and meanings stayed exact except where dropped.
 
+## 51. The Nihali lead again, with the corrected method (`run_recheck_neighbours.py`, issue #34)
+
+Sections 28 to 30 found that Sanskrit's "unknown origin" words fit Nihali, and sections 31 and 32 withdrew that after a filter against modern Indo-Aryan. Section 47 then showed that the filter proves nothing about the route. This run goes back to the unfiltered question with the corrected method: one meaning per word, and each list judged against 40 random lists of as many Old Indo-Aryan entries. The script was committed (9fe28bd) before it ran.
+
+| Turner's list | Compared with | Evidence | Random lists: median | Random lists: highest | At or above | Supported |
+|---|---|---|---|---|---|---|
+| Munda named (63) | Nihali | 9.4 | 0.0 | 7.2 | 0 | yes |
+| Munda named | Korku | 4.6 | 0.0 | 3.9 | 0 | yes |
+| Munda named | Mundari | 0.7 | 0.0 | 3.2 | 5 | no |
+| Non-Aryan (71) | Nihali | 5.9 | 0.0 | 6.2 | 1 | no |
+| Non-Aryan | Korku | -0.2 | 0.0 | 3.0 | 38 | no |
+| Non-Aryan | Mundari | 0.4 | 0.0 | 5.5 | 7 | no |
+| Both together (134) | Nihali | 17.8 | 0.3 | 7.9 | 0 | yes |
+| Both together | Korku | 4.3 | 0.2 | 4.5 | 1 | no |
+| Both together | Mundari | 2.4 | 0.0 | 15.6 | 2 | no |
+| Both together | Kharia | 1.8 | 0.8 | 7.5 | 12 | no |
+
+**Three of ten questions pass, all on the same axis.** Chance would give one pass about one time in five; three, two of them with Nihali, is more than chance.
+
+- **The Nihali result is real as a statistic.** The random lists matter here: they are ordinary Sanskrit words, and they measure how much Nihali shares with Sanskrit vocabulary in general, which is a good deal (up to 7.9). The marked words go well beyond that. So these particular words are in Nihali more often than Sanskrit words at large.
+- **The plainest reading is Munda, not a lost language.** The words that pass are the ones Turner assigns to Munda; they also fit Korku, a Munda language that is Nihali's neighbour and a known source of much Nihali vocabulary. The non-Aryan words with no source named do not pass with anything, though Nihali comes close (5.9 against 6.2).
+- **It supports Turner's Munda notes only in part.** His Munda words fit Korku and, through whatever route, Nihali; they do not fit Mundari here, or Kharia and Santali in section 49.
+
+**Where the Nihali question stands after sections 28 to 32, 47 and 51.** Sanskrit words that a specialist marked as Munda or non-Aryan are over-represented in Nihali. That is contact, and most simply Munda contact. Nothing here shows a lost source behind it, and nothing shows the route. The earlier withdrawal went too far in one direction (the signal is not an artefact) and the original claim too far in the other.
+
+One random list reached 15.6 against Mundari, again far above the old level of 8.1.
+
+The recheck owed under issue #34 is now done for sections 27 to 30 and 35. Sections 16 to 18 (trade words against Mesopotamia) remain; they found nothing under the old, too generous level, so a recheck could only confirm that.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

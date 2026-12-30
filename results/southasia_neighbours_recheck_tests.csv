@@ -1,0 +1,11 @@
+list,partner,evidence,random_median,random_max,random_at_or_above,supported,expected
+OIA-Munda,Nihali,9.36,0.02,7.17,0,True,
+OIA-Munda,Korku,4.63,0.02,3.89,0,True,
+OIA-Munda,Mundari,0.71,-0.01,3.21,5,False,
+OIA-nonAryan,Nihali,5.88,-0.0,6.16,1,False,
+OIA-nonAryan,Korku,-0.18,0.04,3.02,38,False,
+OIA-nonAryan,Mundari,0.35,0.01,5.45,7,False,
+OIA-both,Nihali,17.81,0.34,7.87,0,True,
+OIA-both,Korku,4.27,0.15,4.5,1,False,
+OIA-both,Mundari,2.39,0.03,15.62,2,False,
+OIA-both,Kharia,1.75,0.78,7.49,12,False,

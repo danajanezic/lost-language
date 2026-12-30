@@ -36,7 +36,8 @@ and a witness that does not carry the source can hide what another shows (sectio
 gives several chances; its error rate has not been calibrated.
 KNOWN SOURCES are a choice (sections 158, 159). Without them the tool claims nine layers in ten and also the international words two
 lists share through third languages. With the languages everyone borrowed from given as known sources it claimed none of 72 pairs
-without a layer, and lost layers under about a hundred words (20 of 29 claimed).
+without a layer, and lost 6 of 26 claimed layers, mostly those the witness shows only as a relative or fellow carrier of the source
+(Portuguese words against Spanish, Arabic words against Persian); where the witness is the recorded source, 17 of 18 stayed.
 For an OLD layer run with --more as well: the pair's own correspondences about double the list for worn regular layers (Latin words of
 Welsh, Breton, Albanian) and changed no control of 21 (section 147).
 Between related languages --more also brings in more inherited words (about a quarter of what it adds for Welsh and Breton, section 148).

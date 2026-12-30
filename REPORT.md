@@ -2237,6 +2237,33 @@ Section 80 said the detection-by-size table of section 76 used an inflated count
 
 For the Indus question the table gives the size of what section 72 could exclude: a layer of forty or more same-source words between a South Asian language and Akkadian or Elamite would have been detected; one of twenty would have been missed about as often as found; one of ten would almost certainly have been missed.
 
+## 83. How much of a properly counted shared layer the strict list names: 60 percent, at 90 percent clean; one of three checks missed (`run_recall.py`)
+
+With shared words counted by source word (sections 80 and 82), this run measures what the strict list does on every pair that has a layer worth the name: the 79 pairs of sections 76 and 77 with 20 or more same-source shared words. English removed, finer chance value, Benjamini-Hochberg at 10 percent, nothing else. Committed first (52409ca).
+
+| Check | Needed | Result |
+|---|---|---|
+| N1 recall: median over pairs of shared words that are on the list | 40% | **60%** |
+| N2 precision: listed words, pooled, with a loan label | 85% | **90.4%** (2,320 of 2,565) |
+| N3 pairs that list 10 words or more | 80% | **72%** (57 of 79) |
+
+**N1 and N2 met, N3 missed. Goal missed.** Pooled over the pairs, 1,883 of 3,193 shared words (59 percent) are on a list.
+
+By the donor the pair shares most:
+
+| Shared donor | Pairs | Median recall | Median shared words | Median list |
+|---|---|---|---|---|
+| Spanish | 52 | 62% | 42 | 31 |
+| Russian | 14 | 52% | 25 | 11 |
+| Arabic | 10 | 52% | 32 | 25 |
+| Chinese (Vietnamese and Japanese) | 2 | 1% | 62 | 0 or 1 |
+
+- **For the Arabic layer the strict list names about half of what is really shared.** Kanuri with Swahili 15 of 33, Swahili with Kanuri 13 of 32, Hausa with Swahili 12 of 29, Tarifiyt Berber with Swahili 27 of 36, with Bezhta 11 of 15. Two of the ten Arabic pairs include Hausa with Kanuri, which borrowed from each other directly (67 of 87 and 65 of 89). The exceptions are Swahili against Hausa (2 of 28) and Kanuri against Tarifiyt Berber (0 of 15).
+- **The 22 pairs that list fewer than ten words** are 12 Spanish, 6 Russian, 2 Arabic and the 2 Chinese. They are pairs whose layer, once English-explained words are removed, is small (often ten to twenty words), where the list rule finds too few strong matches to start from.
+- **Vietnamese and Japanese: nothing**, as before.
+
+**What sections 61 to 79 got wrong, and what stands.** Those sections concluded that the words of an old layer cannot be named. That rested on two things: goals that asked for lists of twenty words or more at 80 percent, and a count of "shared words" that was mostly not shared words. Counted properly, for layers that two borrowers kept segment by segment (Spanish, Russian, Arabic) the strict list names about half to three-fifths of the shared words and nine in ten of what it lists are loans. That holds across recent and centuries-old layers alike. What stands from the earlier sections: a layer rebuilt syllable by syllable (Chinese in Vietnamese and Japanese) is not named at all; small layers often give no list; and the list does not say which donor a word is from.
+
 ## Sources
 
 Hungarian: New Hungarian Etymological Dictionary (Gerstner ed.), loanwordbank/gerstnerhungarian. Sumerian: ePSD2 data in uyumyuuy/hubur. Akkadian: Oracc glossaries in ckanchan/oraccjsonmirror. Other languages: World Loanword Database (lexibank/wold) and, in section 9, the Intercontinental Dictionary Series (lexibank/ids). Russian, Estonian and Greek: English Wiktionary categories. Meanings: WordNet, from nltk/nltk_data. Section 11 uses Sumerian from ePSD2 and the other ancient lists from the Intercontinental Dictionary Series. Sections 35 and 36 use Liddell-Scott-Jones and Lewis & Short from the Perseus Digital Library (PerseusDL/lexica, CC BY-SA) and the word list of A. M. Wigman, Unde vēnistī? The Prehistory of Italic through its Loanword Lexicon, dissertation, Leiden 2023 (hdl.handle.net/1887/3655644). Section 44 uses Word Formation Latin (CIRCSE/WFL, commit 4b860dd, file derivational_db.sql), not redistributed here. Section 41 uses the LiLa linked-data version of M. de Vaan, Etymological Dictionary of Latin and the other Italic Languages (Brill 2008): CIRCSE/EtymologicalDictionaryLatin, commit 91fceb5, CC BY-NC-SA, not redistributed here. Section 12 uses NorthEuraLex and the Jambu database (moli-mandala/data), read from local copies.

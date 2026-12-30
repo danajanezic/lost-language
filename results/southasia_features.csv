@@ -1,0 +1,5 @@
+partner,feature,pairs,share_sanskrit,share_partner,agree,agree_by_chance,log_odds,low,high,worth_building
+Tamil,retroflex,83,0.386,0.458,0.783,0.506,1.26,0.75,1.85,True
+Tamil,long first vowel,83,0.398,0.301,0.542,0.541,0.01,-0.37,0.4,False
+Proto-Dravidian,retroflex,42,0.381,0.429,0.762,0.511,1.12,0.46,2.01,True
+Proto-Dravidian,long first vowel,42,0.333,0.19,0.667,0.602,0.28,-0.21,0.91,False
